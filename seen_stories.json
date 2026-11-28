@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-28T14:56:30.501725+00:00",
+  "updated_at": "2026-11-28T14:56:48.448395+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -125035,7 +125035,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "3d305bcca10f0d3a767a62a6",
         "title": "Under-18 Premier League report: Crystal Palace 0-1 Chelsea | News | Official Site - Chelsea Football Club",
@@ -125084,7 +125084,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4931732888444535006",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/chelsea-under18s-edge-crystal-palace-10.html",
+      "scheduled_for_utc": "2026-11-28T15:01:47Z",
+      "last_blogger_status_updated_at": "2026-11-28T14:56:48.448371+00:00"
     },
     "e9a8f9b2fb88c415980211bb": {
       "event_id": "e9a8f9b2fb88c415980211bb",
