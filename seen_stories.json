@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-28T23:53:21.937962+00:00",
+  "updated_at": "2026-11-28T23:53:48.911905+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -125847,7 +125847,7 @@
       "publisher_domains": [
         "nytimes.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "333d604e29e1e33f01502e14",
         "title": "What’s going wrong for Xabi Alonso at Chelsea? Defeats, injuries and worrying statistics",
@@ -125895,7 +125895,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "907241643431623389",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/alonsos-mounting-pressure-after.html",
+      "scheduled_for_utc": "2026-11-28T23:58:47Z",
+      "last_blogger_status_updated_at": "2026-11-28T23:53:48.911881+00:00"
     },
     "7c6529616f423f49f6faf49a": {
       "event_id": "7c6529616f423f49f6faf49a",
