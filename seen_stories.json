@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-28T14:32:30.807755+00:00",
+  "updated_at": "2026-11-28T14:56:30.501725+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -125035,7 +125035,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "3d305bcca10f0d3a767a62a6",
         "title": "Under-18 Premier League report: Crystal Palace 0-1 Chelsea | News | Official Site - Chelsea Football Club",
@@ -125078,9 +125078,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-11-28T14:56:30.501725+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Under-18 Premier League report: Crystal Palace 0-1 Chelsea | News | Official Site - Chelsea Football Club",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
