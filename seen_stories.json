@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-28T23:10:33.282359+00:00",
+  "updated_at": "2026-11-28T23:11:01.365644+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -124563,7 +124563,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "6cd1975d49ae338d27b02a0b",
         "title": "Wesley Fofana takes drastic action after Chelsea fans turn on their own player",
@@ -124611,7 +124611,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "412524415575891499",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/fofana-reportedly-reacts-to-fan-boos.html",
+      "scheduled_for_utc": "2026-11-28T23:15:57Z",
+      "last_blogger_status_updated_at": "2026-11-28T23:10:58.446650+00:00"
     },
     "579052d2fea6d1ada1dea25c": {
       "event_id": "579052d2fea6d1ada1dea25c",
@@ -125110,7 +125115,7 @@
       "publisher_domains": [
         "skysports.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "b7da8198e8307b0c9a3bfd71",
         "title": "Merson: Chelsea must beat Palace, but are the players behind Alonso?",
@@ -125158,7 +125163,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5312738877029068610",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/merson-warns-chelsea-must-beat-palace.html",
+      "scheduled_for_utc": "2026-11-28T23:16:00Z",
+      "last_blogger_status_updated_at": "2026-11-28T23:11:01.365623+00:00"
     },
     "c7b670302e75181a72f38bd5": {
       "event_id": "c7b670302e75181a72f38bd5",
