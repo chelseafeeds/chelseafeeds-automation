@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-28T23:04:30.131115+00:00",
+  "updated_at": "2026-11-28T23:05:19.363348+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -123947,7 +123947,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "cd3534cdca05908e8c245b5a",
         "title": "Chelsea's next five Premier League fixtures compared to Liverpool and Brentford amid tricky run",
@@ -123989,9 +123989,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-11-28T23:05:19.363348+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Chelsea's next five Premier League fixtures compared to Liverpool and Brentford amid tricky run",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
@@ -124127,7 +124127,7 @@
       "publisher_domains": [
         "skysports.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "4e8c60c41b770cc063388a6f",
         "title": "Merse: Are the Chelsea players playing for Alonso?",
@@ -124169,9 +124169,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-11-28T23:05:19.363348+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Merse: Are the Chelsea players playing for Alonso?",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
@@ -126734,7 +126734,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "ea49f3f0682dde3e0bd31cee",
         "title": "Internationals: Buchanan books World Cup place | News | Official Site - Chelsea Football Club",
@@ -126777,9 +126777,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-11-28T23:05:19.363348+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Internationals: Buchanan books World Cup place | News | Official Site - Chelsea Football Club",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
