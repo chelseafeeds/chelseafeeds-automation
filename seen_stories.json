@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-28T23:33:32.520222+00:00",
+  "updated_at": "2026-11-28T23:34:00.646532+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -125180,7 +125180,7 @@
       "publisher_domains": [
         "skysports.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "c7b670302e75181a72f38bd5",
         "title": "Merson: Chelsea must beat Palace, but are the players behind Alonso?",
@@ -125228,7 +125228,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7474471572803370923",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/merson-warns-chelsea-must-beat-palace_0681018729.html",
+      "scheduled_for_utc": "2026-11-28T23:38:59Z",
+      "last_blogger_status_updated_at": "2026-11-28T23:34:00.646511+00:00"
     },
     "2f42310dd95f065e76d5d019": {
       "event_id": "2f42310dd95f065e76d5d019",
