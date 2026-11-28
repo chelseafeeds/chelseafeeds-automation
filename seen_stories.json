@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-28T12:28:56.720597+00:00",
+  "updated_at": "2026-11-28T12:29:33.949049+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -122047,7 +122047,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "rejected_quality_gate",
       "candidate_snapshot": {
         "event_id": "5bdc860964a9f798061a897f",
         "title": "Bungling Chelsea break three unwanted records in Forest defeat with Alonso losing same as Rosenior in fewer games",
@@ -122089,12 +122089,14 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-11-28T12:29:33.949049+00:00",
+      "last_editorial_outcome": "rejected_quality_gate",
+      "last_processed_headline": "Bungling Chelsea break three unwanted records in Forest defeat with Alonso losing same as Rosenior in fewer games",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
-      "last_quality_failures": [],
+      "last_quality_failures": [
+        "title_present_and_reasonable"
+      ],
       "force_evidence_refresh": false
     },
     "75fc942ef0ef9bbf2a10d0ad": {
