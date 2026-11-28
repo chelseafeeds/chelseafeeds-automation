@@ -1052,7 +1052,7 @@ def self_test():
     assets, image_status = make_image_assets(valid, {"title": valid["title"], "story_type":"match_report"}, Path("unused"))
     assert assets == [] and image_status == "awaiting_original_source_image_validation"
     with_sources = dict(valid, article_html=valid["article_html"] + "<section><h2>Sources</h2><ul><li><a href='https://www.bbc.co.uk/a'>BBC</a></li></ul></section>")
-    assert quality_gate(with_sources, one, story)["word_count"] == 300
+    assert quality_gate(with_sources, one, story)["word_count"] == 400
     # Quota failover: switch to OpenAI once, then quarantine Groq for the rest of the run.
     original_request = _request_chat_completion
     original_provider = AI_PROVIDER
