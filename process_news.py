@@ -11,7 +11,7 @@ import requests
 from bs4 import BeautifulSoup
 from related_links import fetch_published_articles, select_related_articles, add_related_links
 
-VERSION = "1.7"
+VERSION = "1.8"
 TIMEOUT = (5, 12)  # bounded connect/read timeout for each source
 SOURCE_FETCH_WORKERS = max(1, min(8, int(os.getenv('SOURCE_FETCH_WORKERS', '8'))))
 AI_REQUEST_TIMEOUT = max(30, min(90, int(os.getenv('AI_REQUEST_TIMEOUT', '75'))))
@@ -28,7 +28,7 @@ AI_FALLBACK_BASE_URL = os.getenv("AI_FALLBACK_BASE_URL", "https://api.openai.com
 AI_FALLBACK_MODEL = os.getenv("AI_FALLBACK_MODEL", "gpt-4.1-mini").strip()
 MAX_SOURCE_PACK = max(1, min(8, int(os.getenv("MAX_SOURCE_PACK", "5"))))
 MAX_SOURCE_CHARS = max(1200, min(6500, int(os.getenv("MAX_SOURCE_CHARS", "3500"))))
-MAX_COMPLETION_TOKENS = max(1200, min(4000, int(os.getenv("MAX_COMPLETION_TOKENS", "2000"))))
+MAX_COMPLETION_TOKENS = max(1200, min(4000, int(os.getenv("MAX_COMPLETION_TOKENS", "3200"))))
 RUN_TOKEN_BUDGET = max(0, int(os.getenv("RUN_TOKEN_BUDGET", "150000")))
 AI_USAGE = {"prompt_tokens": 0, "completion_tokens": 0, "total_tokens": 0,
             "requests": 0, "providers": {}}
@@ -431,10 +431,12 @@ def generate_draft(story, evidence, api_key, session, length_repair=False):
         "Attribute each development to the publisher/feed named in the supplied observation. Do not claim a source page was opened or checked. "
         "For transfers, label interest, bids and negotiations as unconfirmed reports; do not call a transfer completed or officially confirmed unless the supplied collector record explicitly identifies an official club announcement. Never infer fees or clauses. "
         "For opinion, attribute the view and distinguish its factual premises. Keep men, women and "
-        "academy teams distinct. Target 300 substantive words; acceptable range is 250-350 words. "
-        "Count only substantive article text; exclude Sources, headings, captions and image alt text. Never exceed 350 words. "
-        "Use a clear introduction and two or three useful H2 headings. Never pad, repeat points or invent details to reach the minimum. "
-        "If collector summaries cannot support 250 useful words, explain the limitation in editorial_notes; the processor will reject the draft. "
+        "academy teams distinct. Write at least 300 substantive article words; aim for 400-550 when supplied material supports it. There is no artificial maximum, but remain concise and relevant. "
+        "Count only substantive article text; exclude Sources, headings, captions and image alt text. "
+        "Do not merely paraphrase the headline or rearrange source summaries. Add reader value through specific Chelsea-focused context, explanation of why the development matters, and clearly labelled editorial analysis grounded in supplied facts. "
+        "For match stories, explain the significance of reported events and performance details only when supplied. For transfer stories, explain reported role, squad implications or fit only where source material supports it, and phrase uncertain outcomes conditionally. For team news, explain practical implications without inventing diagnoses, return dates or availability. Attribute opinions and separate facts from interpretation. "
+        "Use concrete names, events and statistics only when supplied. Never manufacture statistics, tactical observations, player attributes, quotes, history or background to reach the word count. Avoid generic filler, repeated conclusions and templated paragraphs. Use useful H2 headings that reflect the actual story. "
+        "If supplied material cannot support 300 useful words, state the limitation in editorial_notes; the processor will reject the draft rather than pad it. "
         "Do not write a Sources section or source hyperlinks; the processor adds a deterministic Sources section using publisher URLs supplied by the collector. Do not invent internal links. "
         "SEO search_description is critical: write one natural, complete, factual sentence of 140-160 characters (never exceed 180), beginning with the main Chelsea topic or focus keyword. State the specific development and why it matters. Do not end mid-clause, with a dangling conjunction/preposition, or with unfinished attribution. Do not pad with generic phrases. Use only supplied facts; label rumours as unconfirmed and attribute them. "
         "Return ONLY JSON keys: title, search_description, focus_keyword, labels, article_html, "
@@ -445,13 +447,7 @@ def generate_draft(story, evidence, api_key, session, length_repair=False):
     )
     if length_repair:
         system += (
-            " This is a one-time length-only quality repair. The previous version fell just below "
-            "the 250-350-word range. Produce 270-330 substantive words by fully explaining distinct "
-            "details already present in the supplied evidence: the speaker's points, match context, "
-            "team response, named next fixture and explicitly sourced implications. Do not add new "
-            "facts, unsupported tactical claims, repeated paragraphs or generic padding. If the "
-            "supplied evidence cannot support that length, state the limitation in editorial_notes "
-            "and do not invent material."
+            " This is a one-time length-only quality repair. The previous version was below the 300-word minimum. Produce at least 320 substantive words, aiming for 350-450, by developing distinct details and implications already present in supplied material. Add useful Chelsea-specific explanation and clearly distinguished analysis, but do not add facts, statistics, quotes, tactical claims or background that the evidence does not support. Do not repeat paragraphs or use generic padding. If supplied material cannot support 300 useful words, state the limitation in editorial_notes and do not invent material."
         )
     req = {"response_format": {"type": "json_object"},
            "messages": [{"role": "system", "content": system},
@@ -605,8 +601,7 @@ def should_retry_length_only(quality):
     """Allow one evidence-bound rewrite only when article length is the sole failure."""
     return (not quality.get("passed")
             and quality.get("failed_checks") in (
-                ["substantive_article_body_minimum_250_words"],
-                ["substantive_article_body_maximum_350_words"]))
+                ["substantive_article_body_minimum_300_words"]))
 
 
 def quality_gate(draft, fetched, story, allowed_internal_urls=None):
@@ -644,8 +639,7 @@ def quality_gate(draft, fetched, story, allowed_internal_urls=None):
         "title_present_and_reasonable": 25 <= len(title) <= 100,
         "search_description_length": 100 <= len(description) <= 180,
         "search_description_is_complete": (bool(re.search(r"[.!?…]$", description)) and not bool(re.search(r"\b(?:and|or|but|with|as|for|to|from|of|the|a|an|who|which|that|while|amid|including|after|before)\s*[.!?]$", description, re.I))),
-        "substantive_article_body_minimum_250_words": word_count >= 250,
-        "substantive_article_body_maximum_350_words": word_count <= 350,
+        "substantive_article_body_minimum_300_words": word_count >= 300,
         "has_section_headings": len(original_soup.find_all(["h2", "h3"])) >= 2,
         "has_source_links": bool(links & allowed_urls),
         "source_links_are_supplied": links.issubset(allowed_urls | allowed_internal_urls),
@@ -657,7 +651,7 @@ def quality_gate(draft, fetched, story, allowed_internal_urls=None):
     # Every check is mandatory; a high score cannot override a failed SEO, length, source or safety check.
     passed = not failed
     return {"passed": passed, "score": score, "word_count": word_count,
-            "minimum_word_count": 250, "target_word_count": 300, "maximum_word_count": 350, "checks": checks, "failed_checks": failed,
+            "minimum_word_count": 300, "target_word_count": 400, "maximum_word_count": None, "checks": checks, "failed_checks": failed,
             "note": "Automated editorial screening only; it is not independent fact-checking."}
 
 def make_image_assets(draft, story, images_dir):
@@ -889,7 +883,9 @@ def process(input_path, output_dir):
         "safety_controls": [
             "Source-page fetching and evidence eligibility gates are disabled; drafts use collector headlines, timestamps and summaries only.",
             "Collector-only claims are not independently verified; attribute reports, label rumours, and do not invent unsupported facts.",
-            "Automated quality gate requires 250-350 substantive article words (300-word target) excluding the Sources block; SEO, heading, collector-source-link and HTML safety checks remain mandatory.",
+            "Automated quality gate requires at least 300 substantive article words (400-word target) excluding the Sources block; there is no upper word cap. SEO, heading, collector-source-link and HTML safety checks remain mandatory.",
+            "AI instructions require meaningful Chelsea-specific context and clearly distinguished evidence-based analysis rather than simple rewrites; unsupported details and generic padding are prohibited.",
+            "If source material cannot support 300 useful words, the article is rejected rather than padded or published as a thin article.",
         "A score cannot override any failed mandatory check; short drafts and invalid SEO metadata are rejected.",
             "No direct quotations are requested; unsupported claims must be omitted or flagged.",
             "Featured thumbnails are generated locally with Pillow; no image-generation API, API key or paid image service is required.",
@@ -1005,11 +1001,13 @@ def self_test():
 
     valid = make_draft(300)
     assert quality_gate(valid, one, story)["passed"], quality_gate(valid, one, story)
-    short = make_draft(249)
+    short = make_draft(299)
     short_result = quality_gate(short, one, story)
-    assert not short_result["passed"] and short_result["word_count"] == 249
+    assert not short_result["passed"] and short_result["word_count"] == 299
     assert should_retry_length_only(short_result)
-    non_length_failure = dict(short_result, failed_checks=["substantive_article_body_minimum_250_words", "has_source_links"])
+    assert quality_gate(make_draft(300), one, story)["passed"]
+    assert quality_gate(make_draft(550), one, story)["passed"]
+    non_length_failure = dict(short_result, failed_checks=["substantive_article_body_minimum_300_words", "has_source_links"])
     assert not should_retry_length_only(non_length_failure)
     assert "substantive_article_body_minimum_250_words" in short_result["failed_checks"]
 
@@ -1087,7 +1085,7 @@ def self_test():
         AI_DISABLED_PROVIDERS.clear()
         AI_DISABLED_PROVIDERS.update(original_disabled)
 
-    print("PASS: evidence, 300-word range, SEO, source extraction, source-link, safety, no-placeholder-image and AI failover/quarantine checks")
+    print("PASS: evidence, 300-word minimum, SEO, source extraction, source-link, safety, no-placeholder-image and AI failover/quarantine checks")
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
