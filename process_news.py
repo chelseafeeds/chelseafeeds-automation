@@ -1009,7 +1009,7 @@ def self_test():
     assert quality_gate(make_draft(550), one, story)["passed"]
     non_length_failure = dict(short_result, failed_checks=["substantive_article_body_minimum_300_words", "has_source_links"])
     assert not should_retry_length_only(non_length_failure)
-    assert "substantive_article_body_minimum_250_words" in short_result["failed_checks"]
+    assert "substantive_article_body_minimum_300_words" in short_result["failed_checks"]
 
     bad_title = dict(valid, title="Too short")
     assert not quality_gate(bad_title, one, story)["passed"]
