@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-29T01:08:02.995309+00:00",
+  "updated_at": "2026-11-29T01:08:25.459319+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -122853,7 +122853,7 @@
       "publisher_domains": [
         "independent.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "e4b8d781728deccc5b74f5d1",
         "title": "Xabi Alonso responds as Chelsea fans tell Wesley Fofana ‘you’re not welcome here’",
@@ -122901,7 +122901,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5634154857495437852",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/xabi-alonso-responds-as-chelsea-fans.html",
+      "scheduled_for_utc": "2026-11-29T01:13:24Z",
+      "last_blogger_status_updated_at": "2026-11-29T01:08:25.459299+00:00"
     },
     "5b5dca3d4962e42a5d378201": {
       "event_id": "5b5dca3d4962e42a5d378201",
