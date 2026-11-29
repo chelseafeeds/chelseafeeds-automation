@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-29T06:29:00.873330+00:00",
+  "updated_at": "2026-11-29T06:29:22.237645+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -122081,7 +122081,7 @@
       "publisher_domains": [
         "football365.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "75fc942ef0ef9bbf2a10d0ad",
         "title": "Wesley Fofana addresses the interview, his Chelsea performances and the ‘racist’ response in 309-word post",
@@ -122129,7 +122129,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7186844102744118881",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/fofanas-heartfelt-plea-highlights-human.html",
+      "scheduled_for_utc": "2026-11-29T06:31:16Z",
+      "last_blogger_status_updated_at": "2026-11-29T06:29:22.237621+00:00"
     },
     "7592b2fb31102ea4057ffe3b": {
       "event_id": "7592b2fb31102ea4057ffe3b",
