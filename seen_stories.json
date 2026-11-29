@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-29T13:38:41.281435+00:00",
+  "updated_at": "2026-11-29T13:39:05.421962+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -129142,7 +129142,7 @@
         "msn.com",
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "873caef8dc37f3197521f53b",
         "title": "Transfer news LIVE: Arsenal want Chelsea star, Paz talks; Estevao offer; Man Utd, Liverpool latest",
@@ -129190,7 +129190,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "129614256790351782",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/arsenal-and-man-united-in-race-for.html",
+      "scheduled_for_utc": "2026-11-29T13:40:59Z",
+      "last_blogger_status_updated_at": "2026-11-29T13:39:05.421942+00:00"
     },
     "98d3f21c31bea912a2d3e338": {
       "event_id": "98d3f21c31bea912a2d3e338",
