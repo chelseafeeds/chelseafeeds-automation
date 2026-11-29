@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-29T03:54:22.993071+00:00",
+  "updated_at": "2026-11-29T03:54:48.509789+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -126958,7 +126958,7 @@
       "publisher_domains": [
         "bbc.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "5eb801dfb14d8d07a0f05e22",
         "title": "Chelsea eye Estevao swap with Barca - Sunday's gossip",
@@ -127006,7 +127006,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6098412702879618608",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/chelsea-target-estevao-willian-swap-for.html",
+      "scheduled_for_utc": "2026-11-29T03:59:47Z",
+      "last_blogger_status_updated_at": "2026-11-29T03:54:48.509768+00:00"
     },
     "747e1d7311d973ce3f5ff433": {
       "event_id": "747e1d7311d973ce3f5ff433",
