@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-29T14:43:05.367037+00:00",
+  "updated_at": "2026-11-29T14:43:22.928515+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -129627,7 +129627,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "d32a15ece8816b81aca68565",
         "title": "'Let's go and sign some new ones' - Xabi Alonso's Chelsea January priority revealed by expert",
@@ -129675,7 +129675,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3800995978557770560",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/alonso-signals-january-signing-push-as.html",
+      "scheduled_for_utc": "2026-11-29T14:45:19Z",
+      "last_blogger_status_updated_at": "2026-11-29T14:43:22.928494+00:00"
     },
     "493d0c7bcd43e4ab1e88beb0": {
       "event_id": "493d0c7bcd43e4ab1e88beb0",
