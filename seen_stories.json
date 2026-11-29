@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-29T12:38:14.653130+00:00",
+  "updated_at": "2026-11-29T12:38:34.050314+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -128965,7 +128965,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "eb106a1935670d57e08a9948",
         "title": "Bristol Rovers confirm Steve Evans exit amid ‘talks with Chelsea and England legend’ to take over as manager",
@@ -129013,7 +129013,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4994475851728889344",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/chelsea-legend-ashleycole-in-talks-to.html",
+      "scheduled_for_utc": "2026-11-29T12:40:30Z",
+      "last_blogger_status_updated_at": "2026-11-29T12:38:34.050291+00:00"
     },
     "1b5654f7f67fdee4cff7ef5e": {
       "event_id": "1b5654f7f67fdee4cff7ef5e",
