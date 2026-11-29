@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-29T15:43:03.790582+00:00",
+  "updated_at": "2026-11-29T15:43:21.476607+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -129720,7 +129720,7 @@
       "publisher_domains": [
         "football365.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "1263d546518ccd6a21a1d9a1",
         "title": "Chelsea: Alonso ‘will lose his job’ at Stamford Bridge unless ONE thing changes",
@@ -129768,7 +129768,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3824036015095342843",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/former-scout-warns-xabi-alonso-faces.html",
+      "scheduled_for_utc": "2026-11-29T15:45:18Z",
+      "last_blogger_status_updated_at": "2026-11-29T15:43:21.476583+00:00"
     }
   }
 }
