@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-29T07:13:01.342575+00:00",
+  "updated_at": "2026-11-29T07:13:22.275473+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -127716,7 +127716,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "a092dbab10d548df6f72017c",
         "title": "Xabi Alonso's strong statement on Wesley Fofana after Chelsea fans turn on defender",
@@ -127764,7 +127764,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1418622051544469886",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/alonso-backs-fofana-as-fans-vent.html",
+      "scheduled_for_utc": "2026-11-29T07:15:19Z",
+      "last_blogger_status_updated_at": "2026-11-29T07:13:22.275447+00:00"
     }
   }
 }
