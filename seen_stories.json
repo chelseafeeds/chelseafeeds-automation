@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-29T18:22:37.695693+00:00",
+  "updated_at": "2026-11-29T18:23:00.162719+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -129816,7 +129816,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "f87bfbabbbc161669efc6d91",
         "title": "Chelsea vs Crystal Palace preview: TV channel, kick-off time and how to watch | News | Official Site - Chelsea Football Club",
@@ -129865,7 +129865,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8518871653801087584",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/chelsea-vs-crystal-palace-when-to-watch.html",
+      "scheduled_for_utc": "2026-11-29T18:24:56Z",
+      "last_blogger_status_updated_at": "2026-11-29T18:23:00.162697+00:00"
     }
   }
 }
