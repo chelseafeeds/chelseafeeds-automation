@@ -191,6 +191,7 @@ def main():
         else:
             scheduled_dt = datetime.now(timezone.utc) + timedelta(minutes=schedule_minutes)
         scheduled_for = scheduled_dt.isoformat(timespec="seconds").replace("+00:00", "Z")
+        actual_schedule_delay_minutes = max(0, round((scheduled_dt - datetime.now(timezone.utc)).total_seconds() / 60))
         publish_endpoint = f"{base}/{quote(str(post_id), safe='')}/publish"
         publish_response = session.post(publish_endpoint, params={"publishDate": scheduled_for}, headers=headers, timeout=45)
         publish_response.raise_for_status()
@@ -216,7 +217,7 @@ def main():
         "search_description_characters": len(description),
         "search_description_handling": "visible_lead_summary_for_Blogger_excerpt",
         "scheduled_for_utc": scheduled_for,
-        "schedule_delay_minutes": schedule_minutes,
+        "schedule_delay_minutes": (actual_schedule_delay_minutes if blogger_status == "scheduled" and "actual_schedule_delay_minutes" in locals() else schedule_minutes),
         "featured_image_status": image_status,
         "featured_image_source_type": os.getenv("FEATURED_IMAGE_SOURCE_TYPE", ""),
         "featured_image_url": image_url,
