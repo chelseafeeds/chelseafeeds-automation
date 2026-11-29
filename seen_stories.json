@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-29T01:33:22.802855+00:00",
+  "updated_at": "2026-11-29T01:33:50.791618+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -123521,7 +123521,7 @@
       "publisher_domains": [
         "bbc.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "9564af19f74bba12e2ffaa44",
         "title": "Will 2024 version of Palmer ever re-emerge for Chelsea?",
@@ -123585,7 +123585,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6519528898780466219",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/cole-palmers-form-dip-mirrors-chelseas.html",
+      "scheduled_for_utc": "2026-11-29T01:38:44Z",
+      "last_blogger_status_updated_at": "2026-11-29T01:33:45.574248+00:00"
     },
     "f63410b128838fc6a51eeb8c": {
       "event_id": "f63410b128838fc6a51eeb8c",
@@ -125272,7 +125277,7 @@
       "publisher_domains": [
         "mirror.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "2f42310dd95f065e76d5d019",
         "title": "Wesley Fofana takes immediate action on social media hours after Chelsea supporters booed him",
@@ -125320,7 +125325,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3732387354567849729",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/wesley-fofana-takes-immediate-action-on.html",
+      "scheduled_for_utc": "2026-11-29T01:38:49Z",
+      "last_blogger_status_updated_at": "2026-11-29T01:33:50.791599+00:00"
     },
     "baa7250a998838354bbf042a": {
       "event_id": "baa7250a998838354bbf042a",
