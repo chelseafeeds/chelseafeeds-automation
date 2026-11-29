@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-29T00:17:52.351092+00:00",
+  "updated_at": "2026-11-29T00:18:29.396370+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -124628,7 +124628,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "579052d2fea6d1ada1dea25c",
         "title": "Jason Cundy mocked by Amazon delivery driver with brutal message on box after Chelsea’s defeat at Forest",
@@ -124670,9 +124670,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-11-29T00:18:29.396370+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Jason Cundy mocked by Amazon delivery driver with brutal message on box after Chelsea’s defeat at Forest",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
@@ -125667,7 +125667,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "5c627790322572c97a145ef8",
         "title": "Wesley Fofana appears to DELETE his X account after being told to ‘f*** off’ by furious Chelsea fans over interview",
@@ -125709,9 +125709,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-11-29T00:18:29.396370+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Wesley Fofana appears to DELETE his X account after being told to ‘f*** off’ by furious Chelsea fans over interview",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
