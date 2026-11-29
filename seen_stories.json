@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-29T11:42:42.639128+00:00",
+  "updated_at": "2026-11-29T11:42:59.654699+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -128062,7 +128062,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "93255f6122ec06322884a570",
         "title": "Jude Bellingham sees red in shock Real Madrid defeat as Mourinho held back by ex-Chelsea star during clash with official",
@@ -128110,7 +128110,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7342565202405350014",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/bellinghams-red-caps-real-madrids-shock.html",
+      "scheduled_for_utc": "2026-11-29T11:44:56Z",
+      "last_blogger_status_updated_at": "2026-11-29T11:42:59.654676+00:00"
     },
     "dbe5b547ad355d436924dce5": {
       "event_id": "dbe5b547ad355d436924dce5",
