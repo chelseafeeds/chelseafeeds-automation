@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-29T14:08:12.941044+00:00",
+  "updated_at": "2026-11-29T14:08:34.640689+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -127897,7 +127897,7 @@
         "standard.co.uk",
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "9008043ca17fec6152319526",
         "title": "Chelsea misfit Estevao ‘lined up by PSG for January transfer’ after being left on bench in Nottingham Forest defeat",
@@ -127963,7 +127963,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6605284263613105457",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/psg-target-chelsea-benchwarmer-estevao.html",
+      "scheduled_for_utc": "2026-11-29T14:10:30Z",
+      "last_blogger_status_updated_at": "2026-11-29T14:08:34.640665+00:00"
     },
     "936cbdec4458c2fdced62d65": {
       "event_id": "936cbdec4458c2fdced62d65",
