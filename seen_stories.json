@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-29T23:55:34.765672+00:00",
+  "updated_at": "2026-11-29T23:56:03.112621+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -127951,7 +127951,7 @@
       "publisher_domains": [
         "sports.yahoo.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "936cbdec4458c2fdced62d65",
         "title": "Chelsea may look at swap deal to secure La Liga star",
@@ -127999,7 +127999,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "27728080648478558",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/chelsea-consider-swap-for-la-liga-star.html",
+      "scheduled_for_utc": "2026-11-29T23:57:57Z",
+      "last_blogger_status_updated_at": "2026-11-29T23:56:03.112602+00:00"
     },
     "ca59df32ef5d7601882b026f": {
       "event_id": "ca59df32ef5d7601882b026f",
