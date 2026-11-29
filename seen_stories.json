@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-29T01:52:39.371200+00:00",
+  "updated_at": "2026-11-29T01:53:08.723359+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -125462,7 +125462,7 @@
       "publisher_domains": [
         "talksport.com"
       ],
-      "status": "observed_not_processed",
+      "status": "rejected_quality_gate",
       "candidate_snapshot": {
         "event_id": "72f1019e168f87d222b80d75",
         "title": "Wesley Fofana takes drastic action after Chelsea abuse at Nottingham Forest",
@@ -125504,12 +125504,14 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-11-29T01:53:08.723359+00:00",
+      "last_editorial_outcome": "rejected_quality_gate",
+      "last_processed_headline": "Wesley Fofana takes drastic action after Chelsea abuse at Nottingham Forest",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
-      "last_quality_failures": [],
+      "last_quality_failures": [
+        "substantive_article_body_minimum_400_words"
+      ],
       "force_evidence_refresh": false
     },
     "2dd5247f8f55587b7a9efab3": {
