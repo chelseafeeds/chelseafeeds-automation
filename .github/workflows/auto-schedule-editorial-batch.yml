@@ -76,6 +76,10 @@ jobs:
           X_ACCESS_TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
         run: |
           set -euo pipefail
+          # Anchor every article's slot to the start of this batch: +2 minutes,
+          # then one additional 2-minute interval for each subsequent article.
+          batch_start_utc="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          article_index=0
           python - <<'PY' > "$RUNNER_TEMP/event_ids.txt"
           import json, sys
           with open("input/blogger_ready_posts.json", encoding="utf-8") as f:
@@ -109,6 +113,15 @@ jobs:
           while IFS= read -r event_id; do
             [ -n "$event_id" ] || continue
             echo "Preparing Blogger article event: $event_id"
+            scheduled_at="$(python - "$batch_start_utc" "$article_index" <<'PY'
+          import sys
+          from datetime import datetime, timedelta, timezone
+          batch_start = datetime.fromisoformat(sys.argv[1].replace("Z", "+00:00")).astimezone(timezone.utc)
+          index = int(sys.argv[2])
+          print((batch_start + timedelta(minutes=2 + 2 * index)).isoformat(timespec="seconds").replace("+00:00", "Z"))
+          PY
+          )"
+            echo "Batch publication slot $((article_index + 1)): $scheduled_at"
 
             image_output="$RUNNER_TEMP/image-$event_id"
             publish_output="$RUNNER_TEMP/publish-$event_id"
@@ -133,6 +146,7 @@ jobs:
             FEATURED_IMAGE_CREDIT_URL="$image_credit_url" \
             FEATURED_IMAGE_LICENSE_NAME="$image_license_name" \
             FEATURED_IMAGE_LICENSE_URL="$image_license_url" \
+            BLOGGER_SCHEDULED_PUBLISH_AT="$scheduled_at" \
             GITHUB_OUTPUT="$publish_output" \
             python publish_article.py
 
@@ -196,6 +210,7 @@ jobs:
             ARTICLE_LABELS_JSON="$labels" \
             python x_publish_when_live.py > "$RUNNER_TEMP/x-$event_id.log" 2>&1 &
             pids+=("$!")
+            article_index=$((article_index + 1))
           done < "$RUNNER_TEMP/event_ids.txt"
 
           # Persist scheduled/published Blogger states before waiting for any LIVE-gated X posts.
