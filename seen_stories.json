@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-29T01:07:19.875996+00:00",
+  "updated_at": "2026-11-29T01:08:02.995309+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -121946,7 +121946,7 @@
       "publisher_domains": [
         "football365.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "ffbe9e5890fcd4c730a41d48",
         "title": "Chelsea: Cole Palmer a bystander as Blues pair condemned along with Alonso decision",
@@ -121988,9 +121988,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-11-29T01:08:02.995309+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Chelsea: Cole Palmer a bystander as Blues pair condemned along with Alonso decision",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
@@ -122853,7 +122853,7 @@
       "publisher_domains": [
         "independent.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "e4b8d781728deccc5b74f5d1",
         "title": "Xabi Alonso responds as Chelsea fans tell Wesley Fofana ‘you’re not welcome here’",
@@ -122895,9 +122895,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-11-29T01:08:02.995309+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Xabi Alonso responds as Chelsea fans tell Wesley Fofana ‘you’re not welcome here’",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
