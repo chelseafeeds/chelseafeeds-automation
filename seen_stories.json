@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-29T06:53:21.399702+00:00",
+  "updated_at": "2026-11-29T06:53:39.690911+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -127547,7 +127547,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "2baa05ad49093c5f5432ed84",
         "title": "5 Chelsea transfers that can happen in January as £75m agreement reached",
@@ -127595,7 +127595,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "53565105785110394",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/chelsea-eye-five-january-signings-as.html",
+      "scheduled_for_utc": "2026-11-29T06:55:36Z",
+      "last_blogger_status_updated_at": "2026-11-29T06:53:39.690861+00:00"
     },
     "ae6eaec998d972859aa55801": {
       "event_id": "ae6eaec998d972859aa55801",
