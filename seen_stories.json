@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-29T12:08:25.010579+00:00",
+  "updated_at": "2026-11-29T12:08:45.129017+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -128453,7 +128453,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "465aaaf21f46d6751560cc9f",
         "title": "The key thing Chelsea stars must do for Xabi Alonso to recover from 'difficult moment'",
@@ -128501,7 +128501,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5706041064251979558",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/alonsos-difficult-moment-demands.html",
+      "scheduled_for_utc": "2026-11-29T12:10:40Z",
+      "last_blogger_status_updated_at": "2026-11-29T12:08:45.128992+00:00"
     },
     "010a0696e91b375b58ae3b40": {
       "event_id": "010a0696e91b375b58ae3b40",
