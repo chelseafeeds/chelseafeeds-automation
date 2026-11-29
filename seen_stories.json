@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-29T00:39:58.906482+00:00",
+  "updated_at": "2026-11-29T00:40:38.931683+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -121457,7 +121457,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "fcf9187a9496702c6da9af76",
         "title": "Xabi Alonso to blame for Chelsea howler as furious Wesley Fofana moment leaves easy decision",
@@ -121499,9 +121499,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-11-29T00:40:38.931683+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Xabi Alonso to blame for Chelsea howler as furious Wesley Fofana moment leaves easy decision",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
@@ -124698,7 +124698,7 @@
       "publisher_domains": [
         "bbc.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "c4c812fb5f4180f97983a876",
         "title": "Will 2024 version of Palmer ever re-emerge for Chelsea?",
@@ -124740,9 +124740,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-11-29T00:40:38.931683+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Will 2024 version of Palmer ever re-emerge for Chelsea?",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
@@ -126483,7 +126483,7 @@
       "publisher_domains": [
         "bbc.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "a3495a90b57a7597f383da4b",
         "title": "Will 2024 version of Palmer ever re-emerge for Chelsea?",
@@ -126525,9 +126525,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-11-29T00:40:38.931683+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Will 2024 version of Palmer ever re-emerge for Chelsea?",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
