@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-29T06:28:33.787012+00:00",
+  "updated_at": "2026-11-29T06:29:00.873330+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -122081,7 +122081,7 @@
       "publisher_domains": [
         "football365.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "75fc942ef0ef9bbf2a10d0ad",
         "title": "Wesley Fofana addresses the interview, his Chelsea performances and the ‘racist’ response in 309-word post",
@@ -122123,9 +122123,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-11-29T06:29:00.873330+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Wesley Fofana addresses the interview, his Chelsea performances and the ‘racist’ response in 309-word post",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
