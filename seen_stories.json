@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-29T03:45:47.157602+00:00",
+  "updated_at": "2026-11-29T03:46:14.055592+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -126587,7 +126587,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "fbad2a0797ea6d8cc46ce08b",
         "title": "Danny Welbeck is already finished at Chelsea, the latest details are painful",
@@ -126635,7 +126635,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1903572231480310033",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/football-insider-suggests-danny.html",
+      "scheduled_for_utc": "2026-11-29T03:51:13Z",
+      "last_blogger_status_updated_at": "2026-11-29T03:46:14.055577+00:00"
     },
     "22e1aebb9c7fdae23c733aa7": {
       "event_id": "22e1aebb9c7fdae23c733aa7",
