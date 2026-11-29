@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-29T09:17:18.543385+00:00",
+  "updated_at": "2026-11-29T09:17:42.442907+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -128103,7 +128103,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "dbe5b547ad355d436924dce5",
         "title": "Xabi Alonso: Solutions have to come from us | News | Official Site - Chelsea Football Club",
@@ -128152,7 +128152,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8355501238418689943",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/alonso-calls-for-internal-solutions-as.html",
+      "scheduled_for_utc": "2026-11-29T09:19:39Z",
+      "last_blogger_status_updated_at": "2026-11-29T09:17:42.442887+00:00"
     },
     "c5495d18e70290c20f79ace6": {
       "event_id": "c5495d18e70290c20f79ace6",
