@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-29T05:52:38.088465+00:00",
+  "updated_at": "2026-11-29T05:52:57.328245+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -121587,7 +121587,7 @@
       "publisher_domains": [
         "fourfourtwo.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "87637391f528438fc8dfc0b0",
         "title": "What exactly are Xabi Alonso's Chelsea trying to be?",
@@ -121635,7 +121635,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3153501435538651660",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/chelseas-identity-crisis-under-xabi.html",
+      "scheduled_for_utc": "2026-11-29T05:57:56Z",
+      "last_blogger_status_updated_at": "2026-11-29T05:52:57.328223+00:00"
     },
     "475003d49ff5b733cdda2367": {
       "event_id": "475003d49ff5b733cdda2367",
