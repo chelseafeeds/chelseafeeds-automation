@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-29T00:18:29.396370+00:00",
+  "updated_at": "2026-11-29T00:18:57.899910+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -124628,7 +124628,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "579052d2fea6d1ada1dea25c",
         "title": "Jason Cundy mocked by Amazon delivery driver with brutal message on box after Chelsea’s defeat at Forest",
@@ -124676,7 +124676,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8908632825320903809",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/jason-cundy-mocked-on-amazon-parcel.html",
+      "scheduled_for_utc": "2026-11-29T00:23:50Z",
+      "last_blogger_status_updated_at": "2026-11-29T00:18:52.343166+00:00"
     },
     "c4c812fb5f4180f97983a876": {
       "event_id": "c4c812fb5f4180f97983a876",
@@ -125667,7 +125672,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "5c627790322572c97a145ef8",
         "title": "Wesley Fofana appears to DELETE his X account after being told to ‘f*** off’ by furious Chelsea fans over interview",
@@ -125715,7 +125720,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2289094049631912545",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/wesley-fofana-reportedly-deletes-x.html",
+      "scheduled_for_utc": "2026-11-29T00:23:56Z",
+      "last_blogger_status_updated_at": "2026-11-29T00:18:57.899891+00:00"
     },
     "d003addc693aae2deb1a7e05": {
       "event_id": "d003addc693aae2deb1a7e05",
