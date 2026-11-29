@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-29T15:08:05.062797+00:00",
+  "updated_at": "2026-11-29T15:08:23.908084+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -129197,7 +129197,7 @@
         "sports.yahoo.com",
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "98d3f21c31bea912a2d3e338",
         "title": "Transfer news LIVE: Arsenal want Chelsea star, Paz talks; Estevao offer; Man Utd, Liverpool latest",
@@ -129279,7 +129279,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "165792061322902685",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/alonso-reportedly-mulls-barcelona-swap.html",
+      "scheduled_for_utc": "2026-11-29T15:10:20Z",
+      "last_blogger_status_updated_at": "2026-11-29T15:08:23.908065+00:00"
     },
     "c68d049f1b7cfe334cf96ea7": {
       "event_id": "c68d049f1b7cfe334cf96ea7",
