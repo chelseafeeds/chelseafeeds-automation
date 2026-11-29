@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-29T19:53:09.023268+00:00",
+  "updated_at": "2026-11-29T19:53:27.232524+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -22888,7 +22888,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "64a0e9499a79e18d610953f0",
         "title": "Chelsea tickets and VIP hospitality deals for Premier League games at Stamford Bridge from just £155pp",
@@ -22936,7 +22936,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "337693762976803458",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/chelsea-vip-hospitality-packages-launch.html",
+      "scheduled_for_utc": "2026-11-29T19:55:23Z",
+      "last_blogger_status_updated_at": "2026-11-29T19:53:27.232507+00:00"
     },
     "34a1872b4a07480b32f09efa": {
       "event_id": "34a1872b4a07480b32f09efa",
