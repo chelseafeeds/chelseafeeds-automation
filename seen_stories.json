@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-29T02:46:27.741773+00:00",
+  "updated_at": "2026-11-29T02:46:55.165175+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -115217,7 +115217,7 @@
       "publisher_domains": [
         "espn.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "25a5978c6ac3636fa6fcaa39",
         "title": "Fofana booed by Chelsea fans, then booked, subbed off amid ire over interview",
@@ -115259,9 +115259,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-11-29T02:46:55.165175+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Fofana booed by Chelsea fans, then booked, subbed off amid ire over interview",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
