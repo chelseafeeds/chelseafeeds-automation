@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-29T02:23:01.903307+00:00",
+  "updated_at": "2026-11-29T02:23:19.547027+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -125644,7 +125644,7 @@
       "publisher_domains": [
         "football365.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "113f3589843c180b6679e129",
         "title": "Xabi Alonso sack: Chelsea pick preferred successor after admitting wrong appointment",
@@ -125692,7 +125692,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7125112770603178243",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/chelsea-have-successor-lined-up-if-xabi.html",
+      "scheduled_for_utc": "2026-11-29T02:28:19Z",
+      "last_blogger_status_updated_at": "2026-11-29T02:23:19.547003+00:00"
     },
     "5c627790322572c97a145ef8": {
       "event_id": "5c627790322572c97a145ef8",
