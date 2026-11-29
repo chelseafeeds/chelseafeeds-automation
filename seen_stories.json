@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-29T22:47:57.567258+00:00",
+  "updated_at": "2026-11-29T22:48:27.840825+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -127504,7 +127504,7 @@
       "publisher_domains": [
         "caughtoffside.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "248803e41bb8264d3934b76b",
         "title": "Report: Chelsea eye another South American sensation as transfer interest intensifies",
@@ -127552,7 +127552,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2620880780229366566",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/chelsea-target-17yearold-argentine.html",
+      "scheduled_for_utc": "2026-11-29T22:50:22Z",
+      "last_blogger_status_updated_at": "2026-11-29T22:48:27.840805+00:00"
     },
     "2baa05ad49093c5f5432ed84": {
       "event_id": "2baa05ad49093c5f5432ed84",
