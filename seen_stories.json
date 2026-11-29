@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-29T00:27:00.766175+00:00",
+  "updated_at": "2026-11-29T00:27:28.537385+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -123707,7 +123707,7 @@
       "publisher_domains": [
         "telegraph.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "a91e30ab304e67eeb84ba07e",
         "title": "The 11 problems that under-fire Chelsea are facing",
@@ -123755,7 +123755,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "19829387079480186",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/chelseas-11-problems-whats-going-wrong.html",
+      "scheduled_for_utc": "2026-11-29T00:32:27Z",
+      "last_blogger_status_updated_at": "2026-11-29T00:27:28.537366+00:00"
     },
     "0c56d9fe043c816820b91278": {
       "event_id": "0c56d9fe043c816820b91278",
