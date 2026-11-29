@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-29T05:27:46.026239+00:00",
+  "updated_at": "2026-11-29T05:28:06.878125+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -127273,7 +127273,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "37bc7bf8aae23c752f5bbbe8",
         "title": "Chelsea legend ‘in talks’ over manager job as sack decision looms",
@@ -127321,7 +127321,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8146458880856361451",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/chelsea-in-talks-with-ashleycole-for.html",
+      "scheduled_for_utc": "2026-11-29T05:33:05Z",
+      "last_blogger_status_updated_at": "2026-11-29T05:28:06.878100+00:00"
     },
     "542e337ebbde15e5ab1a7ea2": {
       "event_id": "542e337ebbde15e5ab1a7ea2",
