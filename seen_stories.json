@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-29T20:18:57.293625+00:00",
+  "updated_at": "2026-11-29T20:19:16.566925+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -129419,7 +129419,7 @@
       "publisher_domains": [
         "football365.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "3c86ba705c73c8c8ba54f79f",
         "title": "Man Utd told to sign Chelsea icon to solve ‘serious problem’ as £300m budget claim is made",
@@ -129467,7 +129467,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8883463055541219250",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/jamie-ohara-urges-man-united-to-chase.html",
+      "scheduled_for_utc": "2026-11-29T20:21:12Z",
+      "last_blogger_status_updated_at": "2026-11-29T20:19:16.566899+00:00"
     },
     "aade910a7b0dbaee851cb969": {
       "event_id": "aade910a7b0dbaee851cb969",
