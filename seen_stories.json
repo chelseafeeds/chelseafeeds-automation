@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-29T04:18:41.072996+00:00",
+  "updated_at": "2026-11-29T04:19:10.629232+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -127203,7 +127203,7 @@
       "publisher_domains": [
         "talksport.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "600471ecc3b33b68577ba1ec",
         "title": "Jason Cundy tips Chelsea for bottom half finish as Xabi Alonso decision questioned",
@@ -127251,7 +127251,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2937166991591663190",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/jason-cundy-predicts-bottomhalf-finish.html",
+      "scheduled_for_utc": "2026-11-29T04:24:10Z",
+      "last_blogger_status_updated_at": "2026-11-29T04:19:10.629211+00:00"
     },
     "37bc7bf8aae23c752f5bbbe8": {
       "event_id": "37bc7bf8aae23c752f5bbbe8",
