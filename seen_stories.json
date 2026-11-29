@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-29T00:26:31.452763+00:00",
+  "updated_at": "2026-11-29T00:27:00.766175+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -123707,7 +123707,7 @@
       "publisher_domains": [
         "telegraph.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "a91e30ab304e67eeb84ba07e",
         "title": "The 11 problems that under-fire Chelsea are facing",
@@ -123749,9 +123749,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-11-29T00:27:00.766175+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "The 11 problems that under-fire Chelsea are facing",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
