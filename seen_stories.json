@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-29T13:02:52.980914+00:00",
+  "updated_at": "2026-11-29T13:03:23.468154+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -122148,7 +122148,7 @@
         "football365.com",
         "msn.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "7592b2fb31102ea4057ffe3b",
         "title": "Alejandro Garnacho: Villa reach ‘decision’ on ‘termination’ as Chelsea verdict on January return revealed",
@@ -122208,9 +122208,9 @@
         "observation_count": 2,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-11-29T13:03:23.468154+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Alejandro Garnacho: Villa reach ‘decision’ on ‘termination’ as Chelsea verdict on January return revealed",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
