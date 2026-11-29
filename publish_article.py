@@ -177,7 +177,20 @@ def main():
         blogger_status = "already_live"
         scheduled_for = result.get("published")
     elif schedule_minutes and blogger_action != "already_scheduled":
-        scheduled_for = (datetime.now(timezone.utc) + timedelta(minutes=schedule_minutes)).isoformat(timespec="seconds").replace("+00:00", "Z")
+        requested_schedule = os.getenv("BLOGGER_SCHEDULED_PUBLISH_AT", "").strip()
+        if requested_schedule:
+            try:
+                scheduled_dt = datetime.fromisoformat(requested_schedule.replace("Z", "+00:00"))
+            except ValueError as exc:
+                raise RuntimeError("BLOGGER_SCHEDULED_PUBLISH_AT must be a valid ISO-8601 timestamp.") from exc
+            if scheduled_dt.tzinfo is None:
+                raise RuntimeError("BLOGGER_SCHEDULED_PUBLISH_AT must include a timezone.")
+            scheduled_dt = scheduled_dt.astimezone(timezone.utc)
+            if scheduled_dt <= datetime.now(timezone.utc):
+                raise RuntimeError("Requested batch publication slot is no longer in the future; refusing an immediate or late publish.")
+        else:
+            scheduled_dt = datetime.now(timezone.utc) + timedelta(minutes=schedule_minutes)
+        scheduled_for = scheduled_dt.isoformat(timespec="seconds").replace("+00:00", "Z")
         publish_endpoint = f"{base}/{quote(str(post_id), safe='')}/publish"
         publish_response = session.post(publish_endpoint, params={"publishDate": scheduled_for}, headers=headers, timeout=45)
         publish_response.raise_for_status()
