@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-30T14:03:23.340212+00:00",
+  "updated_at": "2026-11-30T14:03:56.802981+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -133626,7 +133626,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "057f5bddb4e9faf4606af62c",
         "title": "Morgan Rogers on 'massive memories' and navigating tough moments | News | Official Site - Chelsea Football Club",
@@ -133669,9 +133669,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-11-30T14:03:56.802981+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Morgan Rogers on 'massive memories' and navigating tough moments | News | Official Site - Chelsea Football Club",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
