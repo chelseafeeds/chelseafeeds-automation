@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-30T07:08:16.412978+00:00",
+  "updated_at": "2026-11-30T07:08:36.601654+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -130628,7 +130628,7 @@
       "publisher_domains": [
         "caughtoffside.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "4c8b89882ab35f40b915eb79",
         "title": "Chelsea make major Garnacho transfer decision as La Liga interest emerges",
@@ -130676,7 +130676,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2326226240638066970",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/chelsea-weigh-permanent-exit-for.html",
+      "scheduled_for_utc": "2026-11-30T07:10:32Z",
+      "last_blogger_status_updated_at": "2026-11-30T07:08:36.601634+00:00"
     },
     "e580f286a3d2cfccc4d78398": {
       "event_id": "e580f286a3d2cfccc4d78398",
