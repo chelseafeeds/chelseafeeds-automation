@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-30T01:23:03.159125+00:00",
+  "updated_at": "2026-11-30T01:23:24.612779+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -129269,7 +129269,7 @@
       "publisher_domains": [
         "forbes.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "c68d049f1b7cfe334cf96ea7",
         "title": "How Much Pressure Is Xabi Alonso Under As Chelsea Manager?",
@@ -129317,7 +129317,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2497386082846129995",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/alonsos-tenure-tested-as-chelsea-slip.html",
+      "scheduled_for_utc": "2026-11-30T01:25:21Z",
+      "last_blogger_status_updated_at": "2026-11-30T01:23:24.612759+00:00"
     },
     "ad25c57ae79b46669c4425a1": {
       "event_id": "ad25c57ae79b46669c4425a1",
