@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-30T00:55:09.141117+00:00",
+  "updated_at": "2026-11-30T00:55:43.956826+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -129391,7 +129391,7 @@
       "publisher_domains": [
         "sports.yahoo.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "07acf892ad621add93e122bf",
         "title": "How Much Pressure Is Xabi Alonso Under As Chelsea Manager?",
@@ -129439,7 +129439,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "514088364679589180",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/threegame-losing-streak-puts-xabi.html",
+      "scheduled_for_utc": "2026-11-30T00:57:40Z",
+      "last_blogger_status_updated_at": "2026-11-30T00:55:43.956800+00:00"
     },
     "3c86ba705c73c8c8ba54f79f": {
       "event_id": "3c86ba705c73c8c8ba54f79f",
