@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-30T17:38:49.424878+00:00",
+  "updated_at": "2026-11-30T17:39:16.232247+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -131383,7 +131383,7 @@
         "caughtoffside.com",
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "e4ee355be5a114f0011618fb",
         "title": "Transfer news LIVE: Nusa to Arsenal, Paz talks; Man Utd shock target, Chelsea, Liverpool latest",
@@ -131431,7 +131431,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1544631615899244962",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/chelsea-mentioned-in-live-transfer.html",
+      "scheduled_for_utc": "2026-11-30T17:41:12Z",
+      "last_blogger_status_updated_at": "2026-11-30T17:39:16.232223+00:00"
     },
     "2bf1871fea7a84fc43baf701": {
       "event_id": "2bf1871fea7a84fc43baf701",
