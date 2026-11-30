@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-30T16:18:57.779081+00:00",
+  "updated_at": "2026-11-30T16:19:20.174057+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -134536,7 +134536,7 @@
       "publisher_domains": [
         "talksport.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "7a2ac13d8b06688734896f1d",
         "title": "Emmanuel Petit reveals concerning ‘big mess’ behind the scenes issues he’s heard at Chelsea",
@@ -134584,7 +134584,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4599330731796363039",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/emmanuel-petit-warns-of-big-mess-behind.html",
+      "scheduled_for_utc": "2026-11-30T16:21:16Z",
+      "last_blogger_status_updated_at": "2026-11-30T16:19:20.174035+00:00"
     },
     "7533499a72d08d33084c61a4": {
       "event_id": "7533499a72d08d33084c61a4",
