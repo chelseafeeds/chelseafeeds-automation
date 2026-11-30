@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-30T14:16:12.439269+00:00",
+  "updated_at": "2026-11-30T14:16:42.667733+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -133446,7 +133446,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "3f836b4a44d9eb758f82c320",
         "title": "Bombshell Chelsea claim speaks volumes as Xabi Alonso sent sack warning if one thing happens",
@@ -133494,7 +133494,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8216075416529169070",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/former-player-reveals-xabi-alonsos-sack.html",
+      "scheduled_for_utc": "2026-11-30T14:18:35Z",
+      "last_blogger_status_updated_at": "2026-11-30T14:16:42.667711+00:00"
     },
     "187b6c51df78a0beeac94541": {
       "event_id": "187b6c51df78a0beeac94541",
