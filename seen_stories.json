@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-30T12:49:36.861022+00:00",
+  "updated_at": "2026-11-30T12:50:02.091340+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -131832,7 +131832,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "250eca281b13bf6353e91bb4",
         "title": "Transfer news LIVE: Nusa to Arsenal, Paz talks; Man Utd shock target, Chelsea, Liverpool latest",
@@ -131880,7 +131880,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5018181384054657372",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/chelsea-feature-in-standards-transfer.html",
+      "scheduled_for_utc": "2026-11-30T12:51:56Z",
+      "last_blogger_status_updated_at": "2026-11-30T12:50:02.091318+00:00"
     },
     "30e1176118ab0774005f9655": {
       "event_id": "30e1176118ab0774005f9655",
