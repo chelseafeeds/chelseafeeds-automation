@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-30T18:46:30.695499+00:00",
+  "updated_at": "2026-11-30T18:46:57.076820+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -135107,7 +135107,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "de69cb006548d5fa21a524f0",
         "title": "Alonso is not alone in Chelsea's crisis: the board fear opening the black box!",
@@ -135155,7 +135155,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2853614848530560724",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/chelseas-board-confronts-deeper-crisis.html",
+      "scheduled_for_utc": "2026-11-30T18:48:51Z",
+      "last_blogger_status_updated_at": "2026-11-30T18:46:57.076796+00:00"
     },
     "cc8d93e576b68beed65a04aa": {
       "event_id": "cc8d93e576b68beed65a04aa",
