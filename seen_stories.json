@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-30T03:07:33.733425+00:00",
+  "updated_at": "2026-11-30T03:08:17.506517+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -127828,7 +127828,7 @@
       "publisher_domains": [
         "talkchelsea.net"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "047d37eb1266204e9cfaa0f7",
         "title": "Jordan Henderson points to one positive from horrible Chelsea defeat",
@@ -127870,9 +127870,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-11-30T03:08:17.506517+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Jordan Henderson points to one positive from horrible Chelsea defeat",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
@@ -128020,7 +128020,7 @@
       "publisher_domains": [
         "sports.yahoo.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "ca59df32ef5d7601882b026f",
         "title": "Jordan Henderson points to one positive from horrible Chelsea defeat",
@@ -128062,9 +128062,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-11-30T03:08:17.506517+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Jordan Henderson points to one positive from horrible Chelsea defeat",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
