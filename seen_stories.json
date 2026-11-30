@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-30T16:48:57.963402+00:00",
+  "updated_at": "2026-11-30T16:49:27.960925+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -133344,7 +133344,7 @@
       "publisher_domains": [
         "talksport.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "4c2b18c5c4c154174a4fcada",
         "title": "Chelsea’s ‘next Cesc Fabregas’ plays first game for Blues in seven-and-a-half years",
@@ -133386,9 +133386,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-11-30T16:49:27.960925+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Chelsea’s ‘next Cesc Fabregas’ plays first game for Blues in seven-and-a-half years",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
