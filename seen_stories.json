@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-30T19:53:38.552919+00:00",
+  "updated_at": "2026-11-30T19:53:56.925173+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -135564,7 +135564,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "d17921f204c9bc6c20dc37b7",
         "title": "Sources reveal Chelsea's chances of striking Estevao swap deal",
@@ -135612,7 +135612,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8471510331924450102",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/chelsea-unlikely-to-use-estevao-in-swap.html",
+      "scheduled_for_utc": "2026-11-30T19:55:53Z",
+      "last_blogger_status_updated_at": "2026-11-30T19:53:56.925149+00:00"
     }
   }
 }
