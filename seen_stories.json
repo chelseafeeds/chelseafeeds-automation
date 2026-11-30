@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-30T03:49:57.766851+00:00",
+  "updated_at": "2026-11-30T03:50:18.838829+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -130249,7 +130249,7 @@
       "publisher_domains": [
         "ghanasoccernet.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "0229762ce68b26e40379a1e7",
         "title": "England-born Ghanaian Kwamina Ampah makes debut in Chelsea youth side’s win over Norwich",
@@ -130297,7 +130297,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4546254513138915253",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/kwamina-ampah-debuts-for-chelsea.html",
+      "scheduled_for_utc": "2026-11-30T03:52:15Z",
+      "last_blogger_status_updated_at": "2026-11-30T03:50:18.838808+00:00"
     }
   }
 }
