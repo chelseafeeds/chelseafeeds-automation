@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-30T09:38:22.666939+00:00",
+  "updated_at": "2026-11-30T09:38:41.247310+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -131554,7 +131554,7 @@
       "publisher_domains": [
         "football365.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "135ddd4deabac0426c5a7f28",
         "title": "Chelsea: Romano reveals Xabi Alonso sack decision and makes next manager claim",
@@ -131602,7 +131602,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1814304425645709253",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/romano-says-chelsea-still-back-xabi.html",
+      "scheduled_for_utc": "2026-11-30T09:40:37Z",
+      "last_blogger_status_updated_at": "2026-11-30T09:38:41.247287+00:00"
     },
     "bcd780e48fad065cd4921806": {
       "event_id": "bcd780e48fad065cd4921806",
