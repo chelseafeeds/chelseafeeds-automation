@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-30T16:49:27.960925+00:00",
+  "updated_at": "2026-11-30T16:49:48.377298+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -133344,7 +133344,7 @@
       "publisher_domains": [
         "talksport.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "4c2b18c5c4c154174a4fcada",
         "title": "Chelsea’s ‘next Cesc Fabregas’ plays first game for Blues in seven-and-a-half years",
@@ -133392,7 +133392,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4650090903630441998",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/chelseas-next-cescfabregas-makes.html",
+      "scheduled_for_utc": "2026-11-30T16:51:44Z",
+      "last_blogger_status_updated_at": "2026-11-30T16:49:48.377271+00:00"
     },
     "90b3f7c1a962b41f8ee1852a": {
       "event_id": "90b3f7c1a962b41f8ee1852a",
