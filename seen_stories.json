@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-30T21:53:47.868533+00:00",
+  "updated_at": "2026-11-30T21:54:07.438878+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -136047,7 +136047,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "c7025c45c251237d807851ef",
         "title": "Rabbaj helps Morocco into Under-17 World Cup quarter-finals | News | Official Site - Chelsea Football Club",
@@ -136096,7 +136096,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1400939302910526413",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/rabbajs-strike-secures-moroccos-place.html",
+      "scheduled_for_utc": "2026-11-30T21:56:03Z",
+      "last_blogger_status_updated_at": "2026-11-30T21:54:07.438854+00:00"
     },
     "a50b6f45272fef340fffa146": {
       "event_id": "a50b6f45272fef340fffa146",
