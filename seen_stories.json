@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-30T15:08:25.190693+00:00",
+  "updated_at": "2026-11-30T15:08:56.355060+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -134030,7 +134030,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "rejected_quality_gate",
       "candidate_snapshot": {
         "event_id": "5795a54051bf034ea58657a9",
         "title": "Dream Team managers lose patience with Morgan Rogers and Cole Palmer after Chelsea’s third consecutive defeat",
@@ -134088,12 +134088,14 @@
         "observation_count": 2,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-11-30T15:08:56.355060+00:00",
+      "last_editorial_outcome": "rejected_quality_gate",
+      "last_processed_headline": "Dream Team managers lose patience with Morgan Rogers and Cole Palmer after Chelsea’s third consecutive defeat",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
-      "last_quality_failures": [],
+      "last_quality_failures": [
+        "title_present_and_reasonable"
+      ],
       "force_evidence_refresh": false
     },
     "185ffb9b776da432ebb0ca83": {
