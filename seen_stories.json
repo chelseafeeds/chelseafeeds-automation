@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-30T06:00:05.872067+00:00",
+  "updated_at": "2026-11-30T06:00:27.893353+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -130389,7 +130389,7 @@
       "publisher_domains": [
         "weaintgotnohistory.sbnation.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "039a440be86f517b0dcd5431",
         "title": "Xabi Alonso sees only one way to fix Chelsea, ‘to work and try again’",
@@ -130437,7 +130437,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5797640522598334320",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/alonsos-blunt-call-chelsea-must-work-to.html",
+      "scheduled_for_utc": "2026-11-30T06:02:24Z",
+      "last_blogger_status_updated_at": "2026-11-30T06:00:27.893333+00:00"
     },
     "eadc3c393731d9328d8cb314": {
       "event_id": "eadc3c393731d9328d8cb314",
