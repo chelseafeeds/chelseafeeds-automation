@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-30T06:43:03.133390+00:00",
+  "updated_at": "2026-11-30T06:43:25.205198+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -130705,7 +130705,7 @@
         "msn.com",
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "e580f286a3d2cfccc4d78398",
         "title": "Chelsea injury update: Joao Pedro, Maxence Lacroix, Reece James latest news and return dates",
@@ -130787,7 +130787,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1862280143458302243",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/chelsea-injury-update-joao-pedro.html",
+      "scheduled_for_utc": "2026-11-30T06:45:19Z",
+      "last_blogger_status_updated_at": "2026-11-30T06:43:25.205175+00:00"
     },
     "5e4e8b3dd7fa5380c46f0ad2": {
       "event_id": "5e4e8b3dd7fa5380c46f0ad2",
