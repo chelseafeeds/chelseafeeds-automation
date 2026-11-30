@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-30T22:54:32.211125+00:00",
+  "updated_at": "2026-11-30T23:05:05.082881+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -136190,7 +136190,7 @@
       "publisher_domains": [
         "football365.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "ff460c4f77a7f75fb8951de1",
         "title": "Fabregas exposes his right-wing fealty as Alonso leaves Chelsea caught between the aisles",
@@ -136232,9 +136232,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-11-30T23:05:05.082881+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Fabregas exposes his right-wing fealty as Alonso leaves Chelsea caught between the aisles",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
