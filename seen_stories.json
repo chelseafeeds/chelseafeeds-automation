@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-30T10:03:02.420228+00:00",
+  "updated_at": "2026-11-30T10:03:28.953244+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -131696,7 +131696,7 @@
       "publisher_domains": [
         "talksport.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "536a61b8ff29a43bee81c24e",
         "title": "James Maddison tipped for first England call-up in nearly three years amid Chelsea duo concerns",
@@ -131738,9 +131738,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-11-30T10:03:28.953244+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "James Maddison tipped for first England call-up in nearly three years amid Chelsea duo concerns",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
