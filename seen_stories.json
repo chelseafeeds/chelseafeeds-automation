@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-30T01:22:29.114440+00:00",
+  "updated_at": "2026-11-30T01:23:03.159125+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -129269,7 +129269,7 @@
       "publisher_domains": [
         "forbes.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "c68d049f1b7cfe334cf96ea7",
         "title": "How Much Pressure Is Xabi Alonso Under As Chelsea Manager?",
@@ -129311,9 +129311,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-11-30T01:23:03.159125+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "How Much Pressure Is Xabi Alonso Under As Chelsea Manager?",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
