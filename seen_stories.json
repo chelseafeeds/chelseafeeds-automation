@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-30T06:02:31.248774+00:00",
+  "updated_at": "2026-11-30T06:16:49.855377+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -116373,7 +116373,7 @@
       "event_id": "e5be03468a2139c0d1273953",
       "title": "Match report: Nottingham Forest 3-2 Chelsea | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-11-27T22:07:31.434264+00:00",
-      "last_seen_at": "2026-11-30T05:59:33.757333+00:00",
+      "last_seen_at": "2026-11-30T06:16:49.855377+00:00",
       "last_published_at": "2026-11-29T15:52:09+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -122145,10 +122145,11 @@
       "event_id": "7592b2fb31102ea4057ffe3b",
       "title": "Alejandro Garnacho: Villa reach ‘decision’ on ‘termination’ as Chelsea verdict on January return revealed",
       "first_seen_at": "2026-11-28T08:21:21.291288+00:00",
-      "last_seen_at": "2026-11-30T05:57:32.221659+00:00",
+      "last_seen_at": "2026-11-30T06:15:36.907383+00:00",
       "last_published_at": "2026-11-29T09:04:30+00:00",
-      "last_observation_count": 3,
+      "last_observation_count": 4,
       "publisher_domains": [
+        "caughtoffside.com",
         "chelsea.news",
         "football365.com",
         "msn.com"
@@ -122160,12 +122161,27 @@
         "story_type": "transfer_rumour",
         "team_scope": "mens_first_team_or_club",
         "published": "2026-11-29T07:49:42+00:00",
-        "best_summary": "Xabi Alonso is reportedly prepared to offer Estêvão Willian to Barcelona in a bid to sign Fermín López, while Aston Villa are said to be open to ending Alejandro Garnacho's loan. The post Chelsea reportedly weigh Estêvão swap as Alonso targets Barcelona’s Fermín López appeared first on Chelsea News .",
+        "best_summary": "Chelsea are reportedly looking to offload Alejandro Garnacho permanently, with the Argentina international seemingly having no long-term future at Stamford Bridge. The 22-year-old winger is currently on loan at Aston Villa, but the Blues are understood to have no intention of reintegrating him into their first-team squad. A move to Spain could be on the […] The post Chelsea make major Garnacho transfer decision as La Liga interest emerges appeared first on CaughtOffside .",
         "representative_title": "Alejandro Garnacho: Villa reach ‘decision’ on ‘termination’ as Chelsea verdict on January return revealed",
         "representative_url": "https://www.football365.com/news/alejandro-garnacho-villa-reach-decision-termination-chelsea-verdict-january-return-revealed",
         "representative_publisher": "football365.com",
         "representative_publisher_type": "established_domain",
         "source_observations": [
+          {
+            "title": "Chelsea make major Garnacho transfer decision as La Liga interest emerges",
+            "summary": "Chelsea are reportedly looking to offload Alejandro Garnacho permanently, with the Argentina international seemingly having no long-term future at Stamford Bridge. The 22-year-old winger is currently on loan at Aston Villa, but the Blues are understood to have no intention of reintegrating him into their first-team squad. A move to Spain could be on the […] The post Chelsea make major Garnacho transfer decision as La Liga interest emerges appeared first on CaughtOffside .",
+            "url": "https://www.caughtoffside.com/2026/11/30/chelsea-make-major-garnacho-transfer-decision",
+            "publisher_domain": "caughtoffside.com",
+            "publisher_name_hint": null,
+            "source_feed": "CaughtOffside",
+            "published": "2026-11-30T06:15:01+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "transfer_rumour",
+            "opponent_key": "aston_villa",
+            "fixture_key": "",
+            "subject_key": "alejandro_garnacho"
+          },
           {
             "title": "Chelsea reportedly weigh Estêvão swap as Alonso targets Barcelona’s Fermín López",
             "summary": "Xabi Alonso is reportedly prepared to offer Estêvão Willian to Barcelona in a bid to sign Fermín López, while Aston Villa are said to be open to ending Alejandro Garnacho's loan. The post Chelsea reportedly weigh Estêvão swap as Alonso targets Barcelona’s Fermín López appeared first on Chelsea News .",
@@ -122214,19 +122230,22 @@
         ],
         "source_urls": [
           "https://chelsea.news/2026/11/chelsea-reportedly-weigh-estevao-swap-for-barcelonas-fermin-lopez",
+          "https://www.caughtoffside.com/2026/11/30/chelsea-make-major-garnacho-transfer-decision",
           "https://www.football365.com/news/alejandro-garnacho-villa-reach-decision-termination-chelsea-verdict-january-return-revealed",
           "https://www.football365.com/news/chelsea-reach-verdict-reintegrating-alejandro-garnacho-villa-termination-agreement"
         ],
         "publisher_domains": [
+          "caughtoffside.com",
           "chelsea.news",
           "football365.com"
         ],
         "source_feeds": [
+          "CaughtOffside",
           "Chelsea.news",
           "Football365"
         ],
-        "publisher_count": 2,
-        "observation_count": 3,
+        "publisher_count": 3,
+        "observation_count": 4,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
       "last_processed_at": "2026-11-29T13:03:23.468154+00:00",
@@ -123393,7 +123412,7 @@
       "event_id": "e3d580c7de0e811b3d5d46dd",
       "title": "Transfer news LIVE: Arsenal want Chelsea star, Paz talks; Estevao offer; Man Utd, Liverpool latest",
       "first_seen_at": "2026-11-28T11:32:43.561972+00:00",
-      "last_seen_at": "2026-11-30T05:57:32.221659+00:00",
+      "last_seen_at": "2026-11-30T06:15:36.907383+00:00",
       "last_published_at": "2026-11-29T13:31:32+00:00",
       "last_observation_count": 3,
       "publisher_domains": [
@@ -127757,7 +127776,7 @@
       "event_id": "a092dbab10d548df6f72017c",
       "title": "Xabi Alonso's strong statement on Wesley Fofana after Chelsea fans turn on defender",
       "first_seen_at": "2026-11-29T07:02:10.759863+00:00",
-      "last_seen_at": "2026-11-30T05:59:33.757333+00:00",
+      "last_seen_at": "2026-11-30T06:16:49.855377+00:00",
       "last_published_at": "2026-11-29T07:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -127822,7 +127841,7 @@
       "event_id": "047d37eb1266204e9cfaa0f7",
       "title": "Jordan Henderson points to one positive from horrible Chelsea defeat",
       "first_seen_at": "2026-11-29T08:01:05.046091+00:00",
-      "last_seen_at": "2026-11-30T05:57:32.221659+00:00",
+      "last_seen_at": "2026-11-30T06:15:36.907383+00:00",
       "last_published_at": "2026-11-29T08:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -128149,7 +128168,7 @@
       "event_id": "dbe5b547ad355d436924dce5",
       "title": "Xabi Alonso: Solutions have to come from us | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-11-29T08:21:10.401478+00:00",
-      "last_seen_at": "2026-11-30T05:59:33.757333+00:00",
+      "last_seen_at": "2026-11-30T06:16:49.855377+00:00",
       "last_published_at": "2026-11-29T08:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -128395,7 +128414,7 @@
       "event_id": "1b8e45266b4c8b86b7994def",
       "title": "Internationals: Hamano helps Japan fight back against Brazil | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-11-29T09:16:39.670460+00:00",
-      "last_seen_at": "2026-11-30T05:59:33.757333+00:00",
+      "last_seen_at": "2026-11-30T06:16:49.855377+00:00",
       "last_published_at": "2026-11-29T08:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -128458,7 +128477,7 @@
       "event_id": "465aaaf21f46d6751560cc9f",
       "title": "The key thing Chelsea stars must do for Xabi Alonso to recover from 'difficult moment'",
       "first_seen_at": "2026-11-29T10:14:01.913180+00:00",
-      "last_seen_at": "2026-11-30T05:59:33.757333+00:00",
+      "last_seen_at": "2026-11-30T06:16:49.855377+00:00",
       "last_published_at": "2026-11-29T10:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -128587,7 +128606,7 @@
       "event_id": "424756df2550c14c8762cb6c",
       "title": "Inside the life of Livia Peng | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-11-29T10:15:35.990996+00:00",
-      "last_seen_at": "2026-11-30T05:59:33.757333+00:00",
+      "last_seen_at": "2026-11-30T06:16:49.855377+00:00",
       "last_published_at": "2026-11-29T09:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -128710,7 +128729,7 @@
       "event_id": "ac1adda8496bc2095c2cba49",
       "title": "John Terry claims Arsenal star is ‘100% best in world’ as Chelsea legend makes ‘annoyingly good’ claim",
       "first_seen_at": "2026-11-29T10:45:58.465834+00:00",
-      "last_seen_at": "2026-11-30T05:57:32.221659+00:00",
+      "last_seen_at": "2026-11-30T06:15:36.907383+00:00",
       "last_published_at": "2026-11-29T10:44:37+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -128900,7 +128919,7 @@
       "event_id": "9935019a64062ca305fbc12f",
       "title": "Buchanan wins 160th Canada cap as Panama rout seals World Cup and Olympic places",
       "first_seen_at": "2026-11-29T11:11:02.139070+00:00",
-      "last_seen_at": "2026-11-30T05:57:32.221659+00:00",
+      "last_seen_at": "2026-11-30T06:15:36.907383+00:00",
       "last_published_at": "2026-11-29T09:38:30+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -129370,7 +129389,7 @@
       "event_id": "ad25c57ae79b46669c4425a1",
       "title": "Transfer news LIVE: Arsenal want Chelsea star, Paz talks; Estevao offer; Man Utd, Liverpool latest",
       "first_seen_at": "2026-11-29T13:10:47.862662+00:00",
-      "last_seen_at": "2026-11-30T05:59:33.757333+00:00",
+      "last_seen_at": "2026-11-30T06:16:49.855377+00:00",
       "last_published_at": "2026-11-29T13:31:32+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -129497,7 +129516,7 @@
       "event_id": "3c86ba705c73c8c8ba54f79f",
       "title": "Man Utd told to sign Chelsea icon to solve ‘serious problem’ as £300m budget claim is made",
       "first_seen_at": "2026-11-29T13:36:07.304561+00:00",
-      "last_seen_at": "2026-11-30T05:57:32.221659+00:00",
+      "last_seen_at": "2026-11-30T06:15:36.907383+00:00",
       "last_published_at": "2026-11-29T13:31:20+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -129752,7 +129771,7 @@
       "event_id": "1263d546518ccd6a21a1d9a1",
       "title": "Chelsea: Alonso ‘will lose his job’ at Stamford Bridge unless ONE thing changes",
       "first_seen_at": "2026-11-29T15:41:00.755138+00:00",
-      "last_seen_at": "2026-11-30T05:57:32.221659+00:00",
+      "last_seen_at": "2026-11-30T06:15:36.907383+00:00",
       "last_published_at": "2026-11-29T15:29:20+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -129817,7 +129836,7 @@
       "event_id": "b6e51fb9ccd04395c4d3ae7a",
       "title": "Arsenal Eye New Right-Back as Chelsea's Malo Gusto Named Among Targets",
       "first_seen_at": "2026-11-29T15:56:32.515663+00:00",
-      "last_seen_at": "2026-11-30T05:59:33.757333+00:00",
+      "last_seen_at": "2026-11-30T06:16:49.855377+00:00",
       "last_published_at": "2026-11-29T07:13:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -129882,7 +129901,7 @@
       "event_id": "f87bfbabbbc161669efc6d91",
       "title": "Chelsea vs Crystal Palace preview: TV channel, kick-off time and how to watch | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-11-29T17:47:17.134109+00:00",
-      "last_seen_at": "2026-11-30T05:59:33.757333+00:00",
+      "last_seen_at": "2026-11-30T06:16:49.855377+00:00",
       "last_published_at": "2026-11-29T17:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -130258,7 +130277,7 @@
       "event_id": "0229762ce68b26e40379a1e7",
       "title": "England-born Ghanaian Kwamina Ampah makes debut in Chelsea youth side’s win over Norwich",
       "first_seen_at": "2026-11-30T03:49:25.785085+00:00",
-      "last_seen_at": "2026-11-30T05:59:33.757333+00:00",
+      "last_seen_at": "2026-11-30T06:16:49.855377+00:00",
       "last_published_at": "2026-11-29T16:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -130383,7 +130402,7 @@
       "event_id": "039a440be86f517b0dcd5431",
       "title": "Xabi Alonso sees only one way to fix Chelsea, ‘to work and try again’",
       "first_seen_at": "2026-11-30T05:47:22.797378+00:00",
-      "last_seen_at": "2026-11-30T05:59:33.757333+00:00",
+      "last_seen_at": "2026-11-30T06:16:49.855377+00:00",
       "last_published_at": "2026-11-30T05:25:28+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -130491,6 +130510,126 @@
         ],
         "source_feeds": [
           "Bing News discovery: \"Chelsea FC\" latest"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "9740465a56613bd73fbbdb88": {
+      "event_id": "9740465a56613bd73fbbdb88",
+      "title": "Xabi Alonso sees only one way to fix Chelsea, to work and try again",
+      "first_seen_at": "2026-11-30T06:16:49.855377+00:00",
+      "last_seen_at": "2026-11-30T06:16:49.855377+00:00",
+      "last_published_at": "2026-11-29T21:25:28+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "msn.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "9740465a56613bd73fbbdb88",
+        "title": "Xabi Alonso sees only one way to fix Chelsea, to work and try again",
+        "story_type": "general_news",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-11-29T21:25:28+00:00",
+        "best_summary": "Hoping for a turnaround ...",
+        "representative_title": "Xabi Alonso sees only one way to fix Chelsea, to work and try again",
+        "representative_url": "https://www.msn.com/en-us/sports/soccer/xabi-alonso-sees-only-one-way-to-fix-chelsea-to-work-and-try-again/ar-AA2iw1Oi",
+        "representative_publisher": "msn.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Xabi Alonso sees only one way to fix Chelsea, to work and try again",
+            "summary": "Hoping for a turnaround ...",
+            "url": "https://www.msn.com/en-us/sports/soccer/xabi-alonso-sees-only-one-way-to-fix-chelsea-to-work-and-try-again/ar-AA2iw1Oi",
+            "publisher_domain": "msn.com",
+            "publisher_name_hint": "msn.com",
+            "source_feed": "Bing News discovery: \"Chelsea FC\" latest",
+            "published": "2026-11-29T21:25:28+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "general_news",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.msn.com/en-us/sports/soccer/xabi-alonso-sees-only-one-way-to-fix-chelsea-to-work-and-try-again/ar-AA2iw1Oi"
+        ],
+        "publisher_domains": [
+          "msn.com"
+        ],
+        "source_feeds": [
+          "Bing News discovery: \"Chelsea FC\" latest"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "4c8b89882ab35f40b915eb79": {
+      "event_id": "4c8b89882ab35f40b915eb79",
+      "title": "Chelsea make major Garnacho transfer decision as La Liga interest emerges",
+      "first_seen_at": "2026-11-30T06:16:49.855377+00:00",
+      "last_seen_at": "2026-11-30T06:16:49.855377+00:00",
+      "last_published_at": "2026-11-30T06:15:01+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "caughtoffside.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "4c8b89882ab35f40b915eb79",
+        "title": "Chelsea make major Garnacho transfer decision as La Liga interest emerges",
+        "story_type": "transfer_rumour",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-11-30T06:15:01+00:00",
+        "best_summary": "Chelsea are reportedly looking to offload Alejandro Garnacho permanently, with the Argentina international seemingly having no long-term future at Stamford Bridge. The 22-year-old winger is currently on loan at Aston Villa, but the Blues are understood to have no intention of reintegrating him into their first-team squad. A move to Spain could be on the […] The post Chelsea make major Garnacho transfer decision as La Liga interest emerges appeared first on CaughtOffside .",
+        "representative_title": "Chelsea make major Garnacho transfer decision as La Liga interest emerges",
+        "representative_url": "https://www.caughtoffside.com/2026/11/30/chelsea-make-major-garnacho-transfer-decision",
+        "representative_publisher": "caughtoffside.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Chelsea make major Garnacho transfer decision as La Liga interest emerges",
+            "summary": "Chelsea are reportedly looking to offload Alejandro Garnacho permanently, with the Argentina international seemingly having no long-term future at Stamford Bridge. The 22-year-old winger is currently on loan at Aston Villa, but the Blues are understood to have no intention of reintegrating him into their first-team squad. A move to Spain could be on the […] The post Chelsea make major Garnacho transfer decision as La Liga interest emerges appeared first on CaughtOffside .",
+            "url": "https://www.caughtoffside.com/2026/11/30/chelsea-make-major-garnacho-transfer-decision",
+            "publisher_domain": "caughtoffside.com",
+            "publisher_name_hint": "CaughtOffside",
+            "source_feed": "CaughtOffside",
+            "published": "2026-11-30T06:15:01+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "transfer_rumour",
+            "opponent_key": "aston_villa",
+            "fixture_key": "",
+            "subject_key": "alejandro_garnacho"
+          }
+        ],
+        "source_urls": [
+          "https://www.caughtoffside.com/2026/11/30/chelsea-make-major-garnacho-transfer-decision"
+        ],
+        "publisher_domains": [
+          "caughtoffside.com"
+        ],
+        "source_feeds": [
+          "CaughtOffside"
         ],
         "publisher_count": 1,
         "observation_count": 1,
