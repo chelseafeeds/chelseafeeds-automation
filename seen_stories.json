@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-30T10:28:53.078509+00:00",
+  "updated_at": "2026-11-30T10:29:24.647499+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -131761,7 +131761,7 @@
       "publisher_domains": [
         "football365.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "edb0d3a7e8ad53e52c41f4b4",
         "title": "Chelsea and Man Utd feature heavily in the worst XI of the Premier League weekend",
@@ -131809,7 +131809,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2278608774380079902",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/11/chelsea-centreback-and-manchester.html",
+      "scheduled_for_utc": "2026-11-30T10:31:19Z",
+      "last_blogger_status_updated_at": "2026-11-30T10:29:24.647480+00:00"
     },
     "250eca281b13bf6353e91bb4": {
       "event_id": "250eca281b13bf6353e91bb4",
