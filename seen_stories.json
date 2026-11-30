@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-11-30T02:21:16.224544+00:00",
+  "updated_at": "2026-11-30T02:39:52.173651+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -127699,7 +127699,7 @@
       "publisher_domains": [
         "weaintgotnohistory.sbnation.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "32d68e8dce1166cc8fb30955",
         "title": "Nottingham Forest 3-2 Chelsea, Player Ratings: Emegha emerges; everyone else enrages",
@@ -127741,9 +127741,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-11-30T02:39:52.173651+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Nottingham Forest 3-2 Chelsea, Player Ratings: Emegha emerges; everyone else enrages",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
