@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-01T02:18:55.955293+00:00",
+  "updated_at": "2026-12-01T02:19:19.124290+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -136849,7 +136849,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "badb498fb8db76209abcfea3",
         "title": "New stamps celebrate Arsenal, Chelsea and Tottenham Hotspur",
@@ -136897,7 +136897,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6379744893026465366",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/royal-mail-releases-commemorative-stamp.html",
+      "scheduled_for_utc": "2026-12-01T02:21:13Z",
+      "last_blogger_status_updated_at": "2026-12-01T02:19:19.124258+00:00"
     },
     "24739167724de4997a1ef2dd": {
       "event_id": "24739167724de4997a1ef2dd",
