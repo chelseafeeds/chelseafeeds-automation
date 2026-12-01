@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-01T07:38:55.087016+00:00",
+  "updated_at": "2026-12-01T07:39:18.267763+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -137562,7 +137562,7 @@
         "standard.co.uk",
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "7a54072c1a6656a25feb4041",
         "title": "Chelsea summer signing who is proving to be a silver lining during Joao Pedro injury absence",
@@ -137628,7 +137628,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4518458808185190293",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/emmanuel-emegha-shines-as-chelsea.html",
+      "scheduled_for_utc": "2026-12-01T07:41:12Z",
+      "last_blogger_status_updated_at": "2026-12-01T07:39:18.267737+00:00"
     },
     "72d63805cd0e93e383d344e2": {
       "event_id": "72d63805cd0e93e383d344e2",
