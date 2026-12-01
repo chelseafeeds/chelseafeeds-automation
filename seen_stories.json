@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-01T04:12:53.709783+00:00",
+  "updated_at": "2026-12-01T04:13:27.734377+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -132593,7 +132593,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "831760a9d2e5e1034f0f574d",
         "title": "Chelsea tie down ‘next Brian Brobbey’ and avoid Rio Ngumoha mistake as wonderkid Andrew Pennie, 17, signs new deal",
@@ -132635,9 +132635,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-01T04:13:27.734377+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Chelsea tie down ‘next Brian Brobbey’ and avoid Rio Ngumoha mistake as wonderkid Andrew Pennie, 17, signs new deal",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
@@ -135430,7 +135430,7 @@
       "publisher_domains": [
         "caughtoffside.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "2b1d416024174b616caecee8",
         "title": "Liverpool, Man Utd and Chelsea prepare transfer battle for €20m Dutch prodigy",
@@ -135472,9 +135472,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-01T04:13:27.734377+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Liverpool, Man Utd and Chelsea prepare transfer battle for €20m Dutch prodigy",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
