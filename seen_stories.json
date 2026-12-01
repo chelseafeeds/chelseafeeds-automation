@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-01T22:43:01.770042+00:00",
+  "updated_at": "2026-12-01T22:43:24.385371+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -144725,7 +144725,7 @@
       "publisher_domains": [
         "nytimes.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "af21265de5aa9388b5a3151d",
         "title": "Xabi Alonso defends decision-making despite Chelsea’s third straight loss",
@@ -144773,7 +144773,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2369573441578046406",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-defends-squad-choices-as.html",
+      "scheduled_for_utc": "2026-12-01T22:45:19Z",
+      "last_blogger_status_updated_at": "2026-12-01T22:43:24.385345+00:00"
     },
     "82f2c366901b874bce476b16": {
       "event_id": "82f2c366901b874bce476b16",
