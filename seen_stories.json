@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-01T04:37:32.597151+00:00",
+  "updated_at": "2026-12-01T04:38:07.944051+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -136760,7 +136760,7 @@
       "publisher_domains": [
         "sports.yahoo.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "6e4518dc4c8b7beb76ef614a",
         "title": "Renato Veiga: Man United monitoring ex-Chelsea defender as Pochettino looks to fix leaky backline",
@@ -136802,9 +136802,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-01T04:38:07.944051+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Renato Veiga: Man United monitoring ex-Chelsea defender as Pochettino looks to fix leaky backline",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
