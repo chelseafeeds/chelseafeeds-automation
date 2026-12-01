@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-01T08:48:36.859253+00:00",
+  "updated_at": "2026-12-01T08:48:55.844302+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -137845,7 +137845,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "aa63020b964f38b73de5b9b5",
         "title": "Chelsea FC celebrated on new Royal Mail stamps and exclusive collectibles | News | Official Site - Chelsea Football Club",
@@ -137894,7 +137894,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4642248678402794758",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-fc-unveiled-royal-mail-stamp.html",
+      "scheduled_for_utc": "2026-12-01T08:50:52Z",
+      "last_blogger_status_updated_at": "2026-12-01T08:48:55.844279+00:00"
     },
     "865645e713b21d2d119b89d3": {
       "event_id": "865645e713b21d2d119b89d3",
