@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-01T12:13:11.827112+00:00",
+  "updated_at": "2026-12-01T12:13:48.765434+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -139649,7 +139649,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "observed_not_processed",
+      "status": "rejected_quality_gate",
       "candidate_snapshot": {
         "event_id": "6522f7758f90801ae85ed657",
         "title": "FPL 2026/27: Chelsea Gameweek 13 | News | Official Site - Chelsea Football Club",
@@ -139692,12 +139692,14 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-01T12:13:48.765434+00:00",
+      "last_editorial_outcome": "rejected_quality_gate",
+      "last_processed_headline": "FPL 2026/27: Chelsea Gameweek 13 | News | Official Site - Chelsea Football Club",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
-      "last_quality_failures": [],
+      "last_quality_failures": [
+        "substantive_article_body_minimum_400_words"
+      ],
       "force_evidence_refresh": false
     },
     "4d5c0a1fe6321d52df6bb938": {
