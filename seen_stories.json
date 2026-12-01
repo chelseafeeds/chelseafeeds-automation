@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-01T23:37:45.662711+00:00",
+  "updated_at": "2026-12-01T23:38:14.589223+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -144837,7 +144837,7 @@
         "msn.com",
         "standard.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "31bbb3a900ef78487f100bfd",
         "title": "Xabi Alonso press conference LIVE - Chelsea boss on Wesley Fofana, Joao Pedro injury, team news",
@@ -144947,9 +144947,9 @@
         "observation_count": 5,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-01T23:38:14.589223+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Xabi Alonso press conference LIVE - Chelsea boss on Wesley Fofana, Joao Pedro injury, team news",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
