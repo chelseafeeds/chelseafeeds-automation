@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-01T18:38:31.591580+00:00",
+  "updated_at": "2026-12-01T18:38:57.171514+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -141379,7 +141379,7 @@
         "msn.com",
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "f90c54f4a97b4671d3cef350",
         "title": "Xabi Alonso press conference LIVE - Chelsea boss on Wesley Fofana, Joao Pedro injury, team news",
@@ -141495,7 +141495,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3886490242031167215",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonsos-prepalace-briefing-highlights.html",
+      "scheduled_for_utc": "2026-12-01T18:40:50Z",
+      "last_blogger_status_updated_at": "2026-12-01T18:38:57.171492+00:00"
     },
     "6c0736b51afcade7c10a06d8": {
       "event_id": "6c0736b51afcade7c10a06d8",
