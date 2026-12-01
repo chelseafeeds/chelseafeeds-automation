@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-01T04:13:27.734377+00:00",
+  "updated_at": "2026-12-01T04:13:56.256872+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -132593,7 +132593,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "831760a9d2e5e1034f0f574d",
         "title": "Chelsea tie down ‘next Brian Brobbey’ and avoid Rio Ngumoha mistake as wonderkid Andrew Pennie, 17, signs new deal",
@@ -132641,7 +132641,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4366036398525798072",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-lock-up-17yearold-academy.html",
+      "scheduled_for_utc": "2026-12-01T04:15:45Z",
+      "last_blogger_status_updated_at": "2026-12-01T04:13:50.659277+00:00"
     },
     "1078e494c7657eb18845457b": {
       "event_id": "1078e494c7657eb18845457b",
@@ -135430,7 +135435,7 @@
       "publisher_domains": [
         "caughtoffside.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "2b1d416024174b616caecee8",
         "title": "Liverpool, Man Utd and Chelsea prepare transfer battle for €20m Dutch prodigy",
@@ -135478,7 +135483,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3339846887226914543",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-join-liverpool-and-man-united.html",
+      "scheduled_for_utc": "2026-12-01T04:17:45Z",
+      "last_blogger_status_updated_at": "2026-12-01T04:13:56.256851+00:00"
     },
     "71cd33f09c47090872a8c8db": {
       "event_id": "71cd33f09c47090872a8c8db",
