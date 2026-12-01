@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-01T16:53:42.883290+00:00",
+  "updated_at": "2026-12-01T16:54:07.357997+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -141232,7 +141232,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "5848ba6d565d0b82a76256fd",
         "title": "Celebrate Christmas in style with our Festive Bottomless at the Bridge menu | News | Official Site - Chelsea Football Club",
@@ -141281,7 +141281,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "9132022251675372560",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-rolls-out-festive-bottomless.html",
+      "scheduled_for_utc": "2026-12-01T16:56:01Z",
+      "last_blogger_status_updated_at": "2026-12-01T16:54:07.357971+00:00"
     },
     "d0038213f8719af3452ffc9a": {
       "event_id": "d0038213f8719af3452ffc9a",
