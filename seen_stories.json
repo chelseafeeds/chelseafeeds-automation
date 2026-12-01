@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-01T09:13:14.341292+00:00",
+  "updated_at": "2026-12-01T09:13:34.029717+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -138031,7 +138031,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "78b40751257ef56622080878",
         "title": "Transfer news LIVE: Arsenal striker talks, Paz update; Richarlison to Man Utd, Chelsea, Liverpool latest",
@@ -138079,7 +138079,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5461666687888104062",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-transfer-watch-pochettino.html",
+      "scheduled_for_utc": "2026-12-01T09:15:30Z",
+      "last_blogger_status_updated_at": "2026-12-01T09:13:34.029693+00:00"
     },
     "b5af8ae273788e05051b67af": {
       "event_id": "b5af8ae273788e05051b67af",
