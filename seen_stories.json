@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-01T09:38:20.039418+00:00",
+  "updated_at": "2026-12-01T09:38:42.878548+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -138336,7 +138336,7 @@
       "publisher_domains": [
         "football365.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "06e5f2d03fd8edf2fca06b33",
         "title": "Chelsea ‘don’t practice any defending’ with Alonso more concerned about ‘nonsense’",
@@ -138384,7 +138384,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7039806039534147224",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/robert-huth-blasts-chelseas-defensive.html",
+      "scheduled_for_utc": "2026-12-01T09:40:38Z",
+      "last_blogger_status_updated_at": "2026-12-01T09:38:42.878525+00:00"
     },
     "8b0b02a6b9486887f5c24003": {
       "event_id": "8b0b02a6b9486887f5c24003",
