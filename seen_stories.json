@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-01T00:28:57.350188+00:00",
+  "updated_at": "2026-12-01T00:29:20.812082+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -136497,7 +136497,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "a7a54fb7f9135ffd64b23522",
         "title": "Xabi Alonso told the Chelsea player he must play against Crystal Palace or risk sack",
@@ -136545,7 +136545,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "111461434827709699",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/xabi-alonso-told-chelsea-player-he-must.html",
+      "scheduled_for_utc": "2026-12-01T00:31:14Z",
+      "last_blogger_status_updated_at": "2026-12-01T00:29:20.812058+00:00"
     },
     "033c56dcc614b2c4db8f53a5": {
       "event_id": "033c56dcc614b2c4db8f53a5",
