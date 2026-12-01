@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-01T05:03:49.610466+00:00",
+  "updated_at": "2026-12-01T05:04:20.341233+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -132659,7 +132659,7 @@
         "caughtoffside.com",
         "msn.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "1078e494c7657eb18845457b",
         "title": "Report: Chelsea could make controversial transfer decision to land Spanish international",
@@ -132707,7 +132707,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6682917633420375162",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-eye-surprise-swap-for.html",
+      "scheduled_for_utc": "2026-12-01T05:06:15Z",
+      "last_blogger_status_updated_at": "2026-12-01T05:04:20.341212+00:00"
     },
     "562aa67d4b7b8254ef2e791f": {
       "event_id": "562aa67d4b7b8254ef2e791f",
