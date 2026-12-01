@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-01T05:03:17.522033+00:00",
+  "updated_at": "2026-12-01T05:03:49.610466+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -132659,7 +132659,7 @@
         "caughtoffside.com",
         "msn.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "1078e494c7657eb18845457b",
         "title": "Report: Chelsea could make controversial transfer decision to land Spanish international",
@@ -132701,9 +132701,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-01T05:03:49.610466+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Report: Chelsea could make controversial transfer decision to land Spanish international",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
