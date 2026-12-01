@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-01T21:02:38.098655+00:00",
+  "updated_at": "2026-12-01T21:03:16.287662+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -141299,7 +141299,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "rejected_quality_gate",
       "candidate_snapshot": {
         "event_id": "d0038213f8719af3452ffc9a",
         "title": "Chelsea: Xabi Alonso confirms fresh Wesley Fofana talks as defender prepares for Stamford Bridge backlash",
@@ -141341,12 +141341,14 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-01T21:03:16.287662+00:00",
+      "last_editorial_outcome": "rejected_quality_gate",
+      "last_processed_headline": "Chelsea: Xabi Alonso confirms fresh Wesley Fofana talks as defender prepares for Stamford Bridge backlash",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
-      "last_quality_failures": [],
+      "last_quality_failures": [
+        "title_present_and_reasonable"
+      ],
       "force_evidence_refresh": false
     },
     "f90c54f4a97b4671d3cef350": {
