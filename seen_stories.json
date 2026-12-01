@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-01T18:14:08.273862+00:00",
+  "updated_at": "2026-12-01T18:14:31.088625+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -143265,7 +143265,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "d7cecda7245f3ce5025d90f4",
         "title": "Introducing December at the Bridge – daily prizes to be won! | News | Official Site - Chelsea Football Club",
@@ -143314,7 +143314,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8432152725387091810",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-launches-december-at-bridge.html",
+      "scheduled_for_utc": "2026-12-01T18:16:27Z",
+      "last_blogger_status_updated_at": "2026-12-01T18:14:31.088601+00:00"
     },
     "19533cfaaab91b2b3fcb81b3": {
       "event_id": "19533cfaaab91b2b3fcb81b3",
