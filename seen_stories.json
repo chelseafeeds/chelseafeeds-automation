@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-01T21:53:43.619328+00:00",
+  "updated_at": "2026-12-01T21:54:19.746571+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -139582,7 +139582,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "08148dbab0458f970fe12736",
         "title": "Axel Disasi speaks out over Chelsea ‘bomb squad’ exile: ‘I didn’t think it was right’",
@@ -139630,7 +139630,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7058174956522772131",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/axel-disadi-condemns-chelsea-bomb-squad.html",
+      "scheduled_for_utc": "2026-12-01T21:56:14Z",
+      "last_blogger_status_updated_at": "2026-12-01T21:54:19.746555+00:00"
     },
     "ab3366d9d0595de1ae2cf2b8": {
       "event_id": "ab3366d9d0595de1ae2cf2b8",
