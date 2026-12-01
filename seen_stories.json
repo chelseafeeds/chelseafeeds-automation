@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-01T21:27:50.550124+00:00",
+  "updated_at": "2026-12-01T21:28:21.357626+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -142715,7 +142715,7 @@
       "publisher_domains": [
         "independent.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "a1f19d7a9e48c6a3242ce25b",
         "title": "Xabi Alonso vows to stand by Wesley Fofana after Chelsea fans told defender ‘you’re not welcome here’",
@@ -142757,9 +142757,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-01T21:28:21.357626+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Xabi Alonso vows to stand by Wesley Fofana after Chelsea fans told defender ‘you’re not welcome here’",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
