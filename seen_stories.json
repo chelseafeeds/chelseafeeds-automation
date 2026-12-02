@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-02T06:38:26.276697+00:00",
+  "updated_at": "2026-12-02T06:38:55.162470+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -146280,7 +146280,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "527a0e1220aa54ef8fd4836f",
         "title": "How to watch Chelsea vs Crystal Palace: TV channel and live stream for Premier League today",
@@ -146322,9 +146322,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-02T06:38:55.162470+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "How to watch Chelsea vs Crystal Palace: TV channel and live stream for Premier League today",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
