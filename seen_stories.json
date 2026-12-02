@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-02T13:03:46.773872+00:00",
+  "updated_at": "2026-12-02T13:04:11.076344+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -149152,7 +149152,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "9cdacae31727d78297715efa",
         "title": "Internationals: Buchanan and Spencer to meet in continental final | News | Official Site - Chelsea Football Club",
@@ -149201,7 +149201,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5922601385440317650",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/buchanan-and-spencer-set-to-clash-in.html",
+      "scheduled_for_utc": "2026-12-02T13:06:04Z",
+      "last_blogger_status_updated_at": "2026-12-02T13:04:11.076322+00:00"
     },
     "a704e4d81db1ff55c33b3f3b": {
       "event_id": "a704e4d81db1ff55c33b3f3b",
