@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-02T07:03:25.970518+00:00",
+  "updated_at": "2026-12-02T07:03:58.254279+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -146405,7 +146405,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "8c06a423380d6362f5f3eb24",
         "title": "Sources: Estevao concerned about his development at Chelsea",
@@ -146453,7 +146453,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4321692515018248338",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/estevaos-development-concerns-spark.html",
+      "scheduled_for_utc": "2026-12-02T07:05:54Z",
+      "last_blogger_status_updated_at": "2026-12-02T07:03:58.254258+00:00"
     },
     "298318c5d77e1b6d9ebe5578": {
       "event_id": "298318c5d77e1b6d9ebe5578",
