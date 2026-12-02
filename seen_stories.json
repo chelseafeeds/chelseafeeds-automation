@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-02T00:03:53.495466+00:00",
+  "updated_at": "2026-12-02T00:04:16.730789+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -144970,7 +144970,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "7f04fdc13b79cbfff541b6cb",
         "title": "Xabi Alonso provides Joao Pedro update as five Chelsea stars guaranteed to miss Crystal Palace",
@@ -145018,7 +145018,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1180712732035528869",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-confirms-joao-pedro-out-and-five.html",
+      "scheduled_for_utc": "2026-12-02T00:06:11Z",
+      "last_blogger_status_updated_at": "2026-12-02T00:04:16.730759+00:00"
     },
     "750740023cb2948130257af1": {
       "event_id": "750740023cb2948130257af1",
