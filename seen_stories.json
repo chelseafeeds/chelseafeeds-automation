@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-02T18:41:01.831618+00:00",
+  "updated_at": "2026-12-02T18:41:31.005098+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -153289,66 +153289,6 @@
       "last_quality_failures": [],
       "force_evidence_refresh": false
     },
-    "d178c1a753ee990d860a2670": {
-      "event_id": "d178c1a753ee990d860a2670",
-      "title": "Chelsea vs Crystal Palace LIVE – Confirmed starting lineups & pre-match updates for Premier League 2026-27 clash",
-      "first_seen_at": "2026-12-02T18:37:53.635075+00:00",
-      "last_seen_at": "2026-12-02T18:37:53.635075+00:00",
-      "last_published_at": "2026-12-02T01:00:00+00:00",
-      "last_observation_count": 1,
-      "publisher_domains": [
-        "khelnow.com"
-      ],
-      "status": "observed_not_processed",
-      "candidate_snapshot": {
-        "event_id": "d178c1a753ee990d860a2670",
-        "title": "Chelsea vs Crystal Palace LIVE – Confirmed starting lineups & pre-match updates for Premier League 2026-27 clash",
-        "story_type": "match_report",
-        "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-02T01:00:00+00:00",
-        "best_summary": "Chelsea FC are set to lock horns with Crystal Palace for their matchweek 13 contest of the English Premier League 2026-27 season.",
-        "representative_title": "Chelsea vs Crystal Palace LIVE – Confirmed starting lineups & pre-match updates for Premier League 2026-27 clash",
-        "representative_url": "https://khelnow.com/football/chelsea-vs-crystal-palace-live-starting-lineups-premier-league-202612",
-        "representative_publisher": "khelnow.com",
-        "representative_publisher_type": "other_direct_domain",
-        "source_observations": [
-          {
-            "title": "Chelsea vs Crystal Palace LIVE – Confirmed starting lineups & pre-match updates for Premier League 2026-27 clash",
-            "summary": "Chelsea FC are set to lock horns with Crystal Palace for their matchweek 13 contest of the English Premier League 2026-27 season.",
-            "url": "https://khelnow.com/football/chelsea-vs-crystal-palace-live-starting-lineups-premier-league-202612",
-            "publisher_domain": "khelnow.com",
-            "publisher_name_hint": "khelnow.com",
-            "source_feed": "Bing News discovery: \"Chelsea FC\" latest",
-            "published": "2026-12-02T01:00:00+00:00",
-            "publisher_type": "other_direct_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "match_report",
-            "opponent_key": "",
-            "fixture_key": "",
-            "subject_key": ""
-          }
-        ],
-        "source_urls": [
-          "https://khelnow.com/football/chelsea-vs-crystal-palace-live-starting-lineups-premier-league-202612"
-        ],
-        "publisher_domains": [
-          "khelnow.com"
-        ],
-        "source_feeds": [
-          "Bing News discovery: \"Chelsea FC\" latest"
-        ],
-        "publisher_count": 1,
-        "observation_count": 1,
-        "corroboration_status": "single_publisher_observation"
-      },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
-      "last_quality_failures": [],
-      "force_evidence_refresh": false
-    },
     "7e5d718c5bc4acbef535b946": {
       "event_id": "7e5d718c5bc4acbef535b946",
       "title": "Chelsea vs Crystal Palace confirmed lineups & team news",
@@ -153516,6 +153456,66 @@
         ],
         "source_feeds": [
           "We Ain't Got No History"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "d178c1a753ee990d860a2670": {
+      "event_id": "d178c1a753ee990d860a2670",
+      "title": "Chelsea vs Crystal Palace LIVE – Confirmed starting lineups & pre-match updates for Premier League 2026-27 clash",
+      "first_seen_at": "2026-12-02T18:37:53.635075+00:00",
+      "last_seen_at": "2026-12-02T18:37:53.635075+00:00",
+      "last_published_at": "2026-12-02T01:00:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "khelnow.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "d178c1a753ee990d860a2670",
+        "title": "Chelsea vs Crystal Palace LIVE – Confirmed starting lineups & pre-match updates for Premier League 2026-27 clash",
+        "story_type": "match_report",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-02T01:00:00+00:00",
+        "best_summary": "Chelsea FC are set to lock horns with Crystal Palace for their matchweek 13 contest of the English Premier League 2026-27 season.",
+        "representative_title": "Chelsea vs Crystal Palace LIVE – Confirmed starting lineups & pre-match updates for Premier League 2026-27 clash",
+        "representative_url": "https://khelnow.com/football/chelsea-vs-crystal-palace-live-starting-lineups-premier-league-202612",
+        "representative_publisher": "khelnow.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Chelsea vs Crystal Palace LIVE – Confirmed starting lineups & pre-match updates for Premier League 2026-27 clash",
+            "summary": "Chelsea FC are set to lock horns with Crystal Palace for their matchweek 13 contest of the English Premier League 2026-27 season.",
+            "url": "https://khelnow.com/football/chelsea-vs-crystal-palace-live-starting-lineups-premier-league-202612",
+            "publisher_domain": "khelnow.com",
+            "publisher_name_hint": "khelnow.com",
+            "source_feed": "Bing News discovery: \"Chelsea FC\" latest",
+            "published": "2026-12-02T01:00:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://khelnow.com/football/chelsea-vs-crystal-palace-live-starting-lineups-premier-league-202612"
+        ],
+        "publisher_domains": [
+          "khelnow.com"
+        ],
+        "source_feeds": [
+          "Bing News discovery: \"Chelsea FC\" latest"
         ],
         "publisher_count": 1,
         "observation_count": 1,
