@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-02T21:19:03.432975+00:00",
+  "updated_at": "2026-12-02T21:19:28.800170+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -152259,7 +152259,7 @@
       "publisher_domains": [
         "mirror.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "2c0075189d82aabf88b99a27",
         "title": "How to watch Chelsea vs Crystal Palace - TV channel, live stream and kick-off time",
@@ -152307,7 +152307,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3255161153955107983",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-vs-crystal-palace-how-to-watch.html",
+      "scheduled_for_utc": "2026-12-02T21:21:24Z",
+      "last_blogger_status_updated_at": "2026-12-02T21:19:28.800148+00:00"
     },
     "5168698a1b1e347dbaa8f4b3": {
       "event_id": "5168698a1b1e347dbaa8f4b3",
