@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-02T11:39:05.092498+00:00",
+  "updated_at": "2026-12-02T11:39:33.238910+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -149135,7 +149135,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "a704e4d81db1ff55c33b3f3b",
         "title": "Chelsea Under-18 vs Derby County: How to watch FA Youth Cup live | News | Official Site - Chelsea Football Club",
@@ -149184,7 +149184,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4517020451545851275",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/how-to-watch-chelsea-u18-vs-derby.html",
+      "scheduled_for_utc": "2026-12-02T11:41:27Z",
+      "last_blogger_status_updated_at": "2026-12-02T11:39:33.238883+00:00"
     }
   }
 }
