@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-02T00:53:16.058469+00:00",
+  "updated_at": "2026-12-02T00:53:40.951622+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -145535,7 +145535,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "3dc6f8bcaa92767edf82718a",
         "title": "Chelsea vs Crystal Palace Premier League game preview: Team news and injury latest",
@@ -145583,7 +145583,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "33746021329828922",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-vs-crystal-palace-preview-what.html",
+      "scheduled_for_utc": "2026-12-02T00:55:35Z",
+      "last_blogger_status_updated_at": "2026-12-02T00:53:40.951596+00:00"
     },
     "2ae4796807b90fb234acc785": {
       "event_id": "2ae4796807b90fb234acc785",
