@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-02T18:19:21.117759+00:00",
+  "updated_at": "2026-12-02T18:19:51.998901+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -150974,7 +150974,7 @@
         "fourfourtwo.com",
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "ebc992f2f76730468283cbcd",
         "title": "Chelsea handed major injury boost as Xabi Alonso reveals new Joao Pedro return timeline",
@@ -151022,7 +151022,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7069344871826543593",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-unveils-fresh-joaopedro-return.html",
+      "scheduled_for_utc": "2026-12-02T18:21:44Z",
+      "last_blogger_status_updated_at": "2026-12-02T18:19:51.998873+00:00"
     },
     "863a30c119d6d5387b3e2ed3": {
       "event_id": "863a30c119d6d5387b3e2ed3",
