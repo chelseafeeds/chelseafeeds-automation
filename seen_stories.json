@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-02T01:53:18.894860+00:00",
+  "updated_at": "2026-12-02T01:53:39.826761+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -144595,7 +144595,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "cfc5b0f0ffc7faae14460ea7",
         "title": "Xabi Alonso responds to Chelsea relegation question – 'Everything can happen'",
@@ -144643,7 +144643,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1320209349336692844",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-warns-chelsea-could-still-face.html",
+      "scheduled_for_utc": "2026-12-02T01:55:35Z",
+      "last_blogger_status_updated_at": "2026-12-02T01:53:39.826731+00:00"
     },
     "bdb7b247effdb2b0d8a8190d": {
       "event_id": "bdb7b247effdb2b0d8a8190d",
