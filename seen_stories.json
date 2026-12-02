@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-02T09:13:20.851630+00:00",
+  "updated_at": "2026-12-02T09:13:53.312205+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -147773,7 +147773,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "observed_not_processed",
+      "status": "rejected_quality_gate",
       "candidate_snapshot": {
         "event_id": "49a67b9f2889d3e6f90ff7c3",
         "title": "Xabi Alonso: Chelsea can turn tough moment into positive reaction | News | Official Site - Chelsea Football Club",
@@ -147816,12 +147816,14 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-02T09:13:53.312205+00:00",
+      "last_editorial_outcome": "rejected_quality_gate",
+      "last_processed_headline": "Xabi Alonso: Chelsea can turn tough moment into positive reaction | News | Official Site - Chelsea Football Club",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
-      "last_quality_failures": [],
+      "last_quality_failures": [
+        "substantive_article_body_minimum_400_words"
+      ],
       "force_evidence_refresh": false
     }
   }
