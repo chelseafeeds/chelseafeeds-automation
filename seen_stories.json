@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-02T10:47:34.750291+00:00",
+  "updated_at": "2026-12-02T10:48:04.724725+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -147959,7 +147959,7 @@
       "publisher_domains": [
         "telegraph.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "rejected_quality_gate",
       "candidate_snapshot": {
         "event_id": "10249c000101a5d353595dbe",
         "title": "Chelsea vs Crystal Palace predictions: Premier League bet builder, tips and odds",
@@ -148001,12 +148001,14 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-02T10:48:04.724725+00:00",
+      "last_editorial_outcome": "rejected_quality_gate",
+      "last_processed_headline": "Chelsea vs Crystal Palace predictions: Premier League bet builder, tips and odds",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
-      "last_quality_failures": [],
+      "last_quality_failures": [
+        "substantive_article_body_minimum_400_words"
+      ],
       "force_evidence_refresh": false
     },
     "994633fd165f2fb47027386c": {
