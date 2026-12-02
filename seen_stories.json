@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-02T03:57:52.590841+00:00",
+  "updated_at": "2026-12-02T03:58:24.363896+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -139382,7 +139382,7 @@
       "publisher_domains": [
         "football365.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "1ae2c9257f5d83a5eee87422",
         "title": "Alejandro Garnacho: Chelsea winger gets ‘enquiries in recent hours’ after reaching Aston Villa exit decision",
@@ -139424,9 +139424,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-02T03:58:24.363896+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Alejandro Garnacho: Chelsea winger gets ‘enquiries in recent hours’ after reaching Aston Villa exit decision",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
@@ -142645,7 +142645,7 @@
       "publisher_domains": [
         "football365.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "90d3a077838d8683ce8343af",
         "title": "Jason Wilcox sacked: Former Man Utd stars and ex-Chelsea chief among contenders for director of football gig",
@@ -142687,9 +142687,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-02T03:58:24.363896+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Jason Wilcox sacked: Former Man Utd stars and ex-Chelsea chief among contenders for director of football gig",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
