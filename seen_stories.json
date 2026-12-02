@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-02T05:45:55.730198+00:00",
+  "updated_at": "2026-12-02T05:46:22.466386+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -138967,7 +138967,7 @@
       "publisher_domains": [
         "skysports.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "a4f9417ce57241a255f313de",
         "title": "Disasi: I was genuinely hurt by Chelsea - but I'm stronger for it",
@@ -139009,9 +139009,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-02T05:46:22.466386+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Disasi: I was genuinely hurt by Chelsea - but I'm stronger for it",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
