@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-02T05:00:20.448708+00:00",
+  "updated_at": "2026-12-02T05:00:42.747275+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -145438,7 +145438,7 @@
       "publisher_domains": [
         "talksport.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "9cfef0feaaf8ebadd0cd2ce0",
         "title": "Frank Lampard ‘has to be’ on Chelsea shortlist if Xabi Alonso is sacked",
@@ -145486,7 +145486,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3532003607093911534",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/talksport-suggests-lampard-would-be-on.html",
+      "scheduled_for_utc": "2026-12-02T05:02:38Z",
+      "last_blogger_status_updated_at": "2026-12-02T05:00:42.747256+00:00"
     },
     "25f857c59959ecb1432e447c": {
       "event_id": "25f857c59959ecb1432e447c",
