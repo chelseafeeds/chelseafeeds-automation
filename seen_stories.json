@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-02T14:18:44.753628+00:00",
+  "updated_at": "2026-12-02T14:19:13.724946+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -150082,7 +150082,7 @@
         "msn.com",
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "3302f81c27fe8d82507557ea",
         "title": "Xabi Alonso confirms Joao Pedro injury latest in five-man Chelsea update",
@@ -150200,7 +150200,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3681360867508116739",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/joao-pedro-ruled-out-as-xabi-alonso.html",
+      "scheduled_for_utc": "2026-12-02T14:21:07Z",
+      "last_blogger_status_updated_at": "2026-12-02T14:19:13.724925+00:00"
     },
     "107c953b958dfc45809cc477": {
       "event_id": "107c953b958dfc45809cc477",
