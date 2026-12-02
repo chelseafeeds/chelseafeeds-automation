@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-02T07:43:46.138361+00:00",
+  "updated_at": "2026-12-02T07:44:06.468389+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -146685,7 +146685,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "eaad0b9b42c99453c78e7879",
         "title": "Chelsea star axed, Cole Palmer decision, Estevao returns - Predicted XI for Crystal Palace",
@@ -146733,7 +146733,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4039210505655963189",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-predicted-xi-vs-crystal-palace.html",
+      "scheduled_for_utc": "2026-12-02T07:46:02Z",
+      "last_blogger_status_updated_at": "2026-12-02T07:44:06.468365+00:00"
     },
     "264ce37494e27f2c699d782d": {
       "event_id": "264ce37494e27f2c699d782d",
