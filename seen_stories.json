@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-02T16:13:15.465555+00:00",
+  "updated_at": "2026-12-02T16:13:47.901034+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -149433,7 +149433,7 @@
       "publisher_domains": [
         "football365.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "55efd187e6576f2c46bccf2e",
         "title": "Liverpool could hijack Chelsea in January to seal TRIPLE deal with one close to being completed",
@@ -149475,9 +149475,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-02T16:13:47.901034+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Liverpool could hijack Chelsea in January to seal TRIPLE deal with one close to being completed",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
