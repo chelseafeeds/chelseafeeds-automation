@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-02T16:23:53.029554+00:00",
+  "updated_at": "2026-12-02T16:24:14.908233+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -147482,7 +147482,7 @@
         "fourfourtwo.com",
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "afba150b8801d7203f363e06",
         "title": "Chelsea XI vs Crystal Palace: Predicted lineup, confirmed team news, injury latest for Premier League today",
@@ -147564,7 +147564,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7627787786387382057",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/joao-pedro-out-as-chelsea-eye-changes.html",
+      "scheduled_for_utc": "2026-12-02T16:26:09Z",
+      "last_blogger_status_updated_at": "2026-12-02T16:24:14.908205+00:00"
     },
     "1d162c8d87217f5236f5460a": {
       "event_id": "1d162c8d87217f5236f5460a",
