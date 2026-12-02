@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-02T04:23:18.428075+00:00",
+  "updated_at": "2026-12-02T04:23:40.837230+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -143718,7 +143718,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "2b746cafae6251971fbac1d9",
         "title": "Chelsea 'have not given up' on signing Ao Tanaka after Leeds agreement - expert",
@@ -143766,7 +143766,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4439428513336086254",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-keep-ao-tanaka-on-their.html",
+      "scheduled_for_utc": "2026-12-02T04:25:37Z",
+      "last_blogger_status_updated_at": "2026-12-02T04:23:40.837182+00:00"
     },
     "2e6dfb951490cb549d96545b": {
       "event_id": "2e6dfb951490cb549d96545b",
