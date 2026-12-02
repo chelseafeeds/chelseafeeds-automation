@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-02T01:28:11.942452+00:00",
+  "updated_at": "2026-12-02T01:28:41.387063+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -143191,7 +143191,7 @@
       "publisher_domains": [
         "bbc.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "a1bc394134fdc1280b5bef13",
         "title": "Chelsea fans 'entitled' to boo Fofana, says boss Alonso",
@@ -143255,7 +143255,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8340341182602038034",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-backs-fans-booing-of-fofana.html",
+      "scheduled_for_utc": "2026-12-02T01:30:34Z",
+      "last_blogger_status_updated_at": "2026-12-02T01:28:41.387039+00:00"
     },
     "d7cecda7245f3ce5025d90f4": {
       "event_id": "d7cecda7245f3ce5025d90f4",
