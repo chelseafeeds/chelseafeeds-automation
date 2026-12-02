@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-02T17:01:25.938227+00:00",
+  "updated_at": "2026-12-02T17:01:56.766629+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -151736,7 +151736,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "1cacf0efc88b2df9aad24587",
         "title": "Dan Hogan previews FA Youth Cup clash against Derby County | News | Official Site - Chelsea Football Club",
@@ -151785,7 +151785,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5701973918603142583",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-academy-prepares-for-fa-youth.html",
+      "scheduled_for_utc": "2026-12-02T17:03:50Z",
+      "last_blogger_status_updated_at": "2026-12-02T17:01:56.766607+00:00"
     },
     "13e660d0f7652cf63ec77617": {
       "event_id": "13e660d0f7652cf63ec77617",
