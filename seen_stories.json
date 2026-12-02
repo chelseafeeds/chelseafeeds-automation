@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-02T15:47:57.276709+00:00",
+  "updated_at": "2026-12-02T15:48:42.515577+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -150458,7 +150458,7 @@
         "mirror.co.uk",
         "sports.yahoo.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "e1cb86904f68ff9b80d08445",
         "title": "Ex-Arsenal and Chelsea star Jorginho faces lengthy ban for 'failing drugs test'",
@@ -150536,9 +150536,9 @@
         "observation_count": 3,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-02T15:48:42.515577+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Ex-Arsenal and Chelsea star Jorginho faces lengthy ban for 'failing drugs test'",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
