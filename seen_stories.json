@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-02T02:18:23.865237+00:00",
+  "updated_at": "2026-12-02T02:18:45.986714+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -144660,7 +144660,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "bdb7b247effdb2b0d8a8190d",
         "title": "Xabi Alonso hits back at Chelsea claim ahead of must-win Crystal Palace clash",
@@ -144708,7 +144708,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "246288239337124776",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-rebuts-club-criticism-as-chelsea.html",
+      "scheduled_for_utc": "2026-12-02T02:20:42Z",
+      "last_blogger_status_updated_at": "2026-12-02T02:18:45.986693+00:00"
     },
     "af21265de5aa9388b5a3151d": {
       "event_id": "af21265de5aa9388b5a3151d",
