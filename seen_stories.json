@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-02T05:27:56.277159+00:00",
+  "updated_at": "2026-12-02T05:28:21.420548+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -138902,7 +138902,7 @@
       "publisher_domains": [
         "skysports.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "27ff07063f7fdcbbf741132c",
         "title": "Disasi: I was genuinely hurt by Chelsea - but I'm stronger for it",
@@ -138950,7 +138950,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1131255932029351687",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/disasi-says-chelsea-left-wound-but-loan.html",
+      "scheduled_for_utc": "2026-12-02T05:30:15Z",
+      "last_blogger_status_updated_at": "2026-12-02T05:28:21.420526+00:00"
     },
     "a4f9417ce57241a255f313de": {
       "event_id": "a4f9417ce57241a255f313de",
