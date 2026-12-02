@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-02T03:18:11.067081+00:00",
+  "updated_at": "2026-12-02T03:18:30.191985+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -143463,7 +143463,7 @@
       "publisher_domains": [
         "espn.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "d690615e0b3717dc45a14a1f",
         "title": "Xabi Alonso confident Chelsea form will change amid run of three straight defeats",
@@ -143511,7 +143511,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5951569134663656564",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-trusts-turnaround-as-chelsea.html",
+      "scheduled_for_utc": "2026-12-02T03:20:26Z",
+      "last_blogger_status_updated_at": "2026-12-02T03:18:30.191962+00:00"
     },
     "f419e3af3599b05f2f681331": {
       "event_id": "f419e3af3599b05f2f681331",
