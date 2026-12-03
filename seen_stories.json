@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-03T01:28:39.206249+00:00",
+  "updated_at": "2026-12-03T01:29:00.959883+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -155157,7 +155157,7 @@
       "publisher_domains": [
         "nytimes.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "b6b36551984a57e3735bf572",
         "title": "Chelsea 2 Palace 1: How important was this late comeback for Alonso? And how good was Estevao?",
@@ -155205,7 +155205,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7503918329836270876",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/late-winner-lifts-chelsea-past-palace.html",
+      "scheduled_for_utc": "2026-12-03T01:30:57Z",
+      "last_blogger_status_updated_at": "2026-12-03T01:29:00.959857+00:00"
     },
     "fafa6ef24a21869e793dfa18": {
       "event_id": "fafa6ef24a21869e793dfa18",
