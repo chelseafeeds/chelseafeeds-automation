@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-03T20:23:03.690621+00:00",
+  "updated_at": "2026-12-03T20:23:28.721681+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -162248,7 +162248,7 @@
       "publisher_domains": [
         "football365.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "32f881b420787b015e1d39bf",
         "title": "Chelsea hero ‘driven nuts’ by Cole Palmer, Morgan Rogers and Blues ‘ghost’ in Crystal Palace win",
@@ -162296,7 +162296,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7971594656411953227",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/frank-leboeuf-fumes-at-four-chelsea.html",
+      "scheduled_for_utc": "2026-12-03T20:25:21Z",
+      "last_blogger_status_updated_at": "2026-12-03T20:23:28.721661+00:00"
     },
     "c9d7569a78af350b7e1ade5c": {
       "event_id": "c9d7569a78af350b7e1ade5c",
