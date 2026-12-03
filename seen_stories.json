@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-03T11:33:09.338681+00:00",
+  "updated_at": "2026-12-03T11:33:36.793748+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -161217,7 +161217,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "181cb5698f261dd8d6d8047f",
         "title": "Player of the Match against Palace revealed! | News | Official Site - Chelsea Football Club",
@@ -161266,7 +161266,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2453818519215578005",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-announces-player-of-match-for.html",
+      "scheduled_for_utc": "2026-12-03T11:35:30Z",
+      "last_blogger_status_updated_at": "2026-12-03T11:33:36.793727+00:00"
     },
     "2b2b594d2acc33ab1c51a52f": {
       "event_id": "2b2b594d2acc33ab1c51a52f",
