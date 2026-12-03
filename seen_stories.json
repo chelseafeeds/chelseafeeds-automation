@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-03T17:43:59.323036+00:00",
+  "updated_at": "2026-12-03T17:44:21.527456+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -160096,7 +160096,7 @@
       "publisher_domains": [
         "espn.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "8ccebfd21585d3be9ac6b38a",
         "title": "Were Liverpool right to pick Iraola over Alonso? A win over Chelsea would confirm it",
@@ -160144,7 +160144,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4307465213101024384",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/liverpools-choice-of-andoni-iraola-over.html",
+      "scheduled_for_utc": "2026-12-03T17:46:16Z",
+      "last_blogger_status_updated_at": "2026-12-03T17:44:21.527433+00:00"
     },
     "c393a5f0aa156e39e90744ca": {
       "event_id": "c393a5f0aa156e39e90744ca",
