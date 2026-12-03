@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-03T22:48:32.011050+00:00",
+  "updated_at": "2026-12-03T22:48:51.144489+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -166444,7 +166444,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "630add668669a4f0a6661af8",
         "title": "FA Youth Cup report: Chelsea U18 1-5 Derby County | News | Official Site - Chelsea Football Club",
@@ -166493,7 +166493,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3997777003250526842",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/derby-county-thrash-chelsea-u18-5-1-in.html",
+      "scheduled_for_utc": "2026-12-03T22:50:47Z",
+      "last_blogger_status_updated_at": "2026-12-03T22:48:51.144463+00:00"
     }
   }
 }
