@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-03T15:13:42.419888+00:00",
+  "updated_at": "2026-12-03T15:14:05.714005+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -163679,7 +163679,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "897806d25ea5581bfc25ce1b",
         "title": "Despair to bedlam: Chelsea’s five latest Premier League comeback wins | News | Official Site - Chelsea Football Club",
@@ -163728,7 +163728,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6439409152512169032",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-recent-premier-league-comeback.html",
+      "scheduled_for_utc": "2026-12-03T15:16:00Z",
+      "last_blogger_status_updated_at": "2026-12-03T15:14:05.713979+00:00"
     }
   }
 }
