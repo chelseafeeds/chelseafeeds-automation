@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-03T08:48:39.552104+00:00",
+  "updated_at": "2026-12-03T08:48:59.631080+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -159736,7 +159736,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "94dbd8724f7d95f8881349c6",
         "title": "Alonso on Estevao bringing 'something different' and squad importance | News | Official Site - Chelsea Football Club",
@@ -159785,7 +159785,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2713001871071147193",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-says-estevao-adds-new-dimension.html",
+      "scheduled_for_utc": "2026-12-03T08:50:55Z",
+      "last_blogger_status_updated_at": "2026-12-03T08:48:59.631056+00:00"
     },
     "2fcf7f640fbf4906749ea97c": {
       "event_id": "2fcf7f640fbf4906749ea97c",
