@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-03T09:23:47.238370+00:00",
+  "updated_at": "2026-12-03T09:24:12.127700+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -155351,7 +155351,7 @@
         "football.london",
         "msn.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "published",
       "candidate_snapshot": {
         "event_id": "7071716844a34495f9c0e6c9",
         "title": "Chelsea player ratings vs Crystal Palace as 3/10 has shocker but Estevao rescues Xabi Alonso",
@@ -155399,7 +155399,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "already_live",
+      "blogger_post_id": "4144210041357444856",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-player-ratings-vs-crystal.html",
+      "scheduled_for_utc": "2026-12-03T00:15:33Z",
+      "last_blogger_status_updated_at": "2026-12-03T09:24:12.127676+00:00"
     },
     "4a00f1fe9ddcd9e632c04653": {
       "event_id": "4a00f1fe9ddcd9e632c04653",
