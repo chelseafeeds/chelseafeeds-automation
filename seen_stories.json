@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-03T06:58:48.753048+00:00",
+  "updated_at": "2026-12-03T06:59:08.942513+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -156169,7 +156169,7 @@
         "msn.com",
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "c2d6187d42e3e4c0c9545967",
         "title": "Written-off Chelsea star could be the only thing keeping Xabi Alonso in a job at Stamford Bridge",
@@ -156253,7 +156253,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5109380416601332192",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/joaopedros-injury-puts-xabi-alonsos.html",
+      "scheduled_for_utc": "2026-12-03T07:01:05Z",
+      "last_blogger_status_updated_at": "2026-12-03T06:59:08.942484+00:00"
     },
     "53fccd1d7a7128fcb311279d": {
       "event_id": "53fccd1d7a7128fcb311279d",
