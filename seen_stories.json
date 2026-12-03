@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-03T10:42:33.860871+00:00",
+  "updated_at": "2026-12-03T10:43:02.673181+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -160791,7 +160791,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "f60d0608813588ad02860bba",
         "title": "EFL Trophy date and ticket news: MK Dons away | News | Official Site - Chelsea Football Club",
@@ -160840,7 +160840,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8662124681449999380",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-announce-efl-trophy-tie-at-mk.html",
+      "scheduled_for_utc": "2026-12-03T10:44:58Z",
+      "last_blogger_status_updated_at": "2026-12-03T10:43:02.673161+00:00"
     }
   }
 }
