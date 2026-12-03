@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-03T06:33:05.975908+00:00",
+  "updated_at": "2026-12-03T06:33:42.503268+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -158463,7 +158463,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "observed_not_processed",
+      "status": "rejected_quality_gate",
       "candidate_snapshot": {
         "event_id": "98b10c85444d2a9539c90fb4",
         "title": "Levi Colwill on character, ‘magical’ Estevao and a key building block | News | Official Site - Chelsea Football Club",
@@ -158506,12 +158506,15 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-03T06:33:42.503268+00:00",
+      "last_editorial_outcome": "rejected_quality_gate",
+      "last_processed_headline": "Levi Colwill on character, ‘magical’ Estevao and a key building block | News | Official Site - Chelsea Football Club",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
-      "last_quality_failures": [],
+      "last_quality_failures": [
+        "title_present_and_reasonable",
+        "substantive_article_body_minimum_400_words"
+      ],
       "force_evidence_refresh": false
     },
     "25c74862c6f48a81d369b64c": {
