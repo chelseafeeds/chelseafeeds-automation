@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-03T01:53:27.596750+00:00",
+  "updated_at": "2026-12-03T01:53:46.686580+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -158048,7 +158048,7 @@
       "publisher_domains": [
         "espn.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "8371495673047289cc129278",
         "title": "Chelsea, Alonso get needed 'release' after dramatic comeback ends slump",
@@ -158096,7 +158096,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6761308529323580745",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-stoppagetime-turnaround-ends.html",
+      "scheduled_for_utc": "2026-12-03T01:55:43Z",
+      "last_blogger_status_updated_at": "2026-12-03T01:53:46.686555+00:00"
     }
   }
 }
