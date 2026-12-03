@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-03T17:43:24.790960+00:00",
+  "updated_at": "2026-12-03T17:43:59.323036+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -160096,7 +160096,7 @@
       "publisher_domains": [
         "espn.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "8ccebfd21585d3be9ac6b38a",
         "title": "Were Liverpool right to pick Iraola over Alonso? A win over Chelsea would confirm it",
@@ -160138,9 +160138,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-03T17:43:59.323036+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Were Liverpool right to pick Iraola over Alonso? A win over Chelsea would confirm it",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
