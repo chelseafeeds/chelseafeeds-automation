@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-03T05:23:50.080705+00:00",
+  "updated_at": "2026-12-03T05:24:17.688121+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -153038,7 +153038,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "d21d77c626fa5284b32f7fba",
         "title": "Chelsea vs Crystal Palace LIVE: Martinez howler gifts Mateta opener",
@@ -153086,7 +153086,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3623475053006502020",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/martinez-mistake-hands-mateta-early.html",
+      "scheduled_for_utc": "2026-12-03T05:26:11Z",
+      "last_blogger_status_updated_at": "2026-12-03T05:24:17.688089+00:00"
     },
     "bd9d4cb88d368ccf6f1d4be3": {
       "event_id": "bd9d4cb88d368ccf6f1d4be3",
