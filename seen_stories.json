@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-03T13:59:05.907576+00:00",
+  "updated_at": "2026-12-03T13:59:37.786030+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -161040,7 +161040,7 @@
       "publisher_domains": [
         "bbc.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "ff2930072729272f42a7acce",
         "title": "What are the latest comeback wins in Premier League history?",
@@ -161088,7 +161088,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8663382887458945715",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-late-turnaround-marks-one-of.html",
+      "scheduled_for_utc": "2026-12-03T14:01:29Z",
+      "last_blogger_status_updated_at": "2026-12-03T13:59:33.861306+00:00"
     },
     "c381f1dabc836b5a8bc24858": {
       "event_id": "c381f1dabc836b5a8bc24858",
@@ -162508,7 +162513,7 @@
       "publisher_domains": [
         "football365.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "5e0649910afbed7bb4c28933",
         "title": "Cole Palmer ‘annoyed’ with Xabi Alonso tactics at Chelsea as ‘something has to change’",
@@ -162556,7 +162561,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2224313146812463437",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/cole-palmer-warns-xabi-alonso-that.html",
+      "scheduled_for_utc": "2026-12-03T14:03:29Z",
+      "last_blogger_status_updated_at": "2026-12-03T13:59:37.786009+00:00"
     },
     "5cee2be952820635956c7388": {
       "event_id": "5cee2be952820635956c7388",
