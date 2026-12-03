@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-03T19:58:42.137008+00:00",
+  "updated_at": "2026-12-03T19:58:46.848280+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -160873,7 +160873,7 @@
       "publisher_domains": [
         "bbc.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "205ca1fdce58b6f1268f34ba",
         "title": "What are the latest comeback wins in Premier League history?",
@@ -160937,7 +160937,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "942727078070650985",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-dramatic-late-rally-overturns.html",
+      "scheduled_for_utc": "2026-12-03T20:00:40Z",
+      "last_blogger_status_updated_at": "2026-12-03T19:58:46.848268+00:00"
     },
     "7c0ef06d3e84287cd1aafc04": {
       "event_id": "7c0ef06d3e84287cd1aafc04",
