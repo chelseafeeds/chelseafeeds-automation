@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-03T16:28:48.943602+00:00",
+  "updated_at": "2026-12-03T16:29:10.693657+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -159578,7 +159578,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "ccb17764f4f1454b2fef4792",
         "title": "Premier League presenter gutted as she leaves Chelsea clash before incredible 2-1 comeback win against Palace",
@@ -159626,7 +159626,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4073846464216163875",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-seal-dramatic-21-comeback-over.html",
+      "scheduled_for_utc": "2026-12-03T16:31:06Z",
+      "last_blogger_status_updated_at": "2026-12-03T16:29:10.693630+00:00"
     },
     "4ec76eba336b6709b14402dc": {
       "event_id": "4ec76eba336b6709b14402dc",
