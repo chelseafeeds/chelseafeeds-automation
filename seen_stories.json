@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-03T15:37:38.615608+00:00",
+  "updated_at": "2026-12-03T15:38:06.940972+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -159634,7 +159634,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "4ec76eba336b6709b14402dc",
         "title": "‘He thinks he’s superman’ – Chelsea’s Robert Sanchez tries to stop shot with his HEAD in horror blunder on loan at Como",
@@ -159682,7 +159682,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2544553125577384691",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/robert-sanchezs-headbutt-error-hands.html",
+      "scheduled_for_utc": "2026-12-03T15:40:02Z",
+      "last_blogger_status_updated_at": "2026-12-03T15:38:06.940958+00:00"
     },
     "9de87ecd21c5ee19406a72ed": {
       "event_id": "9de87ecd21c5ee19406a72ed",
