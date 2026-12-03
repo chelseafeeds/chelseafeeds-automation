@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-03T21:58:37.965492+00:00",
+  "updated_at": "2026-12-03T21:59:00.098830+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -159923,7 +159923,7 @@
       "publisher_domains": [
         "espn.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "11bb25cc7b4760a6a0a61ccf",
         "title": "Transfer rumors, news: Chelsea, Liverpool chase midfielder Camara",
@@ -159971,7 +159971,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "956500157404865720",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-and-liverpool-linked-with.html",
+      "scheduled_for_utc": "2026-12-03T22:00:56Z",
+      "last_blogger_status_updated_at": "2026-12-03T21:59:00.098803+00:00"
     },
     "0e852086d54c17ddbf9541b8": {
       "event_id": "0e852086d54c17ddbf9541b8",
