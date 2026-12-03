@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-03T14:47:52.875482+00:00",
+  "updated_at": "2026-12-03T14:48:26.383373+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -159313,7 +159313,7 @@
       "publisher_domains": [
         "independent.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "7b6613cd207cd1c1300acaae",
         "title": "Xabi Alonso says Chelsea’s added-time comeback win is ‘great release’ for club",
@@ -159355,9 +159355,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-03T14:48:26.383373+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Xabi Alonso says Chelsea’s added-time comeback win is ‘great release’ for club",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
