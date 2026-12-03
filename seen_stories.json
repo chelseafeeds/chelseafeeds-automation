@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-03T10:18:41.119294+00:00",
+  "updated_at": "2026-12-03T10:19:05.214915+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -156662,7 +156662,7 @@
       "publisher_domains": [
         "bbc.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "7235605cfd81c23b59c0e7fb",
         "title": "Heartbreak for Palace as Chelsea end losing streak in dramatic fashion",
@@ -156726,7 +156726,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4787217936105635910",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-snatch-late-win-to-halt-losing.html",
+      "scheduled_for_utc": "2026-12-03T10:21:01Z",
+      "last_blogger_status_updated_at": "2026-12-03T10:19:05.214892+00:00"
     },
     "584edd14692a6cf0f984e5ed": {
       "event_id": "584edd14692a6cf0f984e5ed",
