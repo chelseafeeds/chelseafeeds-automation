@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-03T10:42:04.945013+00:00",
+  "updated_at": "2026-12-03T10:42:33.860871+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -160791,7 +160791,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "f60d0608813588ad02860bba",
         "title": "EFL Trophy date and ticket news: MK Dons away | News | Official Site - Chelsea Football Club",
@@ -160834,9 +160834,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-03T10:42:33.860871+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "EFL Trophy date and ticket news: MK Dons away | News | Official Site - Chelsea Football Club",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
