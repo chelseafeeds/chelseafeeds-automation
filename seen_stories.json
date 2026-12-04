@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-04T01:03:55.893864+00:00",
+  "updated_at": "2026-12-04T01:04:28.194511+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -161559,7 +161559,7 @@
         "sports.yahoo.com",
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "61687e103f7be8858b63e676",
         "title": "Fans left in awe as Chelsea limbs ‘shake stadium’ after last gasp Estevao goal secures ‘cinematic’ win",
@@ -161607,7 +161607,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8868976525288745645",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-late-comeback-sees-estevaos.html",
+      "scheduled_for_utc": "2026-12-04T01:06:24Z",
+      "last_blogger_status_updated_at": "2026-12-04T01:04:28.194490+00:00"
     },
     "b1ebd50bb8ac9f337ec5e907": {
       "event_id": "b1ebd50bb8ac9f337ec5e907",
