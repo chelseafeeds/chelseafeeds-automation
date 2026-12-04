@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-04T07:43:19.170402+00:00",
+  "updated_at": "2026-12-04T07:43:49.252361+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -163938,7 +163938,7 @@
         "101greatgoals.com",
         "nytimes.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "cde3808c6541a3ea68409dbd",
         "title": "Premier League predictions: Arsenal vs Tottenham, Chelsea vs Liverpool and the rest of GW14",
@@ -163998,9 +163998,9 @@
         "observation_count": 2,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-04T07:43:49.252361+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Premier League predictions: Arsenal vs Tottenham, Chelsea vs Liverpool and the rest of GW14",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
