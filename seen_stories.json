@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-04T07:43:49.252361+00:00",
+  "updated_at": "2026-12-04T07:44:22.566743+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -163938,7 +163938,7 @@
         "101greatgoals.com",
         "nytimes.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "cde3808c6541a3ea68409dbd",
         "title": "Premier League predictions: Arsenal vs Tottenham, Chelsea vs Liverpool and the rest of GW14",
@@ -164004,7 +164004,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6071021434317954747",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-face-looming-frustration-in.html",
+      "scheduled_for_utc": "2026-12-04T07:46:18Z",
+      "last_blogger_status_updated_at": "2026-12-04T07:44:22.566724+00:00"
     },
     "d260b1e4b6de02243163778c": {
       "event_id": "d260b1e4b6de02243163778c",
