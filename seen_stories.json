@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-04T01:03:15.141371+00:00",
+  "updated_at": "2026-12-04T01:03:55.893864+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -161559,7 +161559,7 @@
         "sports.yahoo.com",
         "thesun.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "61687e103f7be8858b63e676",
         "title": "Fans left in awe as Chelsea limbs ‘shake stadium’ after last gasp Estevao goal secures ‘cinematic’ win",
@@ -161601,9 +161601,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-04T01:03:55.893864+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Fans left in awe as Chelsea limbs ‘shake stadium’ after last gasp Estevao goal secures ‘cinematic’ win",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
