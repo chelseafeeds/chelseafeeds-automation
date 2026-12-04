@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-04T19:28:57.584469+00:00",
+  "updated_at": "2026-12-04T19:29:18.248346+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -175649,7 +175649,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "f8dd1eafbf4ac18b9083105f",
         "title": "Alonso highlights Estevao’s magic and attacking duo’s influence | News | Official Site - Chelsea Football Club",
@@ -175698,7 +175698,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "9126916488974053045",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-praises-estevaos-magic-and.html",
+      "scheduled_for_utc": "2026-12-04T19:31:14Z",
+      "last_blogger_status_updated_at": "2026-12-04T19:29:18.248320+00:00"
     }
   }
 }
