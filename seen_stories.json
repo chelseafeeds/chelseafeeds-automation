@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-04T10:30:17.811171+00:00",
+  "updated_at": "2026-12-04T10:30:38.594738+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -169289,7 +169289,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "0c936f9be62da43956f39a59",
         "title": "Ezenwata and McMahon up for PL2 award | News | Official Site - Chelsea Football Club",
@@ -169338,7 +169338,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2902624411060819483",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/ezenwata-and-mcmahon-nominated-for.html",
+      "scheduled_for_utc": "2026-12-04T10:32:34Z",
+      "last_blogger_status_updated_at": "2026-12-04T10:30:38.594708+00:00"
     },
     "492b18cc20ed98e2cb56d67e": {
       "event_id": "492b18cc20ed98e2cb56d67e",
