@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-04T08:27:10.153985+00:00",
+  "updated_at": "2026-12-04T08:27:33.958020+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -167463,7 +167463,7 @@
       "publisher_domains": [
         "talksport.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "57f748212fa775edf1c28181",
         "title": "Chelsea vs Liverpool LIVE commentary: Joao Pedro could return but Reds hit with double injury blow",
@@ -167527,7 +167527,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3397530697903100670",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-eye-joaopedro-return-as.html",
+      "scheduled_for_utc": "2026-12-04T08:29:29Z",
+      "last_blogger_status_updated_at": "2026-12-04T08:27:33.958000+00:00"
     },
     "e868eeacc3371a03a26a034a": {
       "event_id": "e868eeacc3371a03a26a034a",
