@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-04T00:39:00.486519+00:00",
+  "updated_at": "2026-12-04T00:39:50.481862+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -163866,7 +163866,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "31cf9f33e1e0d7a3f091c941",
         "title": "Fans left in awe as Chelsea limbs ‘shake stadium’ after last gasp Estevao goal secures ‘cinematic’ win",
@@ -163914,7 +163914,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4070588653572104968",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-late-drama-sees-stamford.html",
+      "scheduled_for_utc": "2026-12-04T00:41:44Z",
+      "last_blogger_status_updated_at": "2026-12-04T00:39:50.481844+00:00"
     },
     "cde3808c6541a3ea68409dbd": {
       "event_id": "cde3808c6541a3ea68409dbd",
