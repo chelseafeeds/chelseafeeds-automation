@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-04T10:45:30.830944+00:00",
+  "updated_at": "2026-12-04T10:45:58.413490+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -167290,7 +167290,7 @@
       "publisher_domains": [
         "nytimes.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "11ee19d38299c4b909d8431f",
         "title": "Thomas Frank needs to address Crystal Palace's crippling lack of pace",
@@ -167338,7 +167338,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7692354285226324301",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/thomas-frank-must-exploit-crystal.html",
+      "scheduled_for_utc": "2026-12-04T10:47:54Z",
+      "last_blogger_status_updated_at": "2026-12-04T10:45:58.413464+00:00"
     },
     "cd4bbc25573dc277a3d42475": {
       "event_id": "cd4bbc25573dc277a3d42475",
