@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-04T09:13:46.909073+00:00",
+  "updated_at": "2026-12-04T09:14:17.396761+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -155760,7 +155760,7 @@
       "publisher_domains": [
         "independent.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "a0d62478c721ed3836715617",
         "title": "The Estevao moment that showed belief in Xabi Alonso – and could spark a Chelsea turnaround",
@@ -155808,7 +155808,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "678242909786244641",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/the-estevao-moment-that-showed-belief.html",
+      "scheduled_for_utc": "2026-12-04T09:16:13Z",
+      "last_blogger_status_updated_at": "2026-12-04T09:14:17.396736+00:00"
     },
     "6c0277af0ced6bb1e1a73202": {
       "event_id": "6c0277af0ced6bb1e1a73202",
