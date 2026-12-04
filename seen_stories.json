@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-04T11:14:13.546034+00:00",
+  "updated_at": "2026-12-04T11:14:35.261742+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -170078,7 +170078,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "be59c9938dae725c71f21bc1",
         "title": "Vote for Estevao Willian as Premier League Player of the Matchweek! | News | Official Site - Chelsea Football Club",
@@ -170127,7 +170127,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3651461817273153988",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-urges-fans-to-back-estevao.html",
+      "scheduled_for_utc": "2026-12-04T11:16:30Z",
+      "last_blogger_status_updated_at": "2026-12-04T11:14:35.261699+00:00"
     },
     "a4a3b742e924b7bdda1fb451": {
       "event_id": "a4a3b742e924b7bdda1fb451",
