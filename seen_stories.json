@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-05T15:58:53.643341+00:00",
+  "updated_at": "2026-12-05T15:58:54.201026+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -186578,7 +186578,7 @@
         "sports.yahoo.com",
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "54b576980641f405b1fffbde",
         "title": "Transfer news LIVE: Arsenal eye huge double deal; Man Utd boost; new Chelsea plan; Liverpool, Tottenham latest",
@@ -186644,7 +186644,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1037660636364976671",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-face-midfield-uncertainty-after.html",
+      "scheduled_for_utc": "2026-12-05T16:00:47Z",
+      "last_blogger_status_updated_at": "2026-12-05T15:58:54.201002+00:00"
     },
     "5e02ef3e9c715f4e4c61e904": {
       "event_id": "5e02ef3e9c715f4e4c61e904",
