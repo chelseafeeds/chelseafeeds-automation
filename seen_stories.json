@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-05T10:12:59.133243+00:00",
+  "updated_at": "2026-12-05T10:13:17.671038+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -180900,7 +180900,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "9533acb57c8632978b67eaea",
         "title": "Chelsea vs Liverpool LIVE: Premier League match stream, latest team news, lineups, TV, prediction",
@@ -180964,7 +180964,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5135390553851000443",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-host-liverpool-as-xabi-alonso.html",
+      "scheduled_for_utc": "2026-12-05T10:15:13Z",
+      "last_blogger_status_updated_at": "2026-12-05T10:13:17.671012+00:00"
     },
     "d6a07319a4104b934a92dc09": {
       "event_id": "d6a07319a4104b934a92dc09",
