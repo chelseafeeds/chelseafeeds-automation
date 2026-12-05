@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-05T03:57:52.882288+00:00",
+  "updated_at": "2026-12-05T03:58:14.461899+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -176766,7 +176766,7 @@
         "sports.yahoo.com",
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "e73fe8b475a5606b28691595",
         "title": "Every word Xabi Alonso said on Estevao's next step, fresh injury blow and Chelsea vs Liverpool",
@@ -176850,7 +176850,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4617398513082075143",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonsos-prematch-briefing-estevaos-role.html",
+      "scheduled_for_utc": "2026-12-05T04:00:10Z",
+      "last_blogger_status_updated_at": "2026-12-05T03:58:14.461875+00:00"
     },
     "ec8feb7f5c6c16ff996fdb00": {
       "event_id": "ec8feb7f5c6c16ff996fdb00",
