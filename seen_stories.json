@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-05T08:23:13.694414+00:00",
+  "updated_at": "2026-12-05T08:23:36.265949+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -179384,7 +179384,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "6fb919c25c1c6a19db54363a",
         "title": "Alonso on Acheampong’s versatility and why Barco is ‘very close’ to starting | News | Official Site - Chelsea Football Club",
@@ -179433,7 +179433,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3774804939193629295",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-praises-acheampongs-versatility.html",
+      "scheduled_for_utc": "2026-12-05T08:25:31Z",
+      "last_blogger_status_updated_at": "2026-12-05T08:23:36.265928+00:00"
     }
   }
 }
