@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-05T19:03:07.362481+00:00",
+  "updated_at": "2026-12-05T19:03:32.649522+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -190474,7 +190474,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "8ebf1f4952419ff49b7f99e0",
         "title": "Xabi Alonso: 'The game was the most complete we've played' | News | Official Site - Chelsea Football Club",
@@ -190523,7 +190523,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5470514719882520876",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-hails-chelseas-most-complete.html",
+      "scheduled_for_utc": "2026-12-05T19:05:25Z",
+      "last_blogger_status_updated_at": "2026-12-05T19:03:32.649494+00:00"
     },
     "fc10aebe431cab3ef07f0554": {
       "event_id": "fc10aebe431cab3ef07f0554",
