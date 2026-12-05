@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-05T14:45:47.407427+00:00",
+  "updated_at": "2026-12-05T14:46:14.778520+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -185420,7 +185420,7 @@
         "sportsmole.co.uk",
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "67029d467f35bd6891b56e58",
         "title": "Joao Pedro in contention to return from injury for Chelsea’s trip to Man City",
@@ -185522,7 +185522,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7665866161207842193",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/joao-pedro-nears-return-as-chelsea.html",
+      "scheduled_for_utc": "2026-12-05T14:48:09Z",
+      "last_blogger_status_updated_at": "2026-12-05T14:46:14.778498+00:00"
     },
     "286e3f92a9e1e4733a756f33": {
       "event_id": "286e3f92a9e1e4733a756f33",
