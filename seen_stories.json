@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-05T06:03:18.562162+00:00",
+  "updated_at": "2026-12-05T06:03:38.543130+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -172912,7 +172912,7 @@
         "football.london",
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "02387692eb6bc7fed1e6b2f8",
         "title": "Every word Xabi Alonso said on Estevao's next step, fresh injury blow and Chelsea vs Liverpool",
@@ -172978,7 +172978,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6782027905022966796",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-flags-estevaos-push-for-start.html",
+      "scheduled_for_utc": "2026-12-05T06:05:34Z",
+      "last_blogger_status_updated_at": "2026-12-05T06:03:38.543099+00:00"
     },
     "d1c6a969eecd6d2e07a6e133": {
       "event_id": "d1c6a969eecd6d2e07a6e133",
