@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-05T00:08:27.782701+00:00",
+  "updated_at": "2026-12-05T00:08:48.426709+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -173444,7 +173444,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "d97cbc9c765b6b437b486c0a",
         "title": "FA Youth Cup gallery: In the hat after a five-star performance against Derby | News | Official Site - Chelsea Football Club",
@@ -173493,7 +173493,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5854427535050935362",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-youth-deliver-fivestar.html",
+      "scheduled_for_utc": "2026-12-05T00:10:44Z",
+      "last_blogger_status_updated_at": "2026-12-05T00:08:48.426689+00:00"
     },
     "d480b2180caf205feef52568": {
       "event_id": "d480b2180caf205feef52568",
