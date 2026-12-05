@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-05T08:48:43.868517+00:00",
+  "updated_at": "2026-12-05T08:49:13.876679+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -178944,7 +178944,7 @@
       "publisher_domains": [
         "football365.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "343c53f979126e476beaf126",
         "title": "Liverpool leading the way for Premier League feat Chelsea are among the worst at",
@@ -178992,7 +178992,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2105575076942166331",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/liverpools-away-surge-underlines.html",
+      "scheduled_for_utc": "2026-12-05T08:51:08Z",
+      "last_blogger_status_updated_at": "2026-12-05T08:49:13.876656+00:00"
     },
     "91023b50830391214710c6b0": {
       "event_id": "91023b50830391214710c6b0",
