@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-05T05:28:45.100284+00:00",
+  "updated_at": "2026-12-05T05:29:07.055090+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -169362,7 +169362,7 @@
         "chelsea.news",
         "nytimes.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "ff397f3d83cb6e7aea6ad023",
         "title": "Xabi Alonso confident of Chelsea position even if form dips again",
@@ -169428,7 +169428,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "303291377249187292",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-backs-chelseas-standing-ahead-of.html",
+      "scheduled_for_utc": "2026-12-05T05:31:03Z",
+      "last_blogger_status_updated_at": "2026-12-05T05:29:07.055064+00:00"
     },
     "a5ea5d4e8ee485fa1cbe0799": {
       "event_id": "a5ea5d4e8ee485fa1cbe0799",
