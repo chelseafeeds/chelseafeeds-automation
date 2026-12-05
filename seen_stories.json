@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-05T09:45:53.005121+00:00",
+  "updated_at": "2026-12-05T10:12:33.101263+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -155500,7 +155500,7 @@
       "event_id": "7071716844a34495f9c0e6c9",
       "title": "Every word Xabi Alonso said on Estevao's next step, fresh injury blow and Chelsea vs Liverpool",
       "first_seen_at": "2026-12-02T22:07:39.748421+00:00",
-      "last_seen_at": "2026-12-05T09:43:52.234283+00:00",
+      "last_seen_at": "2026-12-05T10:11:00.937900+00:00",
       "last_published_at": "2026-12-04T14:32:54+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -163254,7 +163254,7 @@
       "event_id": "96b30aec17c264558da9953d",
       "title": "Liverpool XI vs Chelsea: Confirmed team news and predicted lineup",
       "first_seen_at": "2026-12-03T14:23:20.467951+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-05T00:45:30+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -164050,7 +164050,7 @@
       "event_id": "cde3808c6541a3ea68409dbd",
       "title": "‘You will not find one person in the world who thinks it is not deserved’ Arsene Wenger leads tributes as Arsenal and Chelsea icon Cesc Fabregas joins Premier League Hall of Fame",
       "first_seen_at": "2026-12-03T15:37:02.660161+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-04T11:30:16+00:00",
       "last_observation_count": 5,
       "publisher_domains": [
@@ -164070,7 +164070,7 @@
         "story_type": "match_report",
         "team_scope": "mens_first_team_or_club",
         "published": "2026-12-04T11:30:16+00:00",
-        "best_summary": "It has been a rough few weeks for Manchester United fans but we're tipping them to see off Coventry on Saturday. Get the rest of our Premier League predictions here...",
+        "best_summary": "Cesc Fabregas has lifted the lid on the emotional shock of joining Chelsea after Arsenal passed up the chance to re-sign him. The midfielder revealed how Jose Mourinho wrote down his title-winning blueprint on a piece of paper and convinced him he was the missing piece alongside Diego Costa.",
         "representative_title": "‘You will not find one person in the world who thinks it is not deserved’ Arsene Wenger leads tributes as Arsenal and Chelsea icon Cesc Fabregas joins Premier League Hall of Fame",
         "representative_url": "https://www.fourfourtwo.com/person/player/you-will-not-find-one-person-in-the-world-who-thinks-it-is-not-deserved-arsene-wenger-leads-tributes-as-arsenal-and-chelsea-icon-cesc-fabregas-joins-premier-league-hall-of-fame",
         "representative_publisher": "fourfourtwo.com",
@@ -164120,9 +164120,25 @@
             "opponent_key": "arsenal",
             "fixture_key": "",
             "subject_key": ""
+          },
+          {
+            "title": "'I knew I was hated!' - Cesc Fabregas reveals the private Jose Mourinho pitch that sealed his controversial Chelsea transfer",
+            "summary": "Cesc Fabregas has lifted the lid on the emotional shock of joining Chelsea after Arsenal passed up the chance to re-sign him. The midfielder revealed how Jose Mourinho wrote down his title-winning blueprint on a piece of paper and convinced him he was the missing piece alongside Diego Costa.",
+            "url": "https://sports.yahoo.com/soccer/articles/knew-hated-cesc-fabregas-reveals-094541020.html",
+            "publisher_domain": "sports.yahoo.com",
+            "publisher_name_hint": "Yahoo Sports",
+            "source_feed": "Yahoo Sports",
+            "published": "2026-12-05T09:45:41+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "arsenal",
+            "fixture_key": "",
+            "subject_key": ""
           }
         ],
         "source_urls": [
+          "https://sports.yahoo.com/soccer/articles/knew-hated-cesc-fabregas-reveals-094541020.html",
           "https://www.101greatgoals.com/football/premier-league/premier-league-predictions-frustration-for-chelsea-liverpool-arsenal-but-delight-finally-for-man-united",
           "https://www.fourfourtwo.com/person/player/you-will-not-find-one-person-in-the-world-who-thinks-it-is-not-deserved-arsene-wenger-leads-tributes-as-arsenal-and-chelsea-icon-cesc-fabregas-joins-premier-league-hall-of-fame",
           "https://www.msn.com/en-us/sports/soccer/premier-league-predictions-arsenal-at-rivals-tottenham-chelsea-entertain-liverpool/ar-AA2iT0pF"
@@ -164130,15 +164146,17 @@
         "publisher_domains": [
           "101greatgoals.com",
           "fourfourtwo.com",
-          "msn.com"
+          "msn.com",
+          "sports.yahoo.com"
         ],
         "source_feeds": [
           "101 Great Goals",
           "Bing News discovery: Chelsea Premier League",
-          "FourFourTwo"
+          "FourFourTwo",
+          "Yahoo Sports"
         ],
-        "publisher_count": 3,
-        "observation_count": 3,
+        "publisher_count": 4,
+        "observation_count": 4,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
       "last_processed_at": "2026-12-04T07:43:49.252361+00:00",
@@ -167057,7 +167075,7 @@
       "event_id": "7e2316172fa21e80a73cf7e6",
       "title": "Chelsea's Cole Palmer dilemma: Blues talisman is defying instructions, has alarmingly bad numbers in big games and has risked fans' ire with his body language - so will Xabi Alonso drop him?",
       "first_seen_at": "2026-12-04T02:26:21.119166+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-04T10:28:23+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -167662,7 +167680,7 @@
       "event_id": "57f748212fa775edf1c28181",
       "title": "Xabi Alonso press conference LIVE - Chelsea boss on Estevao, Joao Pedro injury and Liverpool",
       "first_seen_at": "2026-12-04T06:17:48.815499+00:00",
-      "last_seen_at": "2026-12-05T09:43:52.234283+00:00",
+      "last_seen_at": "2026-12-05T10:11:00.937900+00:00",
       "last_published_at": "2026-12-04T12:30:00+00:00",
       "last_observation_count": 7,
       "publisher_domains": [
@@ -168249,7 +168267,7 @@
       "event_id": "5a40fa6aa7d0ef6947d6988f",
       "title": "Transfer news LIVE: Arsenal bid, Paz talks; Man Utd get Hall boost; Chelsea, Liverpool latest",
       "first_seen_at": "2026-12-04T08:24:58.741183+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-04T21:14:01+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -168369,7 +168387,7 @@
       "event_id": "9abd19accc73032f55513805",
       "title": "Transfer news LIVE: Arsenal bid, Paz talks; Man Utd get Hall boost; Chelsea, Liverpool latest",
       "first_seen_at": "2026-12-04T08:52:30.975816+00:00",
-      "last_seen_at": "2026-12-05T09:17:58.548357+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-04T14:52:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -169337,8 +169355,8 @@
       "event_id": "ff397f3d83cb6e7aea6ad023",
       "title": "Xabi Alonso confident of Chelsea position even if form dips again",
       "first_seen_at": "2026-12-04T10:11:11.696666+00:00",
-      "last_seen_at": "2026-12-05T09:43:52.234283+00:00",
-      "last_published_at": "2026-12-04T09:58:30+00:00",
+      "last_seen_at": "2026-12-05T10:11:00.937900+00:00",
+      "last_published_at": "2026-12-04T15:14:42+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
         "chelsea.news",
@@ -169350,28 +169368,13 @@
         "title": "Xabi Alonso confident of Chelsea position even if form dips again",
         "story_type": "match_report",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-04T09:58:30+00:00",
-        "best_summary": "Enzo Fernández, sold by Chelsea for £125m, opened the scoring as Manchester City beat Leeds 2-0 to end their league slump. The Blues, eighth in the table, now travel to an Etihad side that is winning again. The post Enzo scores as Manchester City end winless run before Chelsea’s Etihad visit appeared first on Chelsea News .",
+        "published": "2026-12-04T15:14:42+00:00",
+        "best_summary": "Chelsea face Liverpool, Manchester City and Aston Villa in their next three Premier League fixtures.",
         "representative_title": "Xabi Alonso confident of Chelsea position even if form dips again",
         "representative_url": "https://www.nytimes.com/athletic/7836563/2026/12/04/xabi-alonso-chelsea-future",
         "representative_publisher": "nytimes.com",
         "representative_publisher_type": "established_domain",
         "source_observations": [
-          {
-            "title": "Enzo scores as Manchester City end winless run before Chelsea’s Etihad visit",
-            "summary": "Enzo Fernández, sold by Chelsea for £125m, opened the scoring as Manchester City beat Leeds 2-0 to end their league slump. The Blues, eighth in the table, now travel to an Etihad side that is winning again. The post Enzo scores as Manchester City end winless run before Chelsea’s Etihad visit appeared first on Chelsea News .",
-            "url": "https://chelsea.news/2026/12/enzo-scores-as-manchester-city-end-winless-run-before-chelseas-etihad-visit",
-            "publisher_domain": "chelsea.news",
-            "publisher_name_hint": null,
-            "source_feed": "Chelsea.news",
-            "published": "2026-12-04T09:58:30+00:00",
-            "publisher_type": "other_direct_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "match_report",
-            "opponent_key": "manchester_city",
-            "fixture_key": "",
-            "subject_key": "enzo_fernández"
-          },
           {
             "title": "Xabi Alonso confident of Chelsea position even if form dips again",
             "summary": "Chelsea face Liverpool, Manchester City and Aston Villa in their next three Premier League fixtures.",
@@ -169389,20 +169392,17 @@
           }
         ],
         "source_urls": [
-          "https://chelsea.news/2026/12/enzo-scores-as-manchester-city-end-winless-run-before-chelseas-etihad-visit",
           "https://www.nytimes.com/athletic/7836563/2026/12/04/xabi-alonso-chelsea-future"
         ],
         "publisher_domains": [
-          "chelsea.news",
           "nytimes.com"
         ],
         "source_feeds": [
-          "Chelsea.news",
           "The Athletic"
         ],
-        "publisher_count": 2,
-        "observation_count": 2,
-        "corroboration_status": "multiple_publishers_observed_independence_not_proven"
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
       },
       "last_processed_at": "2026-12-05T05:28:45.100284+00:00",
       "last_editorial_outcome": "draft_created_unpublished",
@@ -169787,7 +169787,7 @@
       "event_id": "59d0d84b6c0238ca2e40465b",
       "title": "Andoni Iraola issues Liverpool injury update ahead of Chelsea trip",
       "first_seen_at": "2026-12-04T10:28:22.587432+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-04T10:32:09+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -170267,7 +170267,7 @@
       "event_id": "e8e9fb4d895a6f1bb29e5c04",
       "title": "Barcelona are preparing a “million-dollar offer” for game-changing Chelsea star",
       "first_seen_at": "2026-12-04T11:11:17.464698+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-04T11:03:20+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -170387,7 +170387,7 @@
       "event_id": "be59c9938dae725c71f21bc1",
       "title": "Vote for Estevao Willian as Premier League Player of the Matchweek! | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-04T11:13:40.617290+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-04T10:50:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -170453,7 +170453,7 @@
       "event_id": "a4a3b742e924b7bdda1fb451",
       "title": "Martinez recalls how he 'learned the hard way' in programme exclusive | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-04T11:13:40.617290+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-04T11:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -170813,7 +170813,7 @@
       "event_id": "9594e58e0a472d1fc1945800",
       "title": "November Chelsea Goal of the Month winner revealed! | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-04T11:48:03.746193+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-04T11:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -170999,7 +170999,7 @@
       "event_id": "4138aa772920e0c5f7ef2d14",
       "title": "Chelsea v Liverpool: Preview, expected line-ups and where to watch",
       "first_seen_at": "2026-12-04T12:11:10.564146+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-04T12:10:38+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -171179,7 +171179,7 @@
       "event_id": "f6181b3645ff0fd5b8972f25",
       "title": "Xabi Alonso handed Chelsea selection boost ahead of Liverpool clash",
       "first_seen_at": "2026-12-04T12:36:19.701042+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-04T12:11:09+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -171299,7 +171299,7 @@
       "event_id": "b71e863290eb6a536200c5cd",
       "title": "Chelsea should apologise to Danny Welbeck and sanction perfect Premier League transfer in January",
       "first_seen_at": "2026-12-04T12:36:19.701042+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-04T12:21:09+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -171539,7 +171539,7 @@
       "event_id": "f4021b3ffa095a173bc18053",
       "title": "Chelsea target tops Premier League in crucial stat – instant upgrade for Blues",
       "first_seen_at": "2026-12-04T13:21:12.106751+00:00",
-      "last_seen_at": "2026-12-05T09:43:52.234283+00:00",
+      "last_seen_at": "2026-12-05T10:11:00.937900+00:00",
       "last_published_at": "2026-12-04T13:02:55+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -171599,7 +171599,7 @@
       "event_id": "4e98ab011d955ff09c5b93b5",
       "title": "Chelsea told to apologise to Alonso signing and clear path for Man Utd transfer",
       "first_seen_at": "2026-12-04T13:21:12.106751+00:00",
-      "last_seen_at": "2026-12-05T09:43:52.234283+00:00",
+      "last_seen_at": "2026-12-05T10:11:00.937900+00:00",
       "last_published_at": "2026-12-04T13:13:49+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -171779,7 +171779,7 @@
       "event_id": "6bbe5c33b9c930ddf8824a77",
       "title": "Xabi Alonso confirms Joao Pedro blow in seven-player Chelsea update for Liverpool",
       "first_seen_at": "2026-12-04T14:01:59.627429+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-04T13:57:16+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -171839,7 +171839,7 @@
       "event_id": "a7678733acdec6e1bb32c389",
       "title": "Who is the referee for Newcastle v Sunderland? Chelsea huddle official to oversee Tyne–Wear derby",
       "first_seen_at": "2026-12-04T14:16:47.207482+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-04T13:53:20+00:00",
       "last_observation_count": 3,
       "publisher_domains": [
@@ -171924,7 +171924,7 @@
       "event_id": "1e067e85a39205016cc7b120",
       "title": "Chelsea: Carragher tells Xabi Alonso to replace summer signing in two January transfers",
       "first_seen_at": "2026-12-04T14:16:47.207482+00:00",
-      "last_seen_at": "2026-12-05T09:43:52.234283+00:00",
+      "last_seen_at": "2026-12-05T10:11:00.937900+00:00",
       "last_published_at": "2026-12-04T14:12:26+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -172104,7 +172104,7 @@
       "event_id": "1a2b4b980c8dd1202fbe6c73",
       "title": "Xabi Alonso reveals what Estevao must do to become regular Chelsea starter",
       "first_seen_at": "2026-12-04T14:41:06.087308+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-04T14:46:04+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -172587,7 +172587,7 @@
       "event_id": "d0dcf764bcff5f5347990204",
       "title": "Xabi Alonso tells Estevao what must happen to earn Chelsea starts",
       "first_seen_at": "2026-12-04T15:29:10.571311+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-04T14:56:33+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -172887,7 +172887,7 @@
       "event_id": "02387692eb6bc7fed1e6b2f8",
       "title": "Every word Xabi Alonso said on Estevao's next step, fresh injury blow and Chelsea vs Liverpool",
       "first_seen_at": "2026-12-04T15:31:26.203028+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-04T14:32:54+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -172953,7 +172953,7 @@
       "event_id": "d1c6a969eecd6d2e07a6e133",
       "title": "Alonso on harnessing togetherness and winning energy | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-04T15:31:26.203028+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-04T15:25:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -173299,7 +173299,7 @@
       "event_id": "60789898754384f2323e3eb0",
       "title": "FPL 2026/27: Chelsea Gameweek 14 | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-04T15:58:13.403367+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-04T15:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -173362,7 +173362,7 @@
       "event_id": "c1003622b852625dfc7d3f7b",
       "title": "Premier League ticket news: Ipswich Town and Crystal Palace away | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-04T15:58:13.403367+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-04T15:15:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -173425,7 +173425,7 @@
       "event_id": "d97cbc9c765b6b437b486c0a",
       "title": "FA Youth Cup gallery: In the hat after a five-star performance against Derby | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-04T15:58:13.403367+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-04T15:20:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -173491,7 +173491,7 @@
       "event_id": "d480b2180caf205feef52568",
       "title": "Chelsea Under-18s discover FA Youth Cup fourth round opponents | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-04T15:58:13.403367+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-04T15:40:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -174276,7 +174276,7 @@
       "event_id": "d08d51a9bfa53bd205cbd0fd",
       "title": "How should Chelsea line up against Liverpool?",
       "first_seen_at": "2026-12-04T17:03:02.498444+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-04T16:51:04+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -174336,7 +174336,7 @@
       "event_id": "987c487855fdbbc04222f428",
       "title": "Roma icon Radja Nainggolan reveals he REJECTED Chelsea transfer in prime because he refused to give up party lifestyle",
       "first_seen_at": "2026-12-04T17:25:16.974306+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-04T17:03:35+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -174396,7 +174396,7 @@
       "event_id": "5b8916395adceb434f783bdd",
       "title": "Alejandro Garnacho: Chelsea winger told only way to save his career with perfect next move after Villa",
       "first_seen_at": "2026-12-04T17:25:16.974306+00:00",
-      "last_seen_at": "2026-12-05T09:43:52.234283+00:00",
+      "last_seen_at": "2026-12-05T10:11:00.937900+00:00",
       "last_published_at": "2026-12-04T17:21:45+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -174516,7 +174516,7 @@
       "event_id": "01d3ac008e521401c4477cab",
       "title": "Xabi Alonso dismisses noise of Chelsea job being in jeopardy as ‘paper talk’",
       "first_seen_at": "2026-12-04T17:36:14.792520+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-04T17:35:06+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -174696,7 +174696,7 @@
       "event_id": "9b444f026dcbcb779195a6c6",
       "title": "Chelsea vs Liverpool becomes transfer hijack grudge match ahead of January window",
       "first_seen_at": "2026-12-04T18:01:03.366300+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-04T17:52:13+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -174876,7 +174876,7 @@
       "event_id": "1d4cdd68c5af9e6f96377759",
       "title": "Xabi Alonso dismisses Chelsea sack speculation: ‘That’s more paper talk than real talk’",
       "first_seen_at": "2026-12-04T18:02:50.219874+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-04T18:00:48+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -174996,7 +174996,7 @@
       "event_id": "a0c2dd2e4e0c9242a55dae1a",
       "title": "Xabi Alonso responds to Chelsea sack rumours as executive talks revealed",
       "first_seen_at": "2026-12-04T18:28:41.287941+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-04T18:17:03+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -175236,7 +175236,7 @@
       "event_id": "99521ad9adb9afde4e54b0d4",
       "title": "Alonso answers questions about show of support from Chelsea players after nasty rumours",
       "first_seen_at": "2026-12-04T18:37:17.523551+00:00",
-      "last_seen_at": "2026-12-05T09:43:52.234283+00:00",
+      "last_seen_at": "2026-12-05T10:11:00.937900+00:00",
       "last_published_at": "2026-12-04T18:34:24+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -175777,7 +175777,7 @@
       "event_id": "357d0e5b44a2abbeccc136de",
       "title": "Sources: Chelsea make Estevao transfer decision ahead of January",
       "first_seen_at": "2026-12-04T19:28:26.490940+00:00",
-      "last_seen_at": "2026-12-05T06:38:23.473526+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-04T10:31:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -175897,7 +175897,7 @@
       "event_id": "f8dd1eafbf4ac18b9083105f",
       "title": "Alonso highlights Estevao’s magic and attacking duo’s influence | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-04T19:28:26.490940+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-04T19:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -176269,7 +176269,7 @@
       "event_id": "d5298cfed2e49be7b1b0377b",
       "title": "Chelsea reach decision on selling Estevao to Liverpool in January with new contract ‘highly unlikely’",
       "first_seen_at": "2026-12-04T20:41:09.824190+00:00",
-      "last_seen_at": "2026-12-05T09:43:52.234283+00:00",
+      "last_seen_at": "2026-12-05T10:11:00.937900+00:00",
       "last_published_at": "2026-12-04T18:47:01+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -176455,7 +176455,7 @@
       "event_id": "029c9cee83fc47ce4e762fc0",
       "title": "Chelsea vs Liverpool super boost: NOW 10/3 Wirtz and Rogers 1+ SOT each on talkSPORT BET",
       "first_seen_at": "2026-12-04T21:06:01.322252+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-04T21:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -176520,7 +176520,7 @@
       "event_id": "7b7c0349fe688145ca674e12",
       "title": "Chelsea boss Xabi Alonso brushes off sack talk with blunt two-word response",
       "first_seen_at": "2026-12-04T21:06:01.322252+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-04T21:02:31+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -176928,7 +176928,7 @@
       "event_id": "726d07c646c39a33a31f86cc",
       "title": "Chelsea vs. Liverpool Combined XI: Reds Dominate Injury-Ravaged Blues",
       "first_seen_at": "2026-12-04T22:27:32.239705+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-04T14:00:03+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -177048,7 +177048,7 @@
       "event_id": "816d7b777ba895eab4029ad1",
       "title": "Xabi Alonso issues update on Joao Pedro | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-04T22:37:35.794136+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-04T22:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -177171,7 +177171,7 @@
       "event_id": "90a7c635d649a7ec28830f17",
       "title": "Xabi Alonso remains tight-lipped on Chelsea transfer plans as Moises Caicedo frustration revealed",
       "first_seen_at": "2026-12-04T23:31:11.574899+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-04T22:59:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -177291,7 +177291,7 @@
       "event_id": "d7c1f75e8643994a324ccabe",
       "title": "Xabi Alonso press conference LIVE - Chelsea boss on Estevao, Joao Pedro injury and Liverpool",
       "first_seen_at": "2026-12-04T23:39:13.351479+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-04T12:30:00+00:00",
       "last_observation_count": 7,
       "publisher_domains": [
@@ -177352,7 +177352,7 @@
             "url": "https://heavy.com/sports/soccer/premier-league/chelsea-fc/joao-pedro-news-liverpool-clash",
             "publisher_domain": "heavy.com",
             "publisher_name_hint": "heavy.com",
-            "source_feed": "Bing News discovery: Chelsea Premier League",
+            "source_feed": "Bing News discovery: \"Chelsea FC\" latest",
             "published": "2026-12-04T17:48:00+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
@@ -177440,7 +177440,7 @@
           "standard.co.uk"
         ],
         "source_feeds": [
-          "Bing News discovery: Chelsea Premier League",
+          "Bing News discovery: \"Chelsea FC\" latest",
           "Bing News discovery: Chelsea injury team news",
           "Daily Mail Football",
           "Evening Standard Sport",
@@ -177648,14 +177648,15 @@
       "event_id": "9b5e6ee1f26c3154037737e2",
       "title": "‘You will not find one person in the world who thinks it is not deserved’ Arsene Wenger leads tributes as Arsenal and Chelsea icon Cesc Fabregas joins Premier League Hall of Fame",
       "first_seen_at": "2026-12-05T00:41:50.305784+00:00",
-      "last_seen_at": "2026-12-05T09:43:52.234283+00:00",
+      "last_seen_at": "2026-12-05T10:11:00.937900+00:00",
       "last_published_at": "2026-12-04T11:30:16+00:00",
       "last_observation_count": 5,
       "publisher_domains": [
         "101greatgoals.com",
         "fourfourtwo.com",
         "msn.com",
-        "si.com"
+        "si.com",
+        "sports.yahoo.com"
       ],
       "status": "scheduled",
       "candidate_snapshot": {
@@ -177664,7 +177665,7 @@
         "story_type": "match_report",
         "team_scope": "mens_first_team_or_club",
         "published": "2026-12-04T11:30:16+00:00",
-        "best_summary": "It has been a rough few weeks for Manchester United fans but we're tipping them to see off Coventry on Saturday. Get the rest of our Premier League predictions here...",
+        "best_summary": "Cesc Fabregas has lifted the lid on the emotional shock of joining Chelsea after Arsenal passed up the chance to re-sign him. The midfielder revealed how Jose Mourinho wrote down his title-winning blueprint on a piece of paper and convinced him he was the missing piece alongside Diego Costa.",
         "representative_title": "‘You will not find one person in the world who thinks it is not deserved’ Arsene Wenger leads tributes as Arsenal and Chelsea icon Cesc Fabregas joins Premier League Hall of Fame",
         "representative_url": "https://www.fourfourtwo.com/person/player/you-will-not-find-one-person-in-the-world-who-thinks-it-is-not-deserved-arsene-wenger-leads-tributes-as-arsenal-and-chelsea-icon-cesc-fabregas-joins-premier-league-hall-of-fame",
         "representative_publisher": "fourfourtwo.com",
@@ -177699,22 +177700,40 @@
             "opponent_key": "arsenal",
             "fixture_key": "",
             "subject_key": ""
+          },
+          {
+            "title": "'I knew I was hated!' - Cesc Fabregas reveals the private Jose Mourinho pitch that sealed his controversial Chelsea transfer",
+            "summary": "Cesc Fabregas has lifted the lid on the emotional shock of joining Chelsea after Arsenal passed up the chance to re-sign him. The midfielder revealed how Jose Mourinho wrote down his title-winning blueprint on a piece of paper and convinced him he was the missing piece alongside Diego Costa.",
+            "url": "https://sports.yahoo.com/soccer/articles/knew-hated-cesc-fabregas-reveals-094541020.html",
+            "publisher_domain": "sports.yahoo.com",
+            "publisher_name_hint": "GOAL.com",
+            "source_feed": "Yahoo Sports",
+            "published": "2026-12-05T09:45:41+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "arsenal",
+            "fixture_key": "",
+            "subject_key": ""
           }
         ],
         "source_urls": [
+          "https://sports.yahoo.com/soccer/articles/knew-hated-cesc-fabregas-reveals-094541020.html",
           "https://www.101greatgoals.com/football/premier-league/premier-league-predictions-frustration-for-chelsea-liverpool-arsenal-but-delight-finally-for-man-united",
           "https://www.fourfourtwo.com/person/player/you-will-not-find-one-person-in-the-world-who-thinks-it-is-not-deserved-arsene-wenger-leads-tributes-as-arsenal-and-chelsea-icon-cesc-fabregas-joins-premier-league-hall-of-fame"
         ],
         "publisher_domains": [
           "101greatgoals.com",
-          "fourfourtwo.com"
+          "fourfourtwo.com",
+          "sports.yahoo.com"
         ],
         "source_feeds": [
           "101 Great Goals",
-          "FourFourTwo"
+          "FourFourTwo",
+          "Yahoo Sports"
         ],
-        "publisher_count": 2,
-        "observation_count": 2,
+        "publisher_count": 3,
+        "observation_count": 3,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
       "last_processed_at": "2026-12-05T02:03:45.697663+00:00",
@@ -177734,7 +177753,7 @@
       "event_id": "8e696403518ee667dad6c4e9",
       "title": "Premier League Soccer: Stream Chelsea vs. Liverpool Live From Anywhere",
       "first_seen_at": "2026-12-05T01:37:35.460350+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-04T17:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -177854,7 +177873,7 @@
       "event_id": "a83725eb3ccd7671cda11d2f",
       "title": "Chelsea vs. Liverpool, Premier League: Preview, team news, how to watch",
       "first_seen_at": "2026-12-05T01:37:35.460350+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-05T01:05:37+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -178094,7 +178113,7 @@
       "event_id": "293ce5fdafc408afdf80b6c2",
       "title": "How Virgil van Dijk helped Liverpool rediscover their identity: Reds captain has been taking team talks, giving youngsters history lessons - and offers the leadership desperately lacking at one-time suitors Chelsea, writes LEWIS STEELE",
       "first_seen_at": "2026-12-05T02:15:26.905407+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-05T02:00:59+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -178214,7 +178233,7 @@
       "event_id": "2f51be55d4d25c5303199ccf",
       "title": "Alonso tight-lipped on Chelsea transfer plan as Caicedo verdict issued",
       "first_seen_at": "2026-12-05T03:30:22.876754+00:00",
-      "last_seen_at": "2026-12-05T06:38:23.473526+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-04T14:59:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -178274,7 +178293,7 @@
       "event_id": "e5a33f7b74a7ed9cf6c5d6c6",
       "title": "Chelsea vs Liverpool: Predictions, expected line-ups, who could prove the difference?",
       "first_seen_at": "2026-12-05T05:26:10.646157+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-04T16:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -178394,7 +178413,7 @@
       "event_id": "97cd9f4901c59c13b938b462",
       "title": "Predicted Chelsea XI vs Liverpool as Emi Martinez decision made and Estevao starts",
       "first_seen_at": "2026-12-05T06:26:00.994775+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-05T06:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -178459,7 +178478,7 @@
       "event_id": "f64d1f2694ed82386c25199a",
       "title": "Xabi Alonso was supposed to end Chelsea’s hire-and-fire culture but all he's proven is Stamford Bridge is an impossible job",
       "first_seen_at": "2026-12-05T06:26:00.994775+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-05T06:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -178579,7 +178598,7 @@
       "event_id": "aa30e5e9e8029d18e6e2a2e3",
       "title": "How to watch Chelsea vs Liverpool: TV channel and live stream for Premier League today",
       "first_seen_at": "2026-12-05T06:26:00.994775+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-05T06:00:36+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -178761,7 +178780,7 @@
       "event_id": "01ad5b5abff4fdfd1fdba20f",
       "title": "Chelsea vs Liverpool | Premier League predictions, preview and free bets",
       "first_seen_at": "2026-12-05T07:01:05.898373+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-05T07:00:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -178773,28 +178792,13 @@
         "title": "Chelsea vs Liverpool | Premier League predictions, preview and free bets",
         "story_type": "match_preview",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-04T23:00:00+00:00",
+        "published": "2026-12-05T07:00:00+00:00",
         "best_summary": "AFTER a pair of late, late shows rescued crucial three points in midweek, Chelsea and Liverpool now collide in Saturday's early kick-off. SunSport’s betting experts have previewed the game and selected the best betting tips, odds and exclusive sign-up bonuses from our leading bookmaker partners. New customers can claim some of the best football betting...",
         "representative_title": "Chelsea vs Liverpool | Premier League predictions, preview and free bets",
         "representative_url": "https://www.thesun.co.uk/sport/41252561/chelsea-liverpool-predictions-bets",
         "representative_publisher": "thesun.co.uk",
         "representative_publisher_type": "established_domain",
         "source_observations": [
-          {
-            "title": "Chelsea vs Liverpool | Premier League predictions, preview and free bets",
-            "summary": "AFTER a pair of late, late shows rescued crucial three points in midweek, Chelsea and Liverpool now collide in Saturday’s early kick-off. SunSport’s betting experts have previewed the game ...",
-            "url": "https://www.thesun.co.uk/sport/41252561/chelsea-liverpool-predictions-bets",
-            "publisher_domain": "thesun.co.uk",
-            "publisher_name_hint": "thesun.co.uk",
-            "source_feed": "Bing News discovery: Chelsea Premier League",
-            "published": "2026-12-04T23:00:00+00:00",
-            "publisher_type": "established_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "match_preview",
-            "opponent_key": "",
-            "fixture_key": "",
-            "subject_key": ""
-          },
           {
             "title": "Chelsea vs Liverpool | Premier League predictions, preview and free bets",
             "summary": "AFTER a pair of late, late shows rescued crucial three points in midweek, Chelsea and Liverpool now collide in Saturday's early kick-off. SunSport’s betting experts have previewed the game and selected the best betting tips, odds and exclusive sign-up bonuses from our leading bookmaker partners. New customers can claim some of the best football betting...",
@@ -178818,11 +178822,10 @@
           "thesun.co.uk"
         ],
         "source_feeds": [
-          "Bing News discovery: Chelsea Premier League",
           "The Sun Football"
         ],
         "publisher_count": 1,
-        "observation_count": 2,
+        "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
       "last_processed_at": null,
@@ -178957,7 +178960,7 @@
       "event_id": "343c53f979126e476beaf126",
       "title": "Liverpool leading the way for Premier League feat Chelsea are among the worst at",
       "first_seen_at": "2026-12-05T07:51:08.282445+00:00",
-      "last_seen_at": "2026-12-05T09:43:52.234283+00:00",
+      "last_seen_at": "2026-12-05T10:11:00.937900+00:00",
       "last_published_at": "2026-12-05T07:41:43+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -179081,7 +179084,7 @@
       "event_id": "bbc9a1ef7d01f44bdbc71416",
       "title": "Chelsea told Alejandro Garnacho's Aston Villa deal must be terminated",
       "first_seen_at": "2026-12-05T07:52:54.553123+00:00",
-      "last_seen_at": "2026-12-05T09:43:52.234283+00:00",
+      "last_seen_at": "2026-12-05T10:11:00.937900+00:00",
       "last_published_at": "2026-12-05T07:40:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -179381,7 +179384,7 @@
       "event_id": "6fb919c25c1c6a19db54363a",
       "title": "Alonso on Acheampong’s versatility and why Barco is ‘very close’ to starting | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-05T08:22:47.218162+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-05T08:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -179507,7 +179510,7 @@
       "event_id": "1003633f6dd7ad417e5ad56e",
       "title": "Liverpool star Ryan Gravenberch reaches decision on joining Chelsea and chance of transfer revealed",
       "first_seen_at": "2026-12-05T08:46:25.840282+00:00",
-      "last_seen_at": "2026-12-05T09:43:52.234283+00:00",
+      "last_seen_at": "2026-12-05T10:11:00.937900+00:00",
       "last_published_at": "2026-12-05T08:24:06+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -179567,7 +179570,7 @@
       "event_id": "9fbcc221a2c5931df8dcbb2c",
       "title": "Chelsea XI vs Liverpool: Predicted lineup, confirmed team news, injury latest for Premier League today",
       "first_seen_at": "2026-12-05T08:46:25.840282+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-05T08:24:06+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -179631,7 +179634,7 @@
       "event_id": "d4c7b394d6fc3f4156a1e22f",
       "title": "Planet Football Weekend Quiz: Liverpool vs Chelsea, Man Utd relegation, Olimpico Goals and more…",
       "first_seen_at": "2026-12-05T08:46:25.840282+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-05T08:29:02+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -179691,7 +179694,7 @@
       "event_id": "e146ba72b7f2d58fd96539c7",
       "title": "The ultimate Chelsea vs Liverpool quiz: 30 tough questions to test your knowledge",
       "first_seen_at": "2026-12-05T08:46:25.840282+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-05T08:29:48+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -179751,7 +179754,7 @@
       "event_id": "b645443ee4037806fe9b9a41",
       "title": "Chelsea XI vs Liverpool: Predicted lineup and confirmed team news",
       "first_seen_at": "2026-12-05T08:48:11.983450+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-05T00:24:06+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -179811,7 +179814,7 @@
       "event_id": "a2e984cab29131264189c91a",
       "title": "Chelsea fans’ preferred lineup against Liverpool: Estêvão and Mike Penders, but not Cole Palmer",
       "first_seen_at": "2026-12-05T08:48:11.983450+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-05T08:38:17+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -179931,7 +179934,7 @@
       "event_id": "b0a798ae57ed237a1ac793ce",
       "title": "Liverpool Defender Makes Bold Prediction Before Chelsea Match",
       "first_seen_at": "2026-12-05T08:50:41.810116+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-04T19:19:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -179991,7 +179994,7 @@
       "event_id": "d3190eebf5d6641bdfc19d16",
       "title": "Liverpool XI vs Chelsea: Predicted lineup, confirmed team news, injury latest for Premier League today",
       "first_seen_at": "2026-12-05T09:16:04.459137+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-05T08:45:30+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -180051,7 +180054,7 @@
       "event_id": "dc391d17aa225ee0aea81eff",
       "title": "Alonso sack ‘minutes away’ as Chelsea reach verdict on axing manager ahead of Liverpool match",
       "first_seen_at": "2026-12-05T09:16:04.459137+00:00",
-      "last_seen_at": "2026-12-05T09:43:52.234283+00:00",
+      "last_seen_at": "2026-12-05T10:11:00.937900+00:00",
       "last_published_at": "2026-12-05T08:56:26+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -180111,7 +180114,7 @@
       "event_id": "488fce7c5fe518ca3685af74",
       "title": "Chelsea vs Liverpool: Get Evens for Bradley Barcola to have 1+ shot on target | Betfred",
       "first_seen_at": "2026-12-05T09:16:04.459137+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-05T09:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -180171,7 +180174,7 @@
       "event_id": "41944b6006de2b1316acc79b",
       "title": "Why Liverpool ‘dodged a bullet’ on Xabi Alonso – but it can still work for Chelsea",
       "first_seen_at": "2026-12-05T09:16:04.459137+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-05T09:06:46+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -180231,8 +180234,8 @@
       "event_id": "2706b5b6eb0a4ab5871d992c",
       "title": "Chelsea vs Liverpool live updates: Premier League match team news, predictions and more",
       "first_seen_at": "2026-12-05T09:16:04.459137+00:00",
-      "last_seen_at": "2026-12-05T09:43:52.234283+00:00",
-      "last_published_at": "2026-12-05T09:38:58+00:00",
+      "last_seen_at": "2026-12-05T10:11:00.937900+00:00",
+      "last_published_at": "2026-12-05T10:08:50+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
         "nytimes.com"
@@ -180243,7 +180246,7 @@
         "title": "Chelsea vs Liverpool live updates: Premier League match team news, predictions and more",
         "story_type": "match_report",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-05T09:38:58+00:00",
+        "published": "2026-12-05T10:08:50+00:00",
         "best_summary": "Follow live updates as Chelsea host Liverpool at Stamford Bridge.",
         "representative_title": "Chelsea vs Liverpool live updates: Premier League match team news, predictions and more",
         "representative_url": "https://www.nytimes.com/athletic/live-blogs/chelsea-vs-liverpool-live-updates-premier-league-score-result/StOfRkSSEeJc",
@@ -180257,7 +180260,7 @@
             "publisher_domain": "nytimes.com",
             "publisher_name_hint": null,
             "source_feed": "The Athletic",
-            "published": "2026-12-05T09:38:58+00:00",
+            "published": "2026-12-05T10:08:50+00:00",
             "publisher_type": "established_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "match_report",
@@ -180291,7 +180294,7 @@
       "event_id": "2fc1f7b9458e543a443a36b1",
       "title": "Chelsea vs Liverpool Lineups, Prediction, Betting Picks & Odds",
       "first_seen_at": "2026-12-05T09:17:58.548357+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-05T00:38:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -180351,7 +180354,7 @@
       "event_id": "2195b3164d2c930abf14de6d",
       "title": "Xabi Alonso Calls Chelsea Job Talk ‘Paper Talk’ Before Liverpool (5 December)",
       "first_seen_at": "2026-12-05T09:17:58.548357+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-05T08:51:13+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -180411,7 +180414,7 @@
       "event_id": "dd2e6d203f1796c3cc7f1e27",
       "title": "Watch Chelsea vs Liverpool: FREE streams and TV channels",
       "first_seen_at": "2026-12-05T09:41:08.616905+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
       "last_published_at": "2026-12-05T09:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -180471,8 +180474,8 @@
       "event_id": "b99106f5bf44f6ce0db57a00",
       "title": "Chelsea v Liverpool LIVE: Joao Pedro update revealed as Xabi Alonso faces former club in Premier League",
       "first_seen_at": "2026-12-05T09:41:08.616905+00:00",
-      "last_seen_at": "2026-12-05T09:45:28.669439+00:00",
-      "last_published_at": "2026-12-05T09:36:18+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
+      "last_published_at": "2026-12-05T09:43:21+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
         "independent.co.uk"
@@ -180483,7 +180486,7 @@
         "title": "Chelsea v Liverpool LIVE: Joao Pedro update revealed as Xabi Alonso faces former club in Premier League",
         "story_type": "match_report",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-05T09:36:18+00:00",
+        "published": "2026-12-05T09:43:21+00:00",
         "best_summary": "The timing of Liverpool’s visit to Stamford Bridge comes as Alonso needs a boost after a difficult run of form",
         "representative_title": "Chelsea v Liverpool LIVE: Joao Pedro update revealed as Xabi Alonso faces former club in Premier League",
         "representative_url": "https://www.independent.co.uk/sport/football/chelsea-liverpool-live-stream-score-premier-league-b3096885.html",
@@ -180497,7 +180500,7 @@
             "publisher_domain": "independent.co.uk",
             "publisher_name_hint": "The Independent Football",
             "source_feed": "The Independent Football",
-            "published": "2026-12-05T09:36:18+00:00",
+            "published": "2026-12-05T09:43:21+00:00",
             "publisher_type": "established_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "match_report",
@@ -180694,6 +180697,442 @@
         ],
         "source_feeds": [
           "Bing News discovery: Chelsea transfer news"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "dfcac97f939b269405078644": {
+      "event_id": "dfcac97f939b269405078644",
+      "title": "“We know his next step” – PL manager drops exciting Chelsea transfer hint",
+      "first_seen_at": "2026-12-05T10:11:00.937900+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
+      "last_published_at": "2026-12-05T09:44:18+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "caughtoffside.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "dfcac97f939b269405078644",
+        "title": "“We know his next step” – PL manager drops exciting Chelsea transfer hint",
+        "story_type": "transfer_rumour",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-05T09:44:18+00:00",
+        "best_summary": "Bournemouth manager Marco Rose has dropped a potentially significant hint over the future of Chelsea transfer target Alex Scott. The England international has been a star player for the Cherries and Simon Phillips has linked him strongly with Chelsea in recent times. The Blues surely need a midfielder of Scott’s profile after losing Enzo Fernandez […] The post “We know his next step” – PL manager drops exciting Chelsea transfer hint appeared first on CaughtOffside .",
+        "representative_title": "“We know his next step” – PL manager drops exciting Chelsea transfer hint",
+        "representative_url": "https://www.caughtoffside.com/2026/12/05/marco-rose-drops-alex-scott-to-chelsea-transfer-hint",
+        "representative_publisher": "caughtoffside.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "“We know his next step” – PL manager drops exciting Chelsea transfer hint",
+            "summary": "Bournemouth manager Marco Rose has dropped a potentially significant hint over the future of Chelsea transfer target Alex Scott. The England international has been a star player for the Cherries and Simon Phillips has linked him strongly with Chelsea in recent times. The Blues surely need a midfielder of Scott’s profile after losing Enzo Fernandez […] The post “We know his next step” – PL manager drops exciting Chelsea transfer hint appeared first on CaughtOffside .",
+            "url": "https://www.caughtoffside.com/2026/12/05/marco-rose-drops-alex-scott-to-chelsea-transfer-hint",
+            "publisher_domain": "caughtoffside.com",
+            "publisher_name_hint": "CaughtOffside",
+            "source_feed": "CaughtOffside",
+            "published": "2026-12-05T09:44:18+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "transfer_rumour",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "enzo_fernandez"
+          }
+        ],
+        "source_urls": [
+          "https://www.caughtoffside.com/2026/12/05/marco-rose-drops-alex-scott-to-chelsea-transfer-hint"
+        ],
+        "publisher_domains": [
+          "caughtoffside.com"
+        ],
+        "source_feeds": [
+          "CaughtOffside"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "a76cd7937c6be2d65df2d95b": {
+      "event_id": "a76cd7937c6be2d65df2d95b",
+      "title": "Xabi Alonso offers cryptic update on Chelsea's January transfer plans",
+      "first_seen_at": "2026-12-05T10:11:00.937900+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
+      "last_published_at": "2026-12-05T09:56:03+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "football.london"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "a76cd7937c6be2d65df2d95b",
+        "title": "Xabi Alonso offers cryptic update on Chelsea's January transfer plans",
+        "story_type": "general_news",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-05T09:56:03+00:00",
+        "best_summary": "Chelsea have had big problems in defence this season",
+        "representative_title": "Xabi Alonso offers cryptic update on Chelsea's January transfer plans",
+        "representative_url": "https://www.football.london/chelsea-fc/transfer-news/xabi-alonso-january-transfer-window-35014359",
+        "representative_publisher": "football.london",
+        "representative_publisher_type": "established_domain",
+        "source_observations": [
+          {
+            "title": "Xabi Alonso offers cryptic update on Chelsea's January transfer plans",
+            "summary": "Chelsea have had big problems in defence this season",
+            "url": "https://www.football.london/chelsea-fc/transfer-news/xabi-alonso-january-transfer-window-35014359",
+            "publisher_domain": "football.london",
+            "publisher_name_hint": "Football London Chelsea",
+            "source_feed": "Football London Chelsea",
+            "published": "2026-12-05T09:56:03+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "general_news",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.football.london/chelsea-fc/transfer-news/xabi-alonso-january-transfer-window-35014359"
+        ],
+        "publisher_domains": [
+          "football.london"
+        ],
+        "source_feeds": [
+          "Football London Chelsea"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "c4f171139dfa25ebc69ae55b": {
+      "event_id": "c4f171139dfa25ebc69ae55b",
+      "title": "Chelsea vs. Liverpool: Premier League 2026-27 Game Reactions & How to Watch",
+      "first_seen_at": "2026-12-05T10:11:00.937900+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
+      "last_published_at": "2026-12-05T09:56:05+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "sports.yahoo.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "c4f171139dfa25ebc69ae55b",
+        "title": "Chelsea vs. Liverpool: Premier League 2026-27 Game Reactions & How to Watch",
+        "story_type": "match_reaction",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-05T09:56:05+00:00",
+        "best_summary": "Full coverage of Liverpool's Premier League game against Chelsea with lineups, live updates, and viewing options.",
+        "representative_title": "Chelsea vs. Liverpool: Premier League 2026-27 Game Reactions & How to Watch",
+        "representative_url": "https://sports.yahoo.com/soccer/articles/chelsea-vs-liverpool-premier-league-095605818.html",
+        "representative_publisher": "sports.yahoo.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Chelsea vs. Liverpool: Premier League 2026-27 Game Reactions & How to Watch",
+            "summary": "Full coverage of Liverpool's Premier League game against Chelsea with lineups, live updates, and viewing options.",
+            "url": "https://sports.yahoo.com/soccer/articles/chelsea-vs-liverpool-premier-league-095605818.html",
+            "publisher_domain": "sports.yahoo.com",
+            "publisher_name_hint": "Yahoo Sports",
+            "source_feed": "Yahoo Sports",
+            "published": "2026-12-05T09:56:05+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_reaction",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://sports.yahoo.com/soccer/articles/chelsea-vs-liverpool-premier-league-095605818.html"
+        ],
+        "publisher_domains": [
+          "sports.yahoo.com"
+        ],
+        "source_feeds": [
+          "Yahoo Sports"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "9533acb57c8632978b67eaea": {
+      "event_id": "9533acb57c8632978b67eaea",
+      "title": "Chelsea vs Liverpool LIVE: Premier League match stream, latest team news, lineups, TV, prediction",
+      "first_seen_at": "2026-12-05T10:11:00.937900+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
+      "last_published_at": "2026-12-05T02:09:00+00:00",
+      "last_observation_count": 2,
+      "publisher_domains": [
+        "standard.co.uk"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "9533acb57c8632978b67eaea",
+        "title": "Chelsea vs Liverpool LIVE: Premier League match stream, latest team news, lineups, TV, prediction",
+        "story_type": "match_report",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-05T02:09:00+00:00",
+        "best_summary": "Another busy Premier League weekend kicks off at Stamford Bridge as Liverpool travel to face Chelsea this lunchtime. It is a reunion with one of his former clubs for Reds legend Xabi Alonso, who will ...",
+        "representative_title": "Chelsea vs Liverpool LIVE: Premier League match stream, latest team news, lineups, TV, prediction",
+        "representative_url": "https://www.standard.co.uk/sport/football/chelsea-fc-vs-liverpool-live-stream-latest-score-updates-result-b1307786.html",
+        "representative_publisher": "standard.co.uk",
+        "representative_publisher_type": "established_domain",
+        "source_observations": [
+          {
+            "title": "Chelsea vs Liverpool LIVE: Premier League match stream, latest team news, lineups, TV, prediction",
+            "summary": "Another busy Premier League weekend kicks off at Stamford Bridge as Liverpool travel to face Chelsea this lunchtime. It is a reunion with one of his former clubs for Reds legend Xabi Alonso, who will ...",
+            "url": "https://www.standard.co.uk/sport/football/chelsea-fc-vs-liverpool-live-stream-latest-score-updates-result-b1307786.html",
+            "publisher_domain": "standard.co.uk",
+            "publisher_name_hint": "standard.co.uk",
+            "source_feed": "Bing News discovery: Chelsea Premier League",
+            "published": "2026-12-05T02:09:00+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          },
+          {
+            "title": "Chelsea vs Liverpool LIVE: Premier League match stream, latest team news, lineups, TV, prediction",
+            "summary": "Xabi Alonso plotting Reds’ downfall in Stamford Bridge showdown",
+            "url": "https://www.standard.co.uk/sport/football/chelsea-fc-vs-liverpool-live-stream-latest-score-updates-result-b1307786.html",
+            "publisher_domain": "standard.co.uk",
+            "publisher_name_hint": "Evening Standard Sport",
+            "source_feed": "Evening Standard Sport",
+            "published": "2026-12-05T10:09:17+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.standard.co.uk/sport/football/chelsea-fc-vs-liverpool-live-stream-latest-score-updates-result-b1307786.html"
+        ],
+        "publisher_domains": [
+          "standard.co.uk"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Chelsea Premier League",
+          "Evening Standard Sport"
+        ],
+        "publisher_count": 1,
+        "observation_count": 2,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "d6a07319a4104b934a92dc09": {
+      "event_id": "d6a07319a4104b934a92dc09",
+      "title": "Chelsea reach decision on selling Estevao to Liverpool in January with new contract highly unlikely",
+      "first_seen_at": "2026-12-05T10:12:33.101263+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
+      "last_published_at": "2026-12-04T10:47:01+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "msn.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "d6a07319a4104b934a92dc09",
+        "title": "Chelsea reach decision on selling Estevao to Liverpool in January with new contract highly unlikely",
+        "story_type": "confirmed_transfer",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-04T10:47:01+00:00",
+        "best_summary": "Liverpool could reportedly have a chance to sign Estevao in 2027 because he is 'highly unlikely' to sign a new Chelsea contract.",
+        "representative_title": "Chelsea reach decision on selling Estevao to Liverpool in January with new contract highly unlikely",
+        "representative_url": "https://www.msn.com/en-gb/sport/football/chelsea-reach-decision-on-selling-estevao-to-liverpool-in-january-with-new-contract-highly-unlikely/ar-AA2iT3EM",
+        "representative_publisher": "msn.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Chelsea reach decision on selling Estevao to Liverpool in January with new contract highly unlikely",
+            "summary": "Liverpool could reportedly have a chance to sign Estevao in 2027 because he is 'highly unlikely' to sign a new Chelsea contract.",
+            "url": "https://www.msn.com/en-gb/sport/football/chelsea-reach-decision-on-selling-estevao-to-liverpool-in-january-with-new-contract-highly-unlikely/ar-AA2iT3EM",
+            "publisher_domain": "msn.com",
+            "publisher_name_hint": "msn.com",
+            "source_feed": "Bing News discovery: Chelsea contract news",
+            "published": "2026-12-04T10:47:01+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "confirmed_transfer",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "estevao"
+          }
+        ],
+        "source_urls": [
+          "https://www.msn.com/en-gb/sport/football/chelsea-reach-decision-on-selling-estevao-to-liverpool-in-january-with-new-contract-highly-unlikely/ar-AA2iT3EM"
+        ],
+        "publisher_domains": [
+          "msn.com"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Chelsea contract news"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "8e5c5cf47b3ead3d29521b47": {
+      "event_id": "8e5c5cf47b3ead3d29521b47",
+      "title": "How to watch Liverpool vs. Chelsea today: Time, TV channel, live stream for English Premier League soccer",
+      "first_seen_at": "2026-12-05T10:12:33.101263+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
+      "last_published_at": "2026-12-04T17:48:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "oregonlive.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "8e5c5cf47b3ead3d29521b47",
+        "title": "How to watch Liverpool vs. Chelsea today: Time, TV channel, live stream for English Premier League soccer",
+        "story_type": "match_report",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-04T17:48:00+00:00",
+        "best_summary": "How to watch the game streaming live: This game streams live on Peacock. Sign up on the Peacock home page, then download the Peacock app for iOS or Android. You can watch on your TV, computer, phone, ...",
+        "representative_title": "How to watch Liverpool vs. Chelsea today: Time, TV channel, live stream for English Premier League soccer",
+        "representative_url": "https://www.oregonlive.com/tv/2026/12/you-can-watch-liverpool-face-chelsea-streaming-live-today-heres-how-to-stream-english-premier-league-soccer.html",
+        "representative_publisher": "oregonlive.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "How to watch Liverpool vs. Chelsea today: Time, TV channel, live stream for English Premier League soccer",
+            "summary": "How to watch the game streaming live: This game streams live on Peacock. Sign up on the Peacock home page, then download the Peacock app for iOS or Android. You can watch on your TV, computer, phone, ...",
+            "url": "https://www.oregonlive.com/tv/2026/12/you-can-watch-liverpool-face-chelsea-streaming-live-today-heres-how-to-stream-english-premier-league-soccer.html",
+            "publisher_domain": "oregonlive.com",
+            "publisher_name_hint": "oregonlive.com",
+            "source_feed": "Bing News discovery: Chelsea Premier League",
+            "published": "2026-12-04T17:48:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.oregonlive.com/tv/2026/12/you-can-watch-liverpool-face-chelsea-streaming-live-today-heres-how-to-stream-english-premier-league-soccer.html"
+        ],
+        "publisher_domains": [
+          "oregonlive.com"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Chelsea Premier League"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "b1200f9c6c7026ea2538648d": {
+      "event_id": "b1200f9c6c7026ea2538648d",
+      "title": "The real reason Liverpool never hired Chelsea boss Xabi Alonso - 'Dodged a bullet'",
+      "first_seen_at": "2026-12-05T10:12:33.101263+00:00",
+      "last_seen_at": "2026-12-05T10:12:33.101263+00:00",
+      "last_published_at": "2026-12-04T21:30:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "msn.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "b1200f9c6c7026ea2538648d",
+        "title": "The real reason Liverpool never hired Chelsea boss Xabi Alonso - 'Dodged a bullet'",
+        "story_type": "general_news",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-04T21:30:00+00:00",
+        "best_summary": "Xabi Alonso was long expected to become Liverpool's manager but coaches Chelsea instead.",
+        "representative_title": "The real reason Liverpool never hired Chelsea boss Xabi Alonso - 'Dodged a bullet'",
+        "representative_url": "https://www.msn.com/en-gb/news/other/the-real-reason-liverpool-never-hired-chelsea-boss-xabi-alonso-dodged-a-bullet/ar-AA2iU59H",
+        "representative_publisher": "msn.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "The real reason Liverpool never hired Chelsea boss Xabi Alonso - 'Dodged a bullet'",
+            "summary": "Xabi Alonso was long expected to become Liverpool's manager but coaches Chelsea instead.",
+            "url": "https://www.msn.com/en-gb/news/other/the-real-reason-liverpool-never-hired-chelsea-boss-xabi-alonso-dodged-a-bullet/ar-AA2iU59H",
+            "publisher_domain": "msn.com",
+            "publisher_name_hint": "msn.com",
+            "source_feed": "Bing News discovery: \"Chelsea FC\" latest",
+            "published": "2026-12-04T21:30:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "general_news",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.msn.com/en-gb/news/other/the-real-reason-liverpool-never-hired-chelsea-boss-xabi-alonso-dodged-a-bullet/ar-AA2iU59H"
+        ],
+        "publisher_domains": [
+          "msn.com"
+        ],
+        "source_feeds": [
+          "Bing News discovery: \"Chelsea FC\" latest"
         ],
         "publisher_count": 1,
         "observation_count": 1,
