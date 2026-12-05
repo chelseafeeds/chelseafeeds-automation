@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-05T07:02:53.640906+00:00",
+  "updated_at": "2026-12-05T07:03:22.550180+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -176544,7 +176544,7 @@
       "publisher_domains": [
         "mirror.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "7b7c0349fe688145ca674e12",
         "title": "Chelsea boss Xabi Alonso brushes off sack talk with blunt two-word response",
@@ -176586,9 +176586,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-05T07:03:22.550180+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Chelsea boss Xabi Alonso brushes off sack talk with blunt two-word response",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
@@ -178409,7 +178409,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "97cd9f4901c59c13b938b462",
         "title": "Predicted Chelsea XI vs Liverpool as Emi Martinez decision made and Estevao starts",
@@ -178451,9 +178451,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-05T07:03:22.550180+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Predicted Chelsea XI vs Liverpool as Emi Martinez decision made and Estevao starts",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
