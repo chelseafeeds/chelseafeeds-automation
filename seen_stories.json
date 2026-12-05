@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-05T05:38:47.026898+00:00",
+  "updated_at": "2026-12-05T05:39:13.198726+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -171865,7 +171865,7 @@
         "standard.co.uk",
         "talksport.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "a7678733acdec6e1bb32c389",
         "title": "Who is the referee for Newcastle v Sunderland? Chelsea huddle official to oversee Tyne–Wear derby",
@@ -171931,7 +171931,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5103677215929214719",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-official-to-oversee.html",
+      "scheduled_for_utc": "2026-12-05T05:41:07Z",
+      "last_blogger_status_updated_at": "2026-12-05T05:39:13.198701+00:00"
     },
     "1e067e85a39205016cc7b120": {
       "event_id": "1e067e85a39205016cc7b120",
