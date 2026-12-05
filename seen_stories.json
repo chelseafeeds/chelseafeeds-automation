@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-05T22:58:46.833863+00:00",
+  "updated_at": "2026-12-05T22:59:07.976774+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -182017,7 +182017,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "08f6116be5c59e4b079f811e",
         "title": "Liverpool XI vs Chelsea: Starting lineup, confirmed team news, injury latest for Premier League today",
@@ -182065,7 +182065,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1717754728317104672",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/liverpool-injury-woes-loom-over-chelsea.html",
+      "scheduled_for_utc": "2026-12-05T23:01:03Z",
+      "last_blogger_status_updated_at": "2026-12-05T22:59:07.976753+00:00"
     },
     "15515d538c9f87f65ab380f2": {
       "event_id": "15515d538c9f87f65ab380f2",
