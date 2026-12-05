@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-05T21:44:04.042068+00:00",
+  "updated_at": "2026-12-05T21:44:27.465555+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -181031,7 +181031,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "7bf4f796d2c41d16c7bb752a",
         "title": "Chelsea vs Liverpool LIVE - Goal and score updates, confirmed team news, live stream details",
@@ -181095,7 +181095,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "249284808227494844",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-host-liverpool-in-crucial.html",
+      "scheduled_for_utc": "2026-12-05T21:46:23Z",
+      "last_blogger_status_updated_at": "2026-12-05T21:44:27.465533+00:00"
     },
     "23ed19b3000b4c55752a41aa": {
       "event_id": "23ed19b3000b4c55752a41aa",
