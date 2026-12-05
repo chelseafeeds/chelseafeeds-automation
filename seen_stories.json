@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-05T23:48:05.121536+00:00",
+  "updated_at": "2026-12-05T23:48:26.683506+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -184087,7 +184087,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "dd95518274045ed2fdb1f87e",
         "title": "Chelsea fans furious as Blues are ‘robbed’ of two ‘clear penalties’ just minutes into crunch Liverpool clash",
@@ -184135,7 +184135,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8296403596096552908",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-claim-two-denied-penalties-as.html",
+      "scheduled_for_utc": "2026-12-05T23:50:22Z",
+      "last_blogger_status_updated_at": "2026-12-05T23:48:26.683479+00:00"
     },
     "ff60fa2b53c7641118e59373": {
       "event_id": "ff60fa2b53c7641118e59373",
