@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-05T07:03:22.550180+00:00",
+  "updated_at": "2026-12-05T07:03:47.522832+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -176544,7 +176544,7 @@
       "publisher_domains": [
         "mirror.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "7b7c0349fe688145ca674e12",
         "title": "Chelsea boss Xabi Alonso brushes off sack talk with blunt two-word response",
@@ -176592,7 +176592,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3204122908954364342",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-dismisses-sack-speculation-with.html",
+      "scheduled_for_utc": "2026-12-05T07:05:40Z",
+      "last_blogger_status_updated_at": "2026-12-05T07:03:43.971188+00:00"
     },
     "22c1225cbfc64a0afb8888fe": {
       "event_id": "22c1225cbfc64a0afb8888fe",
@@ -178409,7 +178414,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "97cd9f4901c59c13b938b462",
         "title": "Predicted Chelsea XI vs Liverpool as Emi Martinez decision made and Estevao starts",
@@ -178457,7 +178462,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "767623309932167784",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-predicted-xi-vs-liverpool.html",
+      "scheduled_for_utc": "2026-12-05T07:07:40Z",
+      "last_blogger_status_updated_at": "2026-12-05T07:03:47.522807+00:00"
     },
     "f64d1f2694ed82386c25199a": {
       "event_id": "f64d1f2694ed82386c25199a",
