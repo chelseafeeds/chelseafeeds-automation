@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-05T19:08:10.882419+00:00",
+  "updated_at": "2026-12-05T19:08:40.065125+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -190398,7 +190398,7 @@
       "publisher_domains": [
         "bbc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "b7e94f35a8c77ea55c52a46b",
         "title": "Caicedo in midfield, Welbeck up top - Alonso's Chelsea click",
@@ -190446,7 +190446,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1029863313104315168",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-hails-chelseas-most-complete_01306450461.html",
+      "scheduled_for_utc": "2026-12-05T19:10:32Z",
+      "last_blogger_status_updated_at": "2026-12-05T19:08:40.065104+00:00"
     },
     "8ebf1f4952419ff49b7f99e0": {
       "event_id": "8ebf1f4952419ff49b7f99e0",
