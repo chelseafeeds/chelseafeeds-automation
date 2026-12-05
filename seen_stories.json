@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-05T04:23:43.780812+00:00",
+  "updated_at": "2026-12-05T04:24:06.805230+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -176207,7 +176207,7 @@
         "football365.com",
         "msn.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "5c9444adbf7e36ae9f01d018",
         "title": "Chelsea reach decision on selling Estevao to Liverpool in January with new contract highly unlikely",
@@ -176255,7 +176255,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6502731369405816550",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-likely-decision-on-estevao.html",
+      "scheduled_for_utc": "2026-12-05T04:26:00Z",
+      "last_blogger_status_updated_at": "2026-12-05T04:24:06.805191+00:00"
     },
     "d5298cfed2e49be7b1b0377b": {
       "event_id": "d5298cfed2e49be7b1b0377b",
