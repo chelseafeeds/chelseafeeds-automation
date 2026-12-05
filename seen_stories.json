@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-05T09:43:38.921384+00:00",
+  "updated_at": "2026-12-05T09:44:11.699639+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -179557,7 +179557,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "9fbcc221a2c5931df8dcbb2c",
         "title": "Chelsea XI vs Liverpool: Predicted lineup, confirmed team news, injury latest for Premier League today",
@@ -179605,7 +179605,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2936533568200467499",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonsos-selection-dilemma-looms-ahead.html",
+      "scheduled_for_utc": "2026-12-05T09:46:05Z",
+      "last_blogger_status_updated_at": "2026-12-05T09:44:11.699611+00:00"
     },
     "d4c7b394d6fc3f4156a1e22f": {
       "event_id": "d4c7b394d6fc3f4156a1e22f",
