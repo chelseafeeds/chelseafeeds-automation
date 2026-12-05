@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-05T03:28:18.046247+00:00",
+  "updated_at": "2026-12-05T03:28:37.560649+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -173225,7 +173225,7 @@
         "football.london",
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "03c9517fbf147911409f856d",
         "title": "Every word Xabi Alonso said on Estevao's next step, fresh injury blow and Chelsea vs Liverpool",
@@ -173309,7 +173309,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5753451312242480671",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-weighs-estevao-start-for.html",
+      "scheduled_for_utc": "2026-12-05T03:30:33Z",
+      "last_blogger_status_updated_at": "2026-12-05T03:28:37.560618+00:00"
     },
     "60789898754384f2323e3eb0": {
       "event_id": "60789898754384f2323e3eb0",
