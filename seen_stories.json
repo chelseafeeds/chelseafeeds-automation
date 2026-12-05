@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-05T19:33:15.628586+00:00",
+  "updated_at": "2026-12-05T19:33:37.076282+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -190865,7 +190865,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "15dd7893068d80926b088e63",
         "title": "Not seen since the Mourinho era: Chelsea reopen an old Liverpool wound!",
@@ -190913,7 +190913,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3700664112688346859",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-3-0-demolition-of-liverpool.html",
+      "scheduled_for_utc": "2026-12-05T19:35:32Z",
+      "last_blogger_status_updated_at": "2026-12-05T19:33:37.076261+00:00"
     },
     "9bd84705cc58b1618da541c7": {
       "event_id": "9bd84705cc58b1618da541c7",
