@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-06T10:42:45.358922+00:00",
+  "updated_at": "2026-12-06T10:43:08.438578+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -193930,7 +193930,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "44b7850f68fa1c057cdb57a4",
         "title": "Revealed: Your Player of the Match against Liverpool! | News | Official Site - Chelsea Football Club",
@@ -193979,7 +193979,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1342724398586221517",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-launches-fanvoted-player-of.html",
+      "scheduled_for_utc": "2026-12-06T10:45:04Z",
+      "last_blogger_status_updated_at": "2026-12-06T10:43:08.438549+00:00"
     },
     "61b33f58bd6263576a9a63ee": {
       "event_id": "61b33f58bd6263576a9a63ee",
