@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-06T22:27:48.293187+00:00",
+  "updated_at": "2026-12-06T22:28:19.921914+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -195681,7 +195681,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "6f8c87275b66b980cdddc5af",
         "title": "Man United set sights on ex-Chelsea chief - director of football shortlist revealed",
@@ -195723,9 +195723,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-06T22:28:19.921914+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Man United set sights on ex-Chelsea chief - director of football shortlist revealed",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
