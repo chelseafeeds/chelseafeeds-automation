@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-06T16:18:07.047125+00:00",
+  "updated_at": "2026-12-06T16:18:29.432689+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -196374,7 +196374,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "84e45bc181165687dc076235",
         "title": "Premier League release 958-page Man City document as Arsenal, Chelsea and Spurs await next steps",
@@ -196422,7 +196422,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7639236377870985535",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-watches-premier-leagues-958page_0479798136.html",
+      "scheduled_for_utc": "2026-12-06T16:20:25Z",
+      "last_blogger_status_updated_at": "2026-12-06T16:18:29.432664+00:00"
     },
     "a1465193d4a681ab150abfaa": {
       "event_id": "a1465193d4a681ab150abfaa",
