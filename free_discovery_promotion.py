@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import argparse
 import html
+import http.client
 import json
 import os
 import re
@@ -41,7 +42,7 @@ def normalized_article_url(value: str) -> str:
     parsed = urlparse(str(value or "").strip())
     if parsed.scheme != "https" or parsed.hostname not in SITE_HOSTS or not parsed.path:
         raise ValueError("URL is not a secure ChelseaFeeds article permalink")
-    return urlunparse(("https", parsed.netloc.lower(), parsed.path, "", parsed.query, ""))
+    return urlunparse(("https", parsed.netloc.lower(), parsed.path, "", "", ""))
 
 
 def load_history() -> dict:
@@ -142,7 +143,10 @@ def fetch_public_article(session: requests.Session, url: str) -> dict:
             canonical_url = normalized_article_url(html.unescape(canonical.group(1)))
         except ValueError:
             canonical_url = ""
-    if canonical_url and canonical_url != url:
+    if not canonical_url:
+        result["reason"] = "No canonical permalink was found; public LIVE status remains unconfirmed"
+        return result
+    if canonical_url != url:
         result["reason"] = "Canonical URL does not match the submitted article permalink"
         return result
     if not re.search(r"<title[^>]*>.+?</title>", body, re.I | re.S):
@@ -210,6 +214,9 @@ def submit_indexnow(session: requests.Session, article_urls: list[str]) -> dict:
     parsed_key = urlparse(key_location)
     if parsed_key.scheme != "https" or parsed_key.hostname not in SITE_HOSTS or not parsed_key.path.endswith(".txt"):
         return {"status": "blocked_invalid_key_location", "detail": "Key location must be an HTTPS .txt URL on the ChelseaFeeds hostname."}
+    submitted_hosts = {urlparse(url).hostname for url in article_urls}
+    if submitted_hosts and submitted_hosts != {parsed_key.hostname}:
+        return {"status": "blocked_host_mismatch", "detail": "IndexNow key host must exactly match the hostname of every submitted permalink."}
     try:
         check = session.get(key_location, headers={"User-Agent": USER_AGENT}, timeout=25)
         if check.status_code != 200 or check.text.strip() != key:
@@ -233,10 +240,15 @@ def pingomatic(session: requests.Session, article_count: int) -> dict:
         return {"status": "skipped_no_new_live_articles"}
     try:
         # Ping-O-Matic's XML-RPC endpoint accepts a blog name and homepage URL.
-        transport = requests
-        class RequestsTransport(xmlrpc.client.Transport):
-            pass
-        proxy = xmlrpc.client.ServerProxy("https://rpc.pingomatic.com/", allow_none=True, use_builtin_types=True)
+        class TimeoutSafeTransport(xmlrpc.client.SafeTransport):
+            def make_connection(self, host):
+                return http.client.HTTPSConnection(host, timeout=20)
+        proxy = xmlrpc.client.ServerProxy(
+            "https://rpc.pingomatic.com/",
+            transport=TimeoutSafeTransport(),
+            allow_none=True,
+            use_builtin_types=True,
+        )
         result = proxy.weblogUpdates.ping("ChelseaFeeds", SITE_URL)
         return {"status": "notified", "response": str(result)[:300]}
     except Exception as exc:
@@ -249,8 +261,9 @@ def facebook_share(session: requests.Session, article: dict) -> dict:
     if not token or not page_id:
         return {"status": "draft_only_credentials_absent"}
     message = f"{article.get('title') or 'Chelsea FC update'}\\n\\nRead the full story on ChelseaFeeds:"
+    graph_version = os.getenv("FACEBOOK_GRAPH_API_VERSION", "v22.0").strip()
     response = session.post(
-        f"https://graph.facebook.com/v21.0/{page_id}/feed",
+        f"https://graph.facebook.com/{graph_version}/{page_id}/feed",
         data={"message": message, "link": article["url"], "access_token": token},
         timeout=35,
     )
