@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-06T19:52:56.676624+00:00",
+  "updated_at": "2026-12-06T19:53:20.678421+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -196885,7 +196885,7 @@
       "publisher_domains": [
         "mirror.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "6b7da28d96faeac054af7d8d",
         "title": "Morgan Rogers slams 'ridiculous' Cole Palmer criticism as he reveals Chelsea crisis meeting",
@@ -196949,7 +196949,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "358484531478222905",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/morgan-rogers-defends-cole-palmer-and.html",
+      "scheduled_for_utc": "2026-12-06T19:57:13Z",
+      "last_blogger_status_updated_at": "2026-12-06T19:53:20.678397+00:00"
     },
     "a950ecd1a027c06d893836cc": {
       "event_id": "a950ecd1a027c06d893836cc",
@@ -197629,7 +197634,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "a300a554080db9d3f368a8e4",
         "title": "Sources: Chelsea plan to accept offer for player booed by his own fans",
@@ -197677,7 +197682,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2519473216529431968",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-ready-to-field-offers-for-malo.html",
+      "scheduled_for_utc": "2026-12-06T19:55:13Z",
+      "last_blogger_status_updated_at": "2026-12-06T19:53:17.091106+00:00"
     }
   }
 }
