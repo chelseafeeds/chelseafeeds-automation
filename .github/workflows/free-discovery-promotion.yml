@@ -1,0 +1,92 @@
+name: ChelseaFeeds Free Discovery and Promotion
+run-name: ChelseaFeeds Discovery | scheduler=${{ github.event.workflow_run.id || inputs.scheduler_run_id }}
+
+on:
+  workflow_run:
+    workflows: ["ChelseaFeeds Auto Schedule Editorial Batch"]
+    types: [completed]
+    branches: [main]
+  pull_request:
+    branches: [main]
+    paths:
+      - "free_discovery_promotion.py"
+      - ".github/workflows/free-discovery-promotion.yml"
+      - "promotion_history.json"
+  workflow_dispatch:
+    inputs:
+      scheduler_run_id:
+        description: "Completed ChelseaFeeds Scheduler run ID to inspect"
+        required: true
+        type: string
+
+permissions:
+  actions: read
+  contents: write
+
+concurrency:
+  group: chelseafeeds-free-discovery-promotion
+  cancel-in-progress: false
+
+jobs:
+  discover-and-promote:
+    if: github.event_name == 'pull_request' || github.event_name == 'workflow_dispatch' || github.event.workflow_run.name == 'ChelseaFeeds Auto Schedule Editorial Batch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout automation
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event_name == 'pull_request' && github.head_ref || github.event.workflow_run.head_branch || github.ref_name }}
+          persist-credentials: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install feed and HTTP dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Compile and run offline safety tests
+        run: |
+          python -m py_compile free_discovery_promotion.py
+          python free_discovery_promotion.py --self-test
+
+      - name: Inspect scheduler logs and promote verified public articles
+        if: github.event_name != 'pull_request'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          SCHEDULER_RUN_ID: ${{ github.event.workflow_run.id || inputs.scheduler_run_id }}
+          SCHEDULER_CONCLUSION: ${{ github.event.workflow_run.conclusion || 'manual' }}
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+          INDEXNOW_KEY_LOCATION: ${{ vars.INDEXNOW_KEY_LOCATION }}
+          FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID }}
+          FACEBOOK_PAGE_ACCESS_TOKEN: ${{ secrets.FACEBOOK_PAGE_ACCESS_TOKEN }}
+          GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
+          GSC_SITE_URL: ${{ vars.GSC_SITE_URL }}
+        run: python free_discovery_promotion.py
+
+      - name: Persist idempotency history
+        if: github.event_name != 'pull_request'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add promotion_history.json
+          if git diff --cached --quiet; then
+            echo "No promotion history changes to persist."
+          else
+            git commit -m "Record ChelseaFeeds discovery and promotion outcomes"
+            git push
+          fi
+
+      - name: Upload discovery and promotion report
+        if: always() && github.event_name != 'pull_request'
+        uses: actions/upload-artifact@v4
+        with:
+          name: chelseafeeds-discovery-promotion-report
+          path: promotion_report.json
+          if-no-files-found: warn
+          retention-days: 30

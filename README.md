@@ -88,3 +88,29 @@ Open Actions → ChelseaFeeds Evidence and Article Drafts → latest successful 
 ## Draft-only featured-image publishing test
 
 The manual Blogger workflow now accepts only the source workflow run ID and exact article event ID. It has no public-publish or X-posting switches. The publisher itself also rejects a live-publishing request, and always creates or updates a Blogger draft. Check the Blogger draft and the image credit/disclosure before any future change to publication permissions.
+
+
+## Free post-publication discovery and promotion
+
+The separate `.github/workflows/free-discovery-promotion.yml` workflow runs after the Blogger scheduler completes on `main`. It also runs compile and offline safety tests on pull requests; PR checks do not contact external services or publish content.
+
+The workflow:
+- Reads the completed scheduler's GitHub Actions logs and extracts only structured Blogger/X status records.
+- Checks each returned ChelseaFeeds permalink publicly. A post is treated as live only when the HTTPS page returns HTTP 200 and its canonical permalink and article markup are confirmed. Scheduled, draft, inaccessible or unconfirmed URLs are not promoted.
+- Checks the public Blogger RSS feed and sitemap endpoints. Google has no general-purpose URL-ping endpoint; the workflow checks the submitted sitemap/feed and does not claim this is a Google indexing request. Search Console API inspection is not enabled until separately authorized credentials are configured.
+- Sends IndexNow notifications only when `INDEXNOW_KEY` and `INDEXNOW_KEY_LOCATION` are configured and the key file is fetched successfully from the same exact hostname as the submitted article URLs. Without a verified key file, it sends nothing and reports the blocker.
+- Sends one Ping-O-Matic XML-RPC update notification for newly RSS-visible articles, with a persistent per-URL idempotency record.
+- Leaves X publication to the existing scheduler's Blogger-LIVE-gated publisher to prevent duplicate tweets. It records the X result visible in scheduler logs.
+- Can publish to a Facebook Page only when `FACEBOOK_PAGE_ID` and `FACEBOOK_PAGE_ACCESS_TOKEN` are configured. Otherwise it generates share-ready Facebook and Reddit copy in the report; it does not automatically post to Reddit communities.
+- Saves `promotion_history.json` to prevent repeat successful notifications and uploads `promotion_report.json` as the `chelseafeeds-discovery-promotion-report` artifact.
+
+### Optional configuration
+
+Add these only through GitHub repository Settings → Secrets and variables → Actions:
+- Secret `GSC_SERVICE_ACCOUNT_JSON`: a Google service-account JSON authorized with read-only access to the verified Search Console property.
+- Variable `GSC_SITE_URL`: the exact Search Console property identifier, for example `https://www.chelseafeeds.com/` if that is the verified property.
+- Secret `INDEXNOW_KEY`: the generated IndexNow key.
+- Variable `INDEXNOW_KEY_LOCATION`: the HTTPS URL of the key text file hosted on the exact ChelseaFeeds hostname (the workflow verifies its contents before submission).
+- Secrets `FACEBOOK_PAGE_ID` and `FACEBOOK_PAGE_ACCESS_TOKEN`: optional credentials for an authorized Facebook Page.
+
+No Blogger, X, AI-provider or existing publishing secrets are changed by this workflow. It does not modify collection, editorial, scheduling, freshness, evidence or article-quality gates. A successful notification means the receiving service accepted the request, not that the URL was indexed or received traffic.
