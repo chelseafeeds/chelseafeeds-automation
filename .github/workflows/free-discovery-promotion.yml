@@ -6,6 +6,12 @@ on:
     workflows: ["ChelseaFeeds Auto Schedule Editorial Batch"]
     types: [completed]
     branches: [main]
+  pull_request:
+    branches: [main]
+    paths:
+      - "free_discovery_promotion.py"
+      - ".github/workflows/free-discovery-promotion.yml"
+      - "promotion_history.json"
   workflow_dispatch:
     inputs:
       scheduler_run_id:
@@ -23,7 +29,7 @@ concurrency:
 
 jobs:
   discover-and-promote:
-    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.name == 'ChelseaFeeds Auto Schedule Editorial Batch'
+    if: github.event_name == 'pull_request' || github.event_name == 'workflow_dispatch' || github.event.workflow_run.name == 'ChelseaFeeds Auto Schedule Editorial Batch'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -43,10 +49,13 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Run offline safety tests
-        run: python free_discovery_promotion.py --self-test
+      - name: Compile and run offline safety tests
+        run: |
+          python -m py_compile free_discovery_promotion.py
+          python free_discovery_promotion.py --self-test
 
       - name: Inspect scheduler logs and promote verified public articles
+        if: github.event_name != 'pull_request'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
@@ -58,6 +67,7 @@ jobs:
         run: python free_discovery_promotion.py
 
       - name: Persist idempotency history
+        if: github.event_name != 'pull_request'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -70,7 +80,7 @@ jobs:
           fi
 
       - name: Upload discovery and promotion report
-        if: always()
+        if: always() && github.event_name != 'pull_request'
         uses: actions/upload-artifact@v4
         with:
           name: chelseafeeds-discovery-promotion-report
