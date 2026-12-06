@@ -91,7 +91,7 @@ def extract_scheduler_observations(zip_bytes: bytes) -> tuple[list[dict], dict]:
                 if "X announcement failed" in line or "X publication was withheld" in line:
                     social = {"x_status": "failed", "x_detail": line.strip()[-500:]}
                 candidate_line = line.strip()
-                match = re.search(r"(\\{.*\\})\\s*$", candidate_line)
+                match = re.search(r"(\{.*\})\s*$", candidate_line)
                 if not match:
                     continue
                 try:
@@ -418,7 +418,7 @@ def self_test() -> None:
             pass
         else:
             raise AssertionError(f"Unsafe URL accepted: {bad}")
-    sample = b'{"blogger_status":"scheduled","post_url":"https://www.chelseafeeds.com/2026/12/sample.html","title":"Sample","post_id":"123"}\n{"x_status":"published","tweet_url":"https://x.com/i/web/status/1"}\n'
+    sample = b'2026-12-07T00:00:00Z {"blogger_status":"scheduled","post_url":"https://www.chelseafeeds.com/2026/12/sample.html","title":"Sample","post_id":"123"}\n2026-12-07T00:00:01Z {"x_status":"published","tweet_url":"https://x.com/i/web/status/1"}\n'
     import io
     mem = BytesIO()
     with zipfile.ZipFile(mem, "w") as z:
