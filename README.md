@@ -107,6 +107,8 @@ The workflow:
 ### Optional configuration
 
 Add these only through GitHub repository Settings → Secrets and variables → Actions:
+- Secret `GSC_SERVICE_ACCOUNT_JSON`: a Google service-account JSON authorized with read-only access to the verified Search Console property.
+- Variable `GSC_SITE_URL`: the exact Search Console property identifier, for example `https://www.chelseafeeds.com/` if that is the verified property.
 - Secret `INDEXNOW_KEY`: the generated IndexNow key.
 - Variable `INDEXNOW_KEY_LOCATION`: the HTTPS URL of the key text file hosted on the exact ChelseaFeeds hostname (the workflow verifies its contents before submission).
 - Secrets `FACEBOOK_PAGE_ID` and `FACEBOOK_PAGE_ACCESS_TOKEN`: optional credentials for an authorized Facebook Page.
