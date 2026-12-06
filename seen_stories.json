@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-06T18:05:54.051469+00:00",
+  "updated_at": "2026-12-06T18:06:25.608888+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -191914,7 +191914,7 @@
       "publisher_domains": [
         "bbc.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "92b854f8463043f149bf9dfb",
         "title": "Chelsea impress in victory over 10-man Liverpool",
@@ -191978,7 +191978,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "329787511898478352",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-break-slump-with-3-0-win-over.html",
+      "scheduled_for_utc": "2026-12-06T18:08:19Z",
+      "last_blogger_status_updated_at": "2026-12-06T18:06:25.608859+00:00"
     },
     "82da08f2a58f04ee1ada91f8": {
       "event_id": "82da08f2a58f04ee1ada91f8",
