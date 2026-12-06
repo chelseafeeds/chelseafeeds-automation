@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-06T22:28:19.921914+00:00",
+  "updated_at": "2026-12-06T22:28:42.723023+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -195681,7 +195681,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "6f8c87275b66b980cdddc5af",
         "title": "Man United set sights on ex-Chelsea chief - director of football shortlist revealed",
@@ -195729,7 +195729,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "408492359797170422",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/manchester-united-shortlist-former.html",
+      "scheduled_for_utc": "2026-12-06T22:30:39Z",
+      "last_blogger_status_updated_at": "2026-12-06T22:28:42.722999+00:00"
     },
     "7ecaff2776eec8155240d07b": {
       "event_id": "7ecaff2776eec8155240d07b",
