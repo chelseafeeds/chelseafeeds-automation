@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-06T06:32:22.247471+00:00",
+  "updated_at": "2026-12-06T06:32:54.740121+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -191527,7 +191527,7 @@
       "publisher_domains": [
         "espn.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "f2b4b51fed07c38fb4f88a92",
         "title": "Alonso calls Chelsea's big win over Liverpool best of tenure so far",
@@ -191569,9 +191569,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-06T06:32:54.740121+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Alonso calls Chelsea's big win over Liverpool best of tenure so far",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
