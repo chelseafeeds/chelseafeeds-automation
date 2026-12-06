@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-06T19:28:17.103609+00:00",
+  "updated_at": "2026-12-06T19:28:46.824239+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -197546,7 +197546,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "117940c172d06b081c3c694b",
         "title": "‘We need to understand’ – Morgan Rogers reveals ‘ruthless’ clear-the-air talks paved way for Chelsea thumping Liverpool",
@@ -197594,7 +197594,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1738927793909247433",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/morgan-rogers-credits-ruthless-talks.html",
+      "scheduled_for_utc": "2026-12-06T19:30:43Z",
+      "last_blogger_status_updated_at": "2026-12-06T19:28:46.824221+00:00"
     },
     "a300a554080db9d3f368a8e4": {
       "event_id": "a300a554080db9d3f368a8e4",
