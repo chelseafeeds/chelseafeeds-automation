@@ -201,6 +201,8 @@ def check_sitemaps(session: requests.Session) -> list[dict]:
 
 
 def submit_indexnow(session: requests.Session, article_urls: list[str]) -> dict:
+    if not article_urls:
+        return {"status": "skipped_no_new_urls"}
     key = os.getenv("INDEXNOW_KEY", "").strip()
     key_location = os.getenv("INDEXNOW_KEY_LOCATION", "").strip()
     if not key or not key_location:
