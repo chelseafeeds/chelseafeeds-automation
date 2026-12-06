@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-06T04:42:10.406894+00:00",
+  "updated_at": "2026-12-06T04:42:40.425976+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -190214,7 +190214,7 @@
       "publisher_domains": [
         "football365.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "819286a9ba89f7872536c5fb",
         "title": "16 Conclusions from Chelsea 3-0 Liverpool: Barcola, Alonso, Szoboszlai, Caicedo, title challenges",
@@ -190256,9 +190256,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-06T04:42:40.425976+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "16 Conclusions from Chelsea 3-0 Liverpool: Barcola, Alonso, Szoboszlai, Caicedo, title challenges",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
