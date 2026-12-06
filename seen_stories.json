@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-06T18:32:56.084881+00:00",
+  "updated_at": "2026-12-06T18:33:18.276252+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -193116,7 +193116,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "d2468709792357218d9a49b7",
         "title": "Xabi Alonso emphatically silences Chelsea critics and Liverpool star's foul mouth says it all",
@@ -193164,7 +193164,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "109454536110794355",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonsos-chelsea-dismantle-liverpool.html",
+      "scheduled_for_utc": "2026-12-06T18:35:13Z",
+      "last_blogger_status_updated_at": "2026-12-06T18:33:18.276225+00:00"
     },
     "9068ca3d3e4ad7ed60c9bb35": {
       "event_id": "9068ca3d3e4ad7ed60c9bb35",
