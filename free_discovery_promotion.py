@@ -205,6 +205,55 @@ def check_sitemaps(session: requests.Session) -> list[dict]:
     return results
 
 
+
+def inspect_google_indexing(urls: list[str]) -> dict:
+    """Read-only Search Console URL Inspection; never submits an indexing request."""
+    raw_credentials = os.getenv("GSC_SERVICE_ACCOUNT_JSON", "").strip()
+    site_url = os.getenv("GSC_SITE_URL", "").strip()
+    if not raw_credentials or not site_url:
+        return {"status": "blocked_not_configured", "detail": "GSC_SERVICE_ACCOUNT_JSON and GSC_SITE_URL are required for read-only URL Inspection; sitemap discovery remains available."}
+    try:
+        from google.oauth2 import service_account
+        from google.auth.transport.requests import AuthorizedSession
+        info = json.loads(raw_credentials)
+        credentials = service_account.Credentials.from_service_account_info(
+            info, scopes=["https://www.googleapis.com/auth/webmasters.readonly"]
+        )
+        authorized = AuthorizedSession(credentials)
+    except Exception as exc:
+        return {"status": "configuration_error", "detail": f"{type(exc).__name__}: {exc}"}
+    results = []
+    for url in urls[:20]:
+        try:
+            response = authorized.post(
+                "https://searchconsole.googleapis.com/v1/urlInspection/index:inspect",
+                json={"inspectionUrl": url, "siteUrl": site_url, "languageCode": "en"},
+                timeout=35,
+            )
+            if response.status_code >= 400:
+                results.append({
+                    "url": url,
+                    "status": "retryable_error" if response.status_code == 429 or response.status_code >= 500 else "failed",
+                    "http_status": response.status_code,
+                    "detail": response.text[:300],
+                })
+                continue
+            inspection = response.json().get("inspectionResult", {}).get("indexStatusResult", {})
+            results.append({
+                "url": url,
+                "status": "inspected",
+                "verdict": inspection.get("verdict", "unknown"),
+                "coverage_state": inspection.get("coverageState", ""),
+                "indexing_state": inspection.get("indexingState", ""),
+                "last_crawl_time": inspection.get("lastCrawlTime", ""),
+                "page_fetch_state": inspection.get("pageFetchState", ""),
+                "google_canonical": inspection.get("googleCanonical", ""),
+            })
+        except Exception as exc:
+            results.append({"url": url, "status": "retryable_error", "detail": f"{type(exc).__name__}: {exc}"})
+    return {"status": "completed", "inspected": len(results), "results": results}
+
+
 def submit_indexnow(session: requests.Session, article_urls: list[str]) -> dict:
     if not article_urls:
         return {"status": "skipped_no_new_urls"}
@@ -345,11 +394,18 @@ def process(run_id: str, repo: str) -> dict:
     except Exception as exc:
         report["discovery"]["rss"] = {"status": "error", "detail": f"{type(exc).__name__}: {exc}"}
     report["discovery"]["sitemaps"] = check_sitemaps(session)
+    gsc_urls = [p["url"] for p in eligible if not history["articles"].get(p["url"], {}).get("gsc_inspected_at")]
+    gsc = inspect_google_indexing(gsc_urls)
     report["discovery"]["google"] = {
         "status": "sitemap_and_feed_checked",
-        "indexing_api": "not_configured",
-        "detail": "No direct Google URL-ping endpoint exists. Google discovery is via the submitted sitemap and normal crawling; Search Console indexing inspection requires separate authorized API credentials.",
+        "indexing_api": "read_only_url_inspection",
+        "inspection": gsc,
+        "detail": "Google has no general-purpose URL-ping endpoint. Search Console URL Inspection is read-only and reports indexing state; it does not request indexing.",
     }
+    if gsc.get("status") == "completed":
+        for result in gsc.get("results", []):
+            if result.get("status") == "inspected":
+                history["articles"].setdefault(result["url"], {})["gsc_inspected_at"] = now
 
     feed_urls = feed["article_urls"] if feed else set()
     new_live = []
