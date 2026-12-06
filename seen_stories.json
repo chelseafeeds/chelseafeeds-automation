@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-06T13:28:19.871672+00:00",
+  "updated_at": "2026-12-06T13:28:40.513867+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -194447,7 +194447,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "79ce74fadf6c658642f880cc",
         "title": "Chelsea's next five Premier League fixtures compared with Brighton, Bournemouth and Liverpool",
@@ -194511,7 +194511,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7628220641365586184",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-open-2027-at-home-to-physical.html",
+      "scheduled_for_utc": "2026-12-06T13:30:36Z",
+      "last_blogger_status_updated_at": "2026-12-06T13:28:40.513842+00:00"
     },
     "0eabc5a7d55c79f820ad2b50": {
       "event_id": "0eabc5a7d55c79f820ad2b50",
