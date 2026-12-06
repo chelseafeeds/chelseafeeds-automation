@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-06T06:32:54.740121+00:00",
+  "updated_at": "2026-12-06T06:33:26.358794+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -191527,7 +191527,7 @@
       "publisher_domains": [
         "espn.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "f2b4b51fed07c38fb4f88a92",
         "title": "Alonso calls Chelsea's big win over Liverpool best of tenure so far",
@@ -191575,7 +191575,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1759668626458568383",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-hails-30-liverpool-thrashing-as.html",
+      "scheduled_for_utc": "2026-12-06T06:35:21Z",
+      "last_blogger_status_updated_at": "2026-12-06T06:33:26.358765+00:00"
     },
     "a7433c5ca6b4ffad7b3978bc": {
       "event_id": "a7433c5ca6b4ffad7b3978bc",
