@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-06T01:41:08.807873+00:00",
+  "updated_at": "2026-12-06T01:41:32.487775+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -186006,7 +186006,7 @@
       "publisher_domains": [
         "bbc.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "016119c902105816ae3800be",
         "title": "Barcola nightmare and Caicedo runs show - Chelsea v Liverpool player ratings",
@@ -186070,7 +186070,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2021620635820043565",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-3-0-triumph-over-tenman.html",
+      "scheduled_for_utc": "2026-12-06T01:43:28Z",
+      "last_blogger_status_updated_at": "2026-12-06T01:41:32.487755+00:00"
     },
     "46cde563dec6444f92560457": {
       "event_id": "46cde563dec6444f92560457",
