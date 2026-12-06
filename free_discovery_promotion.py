@@ -133,9 +133,9 @@ def fetch_public_article(session: requests.Session, url: str) -> dict:
         result["reason"] = f"Public page returned HTTP {response.status_code}"
         return result
     body = response.text[:2_000_000]
-    canonical = re.search(r'<link[^>]+rel=["\\']canonical["\\'][^>]+href=["\\']([^"\\']+)', body, re.I)
+    canonical = re.search(r"""<link[^>]+rel=["']canonical["'][^>]+href=["']([^"']+)""", body, re.I)
     if not canonical:
-        canonical = re.search(r'<link[^>]+href=["\\']([^"\\']+)["\\'][^>]+rel=["\\']canonical', body, re.I)
+        canonical = re.search(r"""<link[^>]+href=["']([^"']+)["'][^>]+rel=["']canonical""", body, re.I)
     canonical_url = ""
     if canonical:
         try:
@@ -148,7 +148,7 @@ def fetch_public_article(session: requests.Session, url: str) -> dict:
     if not re.search(r"<title[^>]*>.+?</title>", body, re.I | re.S):
         result["reason"] = "HTTP 200 but no article title element was found"
         return result
-    if not re.search(r'<meta[^>]+property=["\\']og:type["\\'][^>]+content=["\\']article', body, re.I):
+    if not re.search(r"""<meta[^>]+property=["']og:type["'][^>]+content=["']article""", body, re.I):
         # Blogger themes do not always emit og:type consistently; canonical + title
         # + a visible article body is sufficient, but the missing tag is recorded.
         has_article_body = bool(re.search(r"<article\\b|class=[\\"'][^\\"']*(?:post-body|post-outer|blog-post)[^\\"']*[\\"']", body, re.I))
@@ -297,13 +297,10 @@ def process(run_id: str, repo: str) -> dict:
         url = post["url"]
         old = history["articles"].get(url, {})
         item = {**post, "discovery": {}, "social": {}}
-        if old.get("public_live_confirmed"):
-            item["public"] = {"public_live_confirmed": True, "reason": "Previously verified; idempotency record retained."}
-        else:
-            try:
-                item["public"] = fetch_public_article(session, url)
-            except requests.RequestException as exc:
-                item["public"] = {"public_live_confirmed": False, "reason": f"{type(exc).__name__}: {exc}"}
+        try:
+            item["public"] = fetch_public_article(session, url)
+        except requests.RequestException as exc:
+            item["public"] = {"public_live_confirmed": False, "reason": f"{type(exc).__name__}: {exc}"}
         if not item["public"].get("public_live_confirmed"):
             item["status"] = "scheduled_or_inaccessible_unconfirmed"
             report["posts"].append(item)
@@ -332,17 +329,19 @@ def process(run_id: str, repo: str) -> dict:
 
     feed_urls = feed["article_urls"] if feed else set()
     new_live = []
+    eligible_for_ping = []
     for item in eligible:
         url = item["url"]
         old = history["articles"].get(url, {})
         record = old or {"first_seen_at": now}
         record.update({"title": item.get("title", ""), "public_live_confirmed": True, "last_verified_at": now})
         item["discovery"]["rss"] = "present" if url in feed_urls else "not_yet_in_feed"
-        if url in feed_urls and not old.get("indexnow_status") == "accepted":
-            new_live.append(item)
         if url in feed_urls:
             record["rss_seen_at"] = record.get("rss_seen_at") or now
-        # IndexNow will be attempted only for newly observed feed-visible articles.
+            if not old.get("indexnow_status") == "accepted":
+                new_live.append(item)
+            if not old.get("pingomatic_notified_at"):
+                eligible_for_ping.append(item)
         history["articles"][url] = record
 
     indexnow = submit_indexnow(session, [p["url"] for p in new_live])
@@ -351,7 +350,11 @@ def process(run_id: str, repo: str) -> dict:
         for item in new_live:
             history["articles"][item["url"]]["indexnow_status"] = "accepted"
             history["articles"][item["url"]]["indexnow_submitted_at"] = now
-    report["discovery"]["pingomatic"] = pingomatic(session, len(new_live))
+    ping_result = pingomatic(session, len(eligible_for_ping))
+    report["discovery"]["pingomatic"] = ping_result
+    if ping_result.get("status") == "notified":
+        for item in eligible_for_ping:
+            history["articles"][item["url"]]["pingomatic_notified_at"] = now
 
     for item in eligible:
         url = item["url"]
