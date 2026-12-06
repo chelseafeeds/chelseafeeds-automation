@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-06T19:52:26.693727+00:00",
+  "updated_at": "2026-12-06T19:52:56.676624+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -196885,7 +196885,7 @@
       "publisher_domains": [
         "mirror.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "6b7da28d96faeac054af7d8d",
         "title": "Morgan Rogers slams 'ridiculous' Cole Palmer criticism as he reveals Chelsea crisis meeting",
@@ -196943,9 +196943,9 @@
         "observation_count": 2,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-06T19:52:56.676624+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Morgan Rogers slams 'ridiculous' Cole Palmer criticism as he reveals Chelsea crisis meeting",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
@@ -197629,7 +197629,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "a300a554080db9d3f368a8e4",
         "title": "Sources: Chelsea plan to accept offer for player booed by his own fans",
@@ -197671,9 +197671,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-06T19:52:56.676624+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Sources: Chelsea plan to accept offer for player booed by his own fans",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
