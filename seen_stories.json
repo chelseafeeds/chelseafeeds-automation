@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-06T05:43:18.016557+00:00",
+  "updated_at": "2026-12-06T05:43:41.279309+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -191140,7 +191140,7 @@
       "publisher_domains": [
         "football365.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "110fdd5434612fa404d47dc5",
         "title": "Chelsea top scorers against the Big Six: Palmer 11 v rest of squad combined 12",
@@ -191188,7 +191188,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5367512061312639513",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/palmers-bigsix-strikerate-eclipses.html",
+      "scheduled_for_utc": "2026-12-06T05:45:36Z",
+      "last_blogger_status_updated_at": "2026-12-06T05:43:41.279288+00:00"
     },
     "6fa98fa61a8190fe7b35e775": {
       "event_id": "6fa98fa61a8190fe7b35e775",
