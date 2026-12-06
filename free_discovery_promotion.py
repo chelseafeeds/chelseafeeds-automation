@@ -90,11 +90,12 @@ def extract_scheduler_observations(zip_bytes: bytes) -> tuple[list[dict], dict]:
                     social = {"x_status": "failed", "x_detail": line.strip()[-500:]}
                 if "X announcement failed" in line or "X publication was withheld" in line:
                     social = {"x_status": "failed", "x_detail": line.strip()[-500:]}
-                candidate = line.strip()
-                if not candidate.startswith("{") or not candidate.endswith("}"):
+                candidate_line = line.strip()
+                match = re.search(r"(\\{.*\\})\\s*$", candidate_line)
+                if not match:
                     continue
                 try:
-                    obj = json.loads(candidate)
+                    obj = json.loads(match.group(1))
                 except json.JSONDecodeError:
                     continue
                 if not isinstance(obj, dict):
@@ -229,10 +230,14 @@ def submit_indexnow(session: requests.Session, article_urls: list[str]) -> dict:
         "keyLocation": key_location,
         "urlList": article_urls[:10000],
     }
-    response = session.post("https://api.indexnow.org/indexnow", json=payload, timeout=35)
+    try:
+        response = session.post("https://api.indexnow.org/indexnow", json=payload, timeout=35)
+    except requests.RequestException as exc:
+        return {"status": "retryable_error", "detail": f"{type(exc).__name__}: {exc}"}
     if response.status_code in (200, 202):
         return {"status": "accepted", "http_status": response.status_code, "submitted": len(payload["urlList"])}
-    return {"status": "failed", "http_status": response.status_code, "detail": response.text[:400]}
+    return {"status": "retryable_error" if response.status_code == 429 or response.status_code >= 500 else "failed",
+            "http_status": response.status_code, "detail": response.text[:400]}
 
 
 def pingomatic(session: requests.Session, article_count: int) -> dict:
@@ -262,11 +267,14 @@ def facebook_share(session: requests.Session, article: dict) -> dict:
         return {"status": "draft_only_credentials_absent"}
     message = f"{article.get('title') or 'Chelsea FC update'}\n\nRead the full story on ChelseaFeeds:"
     graph_version = os.getenv("FACEBOOK_GRAPH_API_VERSION", "v22.0").strip()
-    response = session.post(
-        f"https://graph.facebook.com/{graph_version}/{page_id}/feed",
-        data={"message": message, "link": article["url"], "access_token": token},
-        timeout=35,
-    )
+    try:
+        response = session.post(
+            f"https://graph.facebook.com/{graph_version}/{page_id}/feed",
+            data={"message": message, "link": article["url"], "access_token": token},
+            timeout=35,
+        )
+    except requests.RequestException as exc:
+        return {"status": "retryable_error", "detail": f"{type(exc).__name__}: {exc}"}
     if response.status_code >= 400:
         return {"status": "failed", "http_status": response.status_code, "detail": response.text[:300]}
     return {"status": "published", "post_id": response.json().get("id", "")}
