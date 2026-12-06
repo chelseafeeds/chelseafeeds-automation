@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-06T04:42:40.425976+00:00",
+  "updated_at": "2026-12-06T04:43:05.813605+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -190214,7 +190214,7 @@
       "publisher_domains": [
         "football365.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "819286a9ba89f7872536c5fb",
         "title": "16 Conclusions from Chelsea 3-0 Liverpool: Barcola, Alonso, Szoboszlai, Caicedo, title challenges",
@@ -190262,7 +190262,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8098757263390246166",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-3-0-demolition-of-liverpool_01801521591.html",
+      "scheduled_for_utc": "2026-12-06T04:45:00Z",
+      "last_blogger_status_updated_at": "2026-12-06T04:43:05.813574+00:00"
     },
     "b50e55def97483137f205351": {
       "event_id": "b50e55def97483137f205351",
