@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-06T17:43:10.292552+00:00",
+  "updated_at": "2026-12-06T17:43:30.672660+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -184164,7 +184164,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "ff60fa2b53c7641118e59373",
         "title": "Chelsea vs Liverpool LIVE: Premier League result, latest updates and fan reaction",
@@ -184212,7 +184212,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "9077702643303566772",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/barcolas-red-card-throws-chelsea-into.html",
+      "scheduled_for_utc": "2026-12-06T17:45:26Z",
+      "last_blogger_status_updated_at": "2026-12-06T17:43:30.672637+00:00"
     },
     "a19daf10904ba2b0b04f7565": {
       "event_id": "a19daf10904ba2b0b04f7565",
