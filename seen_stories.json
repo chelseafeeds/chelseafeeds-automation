@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-06T03:32:43.446076+00:00",
+  "updated_at": "2026-12-06T03:33:18.478426+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -183352,7 +183352,7 @@
         "msn.com",
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "074c80ab78b577df8e0d561a",
         "title": "Transfer news LIVE: Arsenal eye huge double deal; Man Utd boost; new Chelsea plan; Liverpool, Tottenham latest",
@@ -183418,7 +183418,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8422009368668794741",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-unveil-fresh-recruitment.html",
+      "scheduled_for_utc": "2026-12-06T03:35:13Z",
+      "last_blogger_status_updated_at": "2026-12-06T03:33:18.478405+00:00"
     },
     "b46f4436b724f2ed703bff53": {
       "event_id": "b46f4436b724f2ed703bff53",
