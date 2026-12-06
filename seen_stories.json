@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-06T21:34:10.044548+00:00",
+  "updated_at": "2026-12-06T21:34:43.187823+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -194509,7 +194509,7 @@
       "publisher_domains": [
         "fourfourtwo.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "0eabc5a7d55c79f820ad2b50",
         "title": "Mark Schwarzer on what it’s like to play for Jose Mourinho",
@@ -194551,9 +194551,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-06T21:34:43.187823+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Mark Schwarzer on what it’s like to play for Jose Mourinho",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
