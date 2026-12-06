@@ -375,7 +375,12 @@ def process(run_id: str, repo: str) -> dict:
         except requests.RequestException as exc:
             item["public"] = {"public_live_confirmed": False, "reason": f"{type(exc).__name__}: {exc}"}
         if not item["public"].get("public_live_confirmed"):
-            item["status"] = "scheduled_or_inaccessible_unconfirmed"
+            if post.get("blogger_status") in {"scheduled", "already_scheduled"}:
+                item["status"] = "scheduled"
+            elif post.get("blogger_status") in {"saved_as_draft", "updated_existing_draft"}:
+                item["status"] = "draft"
+            else:
+                item["status"] = "inaccessible_unconfirmed"
             report["posts"].append(item)
             continue
         item["status"] = "live_verified"
