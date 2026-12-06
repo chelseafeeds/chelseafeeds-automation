@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-06T21:18:09.797951+00:00",
+  "updated_at": "2026-12-06T21:18:33.093434+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -191052,7 +191052,7 @@
       "publisher_domains": [
         "espn.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "1bfaf11153855c166b51994b",
         "title": "What could have been: Xabi Alonso enjoys Chelsea high at the hands of Liverpool",
@@ -191100,7 +191100,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3317194015740570135",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/xabi-alonsos-imagined-chelsealiverpool.html",
+      "scheduled_for_utc": "2026-12-06T21:20:28Z",
+      "last_blogger_status_updated_at": "2026-12-06T21:18:33.093407+00:00"
     },
     "110fdd5434612fa404d47dc5": {
       "event_id": "110fdd5434612fa404d47dc5",
