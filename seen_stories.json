@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-06T00:42:51.477186+00:00",
+  "updated_at": "2026-12-06T00:43:23.372159+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -185521,7 +185521,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "009bf51e3a4025e20e8e84d9",
         "title": "Chelsea player ratings vs Liverpool as Estevao does it again, Cole Palmer improves and 9/10 shines",
@@ -185563,9 +185563,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-06T00:43:23.372159+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Chelsea player ratings vs Liverpool as Estevao does it again, Cole Palmer improves and 9/10 shines",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
@@ -186643,7 +186643,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "e5dd96f5ae75920b09bc8228",
         "title": "Ref Watch: Three clear Simon Hooper errors in Chelsea vs Liverpool as footage re-analysed",
@@ -186685,9 +186685,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-06T00:43:23.372159+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Ref Watch: Three clear Simon Hooper errors in Chelsea vs Liverpool as footage re-analysed",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
