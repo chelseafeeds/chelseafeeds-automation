@@ -146,7 +146,7 @@ def fetch_public_article(session: requests.Session, url: str) -> dict:
     if not canonical_url:
         result["reason"] = "No canonical permalink was found; public LIVE status remains unconfirmed"
         return result
-    if canonical_url != url:
+    if canonical_url != final_url:
         result["reason"] = "Canonical URL does not match the submitted article permalink"
         return result
     if not re.search(r"<title[^>]*>.+?</title>", body, re.I | re.S):
@@ -260,7 +260,7 @@ def facebook_share(session: requests.Session, article: dict) -> dict:
     page_id = os.getenv("FACEBOOK_PAGE_ID", "").strip()
     if not token or not page_id:
         return {"status": "draft_only_credentials_absent"}
-    message = f"{article.get('title') or 'Chelsea FC update'}\\n\\nRead the full story on ChelseaFeeds:"
+    message = f"{article.get('title') or 'Chelsea FC update'}\n\nRead the full story on ChelseaFeeds:"
     graph_version = os.getenv("FACEBOOK_GRAPH_API_VERSION", "v22.0").strip()
     response = session.post(
         f"https://graph.facebook.com/{graph_version}/{page_id}/feed",
@@ -276,8 +276,8 @@ def build_social_drafts(article: dict) -> dict:
     title = article.get("title") or "Chelsea FC update"
     url = article["url"]
     return {
-        "facebook": f"{title}\\n\\nRead the full story: {url}",
-        "reddit": f"{title}\\n\\n{url}",
+        "facebook": f"{title}\n\nRead the full story: {url}",
+        "reddit": f"{title}\n\n{url}",
     }
 
 
@@ -294,6 +294,7 @@ def process(run_id: str, repo: str) -> dict:
     report = {
         "generated_at": now,
         "scheduler_run_id": run_id,
+        "scheduler_conclusion": os.getenv("SCHEDULER_CONCLUSION", "manual"),
         "repository": repo,
         "observed_posts": len(observations),
         "posts": [],
