@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-06T08:53:31.084246+00:00",
+  "updated_at": "2026-12-06T08:53:56.851293+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -192757,7 +192757,7 @@
       "publisher_domains": [
         "nytimes.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "6eb60b05b235dbdcfc30c450",
         "title": "This was the lift-off Xabi Alonso and Chelsea needed",
@@ -192805,7 +192805,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6203093889956238047",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-3-0-thrashing-of-liverpool.html",
+      "scheduled_for_utc": "2026-12-06T08:55:50Z",
+      "last_blogger_status_updated_at": "2026-12-06T08:53:56.851273+00:00"
     },
     "f95c228ba7d2a487dc04bee0": {
       "event_id": "f95c228ba7d2a487dc04bee0",
