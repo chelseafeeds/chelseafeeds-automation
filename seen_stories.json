@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-06T02:41:50.531577+00:00",
+  "updated_at": "2026-12-06T02:42:13.490801+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -186745,7 +186745,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "6981bc2636ccc7a7391af4f8",
         "title": "Ex-refs chief 'surprised' by VAR over Van Dijk controversy in Chelsea vs Liverpool",
@@ -186793,7 +186793,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1294785955338784358",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/exreferees-chief-surprised-by-var.html",
+      "scheduled_for_utc": "2026-12-06T02:44:07Z",
+      "last_blogger_status_updated_at": "2026-12-06T02:42:13.490781+00:00"
     },
     "03b1c191b5e7b0b0659c9f1f": {
       "event_id": "03b1c191b5e7b0b0659c9f1f",
