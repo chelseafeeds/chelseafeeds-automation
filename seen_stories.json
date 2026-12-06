@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-06T00:43:23.372159+00:00",
+  "updated_at": "2026-12-06T00:43:46.761180+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -185521,7 +185521,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "009bf51e3a4025e20e8e84d9",
         "title": "Chelsea player ratings vs Liverpool as Estevao does it again, Cole Palmer improves and 9/10 shines",
@@ -185569,7 +185569,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "747683229993103986",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-claim-statement-win-over.html",
+      "scheduled_for_utc": "2026-12-06T00:45:38Z",
+      "last_blogger_status_updated_at": "2026-12-06T00:43:42.920326+00:00"
     },
     "9492ef43d4d456c56a285895": {
       "event_id": "9492ef43d4d456c56a285895",
@@ -186643,7 +186648,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "e5dd96f5ae75920b09bc8228",
         "title": "Ref Watch: Three clear Simon Hooper errors in Chelsea vs Liverpool as footage re-analysed",
@@ -186691,7 +186696,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1214336103229515590",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/referee-simon-hoopers-three-clear.html",
+      "scheduled_for_utc": "2026-12-06T00:47:38Z",
+      "last_blogger_status_updated_at": "2026-12-06T00:43:46.761152+00:00"
     },
     "6981bc2636ccc7a7391af4f8": {
       "event_id": "6981bc2636ccc7a7391af4f8",
