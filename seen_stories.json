@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-06T21:46:48.324005+00:00",
+  "updated_at": "2026-12-06T21:47:15.251507+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -195237,7 +195237,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "de837d4d10e9cbe544d41fe3",
         "title": "Sources: Man City to walk away from Malo Gusto deal after Chelsea latest",
@@ -195285,7 +195285,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "249715424518673205",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/man-city-reportedly-abandon-malo-gusto.html",
+      "scheduled_for_utc": "2026-12-06T21:49:09Z",
+      "last_blogger_status_updated_at": "2026-12-06T21:47:15.251482+00:00"
     },
     "3956c7cba2a207e80ecfd55c": {
       "event_id": "3956c7cba2a207e80ecfd55c",
