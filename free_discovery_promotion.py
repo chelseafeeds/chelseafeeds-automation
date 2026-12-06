@@ -151,7 +151,7 @@ def fetch_public_article(session: requests.Session, url: str) -> dict:
     if not re.search(r"""<meta[^>]+property=["']og:type["'][^>]+content=["']article""", body, re.I):
         # Blogger themes do not always emit og:type consistently; canonical + title
         # + a visible article body is sufficient, but the missing tag is recorded.
-        has_article_body = bool(re.search(r"<article\\b|class=[\\"'][^\\"']*(?:post-body|post-outer|blog-post)[^\\"']*[\\"']", body, re.I))
+        has_article_body = bool(re.search(r"""<article\b|class=["'][^"']*(?:post-body|post-outer|blog-post)[^"']*["']""", body, re.I))
         if not has_article_body:
             result["reason"] = "HTTP 200 but article-body markup could not be confirmed"
             return result
@@ -396,7 +396,7 @@ def self_test() -> None:
             pass
         else:
             raise AssertionError(f"Unsafe URL accepted: {bad}")
-    sample = b'{"blogger_status":"scheduled","post_url":"https://www.chelseafeeds.com/2026/12/sample.html","title":"Sample","post_id":"123"}\\n{"x_status":"published","tweet_url":"https://x.com/i/web/status/1"}\\n'
+    sample = b'{"blogger_status":"scheduled","post_url":"https://www.chelseafeeds.com/2026/12/sample.html","title":"Sample","post_id":"123"}\n{"x_status":"published","tweet_url":"https://x.com/i/web/status/1"}\n'
     import io
     mem = BytesIO()
     with zipfile.ZipFile(mem, "w") as z:
