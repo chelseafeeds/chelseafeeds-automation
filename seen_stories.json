@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-07T21:57:11.878474+00:00",
+  "updated_at": "2026-12-07T21:57:47.533232+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -203131,7 +203131,7 @@
         "independent.co.uk",
         "sports.yahoo.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "db70dfe288490106c0a56e10",
         "title": "Chelsea to face Man United as six all-Premier League ties made in FA Cup third round draw",
@@ -203191,9 +203191,9 @@
         "observation_count": 2,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-07T21:57:47.533232+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Chelsea to face Man United as six all-Premier League ties made in FA Cup third round draw",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
