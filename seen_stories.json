@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-07T03:18:49.682844+00:00",
+  "updated_at": "2026-12-07T03:19:14.136360+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -194931,7 +194931,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "ac919aa575588bdb2ca48bda",
         "title": "Transfer news LIVE: Arsenal step up Nico Paz pursuit; Man Utd want Bellingham; Chelsea, Liverpool latest",
@@ -194979,7 +194979,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4749858799980391799",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/manchester-united-eye-multiple.html",
+      "scheduled_for_utc": "2026-12-07T03:21:09Z",
+      "last_blogger_status_updated_at": "2026-12-07T03:19:14.136341+00:00"
     },
     "e5a043a0dea20eba8bbbf568": {
       "event_id": "e5a043a0dea20eba8bbbf568",
