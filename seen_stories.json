@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-07T20:26:55.550728+00:00",
+  "updated_at": "2026-12-07T20:28:21.992517+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -203444,7 +203444,7 @@
         "thesun.co.uk",
         "usatoday.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "2b5e1c68bb2a97173b7cc8b0",
         "title": "FA Cup 3rd round draw ball numbers: Man Utd, Arsenal, Liverpool and Chelsea enter hat TONIGHT",
@@ -203667,7 +203667,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8547453759741156589",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-drawn-against-manchester-united_02028203056.html",
+      "scheduled_for_utc": "2026-12-07T20:30:17Z",
+      "last_blogger_status_updated_at": "2026-12-07T20:28:21.992496+00:00"
     },
     "9b5c09683815dc5282791b79": {
       "event_id": "9b5c09683815dc5282791b79",
