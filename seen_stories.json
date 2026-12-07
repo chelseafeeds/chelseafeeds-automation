@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-07T08:54:24.202874+00:00",
+  "updated_at": "2026-12-07T09:17:22.595066+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -190924,7 +190924,7 @@
       "event_id": "714cd3b8eb07298b26b1436e",
       "title": "The big calls Xabi Alonso got right as Chelsea thrash Liverpool in statement win",
       "first_seen_at": "2026-12-05T18:37:52.631426+00:00",
-      "last_seen_at": "2026-12-07T08:53:21.932922+00:00",
+      "last_seen_at": "2026-12-07T09:17:22.595066+00:00",
       "last_published_at": "2026-12-06T18:54:18+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -193797,7 +193797,7 @@
       "event_id": "58675b1c36eabbfef963ee28",
       "title": "Liverpool star who ‘looked like a child’ had ‘an awful day’ vs Chelsea – McManaman",
       "first_seen_at": "2026-12-06T09:21:04.043331+00:00",
-      "last_seen_at": "2026-12-07T08:51:24.504316+00:00",
+      "last_seen_at": "2026-12-07T09:16:06.758160+00:00",
       "last_published_at": "2026-12-06T09:19:42+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -194434,7 +194434,7 @@
       "event_id": "79ce74fadf6c658642f880cc",
       "title": "Chelsea's next five Premier League fixtures compared with Brighton, Bournemouth and Liverpool",
       "first_seen_at": "2026-12-06T11:11:04.487323+00:00",
-      "last_seen_at": "2026-12-07T08:53:21.932922+00:00",
+      "last_seen_at": "2026-12-07T09:17:22.595066+00:00",
       "last_published_at": "2026-12-06T11:00:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -194499,7 +194499,7 @@
       "event_id": "0eabc5a7d55c79f820ad2b50",
       "title": "Mark Schwarzer on what it’s like to play for Jose Mourinho",
       "first_seen_at": "2026-12-06T11:11:04.487323+00:00",
-      "last_seen_at": "2026-12-07T08:53:21.932922+00:00",
+      "last_seen_at": "2026-12-07T09:17:22.595066+00:00",
       "last_published_at": "2026-12-06T11:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -194629,7 +194629,7 @@
       "event_id": "8184430d0a7e77a3cdee0807",
       "title": "Palestra on the right attitude and his best Chelsea performance | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-06T11:12:31.332907+00:00",
-      "last_seen_at": "2026-12-07T08:53:21.932922+00:00",
+      "last_seen_at": "2026-12-07T09:17:22.595066+00:00",
       "last_published_at": "2026-12-06T11:00:05+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -195728,13 +195728,14 @@
       "event_id": "7ecaff2776eec8155240d07b",
       "title": "Premier League release 958-page Man City document as Arsenal, Chelsea and Spurs await next steps",
       "first_seen_at": "2026-12-06T14:13:05.410586+00:00",
-      "last_seen_at": "2026-12-07T08:51:24.504316+00:00",
+      "last_seen_at": "2026-12-07T09:16:06.758160+00:00",
       "last_published_at": "2026-12-06T13:40:07+00:00",
       "last_observation_count": 3,
       "publisher_domains": [
         "football.london",
         "msn.com",
-        "standard.co.uk"
+        "standard.co.uk",
+        "thesun.co.uk"
       ],
       "status": "published",
       "candidate_snapshot": {
@@ -195743,7 +195744,7 @@
         "story_type": "match_report",
         "team_scope": "mens_first_team_or_club",
         "published": "2026-12-06T13:40:07+00:00",
-        "best_summary": "The Premier League have published the Independent Commission's full decision on Manchester City in a 958-page document",
+        "best_summary": "THE FA Cup third round draw will take place TONIGHT - and the ball numbers have been confirmed. Manchester United, Arsenal, Liverpool and Chelsea are amongst the 20 Premier League sides entering the hat for the next stage of the iconic competition. Twenty-four clubs from the Championship, including 12 former winners, also join the 20...",
         "representative_title": "Premier League release 958-page Man City document as Arsenal, Chelsea and Spurs await next steps",
         "representative_url": "https://www.football.london/premier-league/premier-league-manchester-city-document-35005796",
         "representative_publisher": "football.london",
@@ -195778,22 +195779,40 @@
             "opponent_key": "arsenal",
             "fixture_key": "",
             "subject_key": ""
+          },
+          {
+            "title": "FA Cup 3rd round ball numbers: Man Utd, Arsenal, Liverpool and Chelsea in hat for TONIGHT’S huge draw",
+            "summary": "THE FA Cup third round draw will take place TONIGHT - and the ball numbers have been confirmed. Manchester United, Arsenal, Liverpool and Chelsea are amongst the 20 Premier League sides entering the hat for the next stage of the iconic competition. Twenty-four clubs from the Championship, including 12 former winners, also join the 20...",
+            "url": "https://www.thesun.co.uk/sport/41282172/fa-cup-3rd-round-draw-ball-numbers",
+            "publisher_domain": "thesun.co.uk",
+            "publisher_name_hint": null,
+            "source_feed": "The Sun Football",
+            "published": "2026-12-07T09:00:00+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "arsenal",
+            "fixture_key": "",
+            "subject_key": ""
           }
         ],
         "source_urls": [
           "https://www.football.london/premier-league/premier-league-manchester-city-document-35005796",
-          "https://www.standard.co.uk/sport/football/tottenham-chelsea-arsenal-fc-b1307897.html"
+          "https://www.standard.co.uk/sport/football/tottenham-chelsea-arsenal-fc-b1307897.html",
+          "https://www.thesun.co.uk/sport/41282172/fa-cup-3rd-round-draw-ball-numbers"
         ],
         "publisher_domains": [
           "football.london",
-          "standard.co.uk"
+          "standard.co.uk",
+          "thesun.co.uk"
         ],
         "source_feeds": [
           "Evening Standard Sport",
-          "Football London Chelsea"
+          "Football London Chelsea",
+          "The Sun Football"
         ],
-        "publisher_count": 2,
-        "observation_count": 2,
+        "publisher_count": 3,
+        "observation_count": 3,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
       "last_processed_at": "2026-12-06T14:34:53.724297+00:00",
@@ -195873,7 +195892,7 @@
       "event_id": "a858e4d7d675496c53b31eea",
       "title": "Lavia: We fought as one - the energy made us feel unstoppable | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-06T14:13:05.410586+00:00",
-      "last_seen_at": "2026-12-07T08:53:21.932922+00:00",
+      "last_seen_at": "2026-12-07T09:17:22.595066+00:00",
       "last_published_at": "2026-12-06T13:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -196296,13 +196315,14 @@
       "event_id": "16f51b33c856614108edd3c5",
       "title": "Chelsea: Romano makes Estevao January transfer claim – ‘I wouldn’t be surprised’",
       "first_seen_at": "2026-12-06T15:02:40.423008+00:00",
-      "last_seen_at": "2026-12-07T08:51:24.504316+00:00",
+      "last_seen_at": "2026-12-07T09:16:06.758160+00:00",
       "last_published_at": "2026-12-06T15:00:00+00:00",
       "last_observation_count": 4,
       "publisher_domains": [
         "caughtoffside.com",
         "football365.com",
         "msn.com",
+        "sports.yahoo.com",
         "squawka.com"
       ],
       "status": "scheduled",
@@ -196312,7 +196332,7 @@
         "story_type": "transfer_rumour",
         "team_scope": "mens_first_team_or_club",
         "published": "2026-12-06T14:59:18+00:00",
-        "best_summary": "Chelsea winger Estevao is set to stay at Stamford Bridge in January, according to Fabrizio Romano, after making key contributions recently.",
+        "best_summary": "Chelsea Transfer News: Estevao Staying Put Could Be a Turning PointChelsea have spent enough years looking over their shoulder, enough years mistaking noise for progress, and enough years trying to co...",
         "representative_title": "Chelsea: Romano makes Estevao January transfer claim – ‘I wouldn’t be surprised’",
         "representative_url": "https://www.football365.com/news/chelsea-romano-estevao-january-transfer-claim",
         "representative_publisher": "football365.com",
@@ -196332,20 +196352,38 @@
             "opponent_key": "",
             "fixture_key": "",
             "subject_key": "estevao"
+          },
+          {
+            "title": "Chelsea make key decision on starlet departure",
+            "summary": "Chelsea Transfer News: Estevao Staying Put Could Be a Turning PointChelsea have spent enough years looking over their shoulder, enough years mistaking noise for progress, and enough years trying to co...",
+            "url": "https://sports.yahoo.com/soccer/articles/chelsea-key-decision-starlet-departure-085000672.html",
+            "publisher_domain": "sports.yahoo.com",
+            "publisher_name_hint": "EPL Index",
+            "source_feed": "Yahoo Sports",
+            "published": "2026-12-07T08:50:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "transfer_rumour",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "estevao"
           }
         ],
         "source_urls": [
+          "https://sports.yahoo.com/soccer/articles/chelsea-key-decision-starlet-departure-085000672.html",
           "https://www.football365.com/news/chelsea-romano-estevao-january-transfer-claim"
         ],
         "publisher_domains": [
-          "football365.com"
+          "football365.com",
+          "sports.yahoo.com"
         ],
         "source_feeds": [
-          "Football365"
+          "Football365",
+          "Yahoo Sports"
         ],
-        "publisher_count": 1,
-        "observation_count": 1,
-        "corroboration_status": "single_publisher_observation"
+        "publisher_count": 2,
+        "observation_count": 2,
+        "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
       "last_processed_at": "2026-12-07T01:13:11.064114+00:00",
       "last_editorial_outcome": "draft_created_unpublished",
@@ -196424,12 +196462,13 @@
       "event_id": "84e45bc181165687dc076235",
       "title": "Premier League release 958-page Man City document as Arsenal, Chelsea and Spurs await next steps",
       "first_seen_at": "2026-12-06T15:26:09.240523+00:00",
-      "last_seen_at": "2026-12-07T08:53:21.932922+00:00",
+      "last_seen_at": "2026-12-07T09:17:22.595066+00:00",
       "last_published_at": "2026-12-06T13:40:07+00:00",
-      "last_observation_count": 2,
+      "last_observation_count": 3,
       "publisher_domains": [
         "football.london",
-        "standard.co.uk"
+        "standard.co.uk",
+        "thesun.co.uk"
       ],
       "status": "scheduled",
       "candidate_snapshot": {
@@ -196438,7 +196477,7 @@
         "story_type": "match_report",
         "team_scope": "mens_first_team_or_club",
         "published": "2026-12-06T13:40:07+00:00",
-        "best_summary": "The Premier League have published the Independent Commission's full decision on Manchester City in a 958-page document",
+        "best_summary": "THE FA Cup third round draw will take place TONIGHT - and the ball numbers have been confirmed. Manchester United, Arsenal, Liverpool and Chelsea are amongst the 20 Premier League sides entering the hat for the next stage of the iconic competition. Twenty-four clubs from the Championship, including 12 former winners, also join the 20...",
         "representative_title": "Premier League release 958-page Man City document as Arsenal, Chelsea and Spurs await next steps",
         "representative_url": "https://www.football.london/premier-league/premier-league-manchester-city-document-35005796",
         "representative_publisher": "football.london",
@@ -196473,22 +196512,40 @@
             "opponent_key": "arsenal",
             "fixture_key": "",
             "subject_key": ""
+          },
+          {
+            "title": "FA Cup 3rd round ball numbers: Man Utd, Arsenal, Liverpool and Chelsea in hat for TONIGHT’S huge draw",
+            "summary": "THE FA Cup third round draw will take place TONIGHT - and the ball numbers have been confirmed. Manchester United, Arsenal, Liverpool and Chelsea are amongst the 20 Premier League sides entering the hat for the next stage of the iconic competition. Twenty-four clubs from the Championship, including 12 former winners, also join the 20...",
+            "url": "https://www.thesun.co.uk/sport/41282172/fa-cup-3rd-round-draw-ball-numbers",
+            "publisher_domain": "thesun.co.uk",
+            "publisher_name_hint": "The Sun Football",
+            "source_feed": "The Sun Football",
+            "published": "2026-12-07T09:00:00+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "arsenal",
+            "fixture_key": "",
+            "subject_key": ""
           }
         ],
         "source_urls": [
           "https://www.football.london/premier-league/premier-league-manchester-city-document-35005796",
-          "https://www.standard.co.uk/sport/football/tottenham-chelsea-arsenal-fc-b1307897.html"
+          "https://www.standard.co.uk/sport/football/tottenham-chelsea-arsenal-fc-b1307897.html",
+          "https://www.thesun.co.uk/sport/41282172/fa-cup-3rd-round-draw-ball-numbers"
         ],
         "publisher_domains": [
           "football.london",
-          "standard.co.uk"
+          "standard.co.uk",
+          "thesun.co.uk"
         ],
         "source_feeds": [
           "Evening Standard Sport",
-          "Football London Chelsea"
+          "Football London Chelsea",
+          "The Sun Football"
         ],
-        "publisher_count": 2,
-        "observation_count": 2,
+        "publisher_count": 3,
+        "observation_count": 3,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
       "last_processed_at": "2026-12-06T16:18:07.047125+00:00",
@@ -196808,8 +196865,8 @@
       "event_id": "6b7da28d96faeac054af7d8d",
       "title": "Morgan Rogers slams 'ridiculous' Cole Palmer criticism as he reveals Chelsea crisis meeting",
       "first_seen_at": "2026-12-06T17:11:04.251074+00:00",
-      "last_seen_at": "2026-12-07T08:53:21.932922+00:00",
-      "last_published_at": "2026-12-06T09:00:00+00:00",
+      "last_seen_at": "2026-12-07T09:17:22.595066+00:00",
+      "last_published_at": "2026-12-06T17:00:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
         "mirror.co.uk"
@@ -196820,28 +196877,13 @@
         "title": "Morgan Rogers slams 'ridiculous' Cole Palmer criticism as he reveals Chelsea crisis meeting",
         "story_type": "general_news",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-06T09:00:00+00:00",
-        "best_summary": "Chelsea produced their best performance of the season to flatten Liverpool on Saturday - and Morgan Rogers has revealed that Xabi Alonso held a crisis meeting before the game ...",
+        "published": "2026-12-06T17:00:00+00:00",
+        "best_summary": "Chelsea produced their best performance of the season to flatten Liverpool on Saturday - and Morgan Rogers has revealed that Xabi Alonso held a crisis meeting before the game",
         "representative_title": "Morgan Rogers slams 'ridiculous' Cole Palmer criticism as he reveals Chelsea crisis meeting",
         "representative_url": "https://www.mirror.co.uk/sport/football/news/rogers-palmer-criticism-chelsea-meeting-37949719",
         "representative_publisher": "mirror.co.uk",
         "representative_publisher_type": "established_domain",
         "source_observations": [
-          {
-            "title": "Morgan Rogers slams 'ridiculous' Cole Palmer criticism as he reveals Chelsea crisis meeting",
-            "summary": "Chelsea produced their best performance of the season to flatten Liverpool on Saturday - and Morgan Rogers has revealed that Xabi Alonso held a crisis meeting before the game ...",
-            "url": "https://www.mirror.co.uk/sport/football/news/rogers-palmer-criticism-chelsea-meeting-37949719",
-            "publisher_domain": "mirror.co.uk",
-            "publisher_name_hint": "mirror.co.uk",
-            "source_feed": "Bing News discovery: Cole Palmer Chelsea",
-            "published": "2026-12-06T09:00:00+00:00",
-            "publisher_type": "established_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "general_news",
-            "opponent_key": "",
-            "fixture_key": "",
-            "subject_key": "cole_palmer"
-          },
           {
             "title": "Morgan Rogers slams 'ridiculous' Cole Palmer criticism as he reveals Chelsea crisis meeting",
             "summary": "Chelsea produced their best performance of the season to flatten Liverpool on Saturday - and Morgan Rogers has revealed that Xabi Alonso held a crisis meeting before the game",
@@ -196865,11 +196907,10 @@
           "mirror.co.uk"
         ],
         "source_feeds": [
-          "Bing News discovery: Cole Palmer Chelsea",
           "The Mirror Football"
         ],
         "publisher_count": 1,
-        "observation_count": 2,
+        "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
       "last_processed_at": "2026-12-06T19:52:56.676624+00:00",
@@ -196888,7 +196929,7 @@
       "event_id": "a950ecd1a027c06d893836cc",
       "title": "Inside the week that saw Xabi Alonso go from sackable to backable: How Spaniard turned Chelsea's form around, from 'aggression' emphasis to the important role of his substitutes",
       "first_seen_at": "2026-12-06T17:11:04.251074+00:00",
-      "last_seen_at": "2026-12-07T08:53:21.932922+00:00",
+      "last_seen_at": "2026-12-07T09:17:22.595066+00:00",
       "last_published_at": "2026-12-06T17:00:52+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -197008,7 +197049,7 @@
       "event_id": "359c5c9a6bfbbba347d189c7",
       "title": "Four in four: How Emmanuel Emegha has found his feet at Chelsea | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-06T17:13:00.397929+00:00",
-      "last_seen_at": "2026-12-07T08:53:21.932922+00:00",
+      "last_seen_at": "2026-12-07T09:17:22.595066+00:00",
       "last_published_at": "2026-12-06T17:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -197071,7 +197112,7 @@
       "event_id": "0d7e9d03db8bd6f5367791c8",
       "title": "Morgan Rogers issues staunch Cole Palmer defence amid Chelsea struggles: ‘Ridiculous’",
       "first_seen_at": "2026-12-06T18:31:01.033030+00:00",
-      "last_seen_at": "2026-12-07T08:53:21.932922+00:00",
+      "last_seen_at": "2026-12-07T09:17:22.595066+00:00",
       "last_published_at": "2026-12-06T18:16:39+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -197313,7 +197354,7 @@
       "event_id": "0ade62740658a076cbd0302c",
       "title": "Rogers in staunch Palmer defence amid Chelsea struggles: ‘Ridiculous’",
       "first_seen_at": "2026-12-06T18:57:21.605950+00:00",
-      "last_seen_at": "2026-12-07T08:53:21.932922+00:00",
+      "last_seen_at": "2026-12-07T09:17:22.595066+00:00",
       "last_published_at": "2026-12-06T10:16:39+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -197373,7 +197414,7 @@
       "event_id": "f12d5f55d8ce22b31cd692a8",
       "title": "'It's ridiculous!' - Morgan Rogers launches passionate defence of Cole Palmer amid growing Chelsea criticism",
       "first_seen_at": "2026-12-06T18:57:21.605950+00:00",
-      "last_seen_at": "2026-12-07T08:53:21.932922+00:00",
+      "last_seen_at": "2026-12-07T09:17:22.595066+00:00",
       "last_published_at": "2026-12-06T10:23:54+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -197493,7 +197534,7 @@
       "event_id": "117940c172d06b081c3c694b",
       "title": "‘We need to understand’ – Morgan Rogers reveals ‘ruthless’ clear-the-air talks paved way for Chelsea thumping Liverpool",
       "first_seen_at": "2026-12-06T19:26:05.336986+00:00",
-      "last_seen_at": "2026-12-07T08:53:21.932922+00:00",
+      "last_seen_at": "2026-12-07T09:17:22.595066+00:00",
       "last_published_at": "2026-12-06T19:01:05+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -197809,7 +197850,7 @@
       "event_id": "d7b2cc795b553699728516f9",
       "title": "Sources: Chelsea plan to accept offer for player booed by his own fans",
       "first_seen_at": "2026-12-06T20:24:21.298783+00:00",
-      "last_seen_at": "2026-12-07T08:53:21.932922+00:00",
+      "last_seen_at": "2026-12-07T09:17:22.595066+00:00",
       "last_published_at": "2026-12-06T10:59:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -198309,7 +198350,7 @@
       "event_id": "a5122c86e24aa00802d2279f",
       "title": "Chelsea lost their identity in BlueCo era, but this was something to buy into",
       "first_seen_at": "2026-12-07T05:16:33.723092+00:00",
-      "last_seen_at": "2026-12-07T08:53:21.932922+00:00",
+      "last_seen_at": "2026-12-07T09:17:22.595066+00:00",
       "last_published_at": "2026-12-06T21:09:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -198334,7 +198375,7 @@
             "url": "https://www.nytimes.com/athletic/7839006/2026/12/07/chelsea-liverpool-premier-league-analysis",
             "publisher_domain": "nytimes.com",
             "publisher_name_hint": "nytimes.com",
-            "source_feed": "Bing News discovery: \"Chelsea FC\" latest",
+            "source_feed": "Bing News discovery: Chelsea Champions League",
             "published": "2026-12-06T21:09:00+00:00",
             "publisher_type": "established_domain",
             "team_scope": "mens_first_team_or_club",
@@ -198351,7 +198392,7 @@
           "nytimes.com"
         ],
         "source_feeds": [
-          "Bing News discovery: \"Chelsea FC\" latest"
+          "Bing News discovery: Chelsea Champions League"
         ],
         "publisher_count": 1,
         "observation_count": 1,
@@ -198429,7 +198470,7 @@
       "event_id": "038fa0d7f07d8c6a590e71a9",
       "title": "Morgan Rogers defence on Cole Palmer amid growing Chelsea criticism",
       "first_seen_at": "2026-12-07T06:06:10.442479+00:00",
-      "last_seen_at": "2026-12-07T08:51:24.504316+00:00",
+      "last_seen_at": "2026-12-07T09:16:06.758160+00:00",
       "last_published_at": "2026-12-07T05:56:29+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -198489,7 +198530,7 @@
       "event_id": "ee41124bd50d2f000ad9baf6",
       "title": "Chelsea Diary: FA Cup, a derby at the Bridge and a trip to Man City | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-07T06:08:17.125145+00:00",
-      "last_seen_at": "2026-12-07T08:53:21.932922+00:00",
+      "last_seen_at": "2026-12-07T09:17:22.595066+00:00",
       "last_published_at": "2026-12-07T06:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -198616,7 +198657,7 @@
       "event_id": "6a59ed7e56664ec18656d04e",
       "title": "Ex-Premier League Referee Casts Verdict On Controversial Chelsea vs Liverpool VAR Calls",
       "first_seen_at": "2026-12-07T06:42:53.699615+00:00",
-      "last_seen_at": "2026-12-07T08:53:21.932922+00:00",
+      "last_seen_at": "2026-12-07T09:17:22.595066+00:00",
       "last_published_at": "2026-12-06T22:17:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -198796,7 +198837,7 @@
       "event_id": "2a6aeb5e7771321c9de46926",
       "title": "Late Brentford equaliser leaves Manchester City vulnerable before Chelsea’s Etihad visit",
       "first_seen_at": "2026-12-07T07:31:14.672098+00:00",
-      "last_seen_at": "2026-12-07T08:26:11.270897+00:00",
+      "last_seen_at": "2026-12-07T09:16:06.758160+00:00",
       "last_published_at": "2026-12-07T07:18:31+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -198856,7 +198897,7 @@
       "event_id": "b61446278b8bc5943ad55077",
       "title": "Transfer news LIVE: Arsenal offered Vinicius Jr; Nico Paz move; Man Utd want Chelsea target; Liverpool latest",
       "first_seen_at": "2026-12-07T07:31:14.672098+00:00",
-      "last_seen_at": "2026-12-07T08:53:21.932922+00:00",
+      "last_seen_at": "2026-12-07T09:17:22.595066+00:00",
       "last_published_at": "2026-12-07T07:27:05+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -198976,7 +199017,7 @@
       "event_id": "f4e9027cc731528cfc97fba0",
       "title": "Sources: How Chelsea players really feel about Xabi Alonso as whispers linger",
       "first_seen_at": "2026-12-07T07:56:12.381943+00:00",
-      "last_seen_at": "2026-12-07T08:51:24.504316+00:00",
+      "last_seen_at": "2026-12-07T09:16:06.758160+00:00",
       "last_published_at": "2026-12-07T07:50:59+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -199036,7 +199077,7 @@
       "event_id": "2e4707da90e478e1d26b7e46",
       "title": "Chelsea injury update: Joao Pedro, Maxence Lacroix, Jorrel Hato latest news and return dates",
       "first_seen_at": "2026-12-07T07:58:04.995978+00:00",
-      "last_seen_at": "2026-12-07T08:53:21.932922+00:00",
+      "last_seen_at": "2026-12-07T09:17:22.595066+00:00",
       "last_published_at": "2026-12-06T22:15:14+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -199175,7 +199216,7 @@
       "event_id": "d2ff217c42950a32b81e347c",
       "title": "Chelsea 3-0 Liverpool, Player Ratings: Season’s best collectively, individually",
       "first_seen_at": "2026-12-07T07:58:04.995978+00:00",
-      "last_seen_at": "2026-12-07T08:53:21.932922+00:00",
+      "last_seen_at": "2026-12-07T09:17:22.595066+00:00",
       "last_published_at": "2026-12-07T07:08:06+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -199295,7 +199336,7 @@
       "event_id": "991cd621f2c162390eeca559",
       "title": "‘Do not say that again!’ O’Hara shuts down Cundy’s Chelsea midfield claim",
       "first_seen_at": "2026-12-07T08:51:24.504316+00:00",
-      "last_seen_at": "2026-12-07T08:53:21.932922+00:00",
+      "last_seen_at": "2026-12-07T09:17:22.595066+00:00",
       "last_published_at": "2026-12-07T08:36:54+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -199355,7 +199396,7 @@
       "event_id": "c71901dffa52311507edc47e",
       "title": "Sources: How Chelsea players really feel about Xabi Alonso as whispers linger",
       "first_seen_at": "2026-12-07T08:53:21.932922+00:00",
-      "last_seen_at": "2026-12-07T08:53:21.932922+00:00",
+      "last_seen_at": "2026-12-07T09:17:22.595066+00:00",
       "last_published_at": "2026-12-06T23:50:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -199415,7 +199456,7 @@
       "event_id": "e55d9509cdab53abd334a265",
       "title": "Gossip: Chelsea intend to keep hold of Estevao",
       "first_seen_at": "2026-12-07T08:53:21.932922+00:00",
-      "last_seen_at": "2026-12-07T08:53:21.932922+00:00",
+      "last_seen_at": "2026-12-07T09:17:22.595066+00:00",
       "last_published_at": "2026-12-07T00:23:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -199458,6 +199499,126 @@
         ],
         "source_feeds": [
           "Bing News discovery: Chelsea transfer news"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "56145026b8c4d2bcacd8c7e2": {
+      "event_id": "56145026b8c4d2bcacd8c7e2",
+      "title": "Transfer news LIVE: Vinicius to Arsenal; Man Utd want Chelsea target",
+      "first_seen_at": "2026-12-07T09:17:22.595066+00:00",
+      "last_seen_at": "2026-12-07T09:17:22.595066+00:00",
+      "last_published_at": "2026-12-06T23:27:05+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "msn.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "56145026b8c4d2bcacd8c7e2",
+        "title": "Transfer news LIVE: Vinicius to Arsenal; Man Utd want Chelsea target",
+        "story_type": "transfer_rumour",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-06T23:27:05+00:00",
+        "best_summary": "Transfer news LIVE: Arsenal offered Vinicius Jr; Nico Paz move; Man Utd want Chelsea target; Liverpool latest - Follow the latest news, rumours and gossip as January window looms ...",
+        "representative_title": "Transfer news LIVE: Vinicius to Arsenal; Man Utd want Chelsea target",
+        "representative_url": "https://www.msn.com/en-gb/news/other/transfer-news-live-vinicius-to-arsenal-man-utd-want-chelsea-target/ar-AA2gzYC1",
+        "representative_publisher": "msn.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Transfer news LIVE: Vinicius to Arsenal; Man Utd want Chelsea target",
+            "summary": "Transfer news LIVE: Arsenal offered Vinicius Jr; Nico Paz move; Man Utd want Chelsea target; Liverpool latest - Follow the latest news, rumours and gossip as January window looms ...",
+            "url": "https://www.msn.com/en-gb/news/other/transfer-news-live-vinicius-to-arsenal-man-utd-want-chelsea-target/ar-AA2gzYC1",
+            "publisher_domain": "msn.com",
+            "publisher_name_hint": "msn.com",
+            "source_feed": "Bing News discovery: Chelsea transfer news",
+            "published": "2026-12-06T23:27:05+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "transfer_rumour",
+            "opponent_key": "arsenal",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.msn.com/en-gb/news/other/transfer-news-live-vinicius-to-arsenal-man-utd-want-chelsea-target/ar-AA2gzYC1"
+        ],
+        "publisher_domains": [
+          "msn.com"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Chelsea transfer news"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "efb889eba4adf33d50c26fa6": {
+      "event_id": "efb889eba4adf33d50c26fa6",
+      "title": "Chelsea make key decision on starlet departure",
+      "first_seen_at": "2026-12-07T09:17:22.595066+00:00",
+      "last_seen_at": "2026-12-07T09:17:22.595066+00:00",
+      "last_published_at": "2026-12-07T08:50:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "sports.yahoo.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "efb889eba4adf33d50c26fa6",
+        "title": "Chelsea make key decision on starlet departure",
+        "story_type": "transfer_rumour",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-07T08:50:00+00:00",
+        "best_summary": "Chelsea Transfer News: Estevao Staying Put Could Be a Turning PointChelsea have spent enough years looking over their shoulder, enough years mistaking noise for progress, and enough years trying to co...",
+        "representative_title": "Chelsea make key decision on starlet departure",
+        "representative_url": "https://sports.yahoo.com/soccer/articles/chelsea-key-decision-starlet-departure-085000672.html",
+        "representative_publisher": "sports.yahoo.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Chelsea make key decision on starlet departure",
+            "summary": "Chelsea Transfer News: Estevao Staying Put Could Be a Turning PointChelsea have spent enough years looking over their shoulder, enough years mistaking noise for progress, and enough years trying to co...",
+            "url": "https://sports.yahoo.com/soccer/articles/chelsea-key-decision-starlet-departure-085000672.html",
+            "publisher_domain": "sports.yahoo.com",
+            "publisher_name_hint": "Yahoo Sports",
+            "source_feed": "Yahoo Sports",
+            "published": "2026-12-07T08:50:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "transfer_rumour",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "estevao"
+          }
+        ],
+        "source_urls": [
+          "https://sports.yahoo.com/soccer/articles/chelsea-key-decision-starlet-departure-085000672.html"
+        ],
+        "publisher_domains": [
+          "sports.yahoo.com"
+        ],
+        "source_feeds": [
+          "Yahoo Sports"
         ],
         "publisher_count": 1,
         "observation_count": 1,
