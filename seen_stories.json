@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-07T23:40:32.985805+00:00",
+  "updated_at": "2026-12-07T23:40:57.681249+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -203274,7 +203274,7 @@
       "publisher_domains": [
         "bbc.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "8d5027d54d1fe097bff9be8a",
         "title": "Man Utd drawn away to Chelsea in FA Cup third round",
@@ -203322,7 +203322,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1097044514386414549",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/fa-cup-thirdround-clash-pits-manchester.html",
+      "scheduled_for_utc": "2026-12-07T23:42:53Z",
+      "last_blogger_status_updated_at": "2026-12-07T23:40:57.681229+00:00"
     },
     "a4f4f12f91f38764f5e0581b": {
       "event_id": "a4f4f12f91f38764f5e0581b",
