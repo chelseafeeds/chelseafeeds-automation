@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-07T18:51:25.232687+00:00",
+  "updated_at": "2026-12-07T18:51:59.335811+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -200460,7 +200460,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "cd1e7fada27d2e1da2b7c5ef",
         "title": "Kerkez handball, Van Dijk foul, Rogers VAR controversy - Chelsea vs Liverpool referee review",
@@ -200508,7 +200508,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7971147781168513960",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/simon-hoopers-decisions-dominate-talk.html",
+      "scheduled_for_utc": "2026-12-07T18:53:52Z",
+      "last_blogger_status_updated_at": "2026-12-07T18:51:59.335790+00:00"
     },
     "b45fde1c02f007b9aa4cd311": {
       "event_id": "b45fde1c02f007b9aa4cd311",
