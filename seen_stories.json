@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-07T00:48:28.826231+00:00",
+  "updated_at": "2026-12-07T00:48:49.877439+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -194308,7 +194308,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "199f23106f5ab8d8ddcda5c2",
         "title": "Transfer news LIVE: Arsenal step up Nico Paz pursuit; Man Utd want Bellingham; Chelsea, Liverpool latest",
@@ -194356,7 +194356,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1647468230751940724",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/manchester-uniteds-defensive-wishlist.html",
+      "scheduled_for_utc": "2026-12-07T00:50:45Z",
+      "last_blogger_status_updated_at": "2026-12-07T00:48:49.877387+00:00"
     },
     "17b7d07a9dc844e7285cb827": {
       "event_id": "17b7d07a9dc844e7285cb827",
