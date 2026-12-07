@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-07T18:16:35.043994+00:00",
+  "updated_at": "2026-12-07T18:17:12.743008+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -200942,7 +200942,7 @@
         "standard.co.uk",
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "73cead15c31f752efe3176bf",
         "title": "How Tottenham built on Chelsea win to suffocate Arsenal in north London derby",
@@ -201042,7 +201042,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5230476999860943564",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/tottenham-capitalise-on-chelsea-win-to.html",
+      "scheduled_for_utc": "2026-12-07T18:19:06Z",
+      "last_blogger_status_updated_at": "2026-12-07T18:17:12.742994+00:00"
     },
     "dee3fea78778538af07bcff2": {
       "event_id": "dee3fea78778538af07bcff2",
