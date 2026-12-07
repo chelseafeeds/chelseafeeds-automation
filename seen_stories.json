@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-07T17:10:47.033945+00:00",
+  "updated_at": "2026-12-07T17:11:10.054091+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -201751,7 +201751,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "591fc84580a7af7edbf65200",
         "title": "Vote for Moises Caicedo as Premier League Player of the Matchweek! | News | Official Site - Chelsea Football Club",
@@ -201800,7 +201800,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4243412862045023574",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-urges-fans-to-back.html",
+      "scheduled_for_utc": "2026-12-07T17:13:05Z",
+      "last_blogger_status_updated_at": "2026-12-07T17:11:10.054065+00:00"
     },
     "f34baf00e752ed0eea2614b2": {
       "event_id": "f34baf00e752ed0eea2614b2",
