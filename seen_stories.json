@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-07T10:23:48.795599+00:00",
+  "updated_at": "2026-12-07T10:24:18.239962+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -199444,7 +199444,7 @@
       "publisher_domains": [
         "bbc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "e55d9509cdab53abd334a265",
         "title": "Gossip: Chelsea intend to keep hold of Estevao",
@@ -199492,7 +199492,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7157147279024662637",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-determined-to-retain-estevao.html",
+      "scheduled_for_utc": "2026-12-07T10:26:14Z",
+      "last_blogger_status_updated_at": "2026-12-07T10:24:18.239945+00:00"
     },
     "56145026b8c4d2bcacd8c7e2": {
       "event_id": "56145026b8c4d2bcacd8c7e2",
