@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-07T01:13:11.064114+00:00",
+  "updated_at": "2026-12-07T01:13:32.871205+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -196304,7 +196304,7 @@
         "msn.com",
         "squawka.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "16f51b33c856614108edd3c5",
         "title": "Chelsea make Estevao transfer decision as Xabi Alonso blocks January exit",
@@ -196403,7 +196403,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3883208459513109257",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/romano-says-estevao-will-stay-in.html",
+      "scheduled_for_utc": "2026-12-07T01:15:29Z",
+      "last_blogger_status_updated_at": "2026-12-07T01:13:32.871181+00:00"
     },
     "c0e61897461dbe436f2c9638": {
       "event_id": "c0e61897461dbe436f2c9638",
