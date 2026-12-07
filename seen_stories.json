@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-07T20:54:26.594216+00:00",
+  "updated_at": "2026-12-07T20:54:54.625077+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -202778,7 +202778,7 @@
       "publisher_domains": [
         "skysports.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "5fe3a3987ea3e30366f16b1a",
         "title": "Man Utd face trip to Chelsea in FA Cup third round",
@@ -202826,7 +202826,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7032537334530633530",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/fa-cup-thirdround-draw-pits-manchester.html",
+      "scheduled_for_utc": "2026-12-07T20:56:47Z",
+      "last_blogger_status_updated_at": "2026-12-07T20:54:54.625051+00:00"
     },
     "04ab4c13b021cf8c8d007967": {
       "event_id": "04ab4c13b021cf8c8d007967",
