@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-07T20:24:09.322942+00:00",
+  "updated_at": "2026-12-07T20:24:43.494064+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -200981,7 +200981,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "48b11c7e70b848187d0e1d2d",
         "title": "Chelsea and Liverpool get new review on FIVE huge referee decisions in chaotic clash",
@@ -201029,7 +201029,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4977958859534122911",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-3-0-triumph-over-liverpool.html",
+      "scheduled_for_utc": "2026-12-07T20:26:34Z",
+      "last_blogger_status_updated_at": "2026-12-07T20:24:39.382960+00:00"
     },
     "73cead15c31f752efe3176bf": {
       "event_id": "73cead15c31f752efe3176bf",
@@ -202692,7 +202697,7 @@
       "publisher_domains": [
         "mirror.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "6934b42995bbd3bc394a4414",
         "title": "FA Cup third round draw in full as Man Utd pitted against Chelsea in huge clash",
@@ -202740,7 +202745,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "9221276627230869661",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-drawn-against-manchester-united.html",
+      "scheduled_for_utc": "2026-12-07T20:28:34Z",
+      "last_blogger_status_updated_at": "2026-12-07T20:24:43.494039+00:00"
     },
     "5fe3a3987ea3e30366f16b1a": {
       "event_id": "5fe3a3987ea3e30366f16b1a",
