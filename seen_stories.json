@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-07T08:53:58.201486+00:00",
+  "updated_at": "2026-12-07T08:54:24.202874+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -198495,7 +198495,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "ee41124bd50d2f000ad9baf6",
         "title": "Chelsea Diary: FA Cup, a derby at the Bridge and a trip to Man City | News | Official Site - Chelsea Football Club",
@@ -198544,7 +198544,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4194828852783745316",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-upcoming-fa-cup-tie-west.html",
+      "scheduled_for_utc": "2026-12-07T08:56:20Z",
+      "last_blogger_status_updated_at": "2026-12-07T08:54:24.202855+00:00"
     },
     "22436f817ecaf61be223f126": {
       "event_id": "22436f817ecaf61be223f126",
