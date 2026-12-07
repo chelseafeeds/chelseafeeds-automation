@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-07T07:58:36.450663+00:00",
+  "updated_at": "2026-12-07T07:58:58.732731+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -192985,7 +192985,7 @@
         "caughtoffside.com",
         "chelsea.news"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "6d91f429469e25d894e97284",
         "title": "Chelsea outclass 10-man Liverpool 3-0 for Alonso’s first back-to-back home league wins",
@@ -193033,7 +193033,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3049930920716637710",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-december-diary-fa-cup-tie-west.html",
+      "scheduled_for_utc": "2026-12-07T08:00:54Z",
+      "last_blogger_status_updated_at": "2026-12-07T07:58:58.732708+00:00"
     },
     "75a468062e90b3787f78a653": {
       "event_id": "75a468062e90b3787f78a653",
