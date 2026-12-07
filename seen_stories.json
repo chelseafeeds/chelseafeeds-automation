@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-07T22:39:26.665453+00:00",
+  "updated_at": "2026-12-07T22:39:57.093670+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -203727,7 +203727,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "18f8edd5b82aaf2c5b6ebc2b",
         "title": "Ex-refs chief 'gobsmacked' as controversial Chelsea vs Liverpool footage re-analysed",
@@ -203775,7 +203775,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "94336862229354431",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/exreferee-chief-shocked-by-fresh-look.html",
+      "scheduled_for_utc": "2026-12-07T22:41:50Z",
+      "last_blogger_status_updated_at": "2026-12-07T22:39:57.093647+00:00"
     },
     "76c594d33761666220ccdcf2": {
       "event_id": "76c594d33761666220ccdcf2",
