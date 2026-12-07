@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-07T20:23:24.153155+00:00",
+  "updated_at": "2026-12-07T20:24:09.322942+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -200981,7 +200981,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "48b11c7e70b848187d0e1d2d",
         "title": "Chelsea and Liverpool get new review on FIVE huge referee decisions in chaotic clash",
@@ -201023,9 +201023,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-07T20:24:09.322942+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Chelsea and Liverpool get new review on FIVE huge referee decisions in chaotic clash",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
@@ -202692,7 +202692,7 @@
       "publisher_domains": [
         "mirror.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "6934b42995bbd3bc394a4414",
         "title": "FA Cup third round draw in full as Man Utd pitted against Chelsea in huge clash",
@@ -202734,9 +202734,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-07T20:24:09.322942+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "FA Cup third round draw in full as Man Utd pitted against Chelsea in huge clash",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
