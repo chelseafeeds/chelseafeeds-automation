@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-07T13:48:39.465731+00:00",
+  "updated_at": "2026-12-07T13:49:00.370759+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -200581,7 +200581,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "9d76a360afef8dfd5efdeb71",
         "title": "Romeo Lavia screams at Chelsea star in Liverpool win as Xabi Alonso given Reece James boost",
@@ -200645,7 +200645,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2086098245405285827",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-crush-liverpool-3-0-as-alonsos.html",
+      "scheduled_for_utc": "2026-12-07T13:50:55Z",
+      "last_blogger_status_updated_at": "2026-12-07T13:49:00.370741+00:00"
     },
     "4d49db9d31261353d4d5c89e": {
       "event_id": "4d49db9d31261353d4d5c89e",
