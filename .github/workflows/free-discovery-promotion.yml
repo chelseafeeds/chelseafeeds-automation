@@ -6,6 +6,11 @@ on:
     workflows: ["ChelseaFeeds Auto Schedule Editorial Batch"]
     types: [completed]
     branches: [main]
+  push:
+    branches: [main]
+    paths:
+      - "free_discovery_promotion.py"
+      - ".github/workflows/free-discovery-promotion.yml"
   pull_request:
     branches: [main]
     paths:
@@ -29,7 +34,7 @@ concurrency:
 
 jobs:
   discover-and-promote:
-    if: github.event_name == 'pull_request' || github.event_name == 'workflow_dispatch' || (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion != 'cancelled')
+    if: github.event_name == 'pull_request' || github.event_name == 'push' || github.event_name == 'workflow_dispatch' || (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion != 'cancelled')
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -55,7 +60,7 @@ jobs:
           python free_discovery_promotion.py --self-test
 
       - name: Inspect scheduler logs and promote verified public articles
-        if: github.event_name != 'pull_request'
+        if: github.event_name != 'pull_request' && github.event_name != 'push'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
@@ -83,7 +88,7 @@ jobs:
           fi
 
       - name: Upload discovery and promotion report
-        if: always() && github.event_name != 'pull_request'
+        if: always() && github.event_name != 'pull_request' && github.event_name != 'push'
         uses: actions/upload-artifact@v4
         with:
           name: chelseafeeds-discovery-promotion-report
