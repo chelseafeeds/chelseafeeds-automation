@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-07T21:31:42.407573+00:00",
+  "updated_at": "2026-12-07T21:32:08.806558+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -202827,7 +202827,7 @@
       "publisher_domains": [
         "skysports.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "04ab4c13b021cf8c8d007967",
         "title": "Man Utd face trip to Chelsea in FA Cup third round",
@@ -202875,7 +202875,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8358858428563473192",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/manchester-united-drawn-away-to-chelsea.html",
+      "scheduled_for_utc": "2026-12-07T21:34:04Z",
+      "last_blogger_status_updated_at": "2026-12-07T21:32:08.806532+00:00"
     },
     "eb68fa50bf5a23ca50293293": {
       "event_id": "eb68fa50bf5a23ca50293293",
