@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-08T02:34:43.060512+00:00",
+  "updated_at": "2026-12-08T02:35:21.586464+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -202056,7 +202056,7 @@
       "publisher_domains": [
         "mirror.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "f34baf00e752ed0eea2614b2",
         "title": "Why Liverpool failed to do themselves justice vs Chelsea and the part Andoni Iraola played",
@@ -202098,9 +202098,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-08T02:35:21.586464+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Why Liverpool failed to do themselves justice vs Chelsea and the part Andoni Iraola played",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
@@ -202237,7 +202237,7 @@
         "football.london",
         "nytimes.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "1547fb802a2ec56cde5fce9b",
         "title": "FA Cup third round draw: Chelsea to play Manchester United, Nottingham Forest host Liverpool",
@@ -202279,9 +202279,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-08T02:35:21.586464+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "FA Cup third round draw: Chelsea to play Manchester United, Nottingham Forest host Liverpool",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
