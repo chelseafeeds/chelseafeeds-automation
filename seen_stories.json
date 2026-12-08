@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-08T18:01:15.605353+00:00",
+  "updated_at": "2026-12-08T18:56:30.271772+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -207709,7 +207709,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "a834ff54f4e80f58fd03f651",
         "title": "Emi Martinez reveals Chelsea timeline after summer transfer as Mike Penders waits for opportunity",
@@ -207751,9 +207751,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-08T18:56:30.271772+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Emi Martinez reveals Chelsea timeline after summer transfer as Mike Penders waits for opportunity",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
@@ -208975,7 +208975,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "26cb46dcf43aed0442112155",
         "title": "Emi Martinez ‘popped champagne’ to celebrate Chelsea move as goalkeeper slams ‘horrible’ Birmingham",
@@ -209017,9 +209017,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-08T18:56:30.271772+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Emi Martinez ‘popped champagne’ to celebrate Chelsea move as goalkeeper slams ‘horrible’ Birmingham",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
