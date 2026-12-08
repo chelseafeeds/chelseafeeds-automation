@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-08T21:01:14.502144+00:00",
+  "updated_at": "2026-12-08T21:02:24.079611+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -203211,7 +203211,7 @@
       "event_id": "db70dfe288490106c0a56e10",
       "title": "Chelsea to face Man United as six all-Premier League ties made in FA Cup third round draw",
       "first_seen_at": "2026-12-07T20:21:40.882767+00:00",
-      "last_seen_at": "2026-12-08T20:11:43.043316+00:00",
+      "last_seen_at": "2026-12-08T21:02:24.079611+00:00",
       "last_published_at": "2026-12-07T21:46:01+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -203277,7 +203277,7 @@
       "event_id": "2a49e7d48f4026989693c853",
       "title": "FA Cup third round draw: Mauricio Pochettino to return to Stamford Bridge as Man United land Chelsea, non-league Barrow earn trip to Premier League side - and Man City gifted easy tie",
       "first_seen_at": "2026-12-07T20:21:40.882767+00:00",
-      "last_seen_at": "2026-12-08T20:11:43.043316+00:00",
+      "last_seen_at": "2026-12-08T21:02:24.079611+00:00",
       "last_published_at": "2026-12-08T00:28:55+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -204124,7 +204124,7 @@
       "event_id": "fd6b506407f076661224b62e",
       "title": "Man City dealt new injury worry ahead of Chelsea clash after squad announcement",
       "first_seen_at": "2026-12-07T21:29:14.722404+00:00",
-      "last_seen_at": "2026-12-08T20:11:43.043316+00:00",
+      "last_seen_at": "2026-12-08T21:02:24.079611+00:00",
       "last_published_at": "2026-12-07T21:06:39+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -205536,16 +205536,17 @@
     },
     "0cbcc16e6ee003b5f5261f18": {
       "event_id": "0cbcc16e6ee003b5f5261f18",
-      "title": "Chelsea draw huge FA Cup clash as Arsenal and Tottenham land dream ties",
+      "title": "FA Cup third round draw in full: Arsenal handed away tie, Chelsea face Man Utd as Tottenham get Mansfield",
       "first_seen_at": "2026-12-08T03:02:00.493319+00:00",
-      "last_seen_at": "2026-12-08T20:10:03.802615+00:00",
-      "last_published_at": "2026-12-07T20:11:09+00:00",
+      "last_seen_at": "2026-12-08T21:00:41.364384+00:00",
+      "last_published_at": "2026-12-07T21:22:02+00:00",
       "last_observation_count": 8,
       "publisher_domains": [
         "football-italia.net",
         "football.london",
         "football365.com",
         "independent.co.uk",
+        "sports.yahoo.com",
         "standard.co.uk",
         "talksport.com",
         "thefalse9.com",
@@ -205554,25 +205555,25 @@
       "status": "published",
       "candidate_snapshot": {
         "event_id": "0cbcc16e6ee003b5f5261f18",
-        "title": "Chelsea draw huge FA Cup clash as Arsenal and Tottenham land dream ties",
+        "title": "FA Cup third round draw in full: Arsenal handed away tie, Chelsea face Man Utd as Tottenham get Mansfield",
         "story_type": "match_report",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-07T20:11:09+00:00",
-        "best_summary": "Arsenal, Chelsea and Tottenham have discovered their opponents for the FA Cup third round",
-        "representative_title": "Chelsea draw huge FA Cup clash as Arsenal and Tottenham land dream ties",
-        "representative_url": "https://www.football.london/premier-league/fa-cup-draw-live-third-35020281",
-        "representative_publisher": "football.london",
+        "published": "2026-12-07T21:22:02+00:00",
+        "best_summary": "Leeds United have watched Shakhtar Donetsk’s Brazil internationals Alisson Santana and Marlon Gomes at several Champions League matches at Stamford Bridge, according to GIVEMESPORT.Arsenal and Evert...",
+        "representative_title": "FA Cup third round draw in full: Arsenal handed away tie, Chelsea face Man Utd as Tottenham get Mansfield",
+        "representative_url": "https://www.standard.co.uk/sport/football/fa-cup-third-round-draw-arsenal-fc-chelsea-man-utd-b1308052.html",
+        "representative_publisher": "standard.co.uk",
         "representative_publisher_type": "established_domain",
         "source_observations": [
           {
-            "title": "Chelsea draw huge FA Cup clash as Arsenal and Tottenham land dream ties",
-            "summary": "Arsenal, Chelsea and Tottenham have discovered their opponents for the FA Cup third round",
-            "url": "https://www.football.london/premier-league/fa-cup-draw-live-third-35020281",
-            "publisher_domain": "football.london",
-            "publisher_name_hint": null,
-            "source_feed": "Football London Chelsea",
-            "published": "2026-12-07T20:11:09+00:00",
-            "publisher_type": "established_domain",
+            "title": "Leeds United Track £50m Brazilian Dribbler: Can Farke Even Use Him?",
+            "summary": "Leeds United have watched Shakhtar Donetsk’s Brazil internationals Alisson Santana and Marlon Gomes at several Champions League matches at Stamford Bridge, according to GIVEMESPORT.Arsenal and Evert...",
+            "url": "https://sports.yahoo.com/soccer/articles/leeds-united-track-50m-brazilian-204500540.html",
+            "publisher_domain": "sports.yahoo.com",
+            "publisher_name_hint": "The 4th Official",
+            "source_feed": "Yahoo Sports",
+            "published": "2026-12-08T20:45:00+00:00",
+            "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "match_report",
             "opponent_key": "arsenal",
@@ -205596,16 +205597,16 @@
           }
         ],
         "source_urls": [
-          "https://www.football.london/premier-league/fa-cup-draw-live-third-35020281",
+          "https://sports.yahoo.com/soccer/articles/leeds-united-track-50m-brazilian-204500540.html",
           "https://www.standard.co.uk/sport/football/fa-cup-third-round-draw-arsenal-fc-chelsea-man-utd-b1308052.html"
         ],
         "publisher_domains": [
-          "football.london",
+          "sports.yahoo.com",
           "standard.co.uk"
         ],
         "source_feeds": [
           "Evening Standard Sport",
-          "Football London Chelsea"
+          "Yahoo Sports"
         ],
         "publisher_count": 2,
         "observation_count": 2,
@@ -205748,7 +205749,7 @@
       "event_id": "71c67fe97e09d9660f722242",
       "title": "Chelsea to face Manchester United in third round of FA Cup",
       "first_seen_at": "2026-12-08T04:55:03.726227+00:00",
-      "last_seen_at": "2026-12-08T20:11:43.043316+00:00",
+      "last_seen_at": "2026-12-08T21:02:24.079611+00:00",
       "last_published_at": "2026-12-08T04:34:05+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -205808,7 +205809,7 @@
       "event_id": "dd152c32491183b5c53b4fde",
       "title": "Chelsea ripped through Liverpool and Man United turned up. Who won the Premier League weekend?",
       "first_seen_at": "2026-12-08T05:17:01.080073+00:00",
-      "last_seen_at": "2026-12-08T20:11:43.043316+00:00",
+      "last_seen_at": "2026-12-08T21:02:24.079611+00:00",
       "last_published_at": "2026-12-07T21:13:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -205870,7 +205871,7 @@
       "event_id": "daa43e64b67ac5223bae7223",
       "title": "Xabi Alonso urges Chelsea to sign Como star Jacobo Ramon",
       "first_seen_at": "2026-12-08T05:58:23.228384+00:00",
-      "last_seen_at": "2026-12-08T20:10:03.802615+00:00",
+      "last_seen_at": "2026-12-08T21:00:41.364384+00:00",
       "last_published_at": "2026-12-08T05:34:47+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -205930,7 +205931,7 @@
       "event_id": "eaf15898e1737177c0fb547b",
       "title": "“I need time” – Chelsea player aims for more after best performance yet",
       "first_seen_at": "2026-12-08T06:00:46.409243+00:00",
-      "last_seen_at": "2026-12-08T20:10:03.802615+00:00",
+      "last_seen_at": "2026-12-08T21:00:41.364384+00:00",
       "last_published_at": "2026-12-08T06:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -206110,7 +206111,7 @@
       "event_id": "00a4034cae1bcaee519977aa",
       "title": "Full 958-page City ruling says executives misled Commission days before Chelsea visit",
       "first_seen_at": "2026-12-08T06:24:19.575987+00:00",
-      "last_seen_at": "2026-12-08T20:10:03.802615+00:00",
+      "last_seen_at": "2026-12-08T21:00:41.364384+00:00",
       "last_published_at": "2026-12-08T09:08:34+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -206176,7 +206177,7 @@
       "event_id": "5af75d458b89476b788834f9",
       "title": "Chelsea could be helped in January transfer window as Xabi Alonso given crucial £47m boost",
       "first_seen_at": "2026-12-08T07:17:34.775550+00:00",
-      "last_seen_at": "2026-12-08T20:11:43.043316+00:00",
+      "last_seen_at": "2026-12-08T21:02:24.079611+00:00",
       "last_published_at": "2026-12-08T07:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -206236,7 +206237,7 @@
       "event_id": "760884ca2e73df94b893d802",
       "title": "Transfer news LIVE: Shock Arsenal striker target; Man Utd deal close; Chelsea, Liverpool latest",
       "first_seen_at": "2026-12-08T07:17:34.775550+00:00",
-      "last_seen_at": "2026-12-08T20:11:43.043316+00:00",
+      "last_seen_at": "2026-12-08T21:02:24.079611+00:00",
       "last_published_at": "2026-12-08T18:44:12+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -206656,7 +206657,7 @@
       "event_id": "04e5501f5dcf140c0d5ba2ba",
       "title": "Chelsea could be helped in January transfer window as Xabi Alonso given crucial £47m boost",
       "first_seen_at": "2026-12-08T07:54:56.858003+00:00",
-      "last_seen_at": "2026-12-08T20:11:43.043316+00:00",
+      "last_seen_at": "2026-12-08T21:02:24.079611+00:00",
       "last_published_at": "2026-12-07T23:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -206669,7 +206670,7 @@
         "story_type": "transfer_rumour",
         "team_scope": "mens_first_team_or_club",
         "published": "2026-12-07T23:00:00+00:00",
-        "best_summary": "Xabi Alonso made a popular decision on Saturday afternoon in his defence and Chelsea reaped the rewards in a convincing 3-0 victory over Liverpool ...",
+        "best_summary": "Xabi Alonso made a popular decision on Saturday afternoon in his defence and Chelsea reaped the rewards in a convincing 3-0 victory over Liverpool",
         "representative_title": "Chelsea could be helped in January transfer window as Xabi Alonso given crucial £47m boost",
         "representative_url": "https://www.msn.com/en-gb/sport/football/chelsea-could-be-helped-in-january-transfer-window-as-xabi-alonso-given-crucial-47m-boost/ar-AA2j4ZOq",
         "representative_publisher": "msn.com",
@@ -206677,7 +206678,7 @@
         "source_observations": [
           {
             "title": "Chelsea could be helped in January transfer window as Xabi Alonso given crucial £47m boost",
-            "summary": "Xabi Alonso made a popular decision on Saturday afternoon in his defence and Chelsea reaped the rewards in a convincing 3-0 victory over Liverpool ...",
+            "summary": "Xabi Alonso made a popular decision on Saturday afternoon in his defence and Chelsea reaped the rewards in a convincing 3-0 victory over Liverpool",
             "url": "https://www.msn.com/en-gb/sport/football/chelsea-could-be-helped-in-january-transfer-window-as-xabi-alonso-given-crucial-47m-boost/ar-AA2j4ZOq",
             "publisher_domain": "msn.com",
             "publisher_name_hint": "msn.com",
@@ -206896,7 +206897,7 @@
       "event_id": "ff5f810039debcbe64c1c866",
       "title": "The Big Chelsea Crossword",
       "first_seen_at": "2026-12-08T08:42:20.752804+00:00",
-      "last_seen_at": "2026-12-08T20:11:43.043316+00:00",
+      "last_seen_at": "2026-12-08T21:02:24.079611+00:00",
       "last_published_at": "2026-12-08T08:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -206958,7 +206959,7 @@
       "event_id": "62ef47952613d776f8467faa",
       "title": "Emegha pleased to repay the fans with goals | News | Official Site - Chelsea Official Site",
       "first_seen_at": "2026-12-08T08:43:54.677234+00:00",
-      "last_seen_at": "2026-12-08T20:11:43.043316+00:00",
+      "last_seen_at": "2026-12-08T21:02:24.079611+00:00",
       "last_published_at": "2026-12-08T08:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -207100,8 +207101,8 @@
       "event_id": "ffb77b5d1b2c257f981701a0",
       "title": "Transfer news LIVE: Shock Arsenal striker target; Man Utd deal close; Chelsea, Liverpool latest",
       "first_seen_at": "2026-12-08T08:57:43.590836+00:00",
-      "last_seen_at": "2026-12-08T20:11:43.043316+00:00",
-      "last_published_at": "2026-12-08T10:44:00+00:00",
+      "last_seen_at": "2026-12-08T21:02:24.079611+00:00",
+      "last_published_at": "2026-12-08T12:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
         "standard.co.uk"
@@ -207112,7 +207113,7 @@
         "title": "Transfer news LIVE: Shock Arsenal striker target; Man Utd deal close; Chelsea, Liverpool latest",
         "story_type": "transfer_rumour",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-08T10:44:00+00:00",
+        "published": "2026-12-08T12:00:00+00:00",
         "best_summary": "Manchester United are looking to sign at least one defender and a striker in January. Calvin Bassey, Jarrad Branthwaite, David Raum, Alejandro Balde and Maxi Araujo are among their defensive options, ...",
         "representative_title": "Transfer news LIVE: Shock Arsenal striker target; Man Utd deal close; Chelsea, Liverpool latest",
         "representative_url": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-chelsea-man-utd-liverpool-cisse-raum-b1303142.html?page=2",
@@ -207126,7 +207127,7 @@
             "publisher_domain": "standard.co.uk",
             "publisher_name_hint": "standard.co.uk",
             "source_feed": "Bing News discovery: Chelsea transfer news",
-            "published": "2026-12-08T10:44:00+00:00",
+            "published": "2026-12-08T12:00:00+00:00",
             "publisher_type": "established_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "transfer_rumour",
@@ -207158,8 +207159,7 @@
       "blogger_status": "scheduled",
       "blogger_post_id": "1288174261133181100",
       "blogger_post_url": "https://www.chelseafeeds.com/2026/12/transfer-news-live-shock-arsenal.html",
-      "scheduled_for_utc": "2026-12-08T21:05:05Z",
-      "last_blogger_status_updated_at": "2026-12-08T21:01:14.502120+00:00"
+      "scheduled_for_utc": "2026-12-08T21:05:05Z"
     },
     "c955f6c187c5ee355a34c3e0": {
       "event_id": "c955f6c187c5ee355a34c3e0",
@@ -207590,7 +207590,7 @@
       "event_id": "31e1ead71ab82e8441ebee78",
       "title": "Osagie ready for MK Dons test as Cobham Next Gen target EFL Trophy progress | News | Official Site - Chelsea Official Site",
       "first_seen_at": "2026-12-08T10:58:25.411705+00:00",
-      "last_seen_at": "2026-12-08T20:11:43.043316+00:00",
+      "last_seen_at": "2026-12-08T21:02:24.079611+00:00",
       "last_published_at": "2026-12-08T10:35:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -207715,7 +207715,7 @@
       "event_id": "a834ff54f4e80f58fd03f651",
       "title": "Emi Martinez reveals Chelsea timeline after summer transfer as Mike Penders waits for opportunity",
       "first_seen_at": "2026-12-08T12:00:25.621908+00:00",
-      "last_seen_at": "2026-12-08T20:11:43.043316+00:00",
+      "last_seen_at": "2026-12-08T21:02:24.079611+00:00",
       "last_published_at": "2026-12-08T11:25:12+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -207779,7 +207779,7 @@
       "event_id": "af2372af6623aa4ff9e2016c",
       "title": "“I promised myself…” – New Chelsea fan favourite on reacting to first setback",
       "first_seen_at": "2026-12-08T12:00:25.621908+00:00",
-      "last_seen_at": "2026-12-08T20:10:03.802615+00:00",
+      "last_seen_at": "2026-12-08T21:00:41.364384+00:00",
       "last_published_at": "2026-12-08T11:29:04+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -207899,7 +207899,7 @@
       "event_id": "b8ab25f65ac682dc3cf81ad4",
       "title": "How to get Chelsea vs Aston Villa tickets: Premier League prices, fixture information, last-minute sales & more",
       "first_seen_at": "2026-12-08T12:02:10.429667+00:00",
-      "last_seen_at": "2026-12-08T19:02:37.095067+00:00",
+      "last_seen_at": "2026-12-08T21:02:24.079611+00:00",
       "last_published_at": "2026-12-08T03:46:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -207924,7 +207924,7 @@
             "url": "https://www.goal.com/en-us/tickets-travel/match/chelsea-aston-villa-tickets/A~blte948bb2def0e1290",
             "publisher_domain": "goal.com",
             "publisher_name_hint": "goal.com",
-            "source_feed": "Bing News discovery: Chelsea Premier League",
+            "source_feed": "Bing News discovery: Chelsea fixtures results",
             "published": "2026-12-08T03:46:00+00:00",
             "publisher_type": "established_domain",
             "team_scope": "mens_first_team_or_club",
@@ -207941,7 +207941,7 @@
           "goal.com"
         ],
         "source_feeds": [
-          "Bing News discovery: Chelsea Premier League"
+          "Bing News discovery: Chelsea fixtures results"
         ],
         "publisher_count": 1,
         "observation_count": 1,
@@ -208085,7 +208085,7 @@
       "event_id": "308a72e507041237bbd78bd3",
       "title": "Lacroix explains how his faith helps him through tough times | News | Official Site - Chelsea Official Site",
       "first_seen_at": "2026-12-08T12:23:29.447492+00:00",
-      "last_seen_at": "2026-12-08T20:11:43.043316+00:00",
+      "last_seen_at": "2026-12-08T21:02:24.079611+00:00",
       "last_published_at": "2026-12-08T12:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -208150,7 +208150,7 @@
       "event_id": "0e9d64ff1dee0e7145b64f8d",
       "title": "Xabi Alonso handed crucial Chelsea injury boost before Man City but six stars miss training",
       "first_seen_at": "2026-12-08T13:21:07.365522+00:00",
-      "last_seen_at": "2026-12-08T20:11:43.043316+00:00",
+      "last_seen_at": "2026-12-08T21:02:24.079611+00:00",
       "last_published_at": "2026-12-08T12:26:31+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -208391,7 +208391,7 @@
       "event_id": "1f016f28780ec0cf409fe3ba",
       "title": "Chelsea handed surprise Maxence Lacroix injury boost amid Joao Pedro update",
       "first_seen_at": "2026-12-08T13:22:24.563068+00:00",
-      "last_seen_at": "2026-12-08T20:11:43.043316+00:00",
+      "last_seen_at": "2026-12-08T21:02:24.079611+00:00",
       "last_published_at": "2026-12-08T04:28:30+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -208474,7 +208474,7 @@
       "event_id": "e0b94b5e3e427eaecb972120",
       "title": "Chelsea welcome regular starter back to training after injury",
       "first_seen_at": "2026-12-08T13:47:47.561617+00:00",
-      "last_seen_at": "2026-12-08T20:10:03.802615+00:00",
+      "last_seen_at": "2026-12-08T21:00:41.364384+00:00",
       "last_published_at": "2026-12-08T13:24:30+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -208534,7 +208534,7 @@
       "event_id": "83d19d6619beb51836c6d3d9",
       "title": "Ex-Chelsea chief linked with Mauricio Pochettino reunion at Man United closes in on Saudi move as hunt for Jason Wilcox's successor goes on",
       "first_seen_at": "2026-12-08T13:47:47.561617+00:00",
-      "last_seen_at": "2026-12-08T20:11:43.043316+00:00",
+      "last_seen_at": "2026-12-08T21:02:24.079611+00:00",
       "last_published_at": "2026-12-08T13:28:35+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -208854,8 +208854,8 @@
       "event_id": "96e847ca9b432fe1612b3556",
       "title": "Moises Caicedo wins Premier League award | News | Official Site - Chelsea Official Site",
       "first_seen_at": "2026-12-08T14:43:59.753418+00:00",
-      "last_seen_at": "2026-12-08T20:11:43.043316+00:00",
-      "last_published_at": "2026-12-08T13:50:00+00:00",
+      "last_seen_at": "2026-12-08T21:02:24.079611+00:00",
+      "last_published_at": "2026-12-08T19:51:46+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
         "chelseafc.com"
@@ -208866,7 +208866,7 @@
         "title": "Moises Caicedo wins Premier League award | News | Official Site - Chelsea Official Site",
         "story_type": "match_report",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-08T13:50:00+00:00",
+        "published": "2026-12-08T19:51:46+00:00",
         "best_summary": "Moises Caicedo wins Premier League award | News | Official Site Chelsea Official Site",
         "representative_title": "Moises Caicedo wins Premier League award | News | Official Site - Chelsea Official Site",
         "representative_url": "https://www.chelseafc.com/en/news/article/moises-caicedo-wins-premier-league-award",
@@ -208880,7 +208880,7 @@
             "publisher_domain": "chelseafc.com",
             "publisher_name_hint": "Chelsea Football Club",
             "source_feed": "Google News official-source discovery",
-            "published": "2026-12-08T13:50:00+00:00",
+            "published": "2026-12-08T19:51:46+00:00",
             "publisher_type": "official_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "match_report",
@@ -208985,7 +208985,7 @@
       "event_id": "26cb46dcf43aed0442112155",
       "title": "Emi Martinez ‘popped champagne’ to celebrate Chelsea move as goalkeeper slams ‘horrible’ Birmingham",
       "first_seen_at": "2026-12-08T15:47:07.169378+00:00",
-      "last_seen_at": "2026-12-08T20:11:43.043316+00:00",
+      "last_seen_at": "2026-12-08T21:02:24.079611+00:00",
       "last_published_at": "2026-12-08T15:24:38+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -209049,7 +209049,7 @@
       "event_id": "cfee3d0d9f8aa86ab0e0745c",
       "title": "Chelsea welcome regular starter back to training after injury",
       "first_seen_at": "2026-12-08T15:49:02.845220+00:00",
-      "last_seen_at": "2026-12-08T20:11:43.043316+00:00",
+      "last_seen_at": "2026-12-08T21:02:24.079611+00:00",
       "last_published_at": "2026-12-08T05:23:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -209109,7 +209109,7 @@
       "event_id": "be6c21879429750f4d436358",
       "title": "Morgan Rogers and Enzo Fernandez compared ahead of Man City vs Chelsea",
       "first_seen_at": "2026-12-08T15:49:02.845220+00:00",
-      "last_seen_at": "2026-12-08T19:02:37.095067+00:00",
+      "last_seen_at": "2026-12-08T21:02:24.079611+00:00",
       "last_published_at": "2026-12-08T07:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -209169,7 +209169,7 @@
       "event_id": "c52e8ec7b3bbd6c249f41049",
       "title": "Chelsea set for January decision over loan disappointment and £40m transfer that will never happen",
       "first_seen_at": "2026-12-08T15:49:02.845220+00:00",
-      "last_seen_at": "2026-12-08T20:11:43.043316+00:00",
+      "last_seen_at": "2026-12-08T21:02:24.079611+00:00",
       "last_published_at": "2026-12-08T14:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -209230,7 +209230,7 @@
       "event_id": "f9857f0e4d9c9fef31b66298",
       "title": "Romeo Lavia thankful for Xabi Alonso’s tough love | News | Official Site - Chelsea Official Site",
       "first_seen_at": "2026-12-08T15:49:02.845220+00:00",
-      "last_seen_at": "2026-12-08T20:11:43.043316+00:00",
+      "last_seen_at": "2026-12-08T21:02:24.079611+00:00",
       "last_published_at": "2026-12-08T15:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -209356,7 +209356,7 @@
       "event_id": "c30a1f0e413af479fa38dbcb",
       "title": "Chelsea enter race for £42m Spaniard as Alonso eyes reunion with former ace",
       "first_seen_at": "2026-12-08T16:52:57.681582+00:00",
-      "last_seen_at": "2026-12-08T20:11:43.043316+00:00",
+      "last_seen_at": "2026-12-08T21:02:24.079611+00:00",
       "last_published_at": "2026-12-08T16:30:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -209476,7 +209476,7 @@
       "event_id": "a1dd5144fca6e8d6517db501",
       "title": "Chelsea Receive João Pedro Injury Boost Ahead Of Manchester City Clash",
       "first_seen_at": "2026-12-08T17:03:21.246489+00:00",
-      "last_seen_at": "2026-12-08T20:11:43.043316+00:00",
+      "last_seen_at": "2026-12-08T21:02:24.079611+00:00",
       "last_published_at": "2026-12-08T08:44:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -209596,7 +209596,7 @@
       "event_id": "e4387cf6b68c4240a2fa8525",
       "title": "“That’s why” – Former Chelsea defender explains why Alonso is reluctant to start Estevao",
       "first_seen_at": "2026-12-08T18:56:34.015467+00:00",
-      "last_seen_at": "2026-12-08T20:10:03.802615+00:00",
+      "last_seen_at": "2026-12-08T21:00:41.364384+00:00",
       "last_published_at": "2026-12-08T18:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -209656,7 +209656,7 @@
       "event_id": "dad608a53ad43602f015413b",
       "title": "Liverpool 'won't rule out' accepting Chelsea offer for Ryan Gravenberch - Transfer expert",
       "first_seen_at": "2026-12-08T18:56:34.015467+00:00",
-      "last_seen_at": "2026-12-08T20:10:03.802615+00:00",
+      "last_seen_at": "2026-12-08T21:00:41.364384+00:00",
       "last_published_at": "2026-12-08T18:15:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -209720,8 +209720,8 @@
       "event_id": "7a761d98f504625514595e79",
       "title": "Emi Martinez fires brutal dig over Aston Villa exit, reveals real reason for Chelsea transfer – ‘it’s horrible’",
       "first_seen_at": "2026-12-08T18:56:34.015467+00:00",
-      "last_seen_at": "2026-12-08T20:11:43.043316+00:00",
-      "last_published_at": "2026-12-08T10:40:00+00:00",
+      "last_seen_at": "2026-12-08T21:00:41.364384+00:00",
+      "last_published_at": "2026-12-08T18:39:13+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
         "football365.com"
@@ -209732,8 +209732,8 @@
         "title": "Emi Martinez fires brutal dig over Aston Villa exit, reveals real reason for Chelsea transfer – ‘it’s horrible’",
         "story_type": "general_news",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-08T10:40:00+00:00",
-        "best_summary": "Chelsea goalkeeper Emiliano Martinez has revealed the real reason behind his decision to leave Aston Villa in a remarkable interview. In the summer, 34-year-old Martinez left Aston Villa to join ...",
+        "published": "2026-12-08T18:39:13+00:00",
+        "best_summary": "Chelsea goalkeeper Emiliano Martinez has revealed the real reason behind his decision to leave Aston Villa in a remarkable interview.",
         "representative_title": "Emi Martinez fires brutal dig over Aston Villa exit, reveals real reason for Chelsea transfer – ‘it’s horrible’",
         "representative_url": "https://www.football365.com/news/emi-martinez-fires-brutal-dig-aston-villa-exit-reveals-real-reason-chelsea-transfer-horrible",
         "representative_publisher": "football365.com",
@@ -209741,12 +209741,12 @@
         "source_observations": [
           {
             "title": "Emi Martinez fires brutal dig over Aston Villa exit, reveals real reason for Chelsea transfer – ‘it’s horrible’",
-            "summary": "Chelsea goalkeeper Emiliano Martinez has revealed the real reason behind his decision to leave Aston Villa in a remarkable interview. In the summer, 34-year-old Martinez left Aston Villa to join ...",
+            "summary": "Chelsea goalkeeper Emiliano Martinez has revealed the real reason behind his decision to leave Aston Villa in a remarkable interview.",
             "url": "https://www.football365.com/news/emi-martinez-fires-brutal-dig-aston-villa-exit-reveals-real-reason-chelsea-transfer-horrible",
             "publisher_domain": "football365.com",
-            "publisher_name_hint": "football365.com",
-            "source_feed": "Bing News discovery: Chelsea transfer news",
-            "published": "2026-12-08T10:40:00+00:00",
+            "publisher_name_hint": null,
+            "source_feed": "Football365",
+            "published": "2026-12-08T18:39:13+00:00",
             "publisher_type": "established_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "general_news",
@@ -209762,7 +209762,7 @@
           "football365.com"
         ],
         "source_feeds": [
-          "Bing News discovery: Chelsea transfer news"
+          "Football365"
         ],
         "publisher_count": 1,
         "observation_count": 1,
@@ -209783,7 +209783,7 @@
       "event_id": "9f32a91bd7c27c9dcb943122",
       "title": "Arsenal and Chelsea scouts monitoring coveted €100m Shakhtar stars as transfer battle looms",
       "first_seen_at": "2026-12-08T18:56:34.015467+00:00",
-      "last_seen_at": "2026-12-08T20:11:43.043316+00:00",
+      "last_seen_at": "2026-12-08T21:02:24.079611+00:00",
       "last_published_at": "2026-12-08T18:40:34+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -210023,7 +210023,7 @@
       "event_id": "36e197f6f8bcab63a691553a",
       "title": "Chelsea enter race for £42m Spaniard as Alonso eyes reunion with former ace",
       "first_seen_at": "2026-12-08T19:02:37.095067+00:00",
-      "last_seen_at": "2026-12-08T20:11:43.043316+00:00",
+      "last_seen_at": "2026-12-08T21:02:24.079611+00:00",
       "last_published_at": "2026-12-08T10:53:43+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -210083,7 +210083,7 @@
       "event_id": "3b7312773b81881aa6e0288e",
       "title": "Emiliano Martinez brands 'horrible' Birmingham a 'cemetery': Argentina No 1 'popped champagne' to celebrate Chelsea move and reveals he rejected more money from Aston Villa",
       "first_seen_at": "2026-12-08T20:02:56.094578+00:00",
-      "last_seen_at": "2026-12-08T20:11:43.043316+00:00",
+      "last_seen_at": "2026-12-08T21:02:24.079611+00:00",
       "last_published_at": "2026-12-08T19:44:55+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -210143,7 +210143,7 @@
       "event_id": "3d8389076fd93c387abea0c0",
       "title": "Lacroix returns but two other central defenders miss Chelsea training, along with veteran striker",
       "first_seen_at": "2026-12-08T20:02:56.094578+00:00",
-      "last_seen_at": "2026-12-08T20:10:03.802615+00:00",
+      "last_seen_at": "2026-12-08T21:00:41.364384+00:00",
       "last_published_at": "2026-12-08T20:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -210383,7 +210383,7 @@
       "event_id": "617128b8be31f5755f7d03d2",
       "title": "Lacroix returns but two other central defenders miss Chelsea training along with veteran striker",
       "first_seen_at": "2026-12-08T20:11:43.043316+00:00",
-      "last_seen_at": "2026-12-08T20:11:43.043316+00:00",
+      "last_seen_at": "2026-12-08T21:02:24.079611+00:00",
       "last_published_at": "2026-12-08T12:01:51+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -210426,6 +210426,164 @@
         ],
         "source_feeds": [
           "Bing News discovery: Chelsea injury team news"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "e6422067ea3ad79550754529": {
+      "event_id": "e6422067ea3ad79550754529",
+      "title": "FA Cup third round draw in full: Arsenal handed away tie, Chelsea face Man Utd as Tottenham get Mansfield",
+      "first_seen_at": "2026-12-08T21:02:24.079611+00:00",
+      "last_seen_at": "2026-12-08T21:02:24.079611+00:00",
+      "last_published_at": "2026-12-07T21:22:02+00:00",
+      "last_observation_count": 3,
+      "publisher_domains": [
+        "sports.yahoo.com",
+        "standard.co.uk",
+        "thesun.co.uk"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "e6422067ea3ad79550754529",
+        "title": "FA Cup third round draw in full: Arsenal handed away tie, Chelsea face Man Utd as Tottenham get Mansfield",
+        "story_type": "match_report",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-07T21:22:02+00:00",
+        "best_summary": "Leeds United have watched Shakhtar Donetsk’s Brazil internationals Alisson Santana and Marlon Gomes at several Champions League matches at Stamford Bridge, according to GIVEMESPORT.Arsenal and Evert...",
+        "representative_title": "FA Cup third round draw in full: Arsenal handed away tie, Chelsea face Man Utd as Tottenham get Mansfield",
+        "representative_url": "https://www.standard.co.uk/sport/football/fa-cup-third-round-draw-arsenal-fc-chelsea-man-utd-b1308052.html",
+        "representative_publisher": "standard.co.uk",
+        "representative_publisher_type": "established_domain",
+        "source_observations": [
+          {
+            "title": "Leeds United Track £50m Brazilian Dribbler: Can Farke Even Use Him?",
+            "summary": "Leeds United have watched Shakhtar Donetsk’s Brazil internationals Alisson Santana and Marlon Gomes at several Champions League matches at Stamford Bridge, according to GIVEMESPORT.Arsenal and Evert...",
+            "url": "https://sports.yahoo.com/soccer/articles/leeds-united-track-50m-brazilian-204500540.html",
+            "publisher_domain": "sports.yahoo.com",
+            "publisher_name_hint": "Yahoo Sports",
+            "source_feed": "Yahoo Sports",
+            "published": "2026-12-08T20:45:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "arsenal",
+            "fixture_key": "",
+            "subject_key": ""
+          },
+          {
+            "title": "FA Cup third round draw in full: Arsenal handed away tie, Chelsea face Man Utd as Tottenham get Mansfield",
+            "summary": "Holders Man City handed favourable away tie as Liverpool face a Premier League side",
+            "url": "https://www.standard.co.uk/sport/football/fa-cup-third-round-draw-arsenal-fc-chelsea-man-utd-b1308052.html",
+            "publisher_domain": "standard.co.uk",
+            "publisher_name_hint": "Evening Standard Sport",
+            "source_feed": "Evening Standard Sport",
+            "published": "2026-12-07T21:22:02+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "arsenal",
+            "fixture_key": "",
+            "subject_key": ""
+          },
+          {
+            "title": "Premier League table without VAR ‘errors’ revealed as Chelsea jump four places and Liverpool tumble down",
+            "summary": "CHELSEA would be within touching distance of Premier League leaders Arsenal without VAR ‘errors’. While Liverpool, who have been impressive under new boss Andoni Iraola, would tumble ...",
+            "url": "https://www.thesun.co.uk/sport/41301740/var-premier-league-table-chelsea-liverpool-arsenal-man-utd",
+            "publisher_domain": "thesun.co.uk",
+            "publisher_name_hint": "thesun.co.uk",
+            "source_feed": "Bing News discovery: Chelsea Premier League",
+            "published": "2026-12-08T00:54:00+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "arsenal",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://sports.yahoo.com/soccer/articles/leeds-united-track-50m-brazilian-204500540.html",
+          "https://www.standard.co.uk/sport/football/fa-cup-third-round-draw-arsenal-fc-chelsea-man-utd-b1308052.html",
+          "https://www.thesun.co.uk/sport/41301740/var-premier-league-table-chelsea-liverpool-arsenal-man-utd"
+        ],
+        "publisher_domains": [
+          "sports.yahoo.com",
+          "standard.co.uk",
+          "thesun.co.uk"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Chelsea Premier League",
+          "Evening Standard Sport",
+          "Yahoo Sports"
+        ],
+        "publisher_count": 3,
+        "observation_count": 3,
+        "corroboration_status": "multiple_publishers_observed_independence_not_proven"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "cb9a96770ee1a44c9d50f9ee": {
+      "event_id": "cb9a96770ee1a44c9d50f9ee",
+      "title": "Emi Martinez fires brutal dig over Aston Villa exit, reveals real reason for Chelsea transfer – 'it's horrible'",
+      "first_seen_at": "2026-12-08T21:02:24.079611+00:00",
+      "last_seen_at": "2026-12-08T21:02:24.079611+00:00",
+      "last_published_at": "2026-12-08T10:39:13+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "msn.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "cb9a96770ee1a44c9d50f9ee",
+        "title": "Emi Martinez fires brutal dig over Aston Villa exit, reveals real reason for Chelsea transfer – 'it's horrible'",
+        "story_type": "general_news",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-08T10:39:13+00:00",
+        "best_summary": "Chelsea goalkeeper Emiliano Martinez has revealed the real reason behind his decision to leave Aston Villa in a remarkable interview.",
+        "representative_title": "Emi Martinez fires brutal dig over Aston Villa exit, reveals real reason for Chelsea transfer – 'it's horrible'",
+        "representative_url": "https://www.msn.com/en-xl/news/other/emi-martinez-fires-brutal-dig-over-aston-villa-exit-reveals-real-reason-for-chelsea-transfer-its-horrible/ar-AA2j8q4k",
+        "representative_publisher": "msn.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Emi Martinez fires brutal dig over Aston Villa exit, reveals real reason for Chelsea transfer – 'it's horrible'",
+            "summary": "Chelsea goalkeeper Emiliano Martinez has revealed the real reason behind his decision to leave Aston Villa in a remarkable interview.",
+            "url": "https://www.msn.com/en-xl/news/other/emi-martinez-fires-brutal-dig-over-aston-villa-exit-reveals-real-reason-for-chelsea-transfer-its-horrible/ar-AA2j8q4k",
+            "publisher_domain": "msn.com",
+            "publisher_name_hint": "msn.com",
+            "source_feed": "Bing News discovery: Chelsea transfer news",
+            "published": "2026-12-08T10:39:13+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "general_news",
+            "opponent_key": "aston_villa",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.msn.com/en-xl/news/other/emi-martinez-fires-brutal-dig-over-aston-villa-exit-reveals-real-reason-for-chelsea-transfer-its-horrible/ar-AA2j8q4k"
+        ],
+        "publisher_domains": [
+          "msn.com"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Chelsea transfer news"
         ],
         "publisher_count": 1,
         "observation_count": 1,
