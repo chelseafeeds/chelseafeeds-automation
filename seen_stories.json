@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-08T23:02:09.654791+00:00",
+  "updated_at": "2026-12-08T23:02:39.490441+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -211157,7 +211157,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "dae77d238689cf067ded95d8",
         "title": "EFL Trophy report: MK Dons 4-1 Cobham Next Gen | News | Official Site - Chelsea Official Site",
@@ -211200,9 +211200,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-08T23:02:39.490441+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "EFL Trophy report: MK Dons 4-1 Cobham Next Gen | News | Official Site - Chelsea Official Site",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
