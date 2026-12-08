@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-08T07:17:28.995696+00:00",
+  "updated_at": "2026-12-08T07:18:00.362695+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -199916,7 +199916,7 @@
       "publisher_domains": [
         "football365.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "fb60e36fd63b36035e3b8542",
         "title": "How Chelsea boss Xabi Alonso used Liverpool’s press against them",
@@ -199964,7 +199964,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3016766350822900880",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonsos-tactical-switch-turns.html",
+      "scheduled_for_utc": "2026-12-08T07:19:54Z",
+      "last_blogger_status_updated_at": "2026-12-08T07:18:00.362666+00:00"
     },
     "36c9056e7aa8bcad14107ff1": {
       "event_id": "36c9056e7aa8bcad14107ff1",
