@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-08T10:13:41.498445+00:00",
+  "updated_at": "2026-12-08T10:57:02.282681+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -200677,7 +200677,7 @@
       "publisher_domains": [
         "football365.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "e7ff7a3fa65e162785325e3a",
         "title": "Trent Alexander-Arnold: Chelsea pave way for shock Real Madrid signing with Malo Gusto finished",
@@ -200719,9 +200719,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-08T10:57:02.282681+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Trent Alexander-Arnold: Chelsea pave way for shock Real Madrid signing with Malo Gusto finished",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
@@ -202295,7 +202295,7 @@
       "publisher_domains": [
         "independent.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "4b91e032545f46be0d84a709",
         "title": "Morgan Rogers opens up on honest conversations that sparked Chelsea’s season into life",
@@ -202337,9 +202337,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-08T10:57:02.282681+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Morgan Rogers opens up on honest conversations that sparked Chelsea’s season into life",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
