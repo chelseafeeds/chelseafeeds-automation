@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-08T22:36:20.010504+00:00",
+  "updated_at": "2026-12-08T22:36:42.507553+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -210714,7 +210714,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "53c0a720739960a9ed913947",
         "title": "Premier League table without VAR ‘errors’ revealed as Chelsea jump four places and Liverpool tumble down",
@@ -210762,7 +210762,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4927671283213122239",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-would-be-within-touching.html",
+      "scheduled_for_utc": "2026-12-08T22:38:37Z",
+      "last_blogger_status_updated_at": "2026-12-08T22:36:42.507525+00:00"
     },
     "63bb260269d253acde70c668": {
       "event_id": "63bb260269d253acde70c668",
