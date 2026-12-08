@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-08T07:55:35.831995+00:00",
+  "updated_at": "2026-12-08T07:56:04.345422+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -206161,7 +206161,7 @@
       "publisher_domains": [
         "theguardian.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "00a4034cae1bcaee519977aa",
         "title": "Barrow and Exeter get chance to slay Premier League giants in FA Cup third-round draw",
@@ -206209,7 +206209,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "67215591652341757",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/pochettinos-return-pits-chelsea-against.html",
+      "scheduled_for_utc": "2026-12-08T07:58:00Z",
+      "last_blogger_status_updated_at": "2026-12-08T07:56:04.345398+00:00"
     },
     "5af75d458b89476b788834f9": {
       "event_id": "5af75d458b89476b788834f9",
