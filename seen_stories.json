@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-08T07:54:56.858003+00:00",
+  "updated_at": "2026-12-08T07:55:35.831995+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -206161,7 +206161,7 @@
       "publisher_domains": [
         "theguardian.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "00a4034cae1bcaee519977aa",
         "title": "Barrow and Exeter get chance to slay Premier League giants in FA Cup third-round draw",
@@ -206203,9 +206203,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-08T07:55:35.831995+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Barrow and Exeter get chance to slay Premier League giants in FA Cup third-round draw",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
