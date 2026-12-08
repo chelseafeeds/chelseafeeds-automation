@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-08T14:41:57.961274+00:00",
+  "updated_at": "2026-12-08T14:42:33.808319+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -208171,7 +208171,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "0e9d64ff1dee0e7145b64f8d",
         "title": "Xabi Alonso handed crucial Chelsea injury boost before Man City but six stars miss training",
@@ -208219,7 +208219,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7525847247873340333",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-gets-injury-lift-ahead-of-man.html",
+      "scheduled_for_utc": "2026-12-08T14:44:28Z",
+      "last_blogger_status_updated_at": "2026-12-08T14:42:33.808296+00:00"
     },
     "1402ed85677f3e844a1db300": {
       "event_id": "1402ed85677f3e844a1db300",
