@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-08T23:02:39.490441+00:00",
+  "updated_at": "2026-12-08T23:03:04.755846+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -211157,7 +211157,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "dae77d238689cf067ded95d8",
         "title": "EFL Trophy report: MK Dons 4-1 Cobham Next Gen | News | Official Site - Chelsea Official Site",
@@ -211206,7 +211206,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7264685096456746811",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/mk-dons-dispatch-cobham-nextgen-41-in.html",
+      "scheduled_for_utc": "2026-12-08T23:04:57Z",
+      "last_blogger_status_updated_at": "2026-12-08T23:03:04.755821+00:00"
     },
     "f10557d5dedd5a7df2a4c085": {
       "event_id": "f10557d5dedd5a7df2a4c085",
