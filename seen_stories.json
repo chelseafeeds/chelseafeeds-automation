@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-08T01:13:20.200308+00:00",
+  "updated_at": "2026-12-08T01:13:45.193443+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -200155,7 +200155,7 @@
         "sports.yahoo.com",
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "published",
       "candidate_snapshot": {
         "event_id": "d09b9c8ca52a0eb67967d375",
         "title": "Chelsea injury update: Joao Pedro, Maxence Lacroix, Jorrel Hato latest news and return dates",
@@ -200203,7 +200203,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "already_live",
+      "blogger_post_id": "5407994581484386411",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-injury-update-joao-pedro_0361112887.html",
+      "scheduled_for_utc": "2026-12-08T00:40:45Z",
+      "last_blogger_status_updated_at": "2026-12-08T01:13:45.193423+00:00"
     },
     "e4621198c66dcff54427c762": {
       "event_id": "e4621198c66dcff54427c762",
