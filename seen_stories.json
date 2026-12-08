@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-08T17:03:56.002802+00:00",
+  "updated_at": "2026-12-08T17:54:11.288503+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -208382,7 +208382,7 @@
         "msn.com",
         "standard.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "1f016f28780ec0cf409fe3ba",
         "title": "Chelsea handed surprise Maxence Lacroix injury boost amid Joao Pedro update",
@@ -208442,9 +208442,9 @@
         "observation_count": 2,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-08T17:54:11.288503+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Chelsea handed surprise Maxence Lacroix injury boost amid Joao Pedro update",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
@@ -208655,7 +208655,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "d0bbe933d69e310394fd3ea9",
         "title": "How to get Chelsea vs Aston Villa tickets: Premier League prices, fixture information, last-minute sales & more",
@@ -208697,9 +208697,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-08T17:54:11.288503+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "How to get Chelsea vs Aston Villa tickets: Premier League prices, fixture information, last-minute sales & more",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
