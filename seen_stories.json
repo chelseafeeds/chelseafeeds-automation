@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-08T15:49:02.845220+00:00",
+  "updated_at": "2026-12-08T15:49:40.829506+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -208935,7 +208935,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "a5b3f658b20ab48d3a360df3",
         "title": "Emi Martinez reveals he turned down massive pay rise to join Chelsea and admits ‘I was already tired of the same thing’",
@@ -208977,9 +208977,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-08T15:49:40.829506+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Emi Martinez reveals he turned down massive pay rise to join Chelsea and admits ‘I was already tired of the same thing’",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
@@ -209235,7 +209235,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "f9857f0e4d9c9fef31b66298",
         "title": "Romeo Lavia thankful for Xabi Alonso’s tough love | News | Official Site - Chelsea official site",
@@ -209278,9 +209278,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-08T15:49:40.829506+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Romeo Lavia thankful for Xabi Alonso’s tough love | News | Official Site - Chelsea official site",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
