@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-08T02:03:16.333453+00:00",
+  "updated_at": "2026-12-08T02:03:47.944956+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -201418,7 +201418,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "62485cfe841880631df99fc6",
         "title": "Xabi Alonso's reaction to Cole Palmer speaks volumes as Chelsea star defends teammate",
@@ -201466,7 +201466,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2216557063897044799",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-lauds-palmers-work-rate-as.html",
+      "scheduled_for_utc": "2026-12-08T02:07:39Z",
+      "last_blogger_status_updated_at": "2026-12-08T02:03:47.944935+00:00"
     },
     "cf4f4ee7fd03997baa3762b8": {
       "event_id": "cf4f4ee7fd03997baa3762b8",
@@ -204781,7 +204786,7 @@
         "thefalse9.com",
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "2bab5517779fa03feecf42eb",
         "title": "FA Cup third round draw in full: Chelsea to host Man Utd as Arsenal visit former winners with huge derby to take place",
@@ -204971,7 +204976,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5051260614315303316",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-drawn-at-home-against.html",
+      "scheduled_for_utc": "2026-12-08T02:05:39Z",
+      "last_blogger_status_updated_at": "2026-12-08T02:03:43.929710+00:00"
     },
     "170c7b821b0a33f4ae05a5e5": {
       "event_id": "170c7b821b0a33f4ae05a5e5",
