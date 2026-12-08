@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-08T23:41:15.440506+00:00",
+  "updated_at": "2026-12-08T23:41:37.640239+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -211223,7 +211223,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "f10557d5dedd5a7df2a4c085",
         "title": "Chelsea aces Cole Palmer & Morgan Rogers kicked out of posh hotel by cops after trying to check in with 12 women at 5am",
@@ -211271,7 +211271,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1366166418280575307",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-duo-cole-palmer-and-morgan.html",
+      "scheduled_for_utc": "2026-12-08T23:43:33Z",
+      "last_blogger_status_updated_at": "2026-12-08T23:41:37.640219+00:00"
     },
     "f2479e9d980d95f5eee7a79a": {
       "event_id": "f2479e9d980d95f5eee7a79a",
