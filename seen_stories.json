@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-08T13:21:06.504666+00:00",
+  "updated_at": "2026-12-08T13:21:35.342087+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -207937,7 +207937,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "b8ab25f65ac682dc3cf81ad4",
         "title": "How to get Chelsea vs Aston Villa tickets: Premier League prices, fixture information, last-minute sales & more",
@@ -207985,7 +207985,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7584130892760654274",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-vs-aston-villa-ticket-guide.html",
+      "scheduled_for_utc": "2026-12-08T13:25:27Z",
+      "last_blogger_status_updated_at": "2026-12-08T13:21:35.342068+00:00"
     },
     "4fc10e7eaa3fcb3fd79fabc5": {
       "event_id": "4fc10e7eaa3fcb3fd79fabc5",
@@ -208117,7 +208122,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "308a72e507041237bbd78bd3",
         "title": "Lacroix explains how his faith helps him through tough times | News | Official Site - Chelsea official site",
@@ -208166,7 +208171,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4020885440859008880",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/lacroix-opens-up-on-faith-as-source-of.html",
+      "scheduled_for_utc": "2026-12-08T13:23:27Z",
+      "last_blogger_status_updated_at": "2026-12-08T13:21:31.422534+00:00"
     }
   }
 }
