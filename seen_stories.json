@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-08T12:00:28.489123+00:00",
+  "updated_at": "2026-12-08T12:00:49.163026+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -207664,7 +207664,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "31e1ead71ab82e8441ebee78",
         "title": "Osagie ready for MK Dons test as Cobham Next Gen target EFL Trophy progress | News | Official Site - Chelsea official site",
@@ -207713,7 +207713,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1401068545537405611",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/osagie-set-for-mk-dons-test-as-cobham.html",
+      "scheduled_for_utc": "2026-12-08T12:02:44Z",
+      "last_blogger_status_updated_at": "2026-12-08T12:00:49.162988+00:00"
     },
     "4bccfcbef99d9a81273e46f5": {
       "event_id": "4bccfcbef99d9a81273e46f5",
