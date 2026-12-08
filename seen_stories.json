@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-08T20:02:54.584515+00:00",
+  "updated_at": "2026-12-08T20:03:24.181624+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -209650,7 +209650,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "dad608a53ad43602f015413b",
         "title": "Liverpool 'won't rule out' accepting Chelsea offer for Ryan Gravenberch - Transfer expert",
@@ -209698,7 +209698,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3639218349886507309",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/liverpool-open-to-chelsea-bid-for-ryan.html",
+      "scheduled_for_utc": "2026-12-08T20:05:18Z",
+      "last_blogger_status_updated_at": "2026-12-08T20:03:24.181601+00:00"
     },
     "7a761d98f504625514595e79": {
       "event_id": "7a761d98f504625514595e79",
