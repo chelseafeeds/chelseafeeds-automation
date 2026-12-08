@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-08T19:03:11.857899+00:00",
+  "updated_at": "2026-12-08T20:02:54.584515+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -209650,7 +209650,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "dad608a53ad43602f015413b",
         "title": "Liverpool 'won't rule out' accepting Chelsea offer for Ryan Gravenberch - Transfer expert",
@@ -209692,9 +209692,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-08T20:02:54.584515+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Liverpool 'won't rule out' accepting Chelsea offer for Ryan Gravenberch - Transfer expert",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
@@ -209710,7 +209710,7 @@
       "publisher_domains": [
         "football365.com"
       ],
-      "status": "observed_not_processed",
+      "status": "rejected_quality_gate",
       "candidate_snapshot": {
         "event_id": "7a761d98f504625514595e79",
         "title": "Emi Martinez fires brutal dig over Aston Villa exit, reveals real reason for Chelsea transfer – ‘it’s horrible’",
@@ -209752,12 +209752,15 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-08T20:02:54.584515+00:00",
+      "last_editorial_outcome": "rejected_quality_gate",
+      "last_processed_headline": "Emi Martinez fires brutal dig over Aston Villa exit, reveals real reason for Chelsea transfer – ‘it’s horrible’",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
-      "last_quality_failures": [],
+      "last_quality_failures": [
+        "title_present_and_reasonable",
+        "substantive_article_body_minimum_400_words"
+      ],
       "force_evidence_refresh": false
     },
     "9f32a91bd7c27c9dcb943122": {
