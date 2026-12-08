@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-08T12:23:59.482203+00:00",
+  "updated_at": "2026-12-08T13:21:06.504666+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -207937,7 +207937,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "b8ab25f65ac682dc3cf81ad4",
         "title": "How to get Chelsea vs Aston Villa tickets: Premier League prices, fixture information, last-minute sales & more",
@@ -207979,9 +207979,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-08T13:21:06.504666+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "How to get Chelsea vs Aston Villa tickets: Premier League prices, fixture information, last-minute sales & more",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
@@ -208117,7 +208117,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "308a72e507041237bbd78bd3",
         "title": "Lacroix explains how his faith helps him through tough times | News | Official Site - Chelsea official site",
@@ -208160,9 +208160,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-08T13:21:06.504666+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Lacroix explains how his faith helps him through tough times | News | Official Site - Chelsea official site",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
