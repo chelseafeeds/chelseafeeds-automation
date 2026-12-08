@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-08T21:00:48.741881+00:00",
+  "updated_at": "2026-12-08T21:01:14.502144+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -207106,7 +207106,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "ffb77b5d1b2c257f981701a0",
         "title": "Transfer news LIVE: Shock Arsenal striker target; Man Utd deal close; Chelsea, Liverpool latest",
@@ -207154,7 +207154,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1288174261133181100",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/transfer-news-live-shock-arsenal.html",
+      "scheduled_for_utc": "2026-12-08T21:05:05Z",
+      "last_blogger_status_updated_at": "2026-12-08T21:01:14.502120+00:00"
     },
     "c955f6c187c5ee355a34c3e0": {
       "event_id": "c955f6c187c5ee355a34c3e0",
@@ -207346,7 +207351,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "26ed4d3937c13a012c9097d8",
         "title": "Chelsea ‘set to sign USA prodigy Vinny Garcia’ as ace, 16, watches Liverpool thrashing with England boss Thomas Tuchel",
@@ -207394,7 +207399,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "759579721672382806",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-eye-us-teen-vinny-garcia-ahead.html",
+      "scheduled_for_utc": "2026-12-08T21:03:05Z",
+      "last_blogger_status_updated_at": "2026-12-08T21:01:10.322047+00:00"
     },
     "114a357d1bdf0f5c2ae8ddbe": {
       "event_id": "114a357d1bdf0f5c2ae8ddbe",
