@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-08T06:27:01.127392+00:00",
+  "updated_at": "2026-12-08T07:17:28.995696+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -199122,7 +199122,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "observed_not_processed",
+      "status": "rejected_quality_gate",
       "candidate_snapshot": {
         "event_id": "f4e9027cc731528cfc97fba0",
         "title": "Sources: How Chelsea players really feel about Xabi Alonso as whispers linger",
@@ -199164,12 +199164,14 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-08T07:17:28.995696+00:00",
+      "last_editorial_outcome": "rejected_quality_gate",
+      "last_processed_headline": "Sources: How Chelsea players really feel about Xabi Alonso as whispers linger",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
-      "last_quality_failures": [],
+      "last_quality_failures": [
+        "substantive_article_body_minimum_400_words"
+      ],
       "force_evidence_refresh": false
     },
     "2e4707da90e478e1d26b7e46": {
@@ -199914,7 +199916,7 @@
       "publisher_domains": [
         "football365.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "fb60e36fd63b36035e3b8542",
         "title": "How Chelsea boss Xabi Alonso used Liverpool’s press against them",
@@ -199956,9 +199958,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-08T07:17:28.995696+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "How Chelsea boss Xabi Alonso used Liverpool’s press against them",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
