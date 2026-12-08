@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-08T21:43:29.444923+00:00",
+  "updated_at": "2026-12-08T21:44:00.947600+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -209284,7 +209284,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "20fe09b91ade452507a31e57",
         "title": "How Emmanuel Emegha transformed himself into Chelsea cult hero just months after being jeered by his own fans",
@@ -209332,7 +209332,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8670386628245053275",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/emmanuel-emeghas-rapid-rise-turns.html",
+      "scheduled_for_utc": "2026-12-08T21:45:56Z",
+      "last_blogger_status_updated_at": "2026-12-08T21:44:00.947580+00:00"
     },
     "c30a1f0e413af479fa38dbcb": {
       "event_id": "c30a1f0e413af479fa38dbcb",
