@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-08T02:35:21.586464+00:00",
+  "updated_at": "2026-12-08T02:35:50.868788+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -202056,7 +202056,7 @@
       "publisher_domains": [
         "mirror.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "f34baf00e752ed0eea2614b2",
         "title": "Why Liverpool failed to do themselves justice vs Chelsea and the part Andoni Iraola played",
@@ -202104,7 +202104,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5322753394249405678",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-30-masterclass-over-liverpool.html",
+      "scheduled_for_utc": "2026-12-08T02:37:40Z",
+      "last_blogger_status_updated_at": "2026-12-08T02:35:47.170719+00:00"
     },
     "15b72ad907f2a4b40801abe8": {
       "event_id": "15b72ad907f2a4b40801abe8",
@@ -202237,7 +202242,7 @@
         "football.london",
         "nytimes.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "published",
       "candidate_snapshot": {
         "event_id": "1547fb802a2ec56cde5fce9b",
         "title": "FA Cup third round draw: Chelsea to play Manchester United, Nottingham Forest host Liverpool",
@@ -202285,7 +202290,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "already_live",
+      "blogger_post_id": "8547453759741156589",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-drawn-against-manchester-united_02028203056.html",
+      "scheduled_for_utc": "2026-12-07T20:30:17Z",
+      "last_blogger_status_updated_at": "2026-12-08T02:35:50.868764+00:00"
     },
     "4b91e032545f46be0d84a709": {
       "event_id": "4b91e032545f46be0d84a709",
