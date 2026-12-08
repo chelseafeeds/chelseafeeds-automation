@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-08T15:49:40.829506+00:00",
+  "updated_at": "2026-12-08T15:50:13.023432+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -208935,7 +208935,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "a5b3f658b20ab48d3a360df3",
         "title": "Emi Martinez reveals he turned down massive pay rise to join Chelsea and admits ‘I was already tired of the same thing’",
@@ -208983,7 +208983,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4641921018171894655",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/emi-martinezs-move-to-chelsea-why.html",
+      "scheduled_for_utc": "2026-12-08T15:53:59Z",
+      "last_blogger_status_updated_at": "2026-12-08T15:50:13.023410+00:00"
     },
     "26cb46dcf43aed0442112155": {
       "event_id": "26cb46dcf43aed0442112155",
@@ -209235,7 +209240,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "f9857f0e4d9c9fef31b66298",
         "title": "Romeo Lavia thankful for Xabi Alonso’s tough love | News | Official Site - Chelsea official site",
@@ -209284,7 +209289,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "726562093393477979",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/lavia-lauds-alonsos-toughlove-guidance.html",
+      "scheduled_for_utc": "2026-12-08T15:51:59Z",
+      "last_blogger_status_updated_at": "2026-12-08T15:50:06.478453+00:00"
     }
   }
 }
