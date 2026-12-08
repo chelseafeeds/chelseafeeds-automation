@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-08T04:53:29.863906+00:00",
+  "updated_at": "2026-12-08T04:53:52.477964+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -205192,7 +205192,7 @@
       "publisher_domains": [
         "espn.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "6acfdfd44b7af9cddb40f1ab",
         "title": "FA Cup draw: United to face Chelsea in blockbuster tie, Liverpool get Forest",
@@ -205240,7 +205240,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2586897330354234721",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/fa-cup-thirdround-showdown-united.html",
+      "scheduled_for_utc": "2026-12-08T04:55:48Z",
+      "last_blogger_status_updated_at": "2026-12-08T04:53:52.477940+00:00"
     },
     "5f14adb1c36af60b0a8beb30": {
       "event_id": "5f14adb1c36af60b0a8beb30",
