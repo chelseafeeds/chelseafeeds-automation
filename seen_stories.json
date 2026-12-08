@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-08T03:02:37.853282+00:00",
+  "updated_at": "2026-12-08T03:03:06.270486+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -205231,7 +205231,7 @@
         "thesun.co.uk",
         "usatoday.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "5f14adb1c36af60b0a8beb30",
         "title": "FA Cup third round draw in full: Chelsea to host Man Utd as Arsenal visit former winners with huge derby to take place",
@@ -205421,7 +205421,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8502593626476949670",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-drawn-at-home-to-manchester_0408659591.html",
+      "scheduled_for_utc": "2026-12-08T03:05:01Z",
+      "last_blogger_status_updated_at": "2026-12-08T03:03:06.270465+00:00"
     },
     "9a842628bb5ffb20d3ca449c": {
       "event_id": "9a842628bb5ffb20d3ca449c",
