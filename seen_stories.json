@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-09T14:59:58.202994+00:00",
+  "updated_at": "2026-12-09T15:00:33.054551+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -216793,7 +216793,7 @@
         "soccernews.com",
         "sports.yahoo.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "c19524a2735cb340c9fbdbc1",
         "title": "Man City vs Chelsea: Premier League goal kings go head-to-head | News | Official Site - Chelsea official site",
@@ -216860,7 +216860,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8623227492238106936",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/marescaalonso-duel-and-fernandez.html",
+      "scheduled_for_utc": "2026-12-09T15:02:27Z",
+      "last_blogger_status_updated_at": "2026-12-09T15:00:33.054529+00:00"
     },
     "ce9289683fe4bcb7268bd835": {
       "event_id": "ce9289683fe4bcb7268bd835",
