@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-09T06:58:19.875843+00:00",
+  "updated_at": "2026-12-09T06:58:53.980474+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -212884,7 +212884,7 @@
       "publisher_domains": [
         "caughtoffside.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "6ed4611c21d56fc86f9228b5",
         "title": "Deal close: Former Chelsea man set to join new club amid Man United interest",
@@ -212926,9 +212926,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-09T06:58:53.980474+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Deal close: Former Chelsea man set to join new club amid Man United interest",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
