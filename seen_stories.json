@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-09T10:13:09.271652+00:00",
+  "updated_at": "2026-12-09T10:13:31.364499+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -214174,7 +214174,7 @@
       "publisher_domains": [
         "mirror.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "da8b70e83d0dec1010efa492",
         "title": "Emi Martinez tears into 'horrible' Birmingham and 'popped champagne' after Chelsea move",
@@ -214222,7 +214222,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7121805118676308415",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/emi-martinez-celebrates-chelsea-switch_01273445664.html",
+      "scheduled_for_utc": "2026-12-09T10:15:26Z",
+      "last_blogger_status_updated_at": "2026-12-09T10:13:31.364474+00:00"
     },
     "632960c3e5f68b27bf93b69c": {
       "event_id": "632960c3e5f68b27bf93b69c",
