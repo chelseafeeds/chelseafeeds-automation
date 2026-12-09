@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-09T23:23:37.875077+00:00",
+  "updated_at": "2026-12-09T23:24:01.014912+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -217208,7 +217208,7 @@
       "publisher_domains": [
         "independent.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "720ff293e2d9e2b73d514027",
         "title": "Chelsea goalkeeper Emi Martinez dismisses Birmingham as ‘horrible’ and ‘like a cemetery’",
@@ -217256,7 +217256,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "121515529218641627",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/emi-martinez-brands-birmingham-horrible.html",
+      "scheduled_for_utc": "2026-12-09T23:25:56Z",
+      "last_blogger_status_updated_at": "2026-12-09T23:24:01.014889+00:00"
     },
     "a1c1013a4a9991f76ac45071": {
       "event_id": "a1c1013a4a9991f76ac45071",
