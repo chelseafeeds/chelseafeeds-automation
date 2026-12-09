@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-09T21:32:49.182941+00:00",
+  "updated_at": "2026-12-09T21:33:28.320372+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -215411,7 +215411,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "833a056ac945fe87bd8e141e",
         "title": "Alejandro Garnacho 'on a train back to Chelsea' after Aston Villa latest - Ex-Villa employee",
@@ -215453,9 +215453,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-09T21:33:28.320372+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Alejandro Garnacho 'on a train back to Chelsea' after Aston Villa latest - Ex-Villa employee",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
@@ -218572,7 +218572,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "bbc99556611f29bec1ddfe6f",
         "title": "Manchester City vs Chelsea Premier League preview: Wounded Cityzens collide with resurgent Blues",
@@ -218614,9 +218614,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-09T21:33:28.320372+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Manchester City vs Chelsea Premier League preview: Wounded Cityzens collide with resurgent Blues",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
