@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-09T04:09:18.413697+00:00",
+  "updated_at": "2026-12-09T04:09:45.941198+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -209347,7 +209347,7 @@
       "publisher_domains": [
         "caughtoffside.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "c30a1f0e413af479fa38dbcb",
         "title": "Chelsea target Jacobo Ramon as €50m asking price emerges ahead of summer transfer window",
@@ -209395,7 +209395,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8282873376361609569",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-move-for-como-defender-jacobo.html",
+      "scheduled_for_utc": "2026-12-09T04:11:41Z",
+      "last_blogger_status_updated_at": "2026-12-09T04:09:45.941171+00:00"
     },
     "30b6c137d5d457aab76326ec": {
       "event_id": "30b6c137d5d457aab76326ec",
