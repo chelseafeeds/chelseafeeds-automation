@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-09T07:27:49.128105+00:00",
+  "updated_at": "2026-12-09T08:01:34.682736+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -212401,7 +212401,7 @@
         "chelseafc.com",
         "msn.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "4876a3e99648edde5eaa1486",
         "title": "Man City vs Chelsea preview: TV channel, kick-off time and how to watch | News | Official Site - Chelsea official site",
@@ -212462,9 +212462,9 @@
         "observation_count": 2,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-09T08:01:34.682736+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Man City vs Chelsea preview: TV channel, kick-off time and how to watch | News | Official Site - Chelsea official site",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
