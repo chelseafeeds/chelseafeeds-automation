@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-09T01:32:25.038170+00:00",
+  "updated_at": "2026-12-09T02:06:20.661657+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -211624,7 +211624,7 @@
       "publisher_domains": [
         "nytimes.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "e1983ad9b9bc401c78706a88",
         "title": "Manchester City’s Enzo Fernandez says he won’t celebrate if he scores against former club Chelsea",
@@ -211666,9 +211666,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-09T02:06:20.661657+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Manchester City’s Enzo Fernandez says he won’t celebrate if he scores against former club Chelsea",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
@@ -212006,7 +212006,7 @@
         "sports.yahoo.com",
         "standard.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "0d92cfff29162fff79f4b6be",
         "title": "Chelsea handed surprise Maxence Lacroix injury boost amid Joao Pedro update",
@@ -212083,9 +212083,9 @@
         "observation_count": 3,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-09T02:06:20.661657+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Chelsea handed surprise Maxence Lacroix injury boost amid Joao Pedro update",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
