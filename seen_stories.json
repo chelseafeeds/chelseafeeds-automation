@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-09T09:13:40.696669+00:00",
+  "updated_at": "2026-12-09T09:14:07.515298+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -212579,7 +212579,7 @@
       "publisher_domains": [
         "msn.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "be1326c0364d59d3c7d52d80",
         "title": "Why Enzo Fernandez was angry after Man City defeat to Barcelona as midfielder makes Chelsea vow",
@@ -212627,7 +212627,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2885067660032501959",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/enzo-fernandezs-anger-after-barcelona.html",
+      "scheduled_for_utc": "2026-12-09T09:16:00Z",
+      "last_blogger_status_updated_at": "2026-12-09T09:14:07.515278+00:00"
     },
     "7c311162944668d8b65fc832": {
       "event_id": "7c311162944668d8b65fc832",
