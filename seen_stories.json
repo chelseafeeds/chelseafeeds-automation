@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-09T10:48:37.467957+00:00",
+  "updated_at": "2026-12-09T10:49:01.389826+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -215297,7 +215297,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "63fd1d1f48e0b44f9aeab0bc",
         "title": "Give yourself more Chelsea this Christmas with 35% off True Blue Membership | News | Official Site - Chelsea official site",
@@ -215346,7 +215346,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "575035046536843367",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-offers-35-off-trueblue.html",
+      "scheduled_for_utc": "2026-12-09T10:50:55Z",
+      "last_blogger_status_updated_at": "2026-12-09T10:49:01.389804+00:00"
     }
   }
 }
