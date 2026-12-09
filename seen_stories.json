@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-09T17:43:05.539451+00:00",
+  "updated_at": "2026-12-09T17:43:30.168435+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -217970,7 +217970,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "e68d8c87a3ba0e90f267a9c8",
         "title": "Elevate your matchday: Join us in Pitchview by PIAFF this Saturday | News | Official Site - Chelsea official site",
@@ -218019,7 +218019,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6910549028016408151",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-launches-pitchview-digital-fan.html",
+      "scheduled_for_utc": "2026-12-09T17:45:24Z",
+      "last_blogger_status_updated_at": "2026-12-09T17:43:30.168410+00:00"
     },
     "e610ae9b32a26be61381e345": {
       "event_id": "e610ae9b32a26be61381e345",
