@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-09T21:33:28.320372+00:00",
+  "updated_at": "2026-12-09T21:33:55.019122+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -215411,7 +215411,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "833a056ac945fe87bd8e141e",
         "title": "Alejandro Garnacho 'on a train back to Chelsea' after Aston Villa latest - Ex-Villa employee",
@@ -215459,7 +215459,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5656271892383434832",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/exvilla-employee-alleges-alejandro.html",
+      "scheduled_for_utc": "2026-12-09T21:37:45Z",
+      "last_blogger_status_updated_at": "2026-12-09T21:33:55.019101+00:00"
     },
     "a5ef8cc3eb4628e3c95bbfc2": {
       "event_id": "a5ef8cc3eb4628e3c95bbfc2",
@@ -218572,7 +218577,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "bbc99556611f29bec1ddfe6f",
         "title": "Manchester City vs Chelsea Premier League preview: Wounded Cityzens collide with resurgent Blues",
@@ -218620,7 +218625,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7374572192529822674",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/citys-champions-league-hangover-meets.html",
+      "scheduled_for_utc": "2026-12-09T21:35:45Z",
+      "last_blogger_status_updated_at": "2026-12-09T21:33:51.187062+00:00"
     },
     "620e352a2f3f1689655449a7": {
       "event_id": "620e352a2f3f1689655449a7",
