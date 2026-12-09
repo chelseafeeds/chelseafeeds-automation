@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-09T02:42:10.930720+00:00",
+  "updated_at": "2026-12-09T02:42:45.897405+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -206243,7 +206243,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "rejected_quality_gate",
       "candidate_snapshot": {
         "event_id": "760884ca2e73df94b893d802",
         "title": "Transfer news LIVE: Shock Arsenal striker target; Man Utd deal close; Chelsea, Liverpool latest",
@@ -206285,12 +206285,14 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-09T02:42:45.897405+00:00",
+      "last_editorial_outcome": "rejected_quality_gate",
+      "last_processed_headline": "Transfer news LIVE: Shock Arsenal striker target; Man Utd deal close; Chelsea, Liverpool latest",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
-      "last_quality_failures": [],
+      "last_quality_failures": [
+        "substantive_article_body_minimum_400_words"
+      ],
       "force_evidence_refresh": false
     },
     "d32b03135fa7bc11f2dfb8a9": {
