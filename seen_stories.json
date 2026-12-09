@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-09T02:06:20.661657+00:00",
+  "updated_at": "2026-12-09T02:06:53.911018+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -211624,7 +211624,7 @@
       "publisher_domains": [
         "nytimes.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "e1983ad9b9bc401c78706a88",
         "title": "Manchester City’s Enzo Fernandez says he won’t celebrate if he scores against former club Chelsea",
@@ -211672,7 +211672,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7950952199722182260",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/enzo-fernandez-vows-restraint-against_01041214996.html",
+      "scheduled_for_utc": "2026-12-09T02:10:42Z",
+      "last_blogger_status_updated_at": "2026-12-09T02:06:53.910983+00:00"
     },
     "da144cf2b0e2a87d1664619a": {
       "event_id": "da144cf2b0e2a87d1664619a",
@@ -212006,7 +212011,7 @@
         "sports.yahoo.com",
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "0d92cfff29162fff79f4b6be",
         "title": "Chelsea handed surprise Maxence Lacroix injury boost amid Joao Pedro update",
@@ -212089,7 +212094,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7562876795073197241",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/lacroixs-surprise-return-gives-chelsea.html",
+      "scheduled_for_utc": "2026-12-09T02:08:42Z",
+      "last_blogger_status_updated_at": "2026-12-09T02:06:48.457767+00:00"
     }
   }
 }
