@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-09T15:53:01.334293+00:00",
+  "updated_at": "2026-12-09T15:53:37.156393+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -217613,7 +217613,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "3940a4ddc9736c7037f6cb0a",
         "title": "PL2 ticket news: Sunderland home | News | Official Site - Chelsea official site",
@@ -217656,9 +217656,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-09T15:53:37.156393+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "PL2 ticket news: Sunderland home | News | Official Site - Chelsea official site",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
