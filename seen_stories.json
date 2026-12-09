@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-09T05:18:40.425247+00:00",
+  "updated_at": "2026-12-09T05:19:00.544863+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -210084,7 +210084,7 @@
       "publisher_domains": [
         "dailymail.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "3b7312773b81881aa6e0288e",
         "title": "Emiliano Martinez brands 'horrible' Birmingham a 'cemetery': Argentina No 1 'popped champagne' to celebrate Chelsea move and reveals he rejected more money from Aston Villa",
@@ -210147,7 +210147,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "218008870772058073",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/emiliano-martinezs-reported-75m-switch.html",
+      "scheduled_for_utc": "2026-12-09T05:20:56Z",
+      "last_blogger_status_updated_at": "2026-12-09T05:19:00.544838+00:00"
     },
     "3d8389076fd93c387abea0c0": {
       "event_id": "3d8389076fd93c387abea0c0",
