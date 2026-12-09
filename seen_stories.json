@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-09T14:43:20.121400+00:00",
+  "updated_at": "2026-12-09T14:43:49.976249+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -214690,7 +214690,7 @@
       "publisher_domains": [
         "talksport.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "84e4f2bead87dd363867034c",
         "title": "Chelsea urged to overlook Trent Alexander-Arnold for right-back who once brutally snubbed them",
@@ -214738,7 +214738,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8055761998764840712",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-urged-to-overlook-trent.html",
+      "scheduled_for_utc": "2026-12-09T14:45:42Z",
+      "last_blogger_status_updated_at": "2026-12-09T14:43:49.976218+00:00"
     },
     "52f0384629059388e7da0c72": {
       "event_id": "52f0384629059388e7da0c72",
