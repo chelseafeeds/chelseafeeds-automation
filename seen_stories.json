@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-09T05:18:07.032907+00:00",
+  "updated_at": "2026-12-09T05:18:40.425247+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -210084,7 +210084,7 @@
       "publisher_domains": [
         "dailymail.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "3b7312773b81881aa6e0288e",
         "title": "Emiliano Martinez brands 'horrible' Birmingham a 'cemetery': Argentina No 1 'popped champagne' to celebrate Chelsea move and reveals he rejected more money from Aston Villa",
@@ -210141,9 +210141,9 @@
         "observation_count": 2,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-09T05:18:40.425247+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Emiliano Martinez brands 'horrible' Birmingham a 'cemetery': Argentina No 1 'popped champagne' to celebrate Chelsea move and reveals he rejected more money from Aston Villa",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
