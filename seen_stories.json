@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-09T08:38:15.850807+00:00",
+  "updated_at": "2026-12-09T08:38:37.300964+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -213011,7 +213011,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "4b249b75cb1b0cb19b030113",
         "title": "Xabi Alonso to consider one big change and Estevao decision for Chelsea's Enzo Maresca reunion",
@@ -213059,7 +213059,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8732760377567425462",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/xabi-alonso-to-consider-one-big-change.html",
+      "scheduled_for_utc": "2026-12-09T08:40:32Z",
+      "last_blogger_status_updated_at": "2026-12-09T08:38:37.300943+00:00"
     },
     "8ff881eff1b0c3bc7f6aaf71": {
       "event_id": "8ff881eff1b0c3bc7f6aaf71",
