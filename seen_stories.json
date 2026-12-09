@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-09T00:10:05.316583+00:00",
+  "updated_at": "2026-12-09T00:10:36.084073+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -211288,7 +211288,7 @@
       "publisher_domains": [
         "skysports.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "f2479e9d980d95f5eee7a79a",
         "title": "Champions League talking points: Arsenal must turn to Myles Lewis-Skelly and can Liverpool's Bradley Barcola make amends for his Chelsea red?",
@@ -211336,7 +211336,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4248444484957936662",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/bradley-barcolas-red-card-against.html",
+      "scheduled_for_utc": "2026-12-09T00:12:29Z",
+      "last_blogger_status_updated_at": "2026-12-09T00:10:36.084052+00:00"
     },
     "edb1cba94cb6cba7cbed0614": {
       "event_id": "edb1cba94cb6cba7cbed0614",
