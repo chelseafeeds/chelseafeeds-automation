@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-09T21:08:20.072018+00:00",
+  "updated_at": "2026-12-09T21:08:42.007727+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -215022,7 +215022,7 @@
       "publisher_domains": [
         "caughtoffside.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "3a8f3a80e30a2ba23f4b3f43",
         "title": "Chelsea and Man United track versatile France defender ahead of January",
@@ -215070,7 +215070,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5967541716509275119",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/manchester-city-vs-chelsea-premier.html",
+      "scheduled_for_utc": "2026-12-09T21:10:36Z",
+      "last_blogger_status_updated_at": "2026-12-09T21:08:42.007701+00:00"
     },
     "714cf1f88bf63ce6ffa33741": {
       "event_id": "714cf1f88bf63ce6ffa33741",
