@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-09T00:48:19.766770+00:00",
+  "updated_at": "2026-12-09T00:48:58.827421+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -210918,7 +210918,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "c483740118e748ec0f18f2f5",
         "title": "Chelsea aces Cole Palmer & Morgan Rogers kicked out of posh hotel by cops after trying to check in with 12 women at 5am",
@@ -210976,9 +210976,9 @@
         "observation_count": 2,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-09T00:48:58.827421+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Chelsea aces Cole Palmer & Morgan Rogers kicked out of posh hotel by cops after trying to check in with 12 women at 5am",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
@@ -211669,7 +211669,7 @@
       "publisher_domains": [
         "espn.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "da144cf2b0e2a87d1664619a",
         "title": "Man City's Enzo Fernández: If I score against Chelsea, I won't celebrate",
@@ -211711,9 +211711,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-09T00:48:58.827421+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Man City's Enzo Fernández: If I score against Chelsea, I won't celebrate",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
