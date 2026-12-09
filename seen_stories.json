@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-09T06:21:23.338100+00:00",
+  "updated_at": "2026-12-09T06:21:45.992481+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -207165,7 +207165,7 @@
       "publisher_domains": [
         "sports.yahoo.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "c955f6c187c5ee355a34c3e0",
         "title": "Dortmund face growing uncertainty over Gregor Kobel's future as PSG, Real Madrid and Chelsea circle",
@@ -207213,7 +207213,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "979280606114115411",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/dortmund-face-growing-uncertainty-over.html",
+      "scheduled_for_utc": "2026-12-09T06:23:41Z",
+      "last_blogger_status_updated_at": "2026-12-09T06:21:45.992456+00:00"
     },
     "dc495e3bcb2a9ff6106a8e28": {
       "event_id": "dc495e3bcb2a9ff6106a8e28",
