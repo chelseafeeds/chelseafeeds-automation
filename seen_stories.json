@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-09T05:44:32.843236+00:00",
+  "updated_at": "2026-12-09T05:45:02.175874+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -206057,7 +206057,7 @@
       "publisher_domains": [
         "caughtoffside.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "39857490b5086145a24daba9",
         "title": "Latest: Chelsea face two obstacles in pursuit of €120m-rated Barcelona superstar",
@@ -206105,7 +206105,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4316853164059864476",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-pursuit-of-barcelona.html",
+      "scheduled_for_utc": "2026-12-09T05:48:51Z",
+      "last_blogger_status_updated_at": "2026-12-09T05:45:02.175854+00:00"
     },
     "00a4034cae1bcaee519977aa": {
       "event_id": "00a4034cae1bcaee519977aa",
@@ -212690,7 +212695,7 @@
       "publisher_domains": [
         "nytimes.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "fe146a42e1c15b9ce4d8be7a",
         "title": "Marco Palestra’s thrilling yet intriguing breakout Chelsea performance",
@@ -212738,7 +212743,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1772895069744595319",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/marco-palestras-thrilling-yet.html",
+      "scheduled_for_utc": "2026-12-09T05:46:51Z",
+      "last_blogger_status_updated_at": "2026-12-09T05:44:56.823368+00:00"
     },
     "b64dde0933a9f358f61ca745": {
       "event_id": "b64dde0933a9f358f61ca745",
