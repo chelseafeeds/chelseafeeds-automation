@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-09T08:01:34.682736+00:00",
+  "updated_at": "2026-12-09T08:02:01.520321+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -212401,7 +212401,7 @@
         "chelseafc.com",
         "msn.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "4876a3e99648edde5eaa1486",
         "title": "Man City vs Chelsea preview: TV channel, kick-off time and how to watch | News | Official Site - Chelsea official site",
@@ -212468,7 +212468,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6471249081132564909",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-brace-for-manchester-city.html",
+      "scheduled_for_utc": "2026-12-09T08:03:55Z",
+      "last_blogger_status_updated_at": "2026-12-09T08:02:01.520295+00:00"
     },
     "f19b3de4ab5e28736ea8ed61": {
       "event_id": "f19b3de4ab5e28736ea8ed61",
