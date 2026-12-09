@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-09T23:23:02.285699+00:00",
+  "updated_at": "2026-12-09T23:23:37.875077+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -217208,7 +217208,7 @@
       "publisher_domains": [
         "independent.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "720ff293e2d9e2b73d514027",
         "title": "Chelsea goalkeeper Emi Martinez dismisses Birmingham as ‘horrible’ and ‘like a cemetery’",
@@ -217250,9 +217250,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-09T23:23:37.875077+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Chelsea goalkeeper Emi Martinez dismisses Birmingham as ‘horrible’ and ‘like a cemetery’",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
