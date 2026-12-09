@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-09T10:48:03.796231+00:00",
+  "updated_at": "2026-12-09T10:48:37.467957+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -214575,7 +214575,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "rejected_quality_gate",
       "candidate_snapshot": {
         "event_id": "e868782f9f3a8064a789feca",
         "title": "Emi Martinez brands ‘horrible’ Birmingham a ‘CEMETERY’ and popped Champagne after quitting Aston Villa for Chelsea",
@@ -214617,12 +214617,14 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-09T10:48:37.467957+00:00",
+      "last_editorial_outcome": "rejected_quality_gate",
+      "last_processed_headline": "Emi Martinez brands ‘horrible’ Birmingham a ‘CEMETERY’ and popped Champagne after quitting Aston Villa for Chelsea",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
-      "last_quality_failures": [],
+      "last_quality_failures": [
+        "title_present_and_reasonable"
+      ],
       "force_evidence_refresh": false
     },
     "84e4f2bead87dd363867034c": {
@@ -215295,7 +215297,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "63fd1d1f48e0b44f9aeab0bc",
         "title": "Give yourself more Chelsea this Christmas with 35% off True Blue Membership | News | Official Site - Chelsea official site",
@@ -215338,9 +215340,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-09T10:48:37.467957+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Give yourself more Chelsea this Christmas with 35% off True Blue Membership | News | Official Site - Chelsea official site",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
