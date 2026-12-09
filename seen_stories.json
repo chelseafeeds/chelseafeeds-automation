@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-09T08:04:04.721550+00:00",
+  "updated_at": "2026-12-09T08:04:25.983469+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -213055,7 +213055,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "8ff881eff1b0c3bc7f6aaf71",
         "title": "Mauricio Pochettino drops major hint over first Man Utd transfer and star he tried to sign for Chelsea",
@@ -213103,7 +213103,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2129659495781298011",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/pochettino-hints-at-chelsea-link-as.html",
+      "scheduled_for_utc": "2026-12-09T08:06:21Z",
+      "last_blogger_status_updated_at": "2026-12-09T08:04:25.983444+00:00"
     },
     "4a7693409795b9be548a0d6b": {
       "event_id": "4a7693409795b9be548a0d6b",
