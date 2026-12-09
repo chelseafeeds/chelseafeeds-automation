@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-09T19:03:24.190124+00:00",
+  "updated_at": "2026-12-09T19:03:47.345855+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -218903,7 +218903,7 @@
         "chelseafc.com",
         "sportskeeda.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "302d5ed1ab650fefac9318fa",
         "title": "Man City vs Chelsea preview: TV channel, kick-off time and how to watch | News | Official Site - Chelsea official site",
@@ -218970,7 +218970,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "502905863645174967",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/manchester-city-vs-chelsea-preview.html",
+      "scheduled_for_utc": "2026-12-09T19:05:42Z",
+      "last_blogger_status_updated_at": "2026-12-09T19:03:47.345827+00:00"
     },
     "8603c70d041ec53160f0fc10": {
       "event_id": "8603c70d041ec53160f0fc10",
