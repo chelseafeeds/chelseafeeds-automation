@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-09T17:42:33.128950+00:00",
+  "updated_at": "2026-12-09T17:43:05.539451+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -217970,7 +217970,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "e68d8c87a3ba0e90f267a9c8",
         "title": "Elevate your matchday: Join us in Pitchview by PIAFF this Saturday | News | Official Site - Chelsea official site",
@@ -218013,9 +218013,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-09T17:43:05.539451+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Elevate your matchday: Join us in Pitchview by PIAFF this Saturday | News | Official Site - Chelsea official site",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
