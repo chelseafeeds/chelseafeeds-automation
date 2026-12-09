@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-09T01:23:11.878509+00:00",
+  "updated_at": "2026-12-09T01:23:53.336938+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -209065,7 +209065,7 @@
         "nytimes.com",
         "thechelseachronicle.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "be6c21879429750f4d436358",
         "title": "Manchester City's Enzo Fernandez says he won't celebrate if he scores against former club Chelsea",
@@ -209107,9 +209107,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-09T01:23:53.336938+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Manchester City’s Enzo Fernandez says he won’t celebrate if he scores against former club Chelsea",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
@@ -209744,7 +209744,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "9f32a91bd7c27c9dcb943122",
         "title": "Arsenal and Chelsea scouts monitoring coveted €100m Shakhtar stars as transfer battle looms",
@@ -209786,9 +209786,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-09T01:23:53.336938+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Arsenal and Chelsea scouts monitoring coveted €100m Shakhtar stars as transfer battle looms",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
