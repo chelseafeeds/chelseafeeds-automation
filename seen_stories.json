@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-09T14:18:31.359037+00:00",
+  "updated_at": "2026-12-09T14:18:57.082016+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -216692,7 +216692,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "70326e23785152025197511c",
         "title": "Enzo Fernandez: We're angry after Barcelona, and I won't celebrate against Chelsea",
@@ -216740,7 +216740,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3191842842737527852",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/enzo-fernandez-vows-no-celebration.html",
+      "scheduled_for_utc": "2026-12-09T14:20:50Z",
+      "last_blogger_status_updated_at": "2026-12-09T14:18:57.081992+00:00"
     },
     "b55a234118cdc885727e3636": {
       "event_id": "b55a234118cdc885727e3636",
