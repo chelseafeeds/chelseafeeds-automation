@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-09T04:43:23.270848+00:00",
+  "updated_at": "2026-12-09T04:44:03.869063+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -212260,7 +212260,7 @@
       "publisher_domains": [
         "aroundprague.cz"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "ca898b105b1d5cf80a786e31",
         "title": "Cole Palmer and Morgan Rogers Reportedly Asked to Leave London Hotel",
@@ -212308,7 +212308,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "210101486294724544",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/police-escort-chelsea-duo-from-mayfair.html",
+      "scheduled_for_utc": "2026-12-09T04:45:57Z",
+      "last_blogger_status_updated_at": "2026-12-09T04:44:03.869040+00:00"
     },
     "1a6fb3cf43ec4cb319cb3aaa": {
       "event_id": "1a6fb3cf43ec4cb319cb3aaa",
