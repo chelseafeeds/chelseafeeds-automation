@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-09T00:48:58.827421+00:00",
+  "updated_at": "2026-12-09T00:49:24.274119+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -210918,7 +210918,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "c483740118e748ec0f18f2f5",
         "title": "Chelsea aces Cole Palmer & Morgan Rogers kicked out of posh hotel by cops after trying to check in with 12 women at 5am",
@@ -210982,7 +210982,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4967914929689538084",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/cole-palmer-and-morgan-rogers-escorted.html",
+      "scheduled_for_utc": "2026-12-09T00:53:15Z",
+      "last_blogger_status_updated_at": "2026-12-09T00:49:24.274095+00:00"
     },
     "3ad6eb259fe38ad9d42007fe": {
       "event_id": "3ad6eb259fe38ad9d42007fe",
@@ -211669,7 +211674,7 @@
       "publisher_domains": [
         "espn.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "da144cf2b0e2a87d1664619a",
         "title": "Man City's Enzo Fernández: If I score against Chelsea, I won't celebrate",
@@ -211717,7 +211722,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5290467706818938740",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/enzo-fernandez-says-he-wont-celebrate.html",
+      "scheduled_for_utc": "2026-12-09T00:51:15Z",
+      "last_blogger_status_updated_at": "2026-12-09T00:49:20.168854+00:00"
     },
     "f2892e5f9f5893ee83f8df37": {
       "event_id": "f2892e5f9f5893ee83f8df37",
