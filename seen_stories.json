@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-10T03:22:24.313712+00:00",
+  "updated_at": "2026-12-10T03:22:47.251670+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -219389,7 +219389,7 @@
       "publisher_domains": [
         "football365.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "1d5d6a1b49f65ba33ba2ee8c",
         "title": "Chelsea reach decision on Palmer, Rogers sanctions after 5am London hotel incident",
@@ -219437,7 +219437,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "377529877184632928",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-to-decide-on-palmer-and-rogers.html",
+      "scheduled_for_utc": "2026-12-10T03:24:42Z",
+      "last_blogger_status_updated_at": "2026-12-10T03:22:47.251648+00:00"
     },
     "fb37e494f5dcbe3bdd27bf75": {
       "event_id": "fb37e494f5dcbe3bdd27bf75",
