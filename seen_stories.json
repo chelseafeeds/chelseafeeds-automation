@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-10T03:47:35.973788+00:00",
+  "updated_at": "2026-12-10T03:48:15.056697+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -219269,7 +219269,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "f4016addb158377f5661aec1",
         "title": "Chelsea stars Cole Palmer and Morgan Rogers kicked out of Mayfair hotel by police after 5am row",
@@ -219311,9 +219311,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-10T03:48:15.056697+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Chelsea stars Cole Palmer and Morgan Rogers kicked out of Mayfair hotel by police after 5am row",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
@@ -220074,7 +220074,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "32d5bbecdad1c6b15c4168c8",
         "title": "Chelsea launch bizarre dining experience with fans able to eat three-course meal in Stamford Bridge DRESSING ROOM",
@@ -220116,9 +220116,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-10T03:48:15.056697+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Chelsea launch bizarre dining experience with fans able to eat three-course meal in Stamford Bridge DRESSING ROOM",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
