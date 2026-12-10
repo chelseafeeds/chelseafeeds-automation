@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-10T17:43:39.241595+00:00",
+  "updated_at": "2026-12-10T17:44:07.485190+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -225158,7 +225158,7 @@
       "publisher_domains": [
         "mirror.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "b9be0bf2d75dfc0b6ae7620f",
         "title": "Boos, injuries, penalty miss & robbery: But Chelsea striker's still smiling despite 'BlueCo pawn' tag",
@@ -225206,7 +225206,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7805946395166688889",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/emeghas-grin-endures-chelsea-striker.html",
+      "scheduled_for_utc": "2026-12-10T17:46:00Z",
+      "last_blogger_status_updated_at": "2026-12-10T17:44:07.485168+00:00"
     },
     "456a22ac2f08b2d61bef0b23": {
       "event_id": "456a22ac2f08b2d61bef0b23",
