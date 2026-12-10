@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-10T09:48:01.937846+00:00",
+  "updated_at": "2026-12-10T09:48:27.284278+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -221496,7 +221496,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "4ee8d4a0c5c11d0613fc65a1",
         "title": "Transfer news LIVE: Arsenal make huge decision; Man Utd offered striker; Scott to Chelsea close; Liverpool latest",
@@ -221544,7 +221544,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5569261030184698274",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-close-to-securing-scott-as.html",
+      "scheduled_for_utc": "2026-12-10T09:50:20Z",
+      "last_blogger_status_updated_at": "2026-12-10T09:48:27.284251+00:00"
     },
     "761ffd8cf1ce86bce0ce6096": {
       "event_id": "761ffd8cf1ce86bce0ce6096",
