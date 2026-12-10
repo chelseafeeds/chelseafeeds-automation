@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-10T23:28:35.335328+00:00",
+  "updated_at": "2026-12-10T23:28:59.124246+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -226733,7 +226733,7 @@
       "publisher_domains": [
         "fourfourtwo.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "fd24ddd8cd2f4e2a71501dd9",
         "title": "Manchester United and Chelsea offered January transfer deal for Real Madrid stalwart: report",
@@ -226781,7 +226781,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6817886969618751771",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-and-manchester-united.html",
+      "scheduled_for_utc": "2026-12-10T23:30:55Z",
+      "last_blogger_status_updated_at": "2026-12-10T23:28:59.124223+00:00"
     },
     "e2a5f9b466e2e2514f98f86a": {
       "event_id": "e2a5f9b466e2e2514f98f86a",
