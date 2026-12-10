@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-10T04:13:00.198154+00:00",
+  "updated_at": "2026-12-10T04:38:11.430909+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -632,7 +632,7 @@
       "event_id": "5f596cb901f438b5057f6780",
       "title": "Chelsea latest: James provides update on injury recovery",
       "first_seen_at": "2026-11-11T12:51:34.962528+00:00",
-      "last_seen_at": "2026-12-10T04:11:01.298637+00:00",
+      "last_seen_at": "2026-12-10T04:36:14.454996+00:00",
       "last_published_at": "2026-12-09T21:55:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -13421,7 +13421,7 @@
       "event_id": "f624ce674540d0601d2c171a",
       "title": "Chelsea latest: James provides update on injury recovery",
       "first_seen_at": "2026-11-17T12:26:08.616179+00:00",
-      "last_seen_at": "2026-12-10T04:12:27.725455+00:00",
+      "last_seen_at": "2026-12-10T04:38:11.430909+00:00",
       "last_published_at": "2026-12-09T21:55:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -210088,7 +210088,7 @@
       "event_id": "3b7312773b81881aa6e0288e",
       "title": "Emiliano Martinez brands 'horrible' Birmingham a 'cemetery': Argentina No 1 'popped champagne' to celebrate Chelsea move and reveals he rejected more money from Aston Villa",
       "first_seen_at": "2026-12-08T20:02:56.094578+00:00",
-      "last_seen_at": "2026-12-10T04:12:27.725455+00:00",
+      "last_seen_at": "2026-12-10T04:38:11.430909+00:00",
       "last_published_at": "2026-12-09T08:23:21+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -211327,9 +211327,9 @@
     },
     "f2479e9d980d95f5eee7a79a": {
       "event_id": "f2479e9d980d95f5eee7a79a",
-      "title": "Arsenal leading race for coveted €100m Shakhtar stars as Chelsea deploy scouts",
+      "title": "Champions League talking points: Arsenal must turn to Myles Lewis-Skelly and can Liverpool's Bradley Barcola make amends for his Chelsea red?",
       "first_seen_at": "2026-12-08T23:06:41.490541+00:00",
-      "last_seen_at": "2026-12-10T04:11:01.298637+00:00",
+      "last_seen_at": "2026-12-10T04:38:11.430909+00:00",
       "last_published_at": "2026-12-09T11:40:05+00:00",
       "last_observation_count": 3,
       "publisher_domains": [
@@ -211340,22 +211340,37 @@
       "status": "published",
       "candidate_snapshot": {
         "event_id": "f2479e9d980d95f5eee7a79a",
-        "title": "Arsenal leading race for coveted €100m Shakhtar stars as Chelsea deploy scouts",
+        "title": "Champions League talking points: Arsenal must turn to Myles Lewis-Skelly and can Liverpool's Bradley Barcola make amends for his Chelsea red?",
         "story_type": "match_report",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-09T11:40:05+00:00",
-        "best_summary": "Plenty of Premier League sides keeping tabs on Alisson Santana and Marlon Gomes",
-        "representative_title": "Arsenal leading race for coveted €100m Shakhtar stars as Chelsea deploy scouts",
-        "representative_url": "https://www.standard.co.uk/sport/football/arsenal-fc-chelsea-transfer-news-scout-shakhtar-b1308236.html",
-        "representative_publisher": "standard.co.uk",
+        "published": "2026-12-09T09:26:00+00:00",
+        "best_summary": "Can Liverpools Bradley Barcola make amends for his red card against Chelsea? Arsenal need to turn to Myles Lewis-Skelly as in-form Como and Real Betis meet on Wednesday; Inter looking unpredictable ...",
+        "representative_title": "Champions League talking points: Arsenal must turn to Myles Lewis-Skelly and can Liverpool's Bradley Barcola make amends for his Chelsea red?",
+        "representative_url": "https://www.skysports.com/football/news/13621154/champions-league-talking-points-arsenal-must-turn-to-myles-lewis-skelly-and-can-liverpools-bradley-barcola-make-amends-for-his-chelsea-red",
+        "representative_publisher": "skysports.com",
         "representative_publisher_type": "established_domain",
         "source_observations": [
+          {
+            "title": "Champions League talking points: Arsenal must turn to Myles Lewis-Skelly and can Liverpool's Bradley Barcola make amends for his Chelsea red?",
+            "summary": "Can Liverpools Bradley Barcola make amends for his red card against Chelsea? Arsenal need to turn to Myles Lewis-Skelly as in-form Como and Real Betis meet on Wednesday; Inter looking unpredictable ...",
+            "url": "https://www.skysports.com/football/news/13621154/champions-league-talking-points-arsenal-must-turn-to-myles-lewis-skelly-and-can-liverpools-bradley-barcola-make-amends-for-his-chelsea-red",
+            "publisher_domain": "skysports.com",
+            "publisher_name_hint": "skysports.com",
+            "source_feed": "Bing News discovery: Chelsea Champions League",
+            "published": "2026-12-09T09:26:00+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "arsenal",
+            "fixture_key": "",
+            "subject_key": ""
+          },
           {
             "title": "Arsenal leading race for coveted €100m Shakhtar stars as Chelsea deploy scouts",
             "summary": "Plenty of Premier League sides keeping tabs on Alisson Santana and Marlon Gomes",
             "url": "https://www.standard.co.uk/sport/football/arsenal-fc-chelsea-transfer-news-scout-shakhtar-b1308236.html",
             "publisher_domain": "standard.co.uk",
-            "publisher_name_hint": null,
+            "publisher_name_hint": "Evening Standard Sport",
             "source_feed": "Evening Standard Sport",
             "published": "2026-12-09T11:40:05+00:00",
             "publisher_type": "established_domain",
@@ -211367,17 +211382,20 @@
           }
         ],
         "source_urls": [
+          "https://www.skysports.com/football/news/13621154/champions-league-talking-points-arsenal-must-turn-to-myles-lewis-skelly-and-can-liverpools-bradley-barcola-make-amends-for-his-chelsea-red",
           "https://www.standard.co.uk/sport/football/arsenal-fc-chelsea-transfer-news-scout-shakhtar-b1308236.html"
         ],
         "publisher_domains": [
+          "skysports.com",
           "standard.co.uk"
         ],
         "source_feeds": [
+          "Bing News discovery: Chelsea Champions League",
           "Evening Standard Sport"
         ],
-        "publisher_count": 1,
-        "observation_count": 1,
-        "corroboration_status": "single_publisher_observation"
+        "publisher_count": 2,
+        "observation_count": 2,
+        "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
       "last_processed_at": "2026-12-09T00:10:05.316583+00:00",
       "last_editorial_outcome": "draft_created_unpublished",
@@ -211770,7 +211788,7 @@
       "event_id": "f2892e5f9f5893ee83f8df37",
       "title": "Chelsea duo Cole Palmer and Morgan Rogers 'kicked out of £15,000-a-night Mayfair hotel by POLICE at 5am - after party with 12 women and four men turned rowdy and ended with staff being confronted'",
       "first_seen_at": "2026-12-09T00:00:50.544378+00:00",
-      "last_seen_at": "2026-12-10T04:12:27.725455+00:00",
+      "last_seen_at": "2026-12-10T04:38:11.430909+00:00",
       "last_published_at": "2026-12-09T15:47:17+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -213042,7 +213060,7 @@
       "event_id": "4b249b75cb1b0cb19b030113",
       "title": "Xabi Alonso to consider one big change and Estevao decision for Chelsea's Enzo Maresca reunion",
       "first_seen_at": "2026-12-09T07:22:34.582355+00:00",
-      "last_seen_at": "2026-12-10T04:12:27.725455+00:00",
+      "last_seen_at": "2026-12-10T04:38:11.430909+00:00",
       "last_published_at": "2026-12-09T07:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -213172,7 +213190,7 @@
       "event_id": "4a7693409795b9be548a0d6b",
       "title": "Transfer news LIVE: ‘Crazy’ Arsenal bid; Man Utd want Tottenham star; Chelsea, Liverpool latest",
       "first_seen_at": "2026-12-09T07:22:34.582355+00:00",
-      "last_seen_at": "2026-12-10T04:12:27.725455+00:00",
+      "last_seen_at": "2026-12-10T04:38:11.430909+00:00",
       "last_published_at": "2026-12-09T07:13:19+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -213592,7 +213610,7 @@
       "event_id": "8a5d16a7612daa3d8a3151c0",
       "title": "Lacroix back in Chelsea training before Manchester City trip, ahead of January estimate",
       "first_seen_at": "2026-12-09T08:01:29.942499+00:00",
-      "last_seen_at": "2026-12-10T04:11:01.298637+00:00",
+      "last_seen_at": "2026-12-10T04:36:14.454996+00:00",
       "last_published_at": "2026-12-09T07:18:29+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -213952,7 +213970,7 @@
       "event_id": "b659c578fe687b1797b664f0",
       "title": "Mauricio Pochettino sent Andrey Santos out on loan when he was at Chelsea but in the last four days he has proved the boss MUST pick him in United's starting XI, writes NATHAN SALT",
       "first_seen_at": "2026-12-09T08:36:15.086651+00:00",
-      "last_seen_at": "2026-12-10T04:12:27.725455+00:00",
+      "last_seen_at": "2026-12-10T04:38:11.430909+00:00",
       "last_published_at": "2026-12-09T15:13:38+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -214087,7 +214105,7 @@
       "event_id": "c8e1ab17a830f643fa02d4cf",
       "title": "Maxence Lacroix back in training for Chelsea",
       "first_seen_at": "2026-12-09T08:37:41.126695+00:00",
-      "last_seen_at": "2026-12-10T04:12:27.725455+00:00",
+      "last_seen_at": "2026-12-10T04:38:11.430909+00:00",
       "last_published_at": "2026-12-09T08:13:39+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -214207,7 +214225,7 @@
       "event_id": "da8b70e83d0dec1010efa492",
       "title": "Emi Martinez tears into 'horrible' Birmingham and 'popped champagne' after Chelsea move",
       "first_seen_at": "2026-12-09T09:11:29.364964+00:00",
-      "last_seen_at": "2026-12-10T04:12:27.725455+00:00",
+      "last_seen_at": "2026-12-10T04:38:11.430909+00:00",
       "last_published_at": "2026-12-09T08:53:49+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -214452,7 +214470,7 @@
       "event_id": "1290799670d181adf72fa5a7",
       "title": "Alejandro Garnacho: Chelsea face ‘forced’ Aston Villa agreement to avoid repeat of Liverpool mistake",
       "first_seen_at": "2026-12-09T09:13:04.712024+00:00",
-      "last_seen_at": "2026-12-10T04:11:01.298637+00:00",
+      "last_seen_at": "2026-12-10T04:36:14.454996+00:00",
       "last_published_at": "2026-12-09T09:18:25+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -214636,7 +214654,7 @@
       "event_id": "84e4f2bead87dd363867034c",
       "title": "Chelsea urged to overlook Trent Alexander-Arnold for right-back who once brutally snubbed them",
       "first_seen_at": "2026-12-09T10:11:17.185785+00:00",
-      "last_seen_at": "2026-12-10T04:12:27.725455+00:00",
+      "last_seen_at": "2026-12-10T04:38:11.430909+00:00",
       "last_published_at": "2026-12-09T09:28:48+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -214821,7 +214839,7 @@
       "event_id": "6928a518ae9ad71d50f65480",
       "title": "“He was tough” – Chelsea midfielder explains Alonso treatment",
       "first_seen_at": "2026-12-09T10:46:25.015237+00:00",
-      "last_seen_at": "2026-12-10T04:11:01.298637+00:00",
+      "last_seen_at": "2026-12-10T04:36:14.454996+00:00",
       "last_published_at": "2026-12-09T10:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -215306,7 +215324,7 @@
       "event_id": "63fd1d1f48e0b44f9aeab0bc",
       "title": "Give yourself more Chelsea this Christmas with 35% off True Blue Membership | News | Official Site - Chelsea official site",
       "first_seen_at": "2026-12-09T10:48:03.796231+00:00",
-      "last_seen_at": "2026-12-10T04:12:27.725455+00:00",
+      "last_seen_at": "2026-12-10T04:38:11.430909+00:00",
       "last_published_at": "2026-12-09T10:15:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -215437,7 +215455,7 @@
       "event_id": "a5ef8cc3eb4628e3c95bbfc2",
       "title": "Transfer guru lands first job since Chelsea exit after Manchester United links",
       "first_seen_at": "2026-12-09T11:11:00.305758+00:00",
-      "last_seen_at": "2026-12-10T04:12:27.725455+00:00",
+      "last_seen_at": "2026-12-10T04:38:11.430909+00:00",
       "last_published_at": "2026-12-09T10:56:17+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -215502,7 +215520,7 @@
       "event_id": "ff1afc8327b34fbc2595e4cd",
       "title": "The fears around Cole Palmer and Morgan Rogers' partying from 48 hours BEFORE they were 'kicked out of Mayfair hotel at 5am with 12 women': How Gary Neville raised the alarm over Chelsea stars' behaviour",
       "first_seen_at": "2026-12-09T11:11:00.305758+00:00",
-      "last_seen_at": "2026-12-10T04:12:27.725455+00:00",
+      "last_seen_at": "2026-12-10T04:38:11.430909+00:00",
       "last_published_at": "2026-12-09T18:39:48+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -215562,7 +215580,7 @@
       "event_id": "b6a28b0f6403f062e514d850",
       "title": "Emi Martinez denies making brutal comments disrespecting Birmingham after Chelsea transfer",
       "first_seen_at": "2026-12-09T11:11:00.305758+00:00",
-      "last_seen_at": "2026-12-10T04:12:27.725455+00:00",
+      "last_seen_at": "2026-12-10T04:38:11.430909+00:00",
       "last_published_at": "2026-12-09T11:04:46+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -215742,7 +215760,7 @@
       "event_id": "a410e484bf91a90eca935a76",
       "title": "Lifting the Lid with Pep Chavarria | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-09T11:12:25.201838+00:00",
-      "last_seen_at": "2026-12-10T04:12:27.725455+00:00",
+      "last_seen_at": "2026-12-10T04:38:11.430909+00:00",
       "last_published_at": "2026-12-09T11:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -215865,7 +215883,7 @@
       "event_id": "7453eafe60bcbdea07894433",
       "title": "Transfer news LIVE: ‘Crazy’ Arsenal bid; Man Utd want Tottenham star; Chelsea, Liverpool latest",
       "first_seen_at": "2026-12-09T11:22:30.989917+00:00",
-      "last_seen_at": "2026-12-10T04:12:27.725455+00:00",
+      "last_seen_at": "2026-12-10T04:38:11.430909+00:00",
       "last_published_at": "2026-12-09T07:41:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -215925,7 +215943,7 @@
       "event_id": "7fc266b65fd894991490a816",
       "title": "Chelsea ‘ready to go crazy’ to beat Arsenal to £83m attacking reinforcement",
       "first_seen_at": "2026-12-09T11:46:15.725599+00:00",
-      "last_seen_at": "2026-12-10T04:11:01.298637+00:00",
+      "last_seen_at": "2026-12-10T04:36:14.454996+00:00",
       "last_published_at": "2026-12-09T11:37:59+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -216045,7 +216063,7 @@
       "event_id": "8e22f59c7662a18d6d7bc800",
       "title": "What has helped Maxence Lacroix after Chelsea injury blow - 'Totally convinced'",
       "first_seen_at": "2026-12-09T12:11:19.086113+00:00",
-      "last_seen_at": "2026-12-10T04:12:27.725455+00:00",
+      "last_seen_at": "2026-12-10T04:38:11.430909+00:00",
       "last_published_at": "2026-12-09T11:59:56+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -216431,7 +216449,7 @@
       "event_id": "d7e13d8f1f716e4f9d494eaf",
       "title": "Chelsea unlikely to punish Cole Palmer and Morgan Rogers over 5am London hotel incident",
       "first_seen_at": "2026-12-09T13:26:18.104837+00:00",
-      "last_seen_at": "2026-12-10T04:12:27.725455+00:00",
+      "last_seen_at": "2026-12-10T04:38:11.430909+00:00",
       "last_published_at": "2026-12-09T14:07:35+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -216949,7 +216967,7 @@
       "event_id": "38faa57a429d2594eae3fc1e",
       "title": "Chelsea unlikely to punish Palmer and Rogers over 5am hotel incident",
       "first_seen_at": "2026-12-09T13:27:50.721968+00:00",
-      "last_seen_at": "2026-12-10T04:12:27.725455+00:00",
+      "last_seen_at": "2026-12-10T04:38:11.430909+00:00",
       "last_published_at": "2026-12-09T05:00:48+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -217129,7 +217147,7 @@
       "event_id": "d0dcd19326e8883f73ab0c55",
       "title": "Chelsea stars Cole Palmer and Morgan Rogers kicked out of Mayfair hotel by police after 5am row",
       "first_seen_at": "2026-12-09T13:53:01.157985+00:00",
-      "last_seen_at": "2026-12-10T04:12:27.725455+00:00",
+      "last_seen_at": "2026-12-10T04:38:11.430909+00:00",
       "last_published_at": "2026-12-09T05:21:06+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -217189,7 +217207,7 @@
       "event_id": "720ff293e2d9e2b73d514027",
       "title": "Chelsea goalkeeper Emi Martinez dismisses Birmingham as ‘horrible’ and ‘like a cemetery’",
       "first_seen_at": "2026-12-09T14:16:18.113966+00:00",
-      "last_seen_at": "2026-12-10T04:12:27.725455+00:00",
+      "last_seen_at": "2026-12-10T04:38:11.430909+00:00",
       "last_published_at": "2026-12-09T14:03:50+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -217554,7 +217572,7 @@
       "event_id": "3940a4ddc9736c7037f6cb0a",
       "title": "PL2 ticket news: Sunderland home | News | Official Site - Chelsea official site",
       "first_seen_at": "2026-12-09T15:27:57.844188+00:00",
-      "last_seen_at": "2026-12-10T04:12:27.725455+00:00",
+      "last_seen_at": "2026-12-10T04:38:11.430909+00:00",
       "last_published_at": "2026-12-09T15:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -217620,7 +217638,7 @@
       "event_id": "983354f8cd36c4663e0c2ac6",
       "title": "Chelsea’s big transfer mistake now valued at €80m, along with collapsed summer deal",
       "first_seen_at": "2026-12-09T15:51:09.902784+00:00",
-      "last_seen_at": "2026-12-10T04:11:01.298637+00:00",
+      "last_seen_at": "2026-12-10T04:36:14.454996+00:00",
       "last_published_at": "2026-12-09T15:49:02+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -217863,7 +217881,7 @@
       "event_id": "206dd5a52ebfa544d89e2a65",
       "title": "Man City vs Chelsea: Premier League goal kings go head-to-head | News | Official Site - Chelsea official site",
       "first_seen_at": "2026-12-09T16:18:01.850917+00:00",
-      "last_seen_at": "2026-12-09T18:08:14.543976+00:00",
+      "last_seen_at": "2026-12-10T04:38:11.430909+00:00",
       "last_published_at": "2026-12-09T14:15:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -217929,7 +217947,7 @@
       "event_id": "e68d8c87a3ba0e90f267a9c8",
       "title": "Elevate your matchday: Join us in Pitchview by PIAFF this Saturday | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-09T16:18:01.850917+00:00",
-      "last_seen_at": "2026-12-10T04:12:27.725455+00:00",
+      "last_seen_at": "2026-12-10T04:38:11.430909+00:00",
       "last_published_at": "2026-12-09T15:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -217995,7 +218013,7 @@
       "event_id": "e610ae9b32a26be61381e345",
       "title": "Chelsea goalkeeper Emi Martinez burns his last Aston Villa bridge with 'horrible' comments about Birmingham",
       "first_seen_at": "2026-12-09T16:46:10.015093+00:00",
-      "last_seen_at": "2026-12-10T04:12:27.725455+00:00",
+      "last_seen_at": "2026-12-10T04:38:11.430909+00:00",
       "last_published_at": "2026-12-09T16:41:17+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -218060,7 +218078,7 @@
       "event_id": "ac817375bb12fbc4ab4c4b2d",
       "title": "Bournemouth want Chelsea man on loan as part of potential Alex Scott deal",
       "first_seen_at": "2026-12-09T16:46:10.015093+00:00",
-      "last_seen_at": "2026-12-10T04:11:01.298637+00:00",
+      "last_seen_at": "2026-12-10T04:36:14.454996+00:00",
       "last_published_at": "2026-12-09T16:41:56+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -218120,7 +218138,7 @@
       "event_id": "5ec468420d5a41bec2bcd0c7",
       "title": "Chelsea’s big transfer mistake now valued at €80m, along with collapsed summer deal",
       "first_seen_at": "2026-12-09T16:47:29.523328+00:00",
-      "last_seen_at": "2026-12-10T04:12:27.725455+00:00",
+      "last_seen_at": "2026-12-10T04:38:11.430909+00:00",
       "last_published_at": "2026-12-09T07:49:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -218238,9 +218256,9 @@
     },
     "0b5e9e9c206fc18eae8e3c30": {
       "event_id": "0b5e9e9c206fc18eae8e3c30",
-      "title": "Chelsea told to snub Trent Alexander-Arnold for elite £55m right-back signing",
+      "title": "Real Madrid reach decision on selling Trent Alexander-Arnold to Chelsea in January",
       "first_seen_at": "2026-12-09T16:47:29.523328+00:00",
-      "last_seen_at": "2026-12-10T04:11:01.298637+00:00",
+      "last_seen_at": "2026-12-10T04:38:11.430909+00:00",
       "last_published_at": "2026-12-09T10:43:31+00:00",
       "last_observation_count": 3,
       "publisher_domains": [
@@ -218252,44 +218270,61 @@
       "status": "observed_not_processed",
       "candidate_snapshot": {
         "event_id": "0b5e9e9c206fc18eae8e3c30",
-        "title": "Chelsea told to snub Trent Alexander-Arnold for elite £55m right-back signing",
+        "title": "Real Madrid reach decision on selling Trent Alexander-Arnold to Chelsea in January",
         "story_type": "transfer_rumour",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-09T10:43:31+00:00",
-        "best_summary": "Alexander-Arnold is reportedly on a four-man shortlist as Chelsea pursue a new right-back to replace Malo Gusto",
-        "representative_title": "Chelsea told to snub Trent Alexander-Arnold for elite £55m right-back signing",
-        "representative_url": "https://www.football365.com/news/chelsea-news-snub-trent-alexander-arnold-real-madrid-jules-kounde-barcelona",
-        "representative_publisher": "football365.com",
-        "representative_publisher_type": "established_domain",
+        "published": "2026-12-09T08:15:00+00:00",
+        "best_summary": "Malo Gusto could be one to watch in the January transfer window if Chelsea receive a suitable offer, according to Fabrizio Romano. The Chelsea right-back was already attracting attention last summer, ...",
+        "representative_title": "Real Madrid reach decision on selling Trent Alexander-Arnold to Chelsea in January",
+        "representative_url": "https://www.teamtalk.com/chelsea/real-madrid-reach-decision-selling-trent-alexander-arnold-chelsea-january",
+        "representative_publisher": "teamtalk.com",
+        "representative_publisher_type": "other_direct_domain",
         "source_observations": [
           {
-            "title": "Chelsea told to snub Trent Alexander-Arnold for elite £55m right-back signing",
-            "summary": "Alexander-Arnold is reportedly on a four-man shortlist as Chelsea pursue a new right-back to replace Malo Gusto",
-            "url": "https://www.football365.com/news/chelsea-news-snub-trent-alexander-arnold-real-madrid-jules-kounde-barcelona",
-            "publisher_domain": "football365.com",
-            "publisher_name_hint": null,
-            "source_feed": "Football365",
-            "published": "2026-12-09T10:43:31+00:00",
-            "publisher_type": "established_domain",
+            "title": "Real Madrid reach decision on selling Trent Alexander-Arnold to Chelsea in January",
+            "summary": "Amid claims Chelsea are primed to offload Malo Gusto and are targeting Trent Alexander-Arnold as his replacement, Fabrizio Romano has revealed the thinking over at Real Madrid. Gusto, 24, was up for ...",
+            "url": "https://www.teamtalk.com/chelsea/real-madrid-reach-decision-selling-trent-alexander-arnold-chelsea-january",
+            "publisher_domain": "teamtalk.com",
+            "publisher_name_hint": "teamtalk.com",
+            "source_feed": "Bing News discovery: Malo Gusto Chelsea",
+            "published": "2026-12-09T08:15:00+00:00",
+            "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "transfer_rumour",
-            "opponent_key": "barcelona",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "malo_gusto"
+          },
+          {
+            "title": "Chelsea ready to consider Malo Gusto exit if suitable offer arrives - Fabrizio Romano",
+            "summary": "Malo Gusto could be one to watch in the January transfer window if Chelsea receive a suitable offer, according to Fabrizio Romano. The Chelsea right-back was already attracting attention last summer, ...",
+            "url": "https://tribuna.com/en/news/2026-12-09-chelsea-ready-to-consider-malo-gusto-exit-if-suitable-offer-arrives-fabrizio-romano",
+            "publisher_domain": "tribuna.com",
+            "publisher_name_hint": "tribuna.com",
+            "source_feed": "Bing News discovery: Malo Gusto Chelsea",
+            "published": "2026-12-09T08:21:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "transfer_rumour",
+            "opponent_key": "",
             "fixture_key": "",
             "subject_key": "malo_gusto"
           }
         ],
         "source_urls": [
-          "https://www.football365.com/news/chelsea-news-snub-trent-alexander-arnold-real-madrid-jules-kounde-barcelona"
+          "https://tribuna.com/en/news/2026-12-09-chelsea-ready-to-consider-malo-gusto-exit-if-suitable-offer-arrives-fabrizio-romano",
+          "https://www.teamtalk.com/chelsea/real-madrid-reach-decision-selling-trent-alexander-arnold-chelsea-january"
         ],
         "publisher_domains": [
-          "football365.com"
+          "teamtalk.com",
+          "tribuna.com"
         ],
         "source_feeds": [
-          "Football365"
+          "Bing News discovery: Malo Gusto Chelsea"
         ],
-        "publisher_count": 1,
-        "observation_count": 1,
-        "corroboration_status": "single_publisher_observation"
+        "publisher_count": 2,
+        "observation_count": 2,
+        "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
       "last_processed_at": null,
       "last_editorial_outcome": null,
@@ -218363,7 +218398,7 @@
       "event_id": "8a1fab114d2742dbfa097d52",
       "title": "Chelsea Women's Constant Contact November Goal of the Month revealed! | News | Official Site - Chelsea official site",
       "first_seen_at": "2026-12-09T17:18:22.159925+00:00",
-      "last_seen_at": "2026-12-10T04:12:27.725455+00:00",
+      "last_seen_at": "2026-12-10T04:38:11.430909+00:00",
       "last_published_at": "2026-12-09T17:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -218426,7 +218461,7 @@
       "event_id": "3265658399868f0d999878ad",
       "title": "Chelsea: Fabrizio Romano confirms £30m signing is up for sale in January",
       "first_seen_at": "2026-12-09T17:42:33.128950+00:00",
-      "last_seen_at": "2026-12-10T04:12:27.725455+00:00",
+      "last_seen_at": "2026-12-10T04:38:11.430909+00:00",
       "last_published_at": "2026-12-09T07:56:52+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -218671,7 +218706,7 @@
       "event_id": "c42d2821ace633c73893317d",
       "title": "Chelsea: Fabrizio Romano confirms £30m signing is up for sale in January",
       "first_seen_at": "2026-12-09T18:08:14.543976+00:00",
-      "last_seen_at": "2026-12-10T04:11:01.298637+00:00",
+      "last_seen_at": "2026-12-10T04:36:14.454996+00:00",
       "last_published_at": "2026-12-09T15:56:52+00:00",
       "last_observation_count": 4,
       "publisher_domains": [
@@ -218794,7 +218829,7 @@
       "event_id": "1cc8b49c9bf0813837ff3598",
       "title": "'He's drunk on his own publicity': How Cole Palmer's 5am Mayfair bust-up has added to insiders' fears Chelsea star is drowning in entitlement and ego - and that he could drag Morgan Rogers down to the depths with him",
       "first_seen_at": "2026-12-09T18:36:15.460571+00:00",
-      "last_seen_at": "2026-12-10T04:12:27.725455+00:00",
+      "last_seen_at": "2026-12-10T04:38:11.430909+00:00",
       "last_published_at": "2026-12-09T20:05:27+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -218939,7 +218974,7 @@
       "event_id": "8603c70d041ec53160f0fc10",
       "title": "Prophetic? - Gary Neville's warning to Cole Palmer and Morgan Rogers resurfaces after Chelsea duo's 5am hotel incident",
       "first_seen_at": "2026-12-09T18:37:50.032458+00:00",
-      "last_seen_at": "2026-12-10T03:47:35.973788+00:00",
+      "last_seen_at": "2026-12-10T04:38:11.430909+00:00",
       "last_published_at": "2026-12-09T09:02:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -219001,7 +219036,7 @@
       "event_id": "0c011a83c331a6631526dcd7",
       "title": "'With Respect': Enzo Fernandez Promises To Hold Himself Back If He Scores vs Chelsea This Weekend",
       "first_seen_at": "2026-12-09T18:37:50.032458+00:00",
-      "last_seen_at": "2026-12-10T04:12:27.725455+00:00",
+      "last_seen_at": "2026-12-10T04:38:11.430909+00:00",
       "last_published_at": "2026-12-09T09:52:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -219061,7 +219096,7 @@
       "event_id": "4de8d69f4e77593f3bed5697",
       "title": "Xabi Alonso has an ideal Chelsea XI in plain sight for Man City clash, and it doesn’t feature Cole Palmer",
       "first_seen_at": "2026-12-09T19:12:36.800674+00:00",
-      "last_seen_at": "2026-12-10T04:12:27.725455+00:00",
+      "last_seen_at": "2026-12-10T04:38:11.430909+00:00",
       "last_published_at": "2026-12-09T19:01:55+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -219311,7 +219346,7 @@
       "event_id": "8aebe016350a46f124d6ccbf",
       "title": "Chelsea's Valentin Barco could move in swap deal as exciting transfer almost agreed",
       "first_seen_at": "2026-12-09T19:43:08.634307+00:00",
-      "last_seen_at": "2026-12-10T01:29:44.842489+00:00",
+      "last_seen_at": "2026-12-10T04:38:11.430909+00:00",
       "last_published_at": "2026-12-09T11:01:09+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -219371,7 +219406,7 @@
       "event_id": "1d5d6a1b49f65ba33ba2ee8c",
       "title": "Chelsea reach decision on Palmer, Rogers sanctions after 5am London hotel incident",
       "first_seen_at": "2026-12-09T20:06:22.524721+00:00",
-      "last_seen_at": "2026-12-10T04:11:01.298637+00:00",
+      "last_seen_at": "2026-12-10T04:36:14.454996+00:00",
       "last_published_at": "2026-12-09T19:42:13+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -219436,7 +219471,7 @@
       "event_id": "fb37e494f5dcbe3bdd27bf75",
       "title": "Chelsea agree personal terms with €80m-rated attacker with 10 goals and nine assists this season – report",
       "first_seen_at": "2026-12-09T20:06:22.524721+00:00",
-      "last_seen_at": "2026-12-10T04:12:27.725455+00:00",
+      "last_seen_at": "2026-12-10T04:38:11.430909+00:00",
       "last_published_at": "2026-12-09T20:04:33+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -219496,7 +219531,7 @@
       "event_id": "5e6e4403908e4cdd8aed8b36",
       "title": "Fabregas shares Arsenal and Chelsea memories after Como draw: ‘Proud’",
       "first_seen_at": "2026-12-09T20:33:18.896452+00:00",
-      "last_seen_at": "2026-12-10T04:12:27.725455+00:00",
+      "last_seen_at": "2026-12-10T04:38:11.430909+00:00",
       "last_published_at": "2026-12-09T20:31:12+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -219736,7 +219771,7 @@
       "event_id": "766502cc1a9852df280cf284",
       "title": "Cole Palmer and Morgan Rogers Reportedly Escorted From Five-Star London Hotel After Arriving With 12 Women at 5AM",
       "first_seen_at": "2026-12-09T21:32:49.182941+00:00",
-      "last_seen_at": "2026-12-10T04:12:27.725455+00:00",
+      "last_seen_at": "2026-12-10T04:38:11.430909+00:00",
       "last_published_at": "2026-12-09T11:46:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -219856,7 +219891,7 @@
       "event_id": "cd83889d1d6ceae0cb81a097",
       "title": "Chelsea scouts identify emerging European talent after 10-goal breakthrough season",
       "first_seen_at": "2026-12-09T21:46:57.615808+00:00",
-      "last_seen_at": "2026-12-10T04:12:27.725455+00:00",
+      "last_seen_at": "2026-12-10T04:38:11.430909+00:00",
       "last_published_at": "2026-12-09T21:30:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -219916,7 +219951,7 @@
       "event_id": "a66556ac8046783fa87e5a44",
       "title": "'I Remember': Mauricio Pochettino Reveals Chelsea Considered Signing 10-Goal Young Winger",
       "first_seen_at": "2026-12-09T22:13:04.387896+00:00",
-      "last_seen_at": "2026-12-10T04:12:27.725455+00:00",
+      "last_seen_at": "2026-12-10T04:38:11.430909+00:00",
       "last_published_at": "2026-12-09T05:09:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -219974,9 +220009,9 @@
     },
     "d87c3d3dd1b70d05af3baed4": {
       "event_id": "d87c3d3dd1b70d05af3baed4",
-      "title": "Will Alexander-Arnold wear a Chelsea shirt in January? Real Madrid make decisive call",
+      "title": "Chelsea told to snub Trent Alexander-Arnold for elite £55m right-back signing",
       "first_seen_at": "2026-12-09T22:37:33.697924+00:00",
-      "last_seen_at": "2026-12-10T04:12:27.725455+00:00",
+      "last_seen_at": "2026-12-10T04:36:14.454996+00:00",
       "last_published_at": "2026-12-09T10:43:31+00:00",
       "last_observation_count": 3,
       "publisher_domains": [
@@ -219989,78 +220024,44 @@
       "status": "observed_not_processed",
       "candidate_snapshot": {
         "event_id": "d87c3d3dd1b70d05af3baed4",
-        "title": "Will Alexander-Arnold wear a Chelsea shirt in January? Real Madrid make decisive call",
+        "title": "Chelsea told to snub Trent Alexander-Arnold for elite £55m right-back signing",
         "story_type": "transfer_rumour",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-09T04:31:00+00:00",
-        "best_summary": "Amid reports that Chelsea are ready to part with Malo Gusto and are targeting Trent Alexander-Arnold as his replacement, attention has turned to Real Madrid's stance on a possible exit for the England ...",
-        "representative_title": "Will Alexander-Arnold wear a Chelsea shirt in January? Real Madrid make decisive call",
-        "representative_url": "https://www.goal.com/en-in/news/will-alexander-arnold-wear-a-chelsea-shirt-in-january-real-madrid-make-decisive-call/bltf8e1c3bd1fc22b3d",
-        "representative_publisher": "goal.com",
+        "published": "2026-12-09T10:43:31+00:00",
+        "best_summary": "Alexander-Arnold is reportedly on a four-man shortlist as Chelsea pursue a new right-back to replace Malo Gusto",
+        "representative_title": "Chelsea told to snub Trent Alexander-Arnold for elite £55m right-back signing",
+        "representative_url": "https://www.football365.com/news/chelsea-news-snub-trent-alexander-arnold-real-madrid-jules-kounde-barcelona",
+        "representative_publisher": "football365.com",
         "representative_publisher_type": "established_domain",
         "source_observations": [
           {
-            "title": "Will Alexander-Arnold wear a Chelsea shirt in January? Real Madrid make decisive call",
-            "summary": "Amid reports that Chelsea are ready to part with Malo Gusto and are targeting Trent Alexander-Arnold as his replacement, attention has turned to Real Madrid's stance on a possible exit for the England ...",
-            "url": "https://www.goal.com/en-in/news/will-alexander-arnold-wear-a-chelsea-shirt-in-january-real-madrid-make-decisive-call/bltf8e1c3bd1fc22b3d",
-            "publisher_domain": "goal.com",
-            "publisher_name_hint": "goal.com",
-            "source_feed": "Bing News discovery: Malo Gusto Chelsea",
-            "published": "2026-12-09T04:31:00+00:00",
+            "title": "Chelsea told to snub Trent Alexander-Arnold for elite £55m right-back signing",
+            "summary": "Alexander-Arnold is reportedly on a four-man shortlist as Chelsea pursue a new right-back to replace Malo Gusto",
+            "url": "https://www.football365.com/news/chelsea-news-snub-trent-alexander-arnold-real-madrid-jules-kounde-barcelona",
+            "publisher_domain": "football365.com",
+            "publisher_name_hint": null,
+            "source_feed": "Football365",
+            "published": "2026-12-09T10:43:31+00:00",
             "publisher_type": "established_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "transfer_rumour",
-            "opponent_key": "",
-            "fixture_key": "",
-            "subject_key": "malo_gusto"
-          },
-          {
-            "title": "Real Madrid reach decision on selling Trent Alexander-Arnold to Chelsea in January",
-            "summary": "Amid claims Chelsea are primed to offload Malo Gusto and are targeting Trent Alexander-Arnold as his replacement, Fabrizio Romano has revealed the thinking over at Real Madrid. Gusto, 24, was up for ...",
-            "url": "https://www.teamtalk.com/chelsea/real-madrid-reach-decision-selling-trent-alexander-arnold-chelsea-january",
-            "publisher_domain": "teamtalk.com",
-            "publisher_name_hint": "teamtalk.com",
-            "source_feed": "Bing News discovery: Malo Gusto Chelsea",
-            "published": "2026-12-09T08:15:00+00:00",
-            "publisher_type": "other_direct_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "transfer_rumour",
-            "opponent_key": "",
-            "fixture_key": "",
-            "subject_key": "malo_gusto"
-          },
-          {
-            "title": "Chelsea ready to consider Malo Gusto exit if suitable offer arrives - Fabrizio Romano",
-            "summary": "Malo Gusto could be one to watch in the January transfer window if Chelsea receive a suitable offer, according to Fabrizio Romano. The Chelsea right-back was already attracting attention last summer, ...",
-            "url": "https://tribuna.com/en/news/2026-12-09-chelsea-ready-to-consider-malo-gusto-exit-if-suitable-offer-arrives-fabrizio-romano",
-            "publisher_domain": "tribuna.com",
-            "publisher_name_hint": "tribuna.com",
-            "source_feed": "Bing News discovery: Malo Gusto Chelsea",
-            "published": "2026-12-09T08:21:00+00:00",
-            "publisher_type": "other_direct_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "transfer_rumour",
-            "opponent_key": "",
+            "opponent_key": "barcelona",
             "fixture_key": "",
             "subject_key": "malo_gusto"
           }
         ],
         "source_urls": [
-          "https://tribuna.com/en/news/2026-12-09-chelsea-ready-to-consider-malo-gusto-exit-if-suitable-offer-arrives-fabrizio-romano",
-          "https://www.goal.com/en-in/news/will-alexander-arnold-wear-a-chelsea-shirt-in-january-real-madrid-make-decisive-call/bltf8e1c3bd1fc22b3d",
-          "https://www.teamtalk.com/chelsea/real-madrid-reach-decision-selling-trent-alexander-arnold-chelsea-january"
+          "https://www.football365.com/news/chelsea-news-snub-trent-alexander-arnold-real-madrid-jules-kounde-barcelona"
         ],
         "publisher_domains": [
-          "goal.com",
-          "teamtalk.com",
-          "tribuna.com"
+          "football365.com"
         ],
         "source_feeds": [
-          "Bing News discovery: Malo Gusto Chelsea"
+          "Football365"
         ],
-        "publisher_count": 3,
-        "observation_count": 3,
-        "corroboration_status": "multiple_publishers_observed_independence_not_proven"
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
       },
       "last_processed_at": null,
       "last_editorial_outcome": null,
@@ -220074,7 +220075,7 @@
       "event_id": "32d5bbecdad1c6b15c4168c8",
       "title": "Chelsea launch bizarre dining experience with fans able to eat three-course meal in Stamford Bridge DRESSING ROOM",
       "first_seen_at": "2026-12-09T22:53:31.794468+00:00",
-      "last_seen_at": "2026-12-10T04:12:27.725455+00:00",
+      "last_seen_at": "2026-12-10T04:38:11.430909+00:00",
       "last_published_at": "2026-12-09T22:50:10+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -220499,7 +220500,7 @@
       "event_id": "f886bef2e2745b6341de2874",
       "title": "The 10 Greatest Chelsea Managers of All Time—Ranked",
       "first_seen_at": "2026-12-10T01:27:57.384095+00:00",
-      "last_seen_at": "2026-12-10T04:12:27.725455+00:00",
+      "last_seen_at": "2026-12-10T04:38:11.430909+00:00",
       "last_published_at": "2026-12-10T01:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -220621,7 +220622,7 @@
       "event_id": "a35b7f771eddd061dca93873",
       "title": "Sonia Bompastor and Chelsea welcome back key players as they reassemble for a defining winter run",
       "first_seen_at": "2026-12-10T01:29:44.842489+00:00",
-      "last_seen_at": "2026-12-10T04:12:27.725455+00:00",
+      "last_seen_at": "2026-12-10T04:38:11.430909+00:00",
       "last_published_at": "2026-12-09T17:00:01+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -220986,7 +220987,7 @@
       "event_id": "0303708969af65bc6120597b",
       "title": "Cole Palmer Girlfriend: What Happened Between Olivia Holder and the Chelsea Star After Mayfair Hotel Incident?",
       "first_seen_at": "2026-12-10T02:32:38.983522+00:00",
-      "last_seen_at": "2026-12-10T04:12:27.725455+00:00",
+      "last_seen_at": "2026-12-10T04:38:11.430909+00:00",
       "last_published_at": "2026-12-09T14:40:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -221106,7 +221107,7 @@
       "event_id": "b17b8a684c5cf3e364905f48",
       "title": "Man City vs Chelsea preview: TV channel, kick-off time and how to watch | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-10T03:47:35.973788+00:00",
-      "last_seen_at": "2026-12-10T04:12:27.725455+00:00",
+      "last_seen_at": "2026-12-10T04:38:11.430909+00:00",
       "last_published_at": "2026-12-09T07:01:34+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
