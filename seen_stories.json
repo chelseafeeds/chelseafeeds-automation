@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-10T13:57:47.628990+00:00",
+  "updated_at": "2026-12-10T13:58:27.141675+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -222269,7 +222269,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "observed_not_processed",
+      "status": "rejected_quality_gate",
       "candidate_snapshot": {
         "event_id": "99a56714cb47261a61bb0286",
         "title": "Pep Chavarria is a growing force for Chelsea, 0.49 and 0.25 stats show why",
@@ -222311,12 +222311,14 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-10T13:58:27.141675+00:00",
+      "last_editorial_outcome": "rejected_quality_gate",
+      "last_processed_headline": "Pep Chavarria is a growing force for Chelsea, 0.49 and 0.25 stats show why",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
-      "last_quality_failures": [],
+      "last_quality_failures": [
+        "substantive_article_body_minimum_400_words"
+      ],
       "force_evidence_refresh": false
     },
     "582687a740d4749e6b90b553": {
