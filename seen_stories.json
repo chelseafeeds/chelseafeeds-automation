@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-10T20:17:55.517057+00:00",
+  "updated_at": "2026-12-10T20:18:36.725573+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -227052,7 +227052,7 @@
       "publisher_domains": [
         "skysports.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "03404cc49f75e52ba280b349",
         "title": "Premier League predictions & Jones Knows' best bets: Manchester City vs Chelsea, Arsenal vs Bournemouth and more!",
@@ -227094,9 +227094,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-10T20:18:36.725573+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Premier League predictions & Jones Knows' best bets: Manchester City vs Chelsea, Arsenal vs Bournemouth and more!",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
@@ -227232,7 +227232,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "observed_not_processed",
+      "status": "rejected_quality_gate",
       "candidate_snapshot": {
         "event_id": "7c5de2e751e84393e769995f",
         "title": "How to get Ipswich Town vs Chelsea tickets: Premier League prices, fixture information, last-minute sales & more",
@@ -227274,12 +227274,15 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-10T20:18:36.725573+00:00",
+      "last_editorial_outcome": "rejected_quality_gate",
+      "last_processed_headline": "How to get Ipswich Town vs Chelsea tickets: Premier League prices, fixture information, last-minute sales & more",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
-      "last_quality_failures": [],
+      "last_quality_failures": [
+        "title_present_and_reasonable",
+        "substantive_article_body_minimum_400_words"
+      ],
       "force_evidence_refresh": false
     },
     "75a16de40d8cfb325993e8d0": {
