@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-10T16:53:56.380367+00:00",
+  "updated_at": "2026-12-10T16:54:21.330888+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -222417,7 +222417,7 @@
         "standard.co.uk",
         "thechelseachronicle.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "b515e10c112060a760d0b105",
         "title": "Reece James issues fresh injury update as Chelsea captain closes in on comeback",
@@ -222465,7 +222465,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6775135818087660964",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/reece-james-gives-fresh-injury-update.html",
+      "scheduled_for_utc": "2026-12-10T16:56:15Z",
+      "last_blogger_status_updated_at": "2026-12-10T16:54:21.330865+00:00"
     },
     "2292f672c0ad7cde8f2054c8": {
       "event_id": "2292f672c0ad7cde8f2054c8",
