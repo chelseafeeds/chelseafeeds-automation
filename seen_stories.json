@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-10T01:13:51.427376+00:00",
+  "updated_at": "2026-12-10T01:14:19.951668+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -216455,7 +216455,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "d7e13d8f1f716e4f9d494eaf",
         "title": "Chelsea unlikely to punish Cole Palmer and Morgan Rogers over 5am London hotel incident",
@@ -216503,7 +216503,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4247828973820806669",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-likely-to-spare-palmer-and.html",
+      "scheduled_for_utc": "2026-12-10T01:16:15Z",
+      "last_blogger_status_updated_at": "2026-12-10T01:14:19.951655+00:00"
     },
     "bfdd76cf7751890ecf3a8244": {
       "event_id": "bfdd76cf7751890ecf3a8244",
