@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-10T20:54:12.794334+00:00",
+  "updated_at": "2026-12-10T20:54:45.099827+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -227404,7 +227404,7 @@
       "publisher_domains": [
         "football365.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "3acc2d25034a7d4917eacb96",
         "title": "Chelsea begin Arsenal hijack for Nusa as Romano claims January transfer to happen on one condition",
@@ -227452,7 +227452,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "933059107237326540",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-aim-to-outmaneuver-arsenal-for.html",
+      "scheduled_for_utc": "2026-12-10T20:56:40Z",
+      "last_blogger_status_updated_at": "2026-12-10T20:54:45.099801+00:00"
     },
     "61a0685372d1227fb7a50e16": {
       "event_id": "61a0685372d1227fb7a50e16",
