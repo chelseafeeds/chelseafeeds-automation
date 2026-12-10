@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-10T21:18:35.812044+00:00",
+  "updated_at": "2026-12-10T21:18:58.709838+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -227671,7 +227671,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "3316975e547750cede77e262",
         "title": "Man City XI vs Chelsea: Confirmed team news, predicted lineup and injury latest for Premier League",
@@ -227719,7 +227719,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "347879859338411222",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/marescas-first-test-against-manchester.html",
+      "scheduled_for_utc": "2026-12-10T21:20:54Z",
+      "last_blogger_status_updated_at": "2026-12-10T21:18:58.709814+00:00"
     },
     "d1e1e0fe5716394d5ed124b0": {
       "event_id": "d1e1e0fe5716394d5ed124b0",
