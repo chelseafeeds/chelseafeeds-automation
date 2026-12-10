@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-10T18:01:59.799742+00:00",
+  "updated_at": "2026-12-10T18:02:45.289485+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -222603,7 +222603,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "9be86f892e07b9a624714c45",
         "title": "Emi Martinez's brutal Aston Villa admission and the truth on his Chelsea decision",
@@ -222645,9 +222645,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-10T18:02:45.289485+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Emi Martinez's brutal Aston Villa admission and the truth on his Chelsea decision",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
@@ -225993,7 +225993,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "ed34954fa8fd3d510b232e46",
         "title": "Chelsea delay move to sign Liverpool star as new 'priority' revealed - Transfer Expert",
@@ -226035,9 +226035,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-10T18:02:45.289485+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Chelsea delay move to sign Liverpool star as new 'priority' revealed - Transfer Expert",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
