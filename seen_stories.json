@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-10T01:30:25.271051+00:00",
+  "updated_at": "2026-12-10T01:30:55.360338+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -218019,7 +218019,7 @@
       "publisher_domains": [
         "fourfourtwo.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "e610ae9b32a26be61381e345",
         "title": "Chelsea goalkeeper Emi Martinez burns his last Aston Villa bridge with 'horrible' comments about Birmingham",
@@ -218067,7 +218067,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7131604950269842992",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/emi-martinezs-cemetery-jibe-at.html",
+      "scheduled_for_utc": "2026-12-10T01:32:50Z",
+      "last_blogger_status_updated_at": "2026-12-10T01:30:55.360296+00:00"
     },
     "ac817375bb12fbc4ab4c4b2d": {
       "event_id": "ac817375bb12fbc4ab4c4b2d",
