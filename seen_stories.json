@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-10T18:53:51.545116+00:00",
+  "updated_at": "2026-12-10T18:54:20.675937+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -225215,7 +225215,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "456a22ac2f08b2d61bef0b23",
         "title": "Emmanuel Emegha interview: Chelsea promise, proving fans wrong, being a born leader and Ballon d'Or",
@@ -225263,7 +225263,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4307664172025720002",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/emeghas-ambitious-vision-leadership.html",
+      "scheduled_for_utc": "2026-12-10T18:56:13Z",
+      "last_blogger_status_updated_at": "2026-12-10T18:54:20.675910+00:00"
     },
     "0cfa6c642c1a4f248d09258d": {
       "event_id": "0cfa6c642c1a4f248d09258d",
