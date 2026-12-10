@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-10T17:18:41.972541+00:00",
+  "updated_at": "2026-12-10T17:19:11.769891+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -223185,7 +223185,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "06b02b044697606ff722137a",
         "title": "Chelsea get glimpse of bright future as wonderkid continues stellar loan form with late winner",
@@ -223233,7 +223233,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7555197248994743655",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-get-glimpse-of-bright-future-as.html",
+      "scheduled_for_utc": "2026-12-10T17:21:03Z",
+      "last_blogger_status_updated_at": "2026-12-10T17:19:11.769865+00:00"
     },
     "e592b8471434a8a339043103": {
       "event_id": "e592b8471434a8a339043103",
