@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-10T18:02:45.289485+00:00",
+  "updated_at": "2026-12-10T18:03:20.990226+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -222603,7 +222603,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "9be86f892e07b9a624714c45",
         "title": "Emi Martinez's brutal Aston Villa admission and the truth on his Chelsea decision",
@@ -222651,7 +222651,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3203445165315851620",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/emi-martinezs-brutal-aston-villa.html",
+      "scheduled_for_utc": "2026-12-10T18:07:10Z",
+      "last_blogger_status_updated_at": "2026-12-10T18:03:20.990199+00:00"
     },
     "772f33e48830adbc861ce4c7": {
       "event_id": "772f33e48830adbc861ce4c7",
@@ -225993,7 +225998,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "ed34954fa8fd3d510b232e46",
         "title": "Chelsea delay move to sign Liverpool star as new 'priority' revealed - Transfer Expert",
@@ -226041,7 +226046,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7374564438815380798",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-delay-liverpool-target-as.html",
+      "scheduled_for_utc": "2026-12-10T18:05:10Z",
+      "last_blogger_status_updated_at": "2026-12-10T18:03:16.481374+00:00"
     },
     "22df3cf10062f2f6f54ff1aa": {
       "event_id": "22df3cf10062f2f6f54ff1aa",
