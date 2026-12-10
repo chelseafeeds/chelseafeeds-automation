@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-10T15:58:42.822854+00:00",
+  "updated_at": "2026-12-10T15:59:17.436056+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -224240,7 +224240,7 @@
       "publisher_domains": [
         "talksport.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "7dbd8b505c109012d4f7da28",
         "title": "Where to watch Man City vs Chelsea as Enzo Maresca takes on former club",
@@ -224304,7 +224304,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "976284396144281726",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/man-city-vs-chelsea-marescas-emotional.html",
+      "scheduled_for_utc": "2026-12-10T16:01:10Z",
+      "last_blogger_status_updated_at": "2026-12-10T15:59:17.436017+00:00"
     },
     "d3756c330ab622bcb691bacd": {
       "event_id": "d3756c330ab622bcb691bacd",
