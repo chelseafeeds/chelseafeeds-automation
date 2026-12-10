@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-10T23:38:32.008822+00:00",
+  "updated_at": "2026-12-10T23:39:01.023818+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -228011,7 +228011,7 @@
       "publisher_domains": [
         "bbc.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "f2e41ffef306a0ffe606e790",
         "title": "Chelsea in race for Nusa - Friday's gossip",
@@ -228059,7 +228059,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1831452986865467095",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-eye-antonio-nusa-as-leipzig.html",
+      "scheduled_for_utc": "2026-12-10T23:40:55Z",
+      "last_blogger_status_updated_at": "2026-12-10T23:39:01.023795+00:00"
     },
     "15072d4893210a4c37f6c915": {
       "event_id": "15072d4893210a4c37f6c915",
