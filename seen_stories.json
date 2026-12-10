@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-10T20:43:17.739471+00:00",
+  "updated_at": "2026-12-10T20:43:52.996911+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -223097,7 +223097,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "b630de485654d9ff2d27a662",
         "title": "Piers Morgan takes withering shot at ‘spoiled brat’ Cole Palmer after Chelsea star was kicked out of hotel with 12 women",
@@ -223161,7 +223161,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4861445335005270229",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/piers-morgan-slams-cole-palmer-over.html",
+      "scheduled_for_utc": "2026-12-10T20:45:46Z",
+      "last_blogger_status_updated_at": "2026-12-10T20:43:52.996886+00:00"
     },
     "06b02b044697606ff722137a": {
       "event_id": "06b02b044697606ff722137a",
