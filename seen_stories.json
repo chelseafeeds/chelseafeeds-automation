@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-10T03:48:15.056697+00:00",
+  "updated_at": "2026-12-10T03:48:43.053992+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -219269,7 +219269,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "f4016addb158377f5661aec1",
         "title": "Chelsea stars Cole Palmer and Morgan Rogers kicked out of Mayfair hotel by police after 5am row",
@@ -219317,7 +219317,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2614471807728998002",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/police-escort-chelsea-duo-cole-palmer.html",
+      "scheduled_for_utc": "2026-12-10T03:52:34Z",
+      "last_blogger_status_updated_at": "2026-12-10T03:48:43.053963+00:00"
     },
     "8aebe016350a46f124d6ccbf": {
       "event_id": "8aebe016350a46f124d6ccbf",
@@ -220074,7 +220079,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "32d5bbecdad1c6b15c4168c8",
         "title": "Chelsea launch bizarre dining experience with fans able to eat three-course meal in Stamford Bridge DRESSING ROOM",
@@ -220122,7 +220127,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2062598656094243537",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-rolls-out-festive-dine-in.html",
+      "scheduled_for_utc": "2026-12-10T03:50:34Z",
+      "last_blogger_status_updated_at": "2026-12-10T03:48:39.090337+00:00"
     },
     "54722e33299844ae3ac6ebf7": {
       "event_id": "54722e33299844ae3ac6ebf7",
