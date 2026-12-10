@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-10T18:28:50.700450+00:00",
+  "updated_at": "2026-12-10T18:53:16.281079+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -211329,7 +211329,7 @@
       "event_id": "f2479e9d980d95f5eee7a79a",
       "title": "Premier League Predictions: Arsenal to end poor form as Chelsea tipped to take Manchester City all the way",
       "first_seen_at": "2026-12-08T23:06:41.490541+00:00",
-      "last_seen_at": "2026-12-10T18:26:13.271590+00:00",
+      "last_seen_at": "2026-12-10T18:51:07.599229+00:00",
       "last_published_at": "2026-12-10T11:39:49+00:00",
       "last_observation_count": 3,
       "publisher_domains": [
@@ -214764,7 +214764,7 @@
       "event_id": "542e004b70bc042b5bb26d81",
       "title": "Man City beaten late at Barcelona and sit 11th in Europe before hosting Chelsea",
       "first_seen_at": "2026-12-09T10:12:35.038435+00:00",
-      "last_seen_at": "2026-12-10T18:26:13.271590+00:00",
+      "last_seen_at": "2026-12-10T18:51:07.599229+00:00",
       "last_published_at": "2026-12-10T12:35:31+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -216750,7 +216750,7 @@
       "event_id": "c19524a2735cb340c9fbdbc1",
       "title": "Where to watch Man City vs Chelsea as Enzo Maresca takes on former club",
       "first_seen_at": "2026-12-09T13:27:50.721968+00:00",
-      "last_seen_at": "2026-12-10T18:26:13.271590+00:00",
+      "last_seen_at": "2026-12-10T18:51:07.599229+00:00",
       "last_published_at": "2026-12-10T14:25:39+00:00",
       "last_observation_count": 3,
       "publisher_domains": [
@@ -218842,7 +218842,7 @@
       "event_id": "1cc8b49c9bf0813837ff3598",
       "title": "'He's drunk on his own publicity': How Cole Palmer's 5am Mayfair bust-up has added to insiders' fears Chelsea star is drowning in entitlement and ego - and that he could drag Morgan Rogers down to the depths with him",
       "first_seen_at": "2026-12-09T18:36:15.460571+00:00",
-      "last_seen_at": "2026-12-10T18:27:52.737210+00:00",
+      "last_seen_at": "2026-12-10T18:53:16.281079+00:00",
       "last_published_at": "2026-12-09T20:05:27+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -218900,52 +218900,37 @@
     },
     "302d5ed1ab650fefac9318fa": {
       "event_id": "302d5ed1ab650fefac9318fa",
-      "title": "Man City vs Chelsea preview: TV channel, kick-off time and how to watch | News | Official Site - Chelsea official site",
+      "title": "Manchester City vs Chelsea (Premier League): Match Preview, Team News, Head to Head, How To Watch",
       "first_seen_at": "2026-12-09T18:37:50.032458+00:00",
-      "last_seen_at": "2026-12-10T03:21:45.357431+00:00",
-      "last_published_at": "2026-12-09T03:38:00+00:00",
+      "last_seen_at": "2026-12-10T18:51:07.599229+00:00",
+      "last_published_at": "2026-12-10T18:30:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
         "chelseafc.com",
+        "sports.yahoo.com",
         "sportskeeda.com"
       ],
       "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "302d5ed1ab650fefac9318fa",
-        "title": "Man City vs Chelsea preview: TV channel, kick-off time and how to watch | News | Official Site - Chelsea official site",
+        "title": "Manchester City vs Chelsea (Premier League): Match Preview, Team News, Head to Head, How To Watch",
         "story_type": "match_preview",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-09T03:38:00+00:00",
-        "best_summary": "Argentina midfielder Enzo Fernandez has revealed that he will not celebrate if he scores for Manchester City against Chelsea this weekend.",
-        "representative_title": "Man City vs Chelsea preview: TV channel, kick-off time and how to watch | News | Official Site - Chelsea official site",
-        "representative_url": "https://www.chelseafc.com/en/news/article/man-city-vs-chelsea-preview-tv-channel-kick-off-time-and-how-to-watch",
-        "representative_publisher": "chelseafc.com",
-        "representative_publisher_type": "official_domain",
+        "published": "2026-12-10T18:30:00+00:00",
+        "best_summary": "Enzo Fernandez and Enzo Maresca are reunited with their former employers for the first time since joining Manchester City over the past summer, as the Sky Blues face Chelsea in the Premier League on S...",
+        "representative_title": "Manchester City vs Chelsea (Premier League): Match Preview, Team News, Head to Head, How To Watch",
+        "representative_url": "https://sports.yahoo.com/soccer/articles/manchester-city-vs-chelsea-premier-183000996.html",
+        "representative_publisher": "sports.yahoo.com",
+        "representative_publisher_type": "other_direct_domain",
         "source_observations": [
           {
-            "title": "Man City vs Chelsea preview: TV channel, kick-off time and how to watch | News | Official Site - Chelsea official site",
-            "summary": "Man City vs Chelsea preview: TV channel, kick-off time and how to watch | News | Official Site Chelsea official site",
-            "url": "https://www.chelseafc.com/en/news/article/man-city-vs-chelsea-preview-tv-channel-kick-off-time-and-how-to-watch",
-            "publisher_domain": "chelseafc.com",
-            "publisher_name_hint": "Chelsea Football Club",
-            "source_feed": "Google News official-source discovery",
-            "published": "2026-12-09T07:01:10+00:00",
-            "publisher_type": "official_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "match_preview",
-            "opponent_key": "manchester_city",
-            "fixture_key": "",
-            "subject_key": "",
-            "discovery_timestamp_source": "Google News RSS; discovery only"
-          },
-          {
-            "title": "Enzo Fernandez makes bold promise ahead of Manchester City vs Chelsea after summer move",
-            "summary": "Argentina midfielder Enzo Fernandez has revealed that he will not celebrate if he scores for Manchester City against Chelsea this weekend.",
-            "url": "https://www.sportskeeda.com/football/news-enzo-fernandez-makes-bold-promise-ahead-manchester-city-vs-chelsea-summer-move",
-            "publisher_domain": "sportskeeda.com",
-            "publisher_name_hint": "sportskeeda.com",
-            "source_feed": "Bing News discovery: Enzo Fernandez Chelsea",
-            "published": "2026-12-09T03:38:00+00:00",
+            "title": "Manchester City vs Chelsea (Premier League): Match Preview, Team News, Head to Head, How To Watch",
+            "summary": "Enzo Fernandez and Enzo Maresca are reunited with their former employers for the first time since joining Manchester City over the past summer, as the Sky Blues face Chelsea in the Premier League on S...",
+            "url": "https://sports.yahoo.com/soccer/articles/manchester-city-vs-chelsea-premier-183000996.html",
+            "publisher_domain": "sports.yahoo.com",
+            "publisher_name_hint": "City Xtra",
+            "source_feed": "Yahoo Sports",
+            "published": "2026-12-10T18:30:00+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "match_preview",
@@ -218955,20 +218940,17 @@
           }
         ],
         "source_urls": [
-          "https://www.chelseafc.com/en/news/article/man-city-vs-chelsea-preview-tv-channel-kick-off-time-and-how-to-watch",
-          "https://www.sportskeeda.com/football/news-enzo-fernandez-makes-bold-promise-ahead-manchester-city-vs-chelsea-summer-move"
+          "https://sports.yahoo.com/soccer/articles/manchester-city-vs-chelsea-premier-183000996.html"
         ],
         "publisher_domains": [
-          "chelseafc.com",
-          "sportskeeda.com"
+          "sports.yahoo.com"
         ],
         "source_feeds": [
-          "Bing News discovery: Enzo Fernandez Chelsea",
-          "Google News official-source discovery"
+          "Yahoo Sports"
         ],
-        "publisher_count": 2,
-        "observation_count": 2,
-        "corroboration_status": "multiple_publishers_observed_independence_not_proven"
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
       },
       "last_processed_at": "2026-12-09T19:03:24.190124+00:00",
       "last_editorial_outcome": "draft_created_unpublished",
@@ -219109,7 +219091,7 @@
       "event_id": "4de8d69f4e77593f3bed5697",
       "title": "Xabi Alonso has an ideal Chelsea XI in plain sight for Man City clash, and it doesn’t feature Cole Palmer",
       "first_seen_at": "2026-12-09T19:12:36.800674+00:00",
-      "last_seen_at": "2026-12-10T18:27:52.737210+00:00",
+      "last_seen_at": "2026-12-10T18:53:16.281079+00:00",
       "last_published_at": "2026-12-09T19:01:55+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -219419,7 +219401,7 @@
       "event_id": "1d5d6a1b49f65ba33ba2ee8c",
       "title": "Chelsea reach decision on Palmer, Rogers sanctions after 5am London hotel incident",
       "first_seen_at": "2026-12-09T20:06:22.524721+00:00",
-      "last_seen_at": "2026-12-10T18:26:13.271590+00:00",
+      "last_seen_at": "2026-12-10T18:51:07.599229+00:00",
       "last_published_at": "2026-12-09T19:42:13+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -221488,7 +221470,7 @@
       "event_id": "ffbff40d07d0ac18a5b6eacc",
       "title": "City v Chelsea: FPL Gameweek 15 Scout Report",
       "first_seen_at": "2026-12-10T07:56:21.073692+00:00",
-      "last_seen_at": "2026-12-10T16:23:11.789389+00:00",
+      "last_seen_at": "2026-12-10T18:53:16.281079+00:00",
       "last_published_at": "2026-12-10T07:35:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -221501,7 +221483,7 @@
         "story_type": "club_news",
         "team_scope": "mens_first_team_or_club",
         "published": "2026-12-09T22:00:00+00:00",
-        "best_summary": "And it has all the key information you need ahead of City’s latest Premier League assignment which will see us welcome Chelsea to the Etihad Stadium for a 17:30 (UK) kick-off on Saturday 12 ...",
+        "best_summary": "And it has all the key information you need ahead of City’s latest Premier League assignment which will see us welcome Chelsea to the Etihad Stadium for a 17:30 (UK) kick-off on Saturday 12",
         "representative_title": "City v Chelsea: FPL Gameweek 15 Scout Report",
         "representative_url": "https://sports.yahoo.com/fantasy/articles/city-v-chelsea-fpl-gameweek-073500537.html",
         "representative_publisher": "sports.yahoo.com",
@@ -221509,7 +221491,7 @@
         "source_observations": [
           {
             "title": "City v Chelsea: FPL Gameweek 15 Scout Report",
-            "summary": "And it has all the key information you need ahead of City’s latest Premier League assignment which will see us welcome Chelsea to the Etihad Stadium for a 17:30 (UK) kick-off on Saturday 12 ...",
+            "summary": "And it has all the key information you need ahead of City’s latest Premier League assignment which will see us welcome Chelsea to the Etihad Stadium for a 17:30 (UK) kick-off on Saturday 12",
             "url": "https://sports.yahoo.com/fantasy/articles/city-v-chelsea-fpl-gameweek-073500537.html",
             "publisher_domain": "sports.yahoo.com",
             "publisher_name_hint": "sports.yahoo.com",
@@ -221548,7 +221530,7 @@
       "event_id": "4ee8d4a0c5c11d0613fc65a1",
       "title": "Transfer news LIVE: Arsenal make huge decision; Man Utd offered striker; Scott to Chelsea close; Liverpool latest",
       "first_seen_at": "2026-12-10T07:56:21.073692+00:00",
-      "last_seen_at": "2026-12-10T18:27:52.737210+00:00",
+      "last_seen_at": "2026-12-10T18:53:16.281079+00:00",
       "last_published_at": "2026-12-10T13:53:20+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -221673,7 +221655,7 @@
       "event_id": "11a839e96b6c35f2d7cab0dc",
       "title": "How should Chelsea line up against Manchester City?",
       "first_seen_at": "2026-12-10T07:57:57.457327+00:00",
-      "last_seen_at": "2026-12-10T18:27:52.737210+00:00",
+      "last_seen_at": "2026-12-10T18:53:16.281079+00:00",
       "last_published_at": "2026-12-10T07:45:26+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -221918,7 +221900,7 @@
       "event_id": "bf88a31e0332e1d0beb5ce5b",
       "title": "Chelsea stars Cole Palmer and Morgan Rogers kicked out of London hotel after arriving with 12 women",
       "first_seen_at": "2026-12-10T08:22:50.885646+00:00",
-      "last_seen_at": "2026-12-10T18:27:52.737210+00:00",
+      "last_seen_at": "2026-12-10T18:53:16.281079+00:00",
       "last_published_at": "2026-12-09T23:54:15+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -222410,7 +222392,7 @@
       "event_id": "b515e10c112060a760d0b105",
       "title": "Reece James issues fresh injury update as Chelsea captain closes in on comeback",
       "first_seen_at": "2026-12-10T10:12:30.375191+00:00",
-      "last_seen_at": "2026-12-10T18:26:13.271590+00:00",
+      "last_seen_at": "2026-12-10T18:51:07.599229+00:00",
       "last_published_at": "2026-12-10T09:47:32+00:00",
       "last_observation_count": 3,
       "publisher_domains": [
@@ -222477,7 +222459,7 @@
       "event_id": "2292f672c0ad7cde8f2054c8",
       "title": "João Pedro, Lacroix, Palmer & Rogers: Latest Chelsea injury and team news ahead of Man City clash",
       "first_seen_at": "2026-12-10T10:12:30.375191+00:00",
-      "last_seen_at": "2026-12-10T18:27:52.737210+00:00",
+      "last_seen_at": "2026-12-10T18:53:16.281079+00:00",
       "last_published_at": "2026-12-10T01:45:22+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -222597,7 +222579,7 @@
       "event_id": "9be86f892e07b9a624714c45",
       "title": "Emi Martinez's brutal Aston Villa admission and the truth on his Chelsea decision",
       "first_seen_at": "2026-12-10T10:36:15.804427+00:00",
-      "last_seen_at": "2026-12-10T18:27:52.737210+00:00",
+      "last_seen_at": "2026-12-10T18:53:16.281079+00:00",
       "last_published_at": "2026-12-10T10:29:03+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -222722,7 +222704,7 @@
       "event_id": "ea6e42dc9c1f7420777435d3",
       "title": "Reece James issues fresh injury update as Chelsea captain closes in on comeback",
       "first_seen_at": "2026-12-10T11:02:30.269246+00:00",
-      "last_seen_at": "2026-12-10T18:27:52.737210+00:00",
+      "last_seen_at": "2026-12-10T18:53:16.281079+00:00",
       "last_published_at": "2026-12-10T01:47:32+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -222806,7 +222788,7 @@
       "event_id": "d005ee91c1585da6da322e37",
       "title": "Super Frank - Coming soon! | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-10T11:04:28.118397+00:00",
-      "last_seen_at": "2026-12-10T18:27:52.737210+00:00",
+      "last_seen_at": "2026-12-10T18:53:16.281079+00:00",
       "last_published_at": "2026-12-10T11:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -222989,7 +222971,7 @@
       "event_id": "8ce9bb044383387e57509310",
       "title": "Fabrizio Romano reveals Chelsea's stance on Malo Gusto ahead of January",
       "first_seen_at": "2026-12-10T11:33:24.179601+00:00",
-      "last_seen_at": "2026-12-10T18:27:52.737210+00:00",
+      "last_seen_at": "2026-12-10T18:53:16.281079+00:00",
       "last_published_at": "2026-12-10T03:21:25+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -223109,7 +223091,7 @@
       "event_id": "b630de485654d9ff2d27a662",
       "title": "Piers Morgan takes withering shot at ‘spoiled brat’ Cole Palmer after Chelsea star was kicked out of hotel with 12 women",
       "first_seen_at": "2026-12-10T11:56:20.341470+00:00",
-      "last_seen_at": "2026-12-10T18:27:52.737210+00:00",
+      "last_seen_at": "2026-12-10T18:53:16.281079+00:00",
       "last_published_at": "2026-12-10T11:48:55+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -223185,7 +223167,7 @@
       "event_id": "06b02b044697606ff722137a",
       "title": "Chelsea get glimpse of bright future as wonderkid continues stellar loan form with late winner",
       "first_seen_at": "2026-12-10T11:56:20.341470+00:00",
-      "last_seen_at": "2026-12-10T18:27:52.737210+00:00",
+      "last_seen_at": "2026-12-10T18:53:16.281079+00:00",
       "last_published_at": "2026-12-10T11:51:01+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -223370,7 +223352,7 @@
       "event_id": "618a4a1b7801c9c298f980b5",
       "title": "Chelsea’s best moments at Man City | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-10T11:57:54.735524+00:00",
-      "last_seen_at": "2026-12-10T18:27:52.737210+00:00",
+      "last_seen_at": "2026-12-10T18:53:16.281079+00:00",
       "last_published_at": "2026-12-10T11:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -223433,7 +223415,7 @@
       "event_id": "a69fc323cf187d80597da7d7",
       "title": "Premier League Predictions: Arsenal to end poor form as Chelsea tipped to take Manchester City all the way",
       "first_seen_at": "2026-12-10T11:57:54.735524+00:00",
-      "last_seen_at": "2026-12-10T18:27:52.737210+00:00",
+      "last_seen_at": "2026-12-10T18:53:16.281079+00:00",
       "last_published_at": "2026-12-10T11:39:49+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -223553,7 +223535,7 @@
       "event_id": "d9908e0332a7bb8159c0efba",
       "title": "Chelsea Confidential: Revealed - Enzo Fernandez agreed new Blues deal before U-turn to join Man City, Xabi Alonso in hunt for £85m winger and the loan shake-up planned for January",
       "first_seen_at": "2026-12-10T12:21:13.448478+00:00",
-      "last_seen_at": "2026-12-10T18:27:52.737210+00:00",
+      "last_seen_at": "2026-12-10T18:53:16.281079+00:00",
       "last_published_at": "2026-12-10T12:07:42+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -223628,7 +223610,7 @@
       "event_id": "c5333116344f58ad9b8a70d2",
       "title": "Cole Palmer’s girlfriend responds after Chelsea star was kicked out of hotel at 5am",
       "first_seen_at": "2026-12-10T12:41:15.921348+00:00",
-      "last_seen_at": "2026-12-10T17:42:59.386741+00:00",
+      "last_seen_at": "2026-12-10T18:53:16.281079+00:00",
       "last_published_at": "2026-12-09T23:11:17+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -223688,7 +223670,7 @@
       "event_id": "fb1b77686906520027314c98",
       "title": "Try our pre-Manchester City quiz! | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-10T12:41:15.921348+00:00",
-      "last_seen_at": "2026-12-10T18:27:52.737210+00:00",
+      "last_seen_at": "2026-12-10T18:53:16.281079+00:00",
       "last_published_at": "2026-12-10T12:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -223814,7 +223796,7 @@
       "event_id": "71baecca14baa497550dfd67",
       "title": "Chelsea linked to Bundesliga star – by their own former manager",
       "first_seen_at": "2026-12-10T13:31:20.383498+00:00",
-      "last_seen_at": "2026-12-10T18:26:13.271590+00:00",
+      "last_seen_at": "2026-12-10T18:51:07.599229+00:00",
       "last_published_at": "2026-12-10T13:28:58+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -223994,7 +223976,7 @@
       "event_id": "166304780a6926cd91fdedd4",
       "title": "“Extremely annoyed” – Manager makes strong prediction about Chelsea wonderkid’s future",
       "first_seen_at": "2026-12-10T13:56:21.637266+00:00",
-      "last_seen_at": "2026-12-10T18:26:13.271590+00:00",
+      "last_seen_at": "2026-12-10T18:51:07.599229+00:00",
       "last_published_at": "2026-12-10T13:34:59+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -224054,7 +224036,7 @@
       "event_id": "f273a588c380e71a857305d4",
       "title": "Reece James close to Chelsea comeback after making long-awaited return to training",
       "first_seen_at": "2026-12-10T13:57:47.628990+00:00",
-      "last_seen_at": "2026-12-10T18:27:52.737210+00:00",
+      "last_seen_at": "2026-12-10T18:53:16.281079+00:00",
       "last_published_at": "2026-12-10T05:15:04+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -224114,7 +224096,7 @@
       "event_id": "ebcc614f813c913a4d500be6",
       "title": "Chelsea have signed a mega talent who's coming for Palmer & Rogers",
       "first_seen_at": "2026-12-10T14:22:39.065351+00:00",
-      "last_seen_at": "2026-12-10T18:27:52.737210+00:00",
+      "last_seen_at": "2026-12-10T18:53:16.281079+00:00",
       "last_published_at": "2026-12-09T23:16:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -224234,7 +224216,7 @@
       "event_id": "7dbd8b505c109012d4f7da28",
       "title": "Where to watch Man City vs Chelsea as Enzo Maresca takes on former club",
       "first_seen_at": "2026-12-10T14:22:39.065351+00:00",
-      "last_seen_at": "2026-12-10T18:27:52.737210+00:00",
+      "last_seen_at": "2026-12-10T18:53:16.281079+00:00",
       "last_published_at": "2026-12-10T05:32:00+00:00",
       "last_observation_count": 4,
       "publisher_domains": [
@@ -224472,7 +224454,7 @@
       "event_id": "f239b6e2f2590c54e23c79e3",
       "title": "Chelsea have made checks on £85m Arsenal transfer target",
       "first_seen_at": "2026-12-10T14:41:28.455191+00:00",
-      "last_seen_at": "2026-12-10T18:27:52.737210+00:00",
+      "last_seen_at": "2026-12-10T18:53:16.281079+00:00",
       "last_published_at": "2026-12-09T22:38:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -224608,7 +224590,7 @@
       "event_id": "1bb39e46c42b471fd440249b",
       "title": "Chelsea online shopping for Christmas: Dates you need to know | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-10T14:43:06.086496+00:00",
-      "last_seen_at": "2026-12-10T18:27:52.737210+00:00",
+      "last_seen_at": "2026-12-10T18:53:16.281079+00:00",
       "last_published_at": "2026-12-10T14:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -224674,7 +224656,7 @@
       "event_id": "18e3c8c7b475819c803e9a78",
       "title": "Chelsea bosses make decision on Cole Palmer and Morgan Rogers punishment after late-night hotel drama: report",
       "first_seen_at": "2026-12-10T15:06:09.256734+00:00",
-      "last_seen_at": "2026-12-10T18:27:52.737210+00:00",
+      "last_seen_at": "2026-12-10T18:53:16.281079+00:00",
       "last_published_at": "2026-12-10T15:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -224796,7 +224778,7 @@
       "event_id": "96fc614183f1d18cca7b3c35",
       "title": "Man City vs. Chelsea team news, injury updates",
       "first_seen_at": "2026-12-10T15:07:58.478734+00:00",
-      "last_seen_at": "2026-12-10T18:27:52.737210+00:00",
+      "last_seen_at": "2026-12-10T18:53:16.281079+00:00",
       "last_published_at": "2026-12-10T06:40:57+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -224856,7 +224838,7 @@
       "event_id": "7c94c02c070b5730fd112d45",
       "title": "PGA Division 1 report: Bristol City 0-2 Chelsea Women Under-18s | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-10T15:07:58.478734+00:00",
-      "last_seen_at": "2026-12-10T18:27:52.737210+00:00",
+      "last_seen_at": "2026-12-10T18:53:16.281079+00:00",
       "last_published_at": "2026-12-10T14:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -225162,7 +225144,7 @@
       "event_id": "b9be0bf2d75dfc0b6ae7620f",
       "title": "Boos, injuries, penalty miss & robbery: But Chelsea striker's still smiling despite 'BlueCo pawn' tag",
       "first_seen_at": "2026-12-10T15:56:21.897566+00:00",
-      "last_seen_at": "2026-12-10T18:27:52.737210+00:00",
+      "last_seen_at": "2026-12-10T18:53:16.281079+00:00",
       "last_published_at": "2026-12-10T15:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -225227,7 +225209,7 @@
       "event_id": "456a22ac2f08b2d61bef0b23",
       "title": "Emmanuel Emegha interview: Chelsea promise, proving fans wrong, being a born leader and Ballon d'Or",
       "first_seen_at": "2026-12-10T15:56:21.897566+00:00",
-      "last_seen_at": "2026-12-10T18:27:52.737210+00:00",
+      "last_seen_at": "2026-12-10T18:53:16.281079+00:00",
       "last_published_at": "2026-12-10T15:30:38+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -225467,7 +225449,7 @@
       "event_id": "552f4b7792b452a551e34f85",
       "title": "Hannah Hampton and Lauren James receive MBEs at Windsor Castle | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-10T16:23:11.789389+00:00",
-      "last_seen_at": "2026-12-10T18:27:52.737210+00:00",
+      "last_seen_at": "2026-12-10T18:53:16.281079+00:00",
       "last_published_at": "2026-12-10T16:10:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -225592,7 +225574,7 @@
       "event_id": "4023ceadce2ffd50666ae4e8",
       "title": "Chelsea plot fresh move for £83million Arsenal transfer target",
       "first_seen_at": "2026-12-10T16:23:11.789389+00:00",
-      "last_seen_at": "2026-12-10T17:18:06.753251+00:00",
+      "last_seen_at": "2026-12-10T18:53:16.281079+00:00",
       "last_published_at": "2026-12-10T06:36:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -225772,7 +225754,7 @@
       "event_id": "242224795b0b76ef9b6d0c28",
       "title": "\"He needs him to link with\" - Former Chelsea star claims Cole Palmer could rediscover form when injured Blues star returns to action",
       "first_seen_at": "2026-12-10T16:53:19.826742+00:00",
-      "last_seen_at": "2026-12-10T18:27:52.737210+00:00",
+      "last_seen_at": "2026-12-10T18:53:16.281079+00:00",
       "last_published_at": "2026-12-10T08:29:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -225892,7 +225874,7 @@
       "event_id": "a8f69f26bf7453c1aa0970b8",
       "title": "Rayan Cherki could ‘throw his toys out’ at Man City with Chelsea waiting to snatch him",
       "first_seen_at": "2026-12-10T17:16:11.943154+00:00",
-      "last_seen_at": "2026-12-10T18:26:13.271590+00:00",
+      "last_seen_at": "2026-12-10T18:51:07.599229+00:00",
       "last_published_at": "2026-12-10T17:00:56+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -226012,8 +225994,8 @@
       "event_id": "ed34954fa8fd3d510b232e46",
       "title": "Chelsea delay move to sign Liverpool star as new 'priority' revealed - Transfer Expert",
       "first_seen_at": "2026-12-10T17:41:22.152027+00:00",
-      "last_seen_at": "2026-12-10T18:27:52.737210+00:00",
-      "last_published_at": "2026-12-10T09:15:00+00:00",
+      "last_seen_at": "2026-12-10T18:51:07.599229+00:00",
+      "last_published_at": "2026-12-10T17:15:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
         "footballinsider247.com"
@@ -226022,10 +226004,10 @@
       "candidate_snapshot": {
         "event_id": "ed34954fa8fd3d510b232e46",
         "title": "Chelsea delay move to sign Liverpool star as new 'priority' revealed - Transfer Expert",
-        "story_type": "match_preview",
+        "story_type": "general_news",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-10T09:15:00+00:00",
-        "best_summary": "Chelsea are prioritising the addition of at least one new centre-back to support Xabi Alonso ahead of the January transfer window. Despite a recent turnaround i ...",
+        "published": "2026-12-10T17:15:00+00:00",
+        "best_summary": "",
         "representative_title": "Chelsea delay move to sign Liverpool star as new 'priority' revealed - Transfer Expert",
         "representative_url": "https://www.footballinsider247.com/chelsea/chelsea-delay-move-to-sign-liverpool-star-as-new-priority-revealed-transfer-expert",
         "representative_publisher": "footballinsider247.com",
@@ -226033,15 +226015,15 @@
         "source_observations": [
           {
             "title": "Chelsea delay move to sign Liverpool star as new 'priority' revealed - Transfer Expert",
-            "summary": "Chelsea are prioritising the addition of at least one new centre-back to support Xabi Alonso ahead of the January transfer window. Despite a recent turnaround i ...",
+            "summary": "",
             "url": "https://www.footballinsider247.com/chelsea/chelsea-delay-move-to-sign-liverpool-star-as-new-priority-revealed-transfer-expert",
             "publisher_domain": "footballinsider247.com",
-            "publisher_name_hint": "footballinsider247.com",
-            "source_feed": "Bing News discovery: Chelsea transfer news",
-            "published": "2026-12-10T09:15:00+00:00",
+            "publisher_name_hint": null,
+            "source_feed": "Football Insider",
+            "published": "2026-12-10T17:15:00+00:00",
             "publisher_type": "established_domain",
             "team_scope": "mens_first_team_or_club",
-            "story_type": "match_preview",
+            "story_type": "general_news",
             "opponent_key": "",
             "fixture_key": "",
             "subject_key": ""
@@ -226054,7 +226036,7 @@
           "footballinsider247.com"
         ],
         "source_feeds": [
-          "Bing News discovery: Chelsea transfer news"
+          "Football Insider"
         ],
         "publisher_count": 1,
         "observation_count": 1,
@@ -226197,7 +226179,7 @@
       "event_id": "8535cbb19e3f56ef4b6bcac6",
       "title": "Chelsea bosses make decision on Cole Palmer and Morgan Rogers punishment after late-night hotel drama: report",
       "first_seen_at": "2026-12-10T18:01:59.799742+00:00",
-      "last_seen_at": "2026-12-10T18:27:52.737210+00:00",
+      "last_seen_at": "2026-12-10T18:53:16.281079+00:00",
       "last_published_at": "2026-12-10T06:59:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -226257,10 +226239,11 @@
       "event_id": "dfc7449efb0ae6fcbbdb3620",
       "title": "Preview: Manchester City vs Chelsea - prediction, team news, lineups",
       "first_seen_at": "2026-12-10T18:01:59.799742+00:00",
-      "last_seen_at": "2026-12-10T18:01:59.799742+00:00",
+      "last_seen_at": "2026-12-10T18:53:16.281079+00:00",
       "last_published_at": "2026-12-10T09:21:00+00:00",
-      "last_observation_count": 1,
+      "last_observation_count": 3,
       "publisher_domains": [
+        "sports.yahoo.com",
         "sportsmole.co.uk"
       ],
       "status": "observed_not_processed",
@@ -226270,12 +226253,42 @@
         "story_type": "match_preview",
         "team_scope": "mens_first_team_or_club",
         "published": "2026-12-10T09:21:00+00:00",
-        "best_summary": "Sports Mole previews Saturday's Premier League clash between Manchester City and Chelsea, including predictions, team news and possible lineups.",
+        "best_summary": "Enzo Fernandez and Enzo Maresca are reunited with their former employers for the first time since joining Manchester City over the past summer, as the Sky Blues face Chelsea in the Premier League on S...",
         "representative_title": "Preview: Manchester City vs Chelsea - prediction, team news, lineups",
         "representative_url": "https://www.sportsmole.co.uk/football/man-city/preview/man-city-vs-chelsea-prediction-team-news-lineups_610876.html",
         "representative_publisher": "sportsmole.co.uk",
         "representative_publisher_type": "other_direct_domain",
         "source_observations": [
+          {
+            "title": "Manchester City vs Chelsea (Premier League): Match Preview, Team News, Head to Head, How To Watch",
+            "summary": "Enzo Fernandez and Enzo Maresca are reunited with their former employers for the first time since joining Manchester City over the past summer, as the Sky Blues face Chelsea in the Premier League on ...",
+            "url": "https://sports.yahoo.com/soccer/articles/manchester-city-vs-chelsea-premier-183000996.html",
+            "publisher_domain": "sports.yahoo.com",
+            "publisher_name_hint": "sports.yahoo.com",
+            "source_feed": "Bing News discovery: Chelsea manager Enzo Maresca",
+            "published": "2026-12-10T10:29:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_preview",
+            "opponent_key": "manchester_city",
+            "fixture_key": "",
+            "subject_key": "enzo_fernandez"
+          },
+          {
+            "title": "Manchester City vs Chelsea (Premier League): Match Preview, Team News, Head to Head, How To Watch",
+            "summary": "Enzo Fernandez and Enzo Maresca are reunited with their former employers for the first time since joining Manchester City over the past summer, as the Sky Blues face Chelsea in the Premier League on S...",
+            "url": "https://sports.yahoo.com/soccer/articles/manchester-city-vs-chelsea-premier-183000996.html",
+            "publisher_domain": "sports.yahoo.com",
+            "publisher_name_hint": "Yahoo Sports",
+            "source_feed": "Yahoo Sports",
+            "published": "2026-12-10T18:30:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_preview",
+            "opponent_key": "manchester_city",
+            "fixture_key": "",
+            "subject_key": "enzo_fernandez"
+          },
           {
             "title": "Preview: Manchester City vs Chelsea - prediction, team news, lineups",
             "summary": "Sports Mole previews Saturday's Premier League clash between Manchester City and Chelsea, including predictions, team news and possible lineups.",
@@ -226293,17 +226306,21 @@
           }
         ],
         "source_urls": [
+          "https://sports.yahoo.com/soccer/articles/manchester-city-vs-chelsea-premier-183000996.html",
           "https://www.sportsmole.co.uk/football/man-city/preview/man-city-vs-chelsea-prediction-team-news-lineups_610876.html"
         ],
         "publisher_domains": [
+          "sports.yahoo.com",
           "sportsmole.co.uk"
         ],
         "source_feeds": [
-          "Bing News discovery: Chelsea Premier League"
+          "Bing News discovery: Chelsea Premier League",
+          "Bing News discovery: Chelsea manager Enzo Maresca",
+          "Yahoo Sports"
         ],
-        "publisher_count": 1,
-        "observation_count": 1,
-        "corroboration_status": "single_publisher_observation"
+        "publisher_count": 2,
+        "observation_count": 3,
+        "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
       "last_processed_at": null,
       "last_editorial_outcome": null,
@@ -226317,7 +226334,7 @@
       "event_id": "76281e12acce831201ed13fe",
       "title": "Enzo Fernández on Man City 'anger' after Barcelona loss and Chelsea vow",
       "first_seen_at": "2026-12-10T18:01:59.799742+00:00",
-      "last_seen_at": "2026-12-10T18:27:52.737210+00:00",
+      "last_seen_at": "2026-12-10T18:53:16.281079+00:00",
       "last_published_at": "2026-12-10T09:47:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -226360,6 +226377,306 @@
         ],
         "source_feeds": [
           "Bing News discovery: Enzo Fernandez Chelsea"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "30c4b7efdf44dfb0bffa4de1": {
+      "event_id": "30c4b7efdf44dfb0bffa4de1",
+      "title": "Alejandro Garnacho reaches verdict on returning to Chelsea as he decides to leave Aston Villa in January",
+      "first_seen_at": "2026-12-10T18:51:07.599229+00:00",
+      "last_seen_at": "2026-12-10T18:51:07.599229+00:00",
+      "last_published_at": "2026-12-10T18:27:45+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "football365.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "30c4b7efdf44dfb0bffa4de1",
+        "title": "Alejandro Garnacho reaches verdict on returning to Chelsea as he decides to leave Aston Villa in January",
+        "story_type": "opinion_analysis",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-10T18:27:45+00:00",
+        "best_summary": "A new report has revealed a significant update on Chelsea outcast Alejandro Garnacho’s future as he nears an Aston Villa exit.",
+        "representative_title": "Alejandro Garnacho reaches verdict on returning to Chelsea as he decides to leave Aston Villa in January",
+        "representative_url": "https://www.football365.com/news/alejandro-garnacho-reaches-verdict-returning-chelsea-decides-leave-aston-villa-january",
+        "representative_publisher": "football365.com",
+        "representative_publisher_type": "established_domain",
+        "source_observations": [
+          {
+            "title": "Alejandro Garnacho reaches verdict on returning to Chelsea as he decides to leave Aston Villa in January",
+            "summary": "A new report has revealed a significant update on Chelsea outcast Alejandro Garnacho’s future as he nears an Aston Villa exit.",
+            "url": "https://www.football365.com/news/alejandro-garnacho-reaches-verdict-returning-chelsea-decides-leave-aston-villa-january",
+            "publisher_domain": "football365.com",
+            "publisher_name_hint": null,
+            "source_feed": "Football365",
+            "published": "2026-12-10T18:27:45+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "opinion_analysis",
+            "opponent_key": "aston_villa",
+            "fixture_key": "",
+            "subject_key": "alejandro_garnacho"
+          }
+        ],
+        "source_urls": [
+          "https://www.football365.com/news/alejandro-garnacho-reaches-verdict-returning-chelsea-decides-leave-aston-villa-january"
+        ],
+        "publisher_domains": [
+          "football365.com"
+        ],
+        "source_feeds": [
+          "Football365"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "ffd98a09fa5fbb57e45e8e65": {
+      "event_id": "ffd98a09fa5fbb57e45e8e65",
+      "title": "Chelsea and Man Utd offered bargain opportunity to sign experienced La Liga star",
+      "first_seen_at": "2026-12-10T18:51:07.599229+00:00",
+      "last_seen_at": "2026-12-10T18:53:16.281079+00:00",
+      "last_published_at": "2026-12-10T18:30:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "caughtoffside.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "ffd98a09fa5fbb57e45e8e65",
+        "title": "Chelsea and Man Utd offered bargain opportunity to sign experienced La Liga star",
+        "story_type": "transfer_rumour",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-10T18:30:00+00:00",
+        "best_summary": "Chelsea and Manchester United have reportedly been offered the chance to sign Real Madrid defender Antonio Rudiger during the January transfer window, with intermediaries exploring a potential return to the Premier League for the experienced centre-back. The 33-year-old has emerged as a possible defensive reinforcement for both clubs, who are looking to address their problems […] The post Chelsea and Man Utd offered bargain opportunity to sign experienced La Liga star appeared first on CaughtOff",
+        "representative_title": "Chelsea and Man Utd offered bargain opportunity to sign experienced La Liga star",
+        "representative_url": "https://www.caughtoffside.com/2026/12/10/chelsea-and-man-utd-offered-bargain-opportunity-to-sign-experienced-la-liga-star",
+        "representative_publisher": "caughtoffside.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Chelsea and Man Utd offered bargain opportunity to sign experienced La Liga star",
+            "summary": "Chelsea and Manchester United have reportedly been offered the chance to sign Real Madrid defender Antonio Rudiger during the January transfer window, with intermediaries exploring a potential return to the Premier League for the experienced centre-back. The 33-year-old has emerged as a possible defensive reinforcement for both clubs, who are looking to address their problems […] The post Chelsea and Man Utd offered bargain opportunity to sign experienced La Liga star appeared first on CaughtOff",
+            "url": "https://www.caughtoffside.com/2026/12/10/chelsea-and-man-utd-offered-bargain-opportunity-to-sign-experienced-la-liga-star",
+            "publisher_domain": "caughtoffside.com",
+            "publisher_name_hint": "CaughtOffside",
+            "source_feed": "CaughtOffside",
+            "published": "2026-12-10T18:30:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "transfer_rumour",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.caughtoffside.com/2026/12/10/chelsea-and-man-utd-offered-bargain-opportunity-to-sign-experienced-la-liga-star"
+        ],
+        "publisher_domains": [
+          "caughtoffside.com"
+        ],
+        "source_feeds": [
+          "CaughtOffside"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "98601409b889047211b10224": {
+      "event_id": "98601409b889047211b10224",
+      "title": "Chelsea open to selling French star in January",
+      "first_seen_at": "2026-12-10T18:53:16.281079+00:00",
+      "last_seen_at": "2026-12-10T18:53:16.281079+00:00",
+      "last_published_at": "2026-12-09T21:26:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "eyefootball.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "98601409b889047211b10224",
+        "title": "Chelsea open to selling French star in January",
+        "story_type": "match_report",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-09T21:26:00+00:00",
+        "best_summary": "Chelsea are prepared to sanction the sale of French right-back Malo Gusto if a suitable offer arrives during the upcoming winter transfer window, according to reputed journalist Fabrizio Romano.",
+        "representative_title": "Chelsea open to selling French star in January",
+        "representative_url": "https://www.eyefootball.com/news/64345/Chelsea-open-selling-French-star-January.html",
+        "representative_publisher": "eyefootball.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Chelsea open to selling French star in January",
+            "summary": "Chelsea are prepared to sanction the sale of French right-back Malo Gusto if a suitable offer arrives during the upcoming winter transfer window, according to reputed journalist Fabrizio Romano.",
+            "url": "https://www.eyefootball.com/news/64345/Chelsea-open-selling-French-star-January.html",
+            "publisher_domain": "eyefootball.com",
+            "publisher_name_hint": "eyefootball.com",
+            "source_feed": "Bing News discovery: Malo Gusto Chelsea",
+            "published": "2026-12-09T21:26:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "malo_gusto"
+          }
+        ],
+        "source_urls": [
+          "https://www.eyefootball.com/news/64345/Chelsea-open-selling-French-star-January.html"
+        ],
+        "publisher_domains": [
+          "eyefootball.com"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Malo Gusto Chelsea"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "221d6080e7a87d3597156b96": {
+      "event_id": "221d6080e7a87d3597156b96",
+      "title": "Manchester City vs Chelsea Preview, prediction, injury news & lineups | Premier League 2026-27",
+      "first_seen_at": "2026-12-10T18:53:16.281079+00:00",
+      "last_seen_at": "2026-12-10T18:53:16.281079+00:00",
+      "last_published_at": "2026-12-10T01:45:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "khelnow.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "221d6080e7a87d3597156b96",
+        "title": "Manchester City vs Chelsea Preview, prediction, injury news & lineups | Premier League 2026-27",
+        "story_type": "injury_update",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-10T01:45:00+00:00",
+        "best_summary": "Know all about the Manchester City vs Chelsea match in the English Premier League 2026-27, including preview, team news, lineups and more.",
+        "representative_title": "Manchester City vs Chelsea Preview, prediction, injury news & lineups | Premier League 2026-27",
+        "representative_url": "https://khelnow.com/football/manchester-city-vs-chelsea-preview-premier-league-202612",
+        "representative_publisher": "khelnow.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Manchester City vs Chelsea Preview, prediction, injury news & lineups | Premier League 2026-27",
+            "summary": "Know all about the Manchester City vs Chelsea match in the English Premier League 2026-27, including preview, team news, lineups and more.",
+            "url": "https://khelnow.com/football/manchester-city-vs-chelsea-preview-premier-league-202612",
+            "publisher_domain": "khelnow.com",
+            "publisher_name_hint": "khelnow.com",
+            "source_feed": "Bing News discovery: Chelsea injury team news",
+            "published": "2026-12-10T01:45:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "injury_update",
+            "opponent_key": "manchester_city",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://khelnow.com/football/manchester-city-vs-chelsea-preview-premier-league-202612"
+        ],
+        "publisher_domains": [
+          "khelnow.com"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Chelsea injury team news"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "0945beb7968543a3b5315a39": {
+      "event_id": "0945beb7968543a3b5315a39",
+      "title": "Chelsea’s dream XI with three January transfer window signings: Scott, Alexander-Arnold",
+      "first_seen_at": "2026-12-10T18:53:16.281079+00:00",
+      "last_seen_at": "2026-12-10T18:53:16.281079+00:00",
+      "last_published_at": "2026-12-10T07:44:10+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "msn.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "0945beb7968543a3b5315a39",
+        "title": "Chelsea’s dream XI with three January transfer window signings: Scott, Alexander-Arnold",
+        "story_type": "transfer_rumour",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-10T07:44:10+00:00",
+        "best_summary": "Could this Chelsea team push for Champions League qualification?",
+        "representative_title": "Chelsea’s dream XI with three January transfer window signings: Scott, Alexander-Arnold",
+        "representative_url": "https://www.msn.com/en-xl/sports/football/chelsea-s-dream-xi-with-three-january-transfer-window-signings-scott-alexander-arnold/ar-AA2jhy8I",
+        "representative_publisher": "msn.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Chelsea’s dream XI with three January transfer window signings: Scott, Alexander-Arnold",
+            "summary": "Could this Chelsea team push for Champions League qualification?",
+            "url": "https://www.msn.com/en-xl/sports/football/chelsea-s-dream-xi-with-three-january-transfer-window-signings-scott-alexander-arnold/ar-AA2jhy8I",
+            "publisher_domain": "msn.com",
+            "publisher_name_hint": "msn.com",
+            "source_feed": "Bing News discovery: Chelsea transfer news",
+            "published": "2026-12-10T07:44:10+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "transfer_rumour",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.msn.com/en-xl/sports/football/chelsea-s-dream-xi-with-three-january-transfer-window-signings-scott-alexander-arnold/ar-AA2jhy8I"
+        ],
+        "publisher_domains": [
+          "msn.com"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Chelsea transfer news"
         ],
         "publisher_count": 1,
         "observation_count": 1,
