@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-10T09:13:07.153056+00:00",
+  "updated_at": "2026-12-10T09:13:37.687726+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -222054,7 +222054,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "c17ba75ac55cfcbe08dead80",
         "title": "Trevoh Chalobah is starting to haunt Chelsea, his stats are seriously impressive",
@@ -222102,7 +222102,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "9123438982016085370",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-summer-exit-of-trevoh-chalobah.html",
+      "scheduled_for_utc": "2026-12-10T09:15:31Z",
+      "last_blogger_status_updated_at": "2026-12-10T09:13:37.687703+00:00"
     },
     "e02379186df70493a0820d6b": {
       "event_id": "e02379186df70493a0820d6b",
