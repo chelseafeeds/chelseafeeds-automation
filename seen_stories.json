@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-10T05:19:12.174732+00:00",
+  "updated_at": "2026-12-10T05:19:37.305095+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -215586,7 +215586,7 @@
       "publisher_domains": [
         "talksport.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "b6a28b0f6403f062e514d850",
         "title": "Emi Martinez denies making brutal comments disrespecting Birmingham after Chelsea transfer",
@@ -215634,7 +215634,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5589841253858201109",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/emi-martinez-refutes-claims-he.html",
+      "scheduled_for_utc": "2026-12-10T05:21:31Z",
+      "last_blogger_status_updated_at": "2026-12-10T05:19:37.305072+00:00"
     },
     "46a9c2dffb6ef306c27f9336": {
       "event_id": "46a9c2dffb6ef306c27f9336",
