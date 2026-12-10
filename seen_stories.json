@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-10T02:07:27.170349+00:00",
+  "updated_at": "2026-12-10T02:08:02.767747+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -220861,7 +220861,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "399685fca1cea5b779076512",
         "title": "Prophetic? - Gary Neville's warning to Cole Palmer and Morgan Rogers resurfaces after Chelsea duo's 5am hotel incident",
@@ -220903,9 +220903,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-10T02:08:02.767747+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Prophetic? - Gary Neville's warning to Cole Palmer and Morgan Rogers resurfaces after Chelsea duo's 5am hotel incident",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
