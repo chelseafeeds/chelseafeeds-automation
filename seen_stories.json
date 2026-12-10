@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-10T15:08:36.560463+00:00",
+  "updated_at": "2026-12-10T15:09:02.404272+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -224782,7 +224782,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "7c94c02c070b5730fd112d45",
         "title": "PGA Division 1 report: Bristol City 0-2 Chelsea Women Under-18s | News | Official Site - Chelsea Football Club",
@@ -224831,7 +224831,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "110764249290047462",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-women-under18s-secure-20.html",
+      "scheduled_for_utc": "2026-12-10T15:10:56Z",
+      "last_blogger_status_updated_at": "2026-12-10T15:09:02.404247+00:00"
     }
   }
 }
