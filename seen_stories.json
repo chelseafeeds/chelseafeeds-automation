@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-10T14:43:50.462860+00:00",
+  "updated_at": "2026-12-10T14:44:19.353131+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -224536,7 +224536,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "1bb39e46c42b471fd440249b",
         "title": "Chelsea online shopping for Christmas: Dates you need to know | News | Official Site - Chelsea Football Club",
@@ -224585,7 +224585,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5041798929003912300",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-christmas-shopping-guide-key.html",
+      "scheduled_for_utc": "2026-12-10T14:46:15Z",
+      "last_blogger_status_updated_at": "2026-12-10T14:44:19.353108+00:00"
     }
   }
 }
