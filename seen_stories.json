@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-10T13:32:57.844715+00:00",
+  "updated_at": "2026-12-10T13:33:34.792504+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -223585,7 +223585,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "fb1b77686906520027314c98",
         "title": "Try our pre-Manchester City quiz! | News | Official Site - Chelsea Football Club",
@@ -223628,9 +223628,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-10T13:33:34.792504+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Try our pre-Manchester City quiz! | News | Official Site - Chelsea Football Club",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
