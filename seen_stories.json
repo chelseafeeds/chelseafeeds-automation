@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-10T19:18:16.236529+00:00",
+  "updated_at": "2026-12-10T19:18:42.919681+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -227003,7 +227003,7 @@
       "publisher_domains": [
         "skysports.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "dbf6b2f2191db951f8ad7efd",
         "title": "Premier League predictions & Jones Knows' best bets: Manchester City vs Chelsea, Arsenal vs Bournemouth and more!",
@@ -227051,7 +227051,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7270175158320984640",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/sky-sports-premier-league-preview.html",
+      "scheduled_for_utc": "2026-12-10T19:20:38Z",
+      "last_blogger_status_updated_at": "2026-12-10T19:18:42.919650+00:00"
     }
   }
 }
