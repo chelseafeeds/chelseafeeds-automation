@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-10T16:23:46.607115+00:00",
+  "updated_at": "2026-12-10T16:24:14.512164+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -225533,7 +225533,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "552f4b7792b452a551e34f85",
         "title": "Hannah Hampton and Lauren James receive MBEs at Windsor Castle | News | Official Site - Chelsea Football Club",
@@ -225582,7 +225582,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8368820225347885726",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-duo-hannah-hampton-and-lauren.html",
+      "scheduled_for_utc": "2026-12-10T16:26:07Z",
+      "last_blogger_status_updated_at": "2026-12-10T16:24:14.512129+00:00"
     }
   }
 }
