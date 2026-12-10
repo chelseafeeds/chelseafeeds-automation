@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-10T12:23:47.059633+00:00",
+  "updated_at": "2026-12-10T12:41:15.921348+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -13421,7 +13421,7 @@
       "event_id": "f624ce674540d0601d2c171a",
       "title": "Chelsea latest: James provides update on injury recovery",
       "first_seen_at": "2026-11-17T12:26:08.616179+00:00",
-      "last_seen_at": "2026-12-10T12:23:02.890038+00:00",
+      "last_seen_at": "2026-12-10T12:41:15.921348+00:00",
       "last_published_at": "2026-12-09T21:55:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -211329,7 +211329,7 @@
       "event_id": "f2479e9d980d95f5eee7a79a",
       "title": "Premier League Predictions: Arsenal to end poor form as Chelsea tipped to take Manchester City all the way",
       "first_seen_at": "2026-12-08T23:06:41.490541+00:00",
-      "last_seen_at": "2026-12-10T12:21:13.448478+00:00",
+      "last_seen_at": "2026-12-10T12:39:24.359500+00:00",
       "last_published_at": "2026-12-10T11:39:49+00:00",
       "last_observation_count": 3,
       "publisher_domains": [
@@ -211771,7 +211771,7 @@
       "event_id": "f2892e5f9f5893ee83f8df37",
       "title": "Chelsea duo Cole Palmer and Morgan Rogers 'kicked out of £15,000-a-night Mayfair hotel by POLICE at 5am - after party with 12 women and four men turned rowdy and ended with staff being confronted'",
       "first_seen_at": "2026-12-09T00:00:50.544378+00:00",
-      "last_seen_at": "2026-12-10T12:23:02.890038+00:00",
+      "last_seen_at": "2026-12-10T12:41:15.921348+00:00",
       "last_published_at": "2026-12-09T15:47:17+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -213955,7 +213955,7 @@
       "event_id": "b659c578fe687b1797b664f0",
       "title": "Mauricio Pochettino sent Andrey Santos out on loan when he was at Chelsea but in the last four days he has proved the boss MUST pick him in United's starting XI, writes NATHAN SALT",
       "first_seen_at": "2026-12-09T08:36:15.086651+00:00",
-      "last_seen_at": "2026-12-10T12:23:02.890038+00:00",
+      "last_seen_at": "2026-12-10T12:41:15.921348+00:00",
       "last_published_at": "2026-12-09T15:13:38+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -214762,35 +214762,36 @@
     },
     "542e004b70bc042b5bb26d81": {
       "event_id": "542e004b70bc042b5bb26d81",
-      "title": "Maresca Man City: Two Wins in 11, One Clean Sheet, Chelsea Next (9 December)",
+      "title": "Man City beaten late at Barcelona and sit 11th in Europe before hosting Chelsea",
       "first_seen_at": "2026-12-09T10:12:35.038435+00:00",
-      "last_seen_at": "2026-12-09T15:53:01.334293+00:00",
-      "last_published_at": "2026-12-09T09:46:55+00:00",
+      "last_seen_at": "2026-12-10T12:39:24.359500+00:00",
+      "last_published_at": "2026-12-10T12:35:31+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
+        "chelsea.news",
         "thefalse9.com"
       ],
       "status": "observed_not_processed",
       "candidate_snapshot": {
         "event_id": "542e004b70bc042b5bb26d81",
-        "title": "Maresca Man City: Two Wins in 11, One Clean Sheet, Chelsea Next (9 December)",
+        "title": "Man City beaten late at Barcelona and sit 11th in Europe before hosting Chelsea",
         "story_type": "match_report",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-09T09:46:55+00:00",
-        "best_summary": "Manchester City have won two of their last 11 games after losing 2-1 at Barcelona, and Enzo Maresca says he's happy with the process. One clean sheet in that run is the real worry before Chelsea visit the Etihad on Saturday.",
-        "representative_title": "Maresca Man City: Two Wins in 11, One Clean Sheet, Chelsea Next (9 December)",
-        "representative_url": "https://thefalse9.com/2026/12/maresca-man-city-two-wins-in-11-chelsea-9-december.html",
-        "representative_publisher": "thefalse9.com",
+        "published": "2026-12-10T12:35:31+00:00",
+        "best_summary": "A 2-1 defeat at Camp Nou on Tuesday night leaves Manchester City outside the Champions League top eight with two games to play. Chelsea travel to the Etihad on Saturday facing a City side with one win in their last seven games. The post Man City beaten late at Barcelona and sit 11th in Europe before hosting Chelsea appeared first on Chelsea News .",
+        "representative_title": "Man City beaten late at Barcelona and sit 11th in Europe before hosting Chelsea",
+        "representative_url": "https://chelsea.news/2026/12/man-city-beaten-late-at-barcelona-and-sit-11th-in-europe-before-hosting-chelsea",
+        "representative_publisher": "chelsea.news",
         "representative_publisher_type": "other_direct_domain",
         "source_observations": [
           {
-            "title": "Maresca Man City: Two Wins in 11, One Clean Sheet, Chelsea Next (9 December)",
-            "summary": "Manchester City have won two of their last 11 games after losing 2-1 at Barcelona, and Enzo Maresca says he's happy with the process. One clean sheet in that run is the real worry before Chelsea visit the Etihad on Saturday.",
-            "url": "https://thefalse9.com/2026/12/maresca-man-city-two-wins-in-11-chelsea-9-december.html",
-            "publisher_domain": "thefalse9.com",
-            "publisher_name_hint": "The False 9",
-            "source_feed": "The False 9",
-            "published": "2026-12-09T09:46:55+00:00",
+            "title": "Man City beaten late at Barcelona and sit 11th in Europe before hosting Chelsea",
+            "summary": "A 2-1 defeat at Camp Nou on Tuesday night leaves Manchester City outside the Champions League top eight with two games to play. Chelsea travel to the Etihad on Saturday facing a City side with one win in their last seven games. The post Man City beaten late at Barcelona and sit 11th in Europe before hosting Chelsea appeared first on Chelsea News .",
+            "url": "https://chelsea.news/2026/12/man-city-beaten-late-at-barcelona-and-sit-11th-in-europe-before-hosting-chelsea",
+            "publisher_domain": "chelsea.news",
+            "publisher_name_hint": null,
+            "source_feed": "Chelsea.news",
+            "published": "2026-12-10T12:35:31+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "match_report",
@@ -214800,13 +214801,13 @@
           }
         ],
         "source_urls": [
-          "https://thefalse9.com/2026/12/maresca-man-city-two-wins-in-11-chelsea-9-december.html"
+          "https://chelsea.news/2026/12/man-city-beaten-late-at-barcelona-and-sit-11th-in-europe-before-hosting-chelsea"
         ],
         "publisher_domains": [
-          "thefalse9.com"
+          "chelsea.news"
         ],
         "source_feeds": [
-          "The False 9"
+          "Chelsea.news"
         ],
         "publisher_count": 1,
         "observation_count": 1,
@@ -215505,7 +215506,7 @@
       "event_id": "ff1afc8327b34fbc2595e4cd",
       "title": "The fears around Cole Palmer and Morgan Rogers' partying from 48 hours BEFORE they were 'kicked out of Mayfair hotel at 5am with 12 women': How Gary Neville raised the alarm over Chelsea stars' behaviour",
       "first_seen_at": "2026-12-09T11:11:00.305758+00:00",
-      "last_seen_at": "2026-12-10T12:23:02.890038+00:00",
+      "last_seen_at": "2026-12-10T12:41:15.921348+00:00",
       "last_published_at": "2026-12-09T18:39:48+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -216439,7 +216440,7 @@
       "event_id": "d7e13d8f1f716e4f9d494eaf",
       "title": "Chelsea unlikely to punish Cole Palmer and Morgan Rogers over 5am London hotel incident",
       "first_seen_at": "2026-12-09T13:26:18.104837+00:00",
-      "last_seen_at": "2026-12-10T12:23:02.890038+00:00",
+      "last_seen_at": "2026-12-10T12:41:15.921348+00:00",
       "last_published_at": "2026-12-09T14:07:35+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -217178,7 +217179,7 @@
       "event_id": "720ff293e2d9e2b73d514027",
       "title": "Chelsea goalkeeper Emi Martinez dismisses Birmingham as ‘horrible’ and ‘like a cemetery’",
       "first_seen_at": "2026-12-09T14:16:18.113966+00:00",
-      "last_seen_at": "2026-12-10T12:23:02.890038+00:00",
+      "last_seen_at": "2026-12-10T12:41:15.921348+00:00",
       "last_published_at": "2026-12-09T14:03:50+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -217543,7 +217544,7 @@
       "event_id": "3940a4ddc9736c7037f6cb0a",
       "title": "PL2 ticket news: Sunderland home | News | Official Site - Chelsea official site",
       "first_seen_at": "2026-12-09T15:27:57.844188+00:00",
-      "last_seen_at": "2026-12-10T12:23:02.890038+00:00",
+      "last_seen_at": "2026-12-10T12:41:15.921348+00:00",
       "last_published_at": "2026-12-09T15:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -217609,7 +217610,7 @@
       "event_id": "983354f8cd36c4663e0c2ac6",
       "title": "Chelsea’s big transfer mistake now valued at €80m, along with collapsed summer deal",
       "first_seen_at": "2026-12-09T15:51:09.902784+00:00",
-      "last_seen_at": "2026-12-10T12:21:13.448478+00:00",
+      "last_seen_at": "2026-12-10T12:39:24.359500+00:00",
       "last_published_at": "2026-12-09T15:49:02+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -217852,7 +217853,7 @@
       "event_id": "206dd5a52ebfa544d89e2a65",
       "title": "Man City vs Chelsea: Premier League goal kings go head-to-head | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-09T16:18:01.850917+00:00",
-      "last_seen_at": "2026-12-10T12:23:02.890038+00:00",
+      "last_seen_at": "2026-12-10T12:41:15.921348+00:00",
       "last_published_at": "2026-12-09T14:15:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -217920,7 +217921,7 @@
       "event_id": "e68d8c87a3ba0e90f267a9c8",
       "title": "Elevate your matchday: Join us in Pitchview by PIAFF this Saturday | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-09T16:18:01.850917+00:00",
-      "last_seen_at": "2026-12-10T12:23:02.890038+00:00",
+      "last_seen_at": "2026-12-10T12:41:15.921348+00:00",
       "last_published_at": "2026-12-09T15:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -217986,7 +217987,7 @@
       "event_id": "e610ae9b32a26be61381e345",
       "title": "Chelsea goalkeeper Emi Martinez burns his last Aston Villa bridge with 'horrible' comments about Birmingham",
       "first_seen_at": "2026-12-09T16:46:10.015093+00:00",
-      "last_seen_at": "2026-12-10T12:23:02.890038+00:00",
+      "last_seen_at": "2026-12-10T12:41:15.921348+00:00",
       "last_published_at": "2026-12-09T16:41:17+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -218051,7 +218052,7 @@
       "event_id": "ac817375bb12fbc4ab4c4b2d",
       "title": "Bournemouth want Chelsea man on loan as part of potential Alex Scott deal",
       "first_seen_at": "2026-12-09T16:46:10.015093+00:00",
-      "last_seen_at": "2026-12-10T12:21:13.448478+00:00",
+      "last_seen_at": "2026-12-10T12:39:24.359500+00:00",
       "last_published_at": "2026-12-09T16:41:56+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -218354,7 +218355,7 @@
       "event_id": "8a1fab114d2742dbfa097d52",
       "title": "Chelsea Women's Constant Contact November Goal of the Month revealed! | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-09T17:18:22.159925+00:00",
-      "last_seen_at": "2026-12-10T12:23:02.890038+00:00",
+      "last_seen_at": "2026-12-10T12:41:15.921348+00:00",
       "last_published_at": "2026-12-09T17:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -218662,7 +218663,7 @@
       "event_id": "c42d2821ace633c73893317d",
       "title": "Chelsea: Fabrizio Romano confirms £30m signing is up for sale in January",
       "first_seen_at": "2026-12-09T18:08:14.543976+00:00",
-      "last_seen_at": "2026-12-10T12:21:13.448478+00:00",
+      "last_seen_at": "2026-12-10T12:39:24.359500+00:00",
       "last_published_at": "2026-12-09T15:56:52+00:00",
       "last_observation_count": 4,
       "publisher_domains": [
@@ -218785,7 +218786,7 @@
       "event_id": "1cc8b49c9bf0813837ff3598",
       "title": "'He's drunk on his own publicity': How Cole Palmer's 5am Mayfair bust-up has added to insiders' fears Chelsea star is drowning in entitlement and ego - and that he could drag Morgan Rogers down to the depths with him",
       "first_seen_at": "2026-12-09T18:36:15.460571+00:00",
-      "last_seen_at": "2026-12-10T12:23:02.890038+00:00",
+      "last_seen_at": "2026-12-10T12:41:15.921348+00:00",
       "last_published_at": "2026-12-09T20:05:27+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -219052,7 +219053,7 @@
       "event_id": "4de8d69f4e77593f3bed5697",
       "title": "Xabi Alonso has an ideal Chelsea XI in plain sight for Man City clash, and it doesn’t feature Cole Palmer",
       "first_seen_at": "2026-12-09T19:12:36.800674+00:00",
-      "last_seen_at": "2026-12-10T12:23:02.890038+00:00",
+      "last_seen_at": "2026-12-10T12:41:15.921348+00:00",
       "last_published_at": "2026-12-09T19:01:55+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -219362,7 +219363,7 @@
       "event_id": "1d5d6a1b49f65ba33ba2ee8c",
       "title": "Chelsea reach decision on Palmer, Rogers sanctions after 5am London hotel incident",
       "first_seen_at": "2026-12-09T20:06:22.524721+00:00",
-      "last_seen_at": "2026-12-10T12:21:13.448478+00:00",
+      "last_seen_at": "2026-12-10T12:39:24.359500+00:00",
       "last_published_at": "2026-12-09T19:42:13+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -219487,7 +219488,7 @@
       "event_id": "5e6e4403908e4cdd8aed8b36",
       "title": "Fabregas shares Arsenal and Chelsea memories after Como draw: ‘Proud’",
       "first_seen_at": "2026-12-09T20:33:18.896452+00:00",
-      "last_seen_at": "2026-12-10T12:23:02.890038+00:00",
+      "last_seen_at": "2026-12-10T12:41:15.921348+00:00",
       "last_published_at": "2026-12-09T20:31:12+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -219847,7 +219848,7 @@
       "event_id": "cd83889d1d6ceae0cb81a097",
       "title": "Chelsea scouts identify emerging European talent after 10-goal breakthrough season",
       "first_seen_at": "2026-12-09T21:46:57.615808+00:00",
-      "last_seen_at": "2026-12-10T12:23:02.890038+00:00",
+      "last_seen_at": "2026-12-10T12:41:15.921348+00:00",
       "last_published_at": "2026-12-09T21:30:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -220031,7 +220032,7 @@
       "event_id": "32d5bbecdad1c6b15c4168c8",
       "title": "Chelsea launch bizarre dining experience with fans able to eat three-course meal in Stamford Bridge DRESSING ROOM",
       "first_seen_at": "2026-12-09T22:53:31.794468+00:00",
-      "last_seen_at": "2026-12-10T12:23:02.890038+00:00",
+      "last_seen_at": "2026-12-10T12:41:15.921348+00:00",
       "last_published_at": "2026-12-09T22:50:10+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -220578,7 +220579,7 @@
       "event_id": "a35b7f771eddd061dca93873",
       "title": "Sonia Bompastor and Chelsea welcome back key players as they reassemble for a defining winter run",
       "first_seen_at": "2026-12-10T01:29:44.842489+00:00",
-      "last_seen_at": "2026-12-10T12:23:02.890038+00:00",
+      "last_seen_at": "2026-12-10T12:41:15.921348+00:00",
       "last_published_at": "2026-12-09T17:00:01+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -220943,7 +220944,7 @@
       "event_id": "0303708969af65bc6120597b",
       "title": "Cole Palmer Girlfriend: What Happened Between Olivia Holder and the Chelsea Star After Mayfair Hotel Incident?",
       "first_seen_at": "2026-12-10T02:32:38.983522+00:00",
-      "last_seen_at": "2026-12-10T12:23:02.890038+00:00",
+      "last_seen_at": "2026-12-10T12:41:15.921348+00:00",
       "last_published_at": "2026-12-09T14:40:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -221126,7 +221127,7 @@
       "event_id": "c9a86d1819ec0d3325ecc667",
       "title": "Bayern Munich News: Is Inter Milan’s Pio Esposito a legit target for FC Bayern?; Chelsea eyeing former Bayern midfielder?; and MORE!",
       "first_seen_at": "2026-12-10T05:12:42.043436+00:00",
-      "last_seen_at": "2026-12-10T12:23:02.890038+00:00",
+      "last_seen_at": "2026-12-10T12:41:15.921348+00:00",
       "last_published_at": "2026-12-10T12:15:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -221186,7 +221187,7 @@
       "event_id": "43439dfb15f46596aa958811",
       "title": "Jack Wakely, the former Chelsea Under-18s captain who became a banker",
       "first_seen_at": "2026-12-10T05:12:42.043436+00:00",
-      "last_seen_at": "2026-12-10T12:23:02.890038+00:00",
+      "last_seen_at": "2026-12-10T12:41:15.921348+00:00",
       "last_published_at": "2026-12-10T05:02:02+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -221491,7 +221492,7 @@
       "event_id": "4ee8d4a0c5c11d0613fc65a1",
       "title": "Transfer news LIVE: Arsenal make huge decision; Man Utd offered striker; Scott to Chelsea close; Liverpool latest",
       "first_seen_at": "2026-12-10T07:56:21.073692+00:00",
-      "last_seen_at": "2026-12-10T12:23:02.890038+00:00",
+      "last_seen_at": "2026-12-10T12:41:15.921348+00:00",
       "last_published_at": "2026-12-10T11:07:08+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -221616,7 +221617,7 @@
       "event_id": "11a839e96b6c35f2d7cab0dc",
       "title": "How should Chelsea line up against Manchester City?",
       "first_seen_at": "2026-12-10T07:57:57.457327+00:00",
-      "last_seen_at": "2026-12-10T12:23:02.890038+00:00",
+      "last_seen_at": "2026-12-10T12:41:15.921348+00:00",
       "last_published_at": "2026-12-10T07:45:26+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -221796,7 +221797,7 @@
       "event_id": "0973ed0e89ef3f20d0273765",
       "title": "Transfer news LIVE: Arsenal make huge decision; Man Utd offered striker; Scott to Chelsea close; Liverpool latest",
       "first_seen_at": "2026-12-10T08:22:50.885646+00:00",
-      "last_seen_at": "2026-12-10T12:23:02.890038+00:00",
+      "last_seen_at": "2026-12-10T12:41:15.921348+00:00",
       "last_published_at": "2026-12-10T03:08:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -222166,7 +222167,7 @@
       "event_id": "90566e8cfbc32d58e1359810",
       "title": "FPL GW15 Injury News: Van Dijk Doubt, Saka Out, Chelsea Trio Out (10 December)",
       "first_seen_at": "2026-12-10T09:20:36.526721+00:00",
-      "last_seen_at": "2026-12-10T12:23:02.890038+00:00",
+      "last_seen_at": "2026-12-10T12:41:15.921348+00:00",
       "last_published_at": "2026-12-10T09:14:47+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -222226,7 +222227,7 @@
       "event_id": "99a56714cb47261a61bb0286",
       "title": "Pep Chavarria is a growing force for Chelsea, 0.49 and 0.25 stats show why",
       "first_seen_at": "2026-12-10T10:11:09.569707+00:00",
-      "last_seen_at": "2026-12-10T12:21:13.448478+00:00",
+      "last_seen_at": "2026-12-10T12:39:24.359500+00:00",
       "last_published_at": "2026-12-10T09:42:08+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -222413,7 +222414,7 @@
       "event_id": "2292f672c0ad7cde8f2054c8",
       "title": "João Pedro, Lacroix, Palmer & Rogers: Latest Chelsea injury and team news ahead of Man City clash",
       "first_seen_at": "2026-12-10T10:12:30.375191+00:00",
-      "last_seen_at": "2026-12-10T12:23:02.890038+00:00",
+      "last_seen_at": "2026-12-10T12:41:15.921348+00:00",
       "last_published_at": "2026-12-10T01:45:22+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -222473,7 +222474,7 @@
       "event_id": "bf406713c7be52bd0e477b12",
       "title": "Chelsea rival Arsenal for striker transfer as surprise hijack tipped as one to watch",
       "first_seen_at": "2026-12-10T10:36:15.804427+00:00",
-      "last_seen_at": "2026-12-10T12:23:02.890038+00:00",
+      "last_seen_at": "2026-12-10T12:41:15.921348+00:00",
       "last_published_at": "2026-12-10T10:27:37+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -222533,7 +222534,7 @@
       "event_id": "9be86f892e07b9a624714c45",
       "title": "Emi Martinez's brutal Aston Villa admission and the truth on his Chelsea decision",
       "first_seen_at": "2026-12-10T10:36:15.804427+00:00",
-      "last_seen_at": "2026-12-10T12:23:02.890038+00:00",
+      "last_seen_at": "2026-12-10T12:41:15.921348+00:00",
       "last_published_at": "2026-12-10T10:29:03+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -222591,9 +222592,9 @@
     },
     "772f33e48830adbc861ce4c7": {
       "event_id": "772f33e48830adbc861ce4c7",
-      "title": "Chelsea very interested in Manchester City star who they've tried to sign before",
+      "title": "Chelsea very interested in Manchester City star who they’ve tried to sign before",
       "first_seen_at": "2026-12-10T11:01:03.294093+00:00",
-      "last_seen_at": "2026-12-10T12:23:02.890038+00:00",
+      "last_seen_at": "2026-12-10T12:41:15.921348+00:00",
       "last_published_at": "2026-12-10T10:55:42+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -222602,31 +222603,16 @@
       "status": "observed_not_processed",
       "candidate_snapshot": {
         "event_id": "772f33e48830adbc861ce4c7",
-        "title": "Chelsea very interested in Manchester City star who they've tried to sign before",
+        "title": "Chelsea very interested in Manchester City star who they’ve tried to sign before",
         "story_type": "transfer_rumour",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-09T18:56:00+00:00",
+        "published": "2026-12-10T10:55:42+00:00",
         "best_summary": "Chelsea are reportedly very interested in the potential transfer of Manchester City attacking midfielder Rayan Cherki, who they’ve looked at before. The France international is a world class talent, so Man City surely won’t want to lose him, but it’s also the case that the club could soon be handed a very hefty punishment after […] The post Chelsea very interested in Manchester City star who they’ve tried to sign before appeared first on CaughtOffside .",
-        "representative_title": "Chelsea very interested in Manchester City star who they've tried to sign before",
+        "representative_title": "Chelsea very interested in Manchester City star who they’ve tried to sign before",
         "representative_url": "https://www.caughtoffside.com/2026/12/10/chelsea-eye-rayan-cherki-transfer-from-man-city",
         "representative_publisher": "caughtoffside.com",
         "representative_publisher_type": "other_direct_domain",
         "source_observations": [
-          {
-            "title": "Chelsea very interested in Manchester City star who they've tried to sign before",
-            "summary": "Chelsea are very interested in the potential transfer of Manchester City attacking midfielder Rayan Cherki, who they've looked at before.",
-            "url": "https://www.caughtoffside.com/2026/12/10/chelsea-eye-rayan-cherki-transfer-from-man-city",
-            "publisher_domain": "caughtoffside.com",
-            "publisher_name_hint": "caughtoffside.com",
-            "source_feed": "Bing News discovery: Chelsea transfer news",
-            "published": "2026-12-09T18:56:00+00:00",
-            "publisher_type": "other_direct_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "transfer_rumour",
-            "opponent_key": "manchester_city",
-            "fixture_key": "",
-            "subject_key": ""
-          },
           {
             "title": "Chelsea very interested in Manchester City star who they’ve tried to sign before",
             "summary": "Chelsea are reportedly very interested in the potential transfer of Manchester City attacking midfielder Rayan Cherki, who they’ve looked at before. The France international is a world class talent, so Man City surely won’t want to lose him, but it’s also the case that the club could soon be handed a very hefty punishment after […] The post Chelsea very interested in Manchester City star who they’ve tried to sign before appeared first on CaughtOffside .",
@@ -222650,11 +222636,10 @@
           "caughtoffside.com"
         ],
         "source_feeds": [
-          "Bing News discovery: Chelsea transfer news",
           "CaughtOffside"
         ],
         "publisher_count": 1,
-        "observation_count": 2,
+        "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
       "last_processed_at": null,
@@ -222669,7 +222654,7 @@
       "event_id": "ea6e42dc9c1f7420777435d3",
       "title": "Reece James issues fresh injury update as Chelsea captain closes in on comeback",
       "first_seen_at": "2026-12-10T11:02:30.269246+00:00",
-      "last_seen_at": "2026-12-10T12:23:02.890038+00:00",
+      "last_seen_at": "2026-12-10T12:41:15.921348+00:00",
       "last_published_at": "2026-12-10T01:47:32+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -222748,7 +222733,7 @@
       "event_id": "d005ee91c1585da6da322e37",
       "title": "Super Frank - Coming soon! | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-10T11:04:28.118397+00:00",
-      "last_seen_at": "2026-12-10T12:23:02.890038+00:00",
+      "last_seen_at": "2026-12-10T12:41:15.921348+00:00",
       "last_published_at": "2026-12-10T11:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -222811,7 +222796,7 @@
       "event_id": "1b314a9b319086566864e635",
       "title": "Trevoh Chalobah is starting to haunt Chelsea, his stats are seriously impressive",
       "first_seen_at": "2026-12-10T11:33:24.179601+00:00",
-      "last_seen_at": "2026-12-10T11:57:54.735524+00:00",
+      "last_seen_at": "2026-12-10T12:41:15.921348+00:00",
       "last_published_at": "2026-12-10T00:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -222836,7 +222821,7 @@
             "url": "https://sports.yahoo.com/articles/trevoh-chalobah-starting-haunt-chelsea-075925551.html",
             "publisher_domain": "sports.yahoo.com",
             "publisher_name_hint": "sports.yahoo.com",
-            "source_feed": "Bing News discovery: Chelsea transfer news",
+            "source_feed": "Bing News discovery: Chelsea Champions League",
             "published": "2026-12-10T00:00:00+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
@@ -222853,7 +222838,7 @@
           "sports.yahoo.com"
         ],
         "source_feeds": [
-          "Bing News discovery: Chelsea transfer news"
+          "Bing News discovery: Chelsea Champions League"
         ],
         "publisher_count": 1,
         "observation_count": 1,
@@ -222931,7 +222916,7 @@
       "event_id": "8ce9bb044383387e57509310",
       "title": "Fabrizio Romano reveals Chelsea's stance on Malo Gusto ahead of January",
       "first_seen_at": "2026-12-10T11:33:24.179601+00:00",
-      "last_seen_at": "2026-12-10T12:23:02.890038+00:00",
+      "last_seen_at": "2026-12-10T12:41:15.921348+00:00",
       "last_published_at": "2026-12-10T03:21:25+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -223051,7 +223036,7 @@
       "event_id": "b630de485654d9ff2d27a662",
       "title": "Piers Morgan takes withering shot at ‘spoiled brat’ Cole Palmer after Chelsea star was kicked out of hotel with 12 women",
       "first_seen_at": "2026-12-10T11:56:20.341470+00:00",
-      "last_seen_at": "2026-12-10T12:23:02.890038+00:00",
+      "last_seen_at": "2026-12-10T12:41:15.921348+00:00",
       "last_published_at": "2026-12-10T11:48:55+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -223111,7 +223096,7 @@
       "event_id": "06b02b044697606ff722137a",
       "title": "Chelsea get glimpse of bright future as wonderkid continues stellar loan form with late winner",
       "first_seen_at": "2026-12-10T11:56:20.341470+00:00",
-      "last_seen_at": "2026-12-10T12:23:02.890038+00:00",
+      "last_seen_at": "2026-12-10T12:41:15.921348+00:00",
       "last_published_at": "2026-12-10T11:51:01+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -223231,7 +223216,7 @@
       "event_id": "71ec4417b662a29ad4482022",
       "title": "Piers Morgan takes withering shot at ‘spoiled brat’ Cole Palmer after Chelsea star was kicked out of hotel with 12 women",
       "first_seen_at": "2026-12-10T11:57:54.735524+00:00",
-      "last_seen_at": "2026-12-10T12:23:02.890038+00:00",
+      "last_seen_at": "2026-12-10T12:41:15.921348+00:00",
       "last_published_at": "2026-12-10T03:48:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -223291,7 +223276,7 @@
       "event_id": "618a4a1b7801c9c298f980b5",
       "title": "Chelsea’s best moments at Man City | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-10T11:57:54.735524+00:00",
-      "last_seen_at": "2026-12-10T12:23:02.890038+00:00",
+      "last_seen_at": "2026-12-10T12:41:15.921348+00:00",
       "last_published_at": "2026-12-10T11:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -223354,7 +223339,7 @@
       "event_id": "a69fc323cf187d80597da7d7",
       "title": "Premier League Predictions: Arsenal to end poor form as Chelsea tipped to take Manchester City all the way",
       "first_seen_at": "2026-12-10T11:57:54.735524+00:00",
-      "last_seen_at": "2026-12-10T12:23:02.890038+00:00",
+      "last_seen_at": "2026-12-10T12:41:15.921348+00:00",
       "last_published_at": "2026-12-10T11:39:49+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -223414,7 +223399,7 @@
       "event_id": "1804900a91bacb1a716ec891",
       "title": "Chelsea add Alexander-Arnold to January transfer shortlist",
       "first_seen_at": "2026-12-10T12:21:13.448478+00:00",
-      "last_seen_at": "2026-12-10T12:23:02.890038+00:00",
+      "last_seen_at": "2026-12-10T12:41:15.921348+00:00",
       "last_published_at": "2026-12-10T12:07:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -223474,7 +223459,7 @@
       "event_id": "d9908e0332a7bb8159c0efba",
       "title": "Chelsea Confidential: Revealed - Enzo Fernandez agreed new Blues deal before U-turn to join Man City, Xabi Alonso in hunt for £85m winger and the loan shake-up planned for January",
       "first_seen_at": "2026-12-10T12:21:13.448478+00:00",
-      "last_seen_at": "2026-12-10T12:23:02.890038+00:00",
+      "last_seen_at": "2026-12-10T12:41:15.921348+00:00",
       "last_published_at": "2026-12-10T12:07:42+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -223517,6 +223502,127 @@
         ],
         "source_feeds": [
           "Daily Mail Football"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "c5333116344f58ad9b8a70d2": {
+      "event_id": "c5333116344f58ad9b8a70d2",
+      "title": "Cole Palmer’s girlfriend responds after Chelsea star was kicked out of hotel at 5am",
+      "first_seen_at": "2026-12-10T12:41:15.921348+00:00",
+      "last_seen_at": "2026-12-10T12:41:15.921348+00:00",
+      "last_published_at": "2026-12-09T23:11:17+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "msn.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "c5333116344f58ad9b8a70d2",
+        "title": "Cole Palmer’s girlfriend responds after Chelsea star was kicked out of hotel at 5am",
+        "story_type": "match_reaction",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-09T23:11:17+00:00",
+        "best_summary": "Cole Palmer’s girlfriend Olivia Holder has not deleted all traces of the Chelsea midfielder from her Instagram page after he was kicked out of a hotel at 5am this week. Palmer and his Chelsea teammate ...",
+        "representative_title": "Cole Palmer’s girlfriend responds after Chelsea star was kicked out of hotel at 5am",
+        "representative_url": "https://www.msn.com/en-us/entertainment/general/cole-palmer-s-girlfriend-responds-after-chelsea-star-was-kicked-out-of-hotel-at-5am/ar-AA2jfB6v",
+        "representative_publisher": "msn.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Cole Palmer’s girlfriend responds after Chelsea star was kicked out of hotel at 5am",
+            "summary": "Cole Palmer’s girlfriend Olivia Holder has not deleted all traces of the Chelsea midfielder from her Instagram page after he was kicked out of a hotel at 5am this week. Palmer and his Chelsea teammate ...",
+            "url": "https://www.msn.com/en-us/entertainment/general/cole-palmer-s-girlfriend-responds-after-chelsea-star-was-kicked-out-of-hotel-at-5am/ar-AA2jfB6v",
+            "publisher_domain": "msn.com",
+            "publisher_name_hint": "msn.com",
+            "source_feed": "Bing News discovery: Cole Palmer Chelsea",
+            "published": "2026-12-09T23:11:17+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_reaction",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "cole_palmer"
+          }
+        ],
+        "source_urls": [
+          "https://www.msn.com/en-us/entertainment/general/cole-palmer-s-girlfriend-responds-after-chelsea-star-was-kicked-out-of-hotel-at-5am/ar-AA2jfB6v"
+        ],
+        "publisher_domains": [
+          "msn.com"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Cole Palmer Chelsea"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "fb1b77686906520027314c98": {
+      "event_id": "fb1b77686906520027314c98",
+      "title": "Try our pre-Manchester City quiz! | News | Official Site - Chelsea Football Club",
+      "first_seen_at": "2026-12-10T12:41:15.921348+00:00",
+      "last_seen_at": "2026-12-10T12:41:15.921348+00:00",
+      "last_published_at": "2026-12-10T12:30:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "chelseafc.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "fb1b77686906520027314c98",
+        "title": "Try our pre-Manchester City quiz! | News | Official Site - Chelsea Football Club",
+        "story_type": "general_news",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-10T12:30:00+00:00",
+        "best_summary": "Try our pre-Manchester City quiz! | News | Official Site Chelsea Football Club",
+        "representative_title": "Try our pre-Manchester City quiz! | News | Official Site - Chelsea Football Club",
+        "representative_url": "https://www.chelseafc.com/en/news/article/try-our-pre-manchester-city-quiz",
+        "representative_publisher": "chelseafc.com",
+        "representative_publisher_type": "official_domain",
+        "source_observations": [
+          {
+            "title": "Try our pre-Manchester City quiz! | News | Official Site - Chelsea Football Club",
+            "summary": "Try our pre-Manchester City quiz! | News | Official Site Chelsea Football Club",
+            "url": "https://www.chelseafc.com/en/news/article/try-our-pre-manchester-city-quiz",
+            "publisher_domain": "chelseafc.com",
+            "publisher_name_hint": "Chelsea Football Club",
+            "source_feed": "Google News official-source discovery",
+            "published": "2026-12-10T12:30:00+00:00",
+            "publisher_type": "official_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "general_news",
+            "opponent_key": "manchester_city",
+            "fixture_key": "",
+            "subject_key": "",
+            "discovery_timestamp_source": "Google News RSS; discovery only"
+          }
+        ],
+        "source_urls": [
+          "https://www.chelseafc.com/en/news/article/try-our-pre-manchester-city-quiz"
+        ],
+        "publisher_domains": [
+          "chelseafc.com"
+        ],
+        "source_feeds": [
+          "Google News official-source discovery"
         ],
         "publisher_count": 1,
         "observation_count": 1,
