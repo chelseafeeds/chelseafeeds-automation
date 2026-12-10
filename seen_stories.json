@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-10T18:27:52.737210+00:00",
+  "updated_at": "2026-12-10T18:28:50.700450+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -224680,7 +224680,7 @@
       "publisher_domains": [
         "fourfourtwo.com"
       ],
-      "status": "observed_not_processed",
+      "status": "rejected_quality_gate",
       "candidate_snapshot": {
         "event_id": "18e3c8c7b475819c803e9a78",
         "title": "Chelsea bosses make decision on Cole Palmer and Morgan Rogers punishment after late-night hotel drama: report",
@@ -224722,12 +224722,14 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-10T18:28:50.700450+00:00",
+      "last_editorial_outcome": "rejected_quality_gate",
+      "last_processed_headline": "Chelsea bosses make decision on Cole Palmer and Morgan Rogers punishment after late-night hotel drama: report",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
-      "last_quality_failures": [],
+      "last_quality_failures": [
+        "title_present_and_reasonable"
+      ],
       "force_evidence_refresh": false
     },
     "5bd00c0b44a5beb723cab524": {
