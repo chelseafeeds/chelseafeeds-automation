@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-11T11:23:19.434588+00:00",
+  "updated_at": "2026-12-11T11:23:49.334418+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -230938,7 +230938,7 @@
       "publisher_domains": [
         "bbc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "9dddee07ffebe2ee684575bd",
         "title": "Premier League news conferences: Maresca has 'no regrets' over Chelsea exit",
@@ -230986,7 +230986,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5907334523596423354",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/maresca-says-he-has-no-regrets-after.html",
+      "scheduled_for_utc": "2026-12-11T11:25:45Z",
+      "last_blogger_status_updated_at": "2026-12-11T11:23:49.334396+00:00"
     },
     "24a5e117dfbd51372242c79e": {
       "event_id": "24a5e117dfbd51372242c79e",
