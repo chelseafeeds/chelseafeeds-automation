@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-11T01:13:16.359317+00:00",
+  "updated_at": "2026-12-11T01:13:44.699726+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -228176,7 +228176,7 @@
       "publisher_domains": [
         "msn.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "85bc0e397c1e4cf285940a79",
         "title": "Arteta’s transfer plans face complication as Chelsea eye 21-year-old Arsenal target",
@@ -228224,7 +228224,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4616788055029171770",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/artetas-transfer-plans-face.html",
+      "scheduled_for_utc": "2026-12-11T01:15:38Z",
+      "last_blogger_status_updated_at": "2026-12-11T01:13:44.699702+00:00"
     },
     "f3e65ded0f98ec44c8f70f6e": {
       "event_id": "f3e65ded0f98ec44c8f70f6e",
