@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-11T06:48:14.581525+00:00",
+  "updated_at": "2026-12-11T06:48:53.249451+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -229044,7 +229044,7 @@
       "publisher_domains": [
         "football365.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "15c4990efe71c9220e42febd",
         "title": "The best XI not in starting XIs: Cherki joins Arsenal outcasts and Chelsea rejects",
@@ -229086,9 +229086,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-11T06:48:53.249451+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "The best XI not in starting XIs: Cherki joins Arsenal outcasts and Chelsea rejects",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
