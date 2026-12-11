@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-11T14:48:56.023343+00:00",
+  "updated_at": "2026-12-11T14:49:23.859547+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -234897,7 +234897,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "578cd38c9f4a993461c1cec0",
         "title": "Date confirmed for Chelsea vs Manchester United FA Cup tie | News | Official Site - Chelsea Football Club",
@@ -234946,7 +234946,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8154232338536729024",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-fa-cup-showdown-with.html",
+      "scheduled_for_utc": "2026-12-11T14:51:19Z",
+      "last_blogger_status_updated_at": "2026-12-11T14:49:23.859523+00:00"
     },
     "b6cd281b9908c1508d0b5083": {
       "event_id": "b6cd281b9908c1508d0b5083",
