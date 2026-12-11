@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-11T01:37:36.945830+00:00",
+  "updated_at": "2026-12-11T01:38:10.502665+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -225274,7 +225274,7 @@
       "publisher_domains": [
         "planetfootball.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "0cfa6c642c1a4f248d09258d",
         "title": "Chelsea’s dream XI with three January transfer window signings: Scott, Alexander-Arnold…",
@@ -225316,9 +225316,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-11T01:38:10.502665+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Chelsea’s dream XI with three January transfer window signings: Scott, Alexander-Arnold…",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
