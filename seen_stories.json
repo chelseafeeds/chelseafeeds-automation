@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-11T09:17:24.552804+00:00",
+  "updated_at": "2026-12-11T09:18:03.364486+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -230245,7 +230245,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "a229692d269c8488cdc17902",
         "title": "More than one club in Paris! How Chelsea laughing stock Liam Rosenior is rebuilding his reputation at PSG's increasingly noisy neighbours",
@@ -230287,9 +230287,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-11T09:18:03.364486+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "More than one club in Paris! How Chelsea laughing stock Liam Rosenior is rebuilding his reputation at PSG's increasingly noisy neighbours",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
@@ -230665,7 +230665,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "c807d44a6373e0e7a4f72e16",
         "title": "CFCW and Nike mark London derby with new range exclusively for big match | News | Official Site - Chelsea Football Club",
@@ -230708,9 +230708,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-11T09:18:03.364486+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "CFCW and Nike mark London derby with new range exclusively for big match | News | Official Site - Chelsea Football Club",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
