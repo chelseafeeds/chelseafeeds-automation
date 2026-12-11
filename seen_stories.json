@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-11T12:38:38.231546+00:00",
+  "updated_at": "2026-12-11T12:39:14.540343+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -232282,7 +232282,7 @@
       "publisher_domains": [
         "espn.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "8404b24fb5d14a87a8ae5486",
         "title": "Emi Martínez determined to win trophies at Chelsea after making move from Villa",
@@ -232330,7 +232330,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "608428479881550424",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/emi-martinez-vows-to-chase-trophies.html",
+      "scheduled_for_utc": "2026-12-11T12:41:09Z",
+      "last_blogger_status_updated_at": "2026-12-11T12:39:14.540304+00:00"
     },
     "d859bceff7ff61f8c586b24f": {
       "event_id": "d859bceff7ff61f8c586b24f",
