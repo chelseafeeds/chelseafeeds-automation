@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-11T15:38:20.666790+00:00",
+  "updated_at": "2026-12-11T15:39:04.551045+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -234148,7 +234148,7 @@
         "sportsmole.co.uk",
         "thefalse9.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "ddfee458c8e9d2982e256fc6",
         "title": "Manchester City vs Chelsea: Key statistics and facts | News | Official Site - Chelsea Football Club",
@@ -234298,9 +234298,9 @@
         "observation_count": 7,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-11T15:39:04.551045+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Manchester City vs Chelsea: Key statistics and facts | News | Official Site - Chelsea Football Club",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
@@ -234827,7 +234827,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "f4118e52415229029862cfe4",
         "title": "Xabi Alonso confirms Chelsea team news for Manchester City | News | Official Site - Chelsea Football Club",
@@ -234870,9 +234870,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-11T15:39:04.551045+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Xabi Alonso confirms Chelsea team news for Manchester City | News | Official Site - Chelsea Football Club",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
