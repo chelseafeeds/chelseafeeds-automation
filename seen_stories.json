@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-11T22:28:41.210309+00:00",
+  "updated_at": "2026-12-11T22:29:06.003917+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -239755,7 +239755,7 @@
         "standard.co.uk",
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "b65fd19c7c65c04936fccaca",
         "title": "Ranked: New Premier League managers, from Chelsea to Liverpool and more",
@@ -239857,7 +239857,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8744002879764438429",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/marescas-chelsea-face-city-in-test-of.html",
+      "scheduled_for_utc": "2026-12-11T22:31:01Z",
+      "last_blogger_status_updated_at": "2026-12-11T22:29:06.003891+00:00"
     },
     "9055969fadf1788e1eedb7e9": {
       "event_id": "9055969fadf1788e1eedb7e9",
