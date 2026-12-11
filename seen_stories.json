@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-11T13:53:22.135919+00:00",
+  "updated_at": "2026-12-11T13:53:47.613781+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -233900,7 +233900,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "0aca9719fcd3ade4fd6c2644",
         "title": "Xabi Alonso provides four-player Chelsea injury update as boost confirmed for Man City",
@@ -233948,7 +233948,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8797959028395564244",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-previews-man-city-clash-as.html",
+      "scheduled_for_utc": "2026-12-11T13:55:42Z",
+      "last_blogger_status_updated_at": "2026-12-11T13:53:47.613757+00:00"
     },
     "4be08c948efb42d13c213623": {
       "event_id": "4be08c948efb42d13c213623",
