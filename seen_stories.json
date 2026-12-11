@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-11T22:03:30.401553+00:00",
+  "updated_at": "2026-12-11T22:03:56.987962+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -240143,7 +240143,7 @@
         "msn.com",
         "si.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "244ec5a72579bc86529b702c",
         "title": "Manchester City vs Chelsea: Key statistics and facts | News | Official Site - Chelsea Football Club",
@@ -240299,7 +240299,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "566440184530657835",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-prepare-for-titlerace-test-at.html",
+      "scheduled_for_utc": "2026-12-11T22:05:50Z",
+      "last_blogger_status_updated_at": "2026-12-11T22:03:56.987941+00:00"
     },
     "d9117f6117e690412b99f5ed": {
       "event_id": "d9117f6117e690412b99f5ed",
