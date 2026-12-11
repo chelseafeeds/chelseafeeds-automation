@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-11T23:43:19.814408+00:00",
+  "updated_at": "2026-12-11T23:43:53.195290+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -235362,7 +235362,7 @@
         "standard.co.uk",
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "11ca717096e6d3c001b16547",
         "title": "Get 50/1 odds for a goal to be scored in Man City vs Chelsea clash in Premier League | Sky Bet",
@@ -235446,7 +235446,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2807244079775179263",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/enzo-maresca-warns-of-rollercoaster.html",
+      "scheduled_for_utc": "2026-12-11T23:45:47Z",
+      "last_blogger_status_updated_at": "2026-12-11T23:43:53.195275+00:00"
     },
     "b655d6b4118698f9524717c9": {
       "event_id": "b655d6b4118698f9524717c9",
