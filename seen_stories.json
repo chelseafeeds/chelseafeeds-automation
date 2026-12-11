@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-11T02:04:04.680402+00:00",
+  "updated_at": "2026-12-11T02:04:28.132781+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -226491,7 +226491,7 @@
       "publisher_domains": [
         "caughtoffside.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "ffd98a09fa5fbb57e45e8e65",
         "title": "Chelsea and Man Utd offered bargain opportunity to sign experienced La Liga star",
@@ -226539,7 +226539,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6962117400442046223",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-eye-real-madrid-defender.html",
+      "scheduled_for_utc": "2026-12-11T02:06:23Z",
+      "last_blogger_status_updated_at": "2026-12-11T02:04:28.132758+00:00"
     },
     "98601409b889047211b10224": {
       "event_id": "98601409b889047211b10224",
