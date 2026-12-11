@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-11T06:23:12.925848+00:00",
+  "updated_at": "2026-12-11T06:23:34.718101+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -228919,7 +228919,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "d4027810dad5127e9a3c1dc0",
         "title": "Xabi Alonso's big change and Estevao Willian agreement reached - Chelsea line-ups for Man City",
@@ -228983,7 +228983,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6972110310077576848",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonsos-tactical-overhaul-and-estevao.html",
+      "scheduled_for_utc": "2026-12-11T06:25:30Z",
+      "last_blogger_status_updated_at": "2026-12-11T06:23:34.718081+00:00"
     },
     "1bc12cbe810f6b74c6d171a5": {
       "event_id": "1bc12cbe810f6b74c6d171a5",
