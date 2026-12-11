@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-11T09:18:03.364486+00:00",
+  "updated_at": "2026-12-11T09:18:41.899948+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -230245,7 +230245,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "a229692d269c8488cdc17902",
         "title": "More than one club in Paris! How Chelsea laughing stock Liam Rosenior is rebuilding his reputation at PSG's increasingly noisy neighbours",
@@ -230293,7 +230293,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2783002913999436958",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/liam-roseniors-paris-revival-from.html",
+      "scheduled_for_utc": "2026-12-11T09:22:30Z",
+      "last_blogger_status_updated_at": "2026-12-11T09:18:41.899922+00:00"
     },
     "3d1494cffda8c62608431164": {
       "event_id": "3d1494cffda8c62608431164",
@@ -230665,7 +230670,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "c807d44a6373e0e7a4f72e16",
         "title": "CFCW and Nike mark London derby with new range exclusively for big match | News | Official Site - Chelsea Football Club",
@@ -230714,7 +230719,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3808216017399788646",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-and-nike-unveil-exclusive.html",
+      "scheduled_for_utc": "2026-12-11T09:20:30Z",
+      "last_blogger_status_updated_at": "2026-12-11T09:18:36.390831+00:00"
     }
   }
 }
