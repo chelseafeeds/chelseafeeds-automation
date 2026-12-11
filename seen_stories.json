@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-11T16:53:45.007881+00:00",
+  "updated_at": "2026-12-11T16:54:17.208669+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -234903,7 +234903,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "fd28889796c72eb8f55c0dbc",
         "title": "Chelsea Under-18s vs Southampton Under-18s: How to watch it live | News | Official Site - Chelsea Football Club",
@@ -234952,7 +234952,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2534962789139249485",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/how-to-watch-chelsea-under18s-take-on.html",
+      "scheduled_for_utc": "2026-12-11T16:56:12Z",
+      "last_blogger_status_updated_at": "2026-12-11T16:54:17.208648+00:00"
     },
     "f4118e52415229029862cfe4": {
       "event_id": "f4118e52415229029862cfe4",
