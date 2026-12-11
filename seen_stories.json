@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-11T08:03:12.953327+00:00",
+  "updated_at": "2026-12-11T08:03:40.455268+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -229317,7 +229317,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "3445b9abf13ef35706b0bbdb",
         "title": "More than one club in Paris! How Chelsea laughing stock Liam Rosenior is rebuilding his reputation at PSG's increasingly noisy neighbours",
@@ -229365,7 +229365,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2690834535864489169",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/liam-rosenior-poised-for-psg-reunion.html",
+      "scheduled_for_utc": "2026-12-11T08:05:32Z",
+      "last_blogger_status_updated_at": "2026-12-11T08:03:40.455247+00:00"
     },
     "7404fd2b97b448cb33f02dca": {
       "event_id": "7404fd2b97b448cb33f02dca",
