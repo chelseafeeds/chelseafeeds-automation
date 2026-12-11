@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-11T17:44:31.816031+00:00",
+  "updated_at": "2026-12-11T17:45:00.535344+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -235645,7 +235645,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "e985e62936093c048b25ddb4",
         "title": "McCabe: Playing at Stamford Bridge makes a massive difference | News | Official Site - Chelsea Football Club",
@@ -235694,7 +235694,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3280976743803677811",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/mccabe-highlights-stamford-bridge-as.html",
+      "scheduled_for_utc": "2026-12-11T17:46:54Z",
+      "last_blogger_status_updated_at": "2026-12-11T17:45:00.535319+00:00"
     },
     "c6eb063575eb271d99276955": {
       "event_id": "c6eb063575eb271d99276955",
