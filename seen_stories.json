@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-11T05:33:51.352186+00:00",
+  "updated_at": "2026-12-11T05:34:12.757695+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -227966,7 +227966,7 @@
       "publisher_domains": [
         "sports.yahoo.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "c76d5e38f1494ea4dd2aa575",
         "title": "Chelsea in race for Nusa - Friday's gossip",
@@ -228014,7 +228014,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1322192311618441041",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-pursue-antonio-nusa-as-leipzig.html",
+      "scheduled_for_utc": "2026-12-11T05:36:09Z",
+      "last_blogger_status_updated_at": "2026-12-11T05:34:12.757670+00:00"
     },
     "071087eadfd322749d67f982": {
       "event_id": "071087eadfd322749d67f982",
