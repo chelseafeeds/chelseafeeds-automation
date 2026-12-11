@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-11T22:53:39.001077+00:00",
+  "updated_at": "2026-12-11T22:54:06.521172+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -234777,7 +234777,7 @@
         "msn.com",
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "666a3672bdeb5abe66c78de0",
         "title": "Xabi Alonso press conference LIVE - Chelsea boss on Man City, Enzo Fernandez, Joao Pedro injury",
@@ -234895,7 +234895,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7757452853654599244",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-updates-on-joaopedro-lacroix.html",
+      "scheduled_for_utc": "2026-12-11T22:56:02Z",
+      "last_blogger_status_updated_at": "2026-12-11T22:54:06.521142+00:00"
     },
     "a67c6fe484b95086034768a2": {
       "event_id": "a67c6fe484b95086034768a2",
