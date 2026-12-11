@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-11T10:08:31.799986+00:00",
+  "updated_at": "2026-12-11T10:09:00.323438+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -231016,7 +231016,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "ea7c8265bbbc36aee6564819",
         "title": "Chizaram Ezenwata wins Premier League 2 Player of the Month | News | Official Site - Chelsea Football Club",
@@ -231065,7 +231065,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5045437611412697338",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/ezenwata-earns-premier-league2-player.html",
+      "scheduled_for_utc": "2026-12-11T10:10:53Z",
+      "last_blogger_status_updated_at": "2026-12-11T10:09:00.323419+00:00"
     }
   }
 }
