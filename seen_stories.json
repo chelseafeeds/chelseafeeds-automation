@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-11T23:19:00.198661+00:00",
+  "updated_at": "2026-12-11T23:19:21.658470+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -239961,7 +239961,7 @@
         "independent.co.uk",
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "b684abdda6cb5555ec080d18",
         "title": "Xabi Alonso issues Joao Pedro injury update as Chelsea confirm three stars will miss Man City clash",
@@ -240097,7 +240097,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2252778753798506298",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-confirms-joaopedro-miss-lacroix.html",
+      "scheduled_for_utc": "2026-12-11T23:21:17Z",
+      "last_blogger_status_updated_at": "2026-12-11T23:19:21.658448+00:00"
     },
     "c0fe86d26d353a34f89d5213": {
       "event_id": "c0fe86d26d353a34f89d5213",
