@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-12T17:23:18.905255+00:00",
+  "updated_at": "2026-12-12T17:47:37.599376+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -216752,7 +216752,7 @@
       "event_id": "c19524a2735cb340c9fbdbc1",
       "title": "Xabi Alonso says Chelsea not fuelled by wanting to beat Man City’s two Enzos",
       "first_seen_at": "2026-12-09T13:27:50.721968+00:00",
-      "last_seen_at": "2026-12-12T17:21:14.445147+00:00",
+      "last_seen_at": "2026-12-12T17:46:05.020765+00:00",
       "last_published_at": "2026-12-11T23:48:57+00:00",
       "last_observation_count": 18,
       "publisher_domains": [
@@ -216772,6 +216772,7 @@
         "soccernews.com",
         "sports.yahoo.com",
         "standard.co.uk",
+        "talkchelsea.net",
         "talksport.com",
         "thesun.co.uk"
       ],
@@ -216788,21 +216789,6 @@
         "representative_publisher": "independent.co.uk",
         "representative_publisher_type": "established_domain",
         "source_observations": [
-          {
-            "title": "Maresca faces Chelsea reunion after bitter separation",
-            "summary": "Manchester City manager Enzo Maresca says he is \"very happy\" with his Chelsea experience but will celebrate if he beats his former club on Saturday.",
-            "url": "https://www.bbc.co.uk/sport/football/articles/c52e8y0gvp1ro?at_medium=RSS&at_campaign=rss",
-            "publisher_domain": "bbc.co.uk",
-            "publisher_name_hint": null,
-            "source_feed": "BBC Sport",
-            "published": "2026-12-12T07:54:23+00:00",
-            "publisher_type": "established_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "match_report",
-            "opponent_key": "manchester_city",
-            "fixture_key": "",
-            "subject_key": ""
-          },
           {
             "title": "Maresca faces Chelsea reunion after bitter separation",
             "summary": "Manchester City manager Enzo Maresca says he is \"very happy\" with his Chelsea experience but will celebrate if he beats his former club on Saturday.",
@@ -216834,34 +216820,34 @@
             "subject_key": "cole_palmer"
           },
           {
-            "title": "Man City vs Chelsea: Visitors prepare to face off with former manager Enzo Maresca at the Etihad - as Leeds frustrate Liverpool on tricky Anfield afternoon",
+            "title": "Man City vs Chelsea: Visitors face off with former manager Enzo Maresca - and ex-team-mate Enzo Fernandez - at the Etihad as Cityzens hunt Premier League bounceback",
             "summary": "Follow Daily Mail Sport's live blog as Chelsea travel to the Etihad to face off with former manager Enzo Maresca's Man City.",
             "url": "https://www.dailymail.com/sport/football/article-16363535/liverpool-leeds-premier-league-live-blog.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
             "publisher_domain": "dailymail.com",
             "publisher_name_hint": null,
             "source_feed": "Daily Mail Football",
-            "published": "2026-12-12T17:14:07+00:00",
+            "published": "2026-12-12T17:38:36+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "match_report",
             "opponent_key": "manchester_city",
             "fixture_key": "",
-            "subject_key": ""
+            "subject_key": "enzo_fernandez"
           },
           {
-            "title": "Man City vs Chelsea: Visitors prepare to face off with former manager Enzo Maresca at the Etihad - as Leeds frustrate Liverpool on tricky Anfield afternoon",
+            "title": "Man City vs Chelsea: Visitors face off with former manager Enzo Maresca - and ex-team-mate Enzo Fernandez - at the Etihad as Cityzens hunt Premier League bounceback",
             "summary": "Follow Daily Mail Sport's live blog as Chelsea travel to the Etihad to face off with former manager Enzo Maresca's Man City.",
             "url": "https://www.dailymail.com/sport/football/article-16363535/liverpool-leeds-premier-league-live-blog.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
             "publisher_domain": "dailymail.com",
             "publisher_name_hint": null,
             "source_feed": "Daily Mail Football",
-            "published": "2026-12-12T17:14:07+00:00",
+            "published": "2026-12-12T17:38:36+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "match_report",
             "opponent_key": "manchester_city",
             "fixture_key": "",
-            "subject_key": ""
+            "subject_key": "enzo_fernandez"
           },
           {
             "title": "I was raging when I first joined Chelsea from Man City – a lot of things were wrong",
@@ -216939,13 +216925,13 @@
             "subject_key": ""
           },
           {
-            "title": "Manchester City vs Chelsea live updates: Premier League match team news and predictions as Emegha, Bouaddi start",
+            "title": "Manchester City vs Chelsea live updates: Premier League score and goal latest",
             "summary": "Follow live updates as Manchester City host Chelsea in the Premier League.",
             "url": "https://www.nytimes.com/athletic/live-blogs/manchester-city-vs-chelsea-live-updates-premier-league-score-result/zTyRhy1XkCWH",
             "publisher_domain": "nytimes.com",
             "publisher_name_hint": null,
             "source_feed": "The Athletic",
-            "published": "2026-12-12T17:18:01+00:00",
+            "published": "2026-12-12T17:42:24+00:00",
             "publisher_type": "established_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "match_report",
@@ -216966,51 +216952,6 @@
             "story_type": "match_report",
             "opponent_key": "manchester_city",
             "fixture_key": "",
-            "subject_key": ""
-          },
-          {
-            "title": "Fernandez starts for Man City vs Chelsea LIVE!",
-            "summary": "",
-            "url": "https://www.skysports.com/football/manchester-city-vs-chelsea/live/559592",
-            "publisher_domain": "skysports.com",
-            "publisher_name_hint": null,
-            "source_feed": "Sky Sports",
-            "published": "2026-12-12T15:30:00+00:00",
-            "publisher_type": "established_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "match_report",
-            "opponent_key": "manchester_city",
-            "fixture_key": "559592",
-            "subject_key": ""
-          },
-          {
-            "title": "Fernandez starts for Man City vs Chelsea LIVE!",
-            "summary": "",
-            "url": "https://www.skysports.com/football/manchester-city-vs-chelsea/live/559592",
-            "publisher_domain": "skysports.com",
-            "publisher_name_hint": null,
-            "source_feed": "Sky Sports Football",
-            "published": "2026-12-12T15:30:00+00:00",
-            "publisher_type": "established_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "match_report",
-            "opponent_key": "manchester_city",
-            "fixture_key": "559592",
-            "subject_key": ""
-          },
-          {
-            "title": "Fernandez starts for Man City vs Chelsea LIVE!",
-            "summary": "",
-            "url": "https://www.skysports.com/football/manchester-city-vs-chelsea/live/559592",
-            "publisher_domain": "skysports.com",
-            "publisher_name_hint": null,
-            "source_feed": "Sky Sports Premier League",
-            "published": "2026-12-12T15:30:00+00:00",
-            "publisher_type": "established_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "match_report",
-            "opponent_key": "manchester_city",
-            "fixture_key": "559592",
             "subject_key": ""
           },
           {
@@ -217037,6 +216978,21 @@
             "source_feed": "Evening Standard Sport",
             "published": "2026-12-12T08:00:18+00:00",
             "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "manchester_city",
+            "fixture_key": "",
+            "subject_key": ""
+          },
+          {
+            "title": "Team News: Alonso makes one crucial change to Chelsea team which faces Man City",
+            "summary": "Chelsea face Manchester City at the Etihad Stadium in the Premier League in just over an hour, and the teams are in! If you enjoy…",
+            "url": "https://www.talkchelsea.net/news/team-news-alonso-makes-crucial-change-chelsea-team",
+            "publisher_domain": "talkchelsea.net",
+            "publisher_name_hint": null,
+            "source_feed": "TalkChelsea",
+            "published": "2026-12-12T17:44:07+00:00",
+            "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "match_report",
             "opponent_key": "manchester_city",
@@ -217071,9 +217027,9 @@
           "https://www.independent.co.uk/sport/football/xabi-alonso-enzo-maresca-fernandez-chelsea-man-city-b3101476.html",
           "https://www.nytimes.com/athletic/live-blogs/manchester-city-vs-chelsea-live-updates-premier-league-score-result/zTyRhy1XkCWH",
           "https://www.planetfootball.com/quizzes/man-city-chelsea-played-both-clubs-premier-league",
-          "https://www.skysports.com/football/manchester-city-vs-chelsea/live/559592",
           "https://www.standard.co.uk/sport/betting/man-city-chelsea-fc-betting-tips-best-bets-odds-2026-b1308534.html",
-          "https://www.standard.co.uk/sport/football/how-to-watch-man-city-vs-chelsea-fc-tv-channel-live-stream-premier-league-today-b1308688.html"
+          "https://www.standard.co.uk/sport/football/how-to-watch-man-city-vs-chelsea-fc-tv-channel-live-stream-premier-league-today-b1308688.html",
+          "https://www.talkchelsea.net/news/team-news-alonso-makes-crucial-change-chelsea-team"
         ],
         "publisher_domains": [
           "bbc.co.uk",
@@ -217083,27 +217039,24 @@
           "independent.co.uk",
           "nytimes.com",
           "planetfootball.com",
-          "skysports.com",
           "standard.co.uk",
+          "talkchelsea.net",
           "talksport.com"
         ],
         "source_feeds": [
-          "BBC Sport",
           "BBC Sport Premier League",
           "Daily Mail Football",
           "Evening Standard Sport",
           "Football London Chelsea",
           "FourFourTwo",
           "Planet Football",
-          "Sky Sports",
-          "Sky Sports Football",
-          "Sky Sports Premier League",
+          "TalkChelsea",
           "The Athletic",
           "The Independent Football",
           "talkSPORT Football"
         ],
         "publisher_count": 10,
-        "observation_count": 18,
+        "observation_count": 15,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
       "last_processed_at": "2026-12-09T14:59:58.202994+00:00",
@@ -231881,7 +231834,7 @@
       "event_id": "57c311a310b92ca23b86f035",
       "title": "Enzo Maresca insists he can NOT shed light on acrimonious Chelsea exit as Man City boss reveals explosive fallout with Stamford Bridge bosses was 'like a divorce'",
       "first_seen_at": "2026-12-11T10:56:14.676286+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-11T21:32:52+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -232692,7 +232645,7 @@
       "event_id": "0e43407ac662ba0b569dcbd2",
       "title": "Messy divorce leaves Enzo Maresca with unanswered Chelsea questions",
       "first_seen_at": "2026-12-11T11:46:21.111642+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T07:54:08+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -233232,7 +233185,7 @@
       "event_id": "1e3d8d7fd8177fe062afff7e",
       "title": "How 'coach's son' Enzo Fernandez has muscled Rayan Cherki out of the Man City team, why Chelsea are still bitter about his exit and how Argentine will feed off that hatred in Etihad showdown",
       "first_seen_at": "2026-12-11T12:11:10.654006+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-11T22:05:19+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -234628,7 +234581,7 @@
       "event_id": "396c791d0023db5ee1b0e84c",
       "title": "Chelsea boss Xabi Alonso insists Cole Palmer and Morgan Rogers should know better after they were kicked out of luxury Mayfair hotel at 5am with 12 women - and confirms there won't be a Christmas party for his squad",
       "first_seen_at": "2026-12-11T13:51:05.171230+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-11T22:43:48+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -236656,7 +236609,7 @@
       "event_id": "89ad6889178e5365d7f81f24",
       "title": "Chelsea boss Xabi Alonso addresses Cole Palmer and Morgan Rogers hotel incident",
       "first_seen_at": "2026-12-11T16:01:21.274065+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-11T19:28:54+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -239913,7 +239866,7 @@
       "event_id": "0eb3de0450b3db91a2ec1d77",
       "title": "Alonso on how Emegha is benefiting from Welbeck guidance | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-11T19:12:54.704004+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-11T19:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -241498,7 +241451,7 @@
       "event_id": "7418e14617f99f3f38bb0206",
       "title": "Chelsea confirm Cole Palmer and Morgan Rogers plan for Man City after 5am hotel incident",
       "first_seen_at": "2026-12-11T22:51:15.522564+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-11T22:30:37+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -242390,7 +242343,7 @@
       "event_id": "639a4562e826059eba95c841",
       "title": "Enzo Fernandez: ‘I didn’t hesitate for a second’ to swap Chelsea for Man City",
       "first_seen_at": "2026-12-12T00:06:04.932551+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-11T23:53:54+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -243150,7 +243103,7 @@
       "event_id": "a5599bfb87cb091af20587e2",
       "title": "Chelsea FCW vs. London City Lionesses, Women’s Super League: Preview, team news, how to watch",
       "first_seen_at": "2026-12-12T00:33:22.204346+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-11T23:40:31+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -243270,7 +243223,7 @@
       "event_id": "fb31d55e964df1e4bea11936",
       "title": "Xabi Alonso drops Chelsea transfer hint amid Enzo Fernandez sale admission",
       "first_seen_at": "2026-12-12T01:21:09.190688+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T00:50:42+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -243690,7 +243643,7 @@
       "event_id": "7207a5715063cc7da627350f",
       "title": "Chelsea are on thin ice if they mock Man City for cheating - it's a disgrace the Blues 'got away' with paying bungs to agents. City's deceit is on another level but both clubs have gamed the system, writes IAN HERBERT",
       "first_seen_at": "2026-12-12T02:11:05.068464+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T02:00:57+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -244519,7 +244472,7 @@
       "event_id": "71f4be445441c8627fe3c50c",
       "title": "How do Chelsea feel about Enzo Maresca and Enzo Fernandez? We’re about to find out",
       "first_seen_at": "2026-12-12T05:31:06.098071+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-11T21:11:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -244579,7 +244532,7 @@
       "event_id": "a2d2f3ae465860aa19c9f547",
       "title": "Chelsea prepared to sell Cole Palmer if struggles continue",
       "first_seen_at": "2026-12-12T06:21:14.709934+00:00",
-      "last_seen_at": "2026-12-12T17:21:14.445147+00:00",
+      "last_seen_at": "2026-12-12T17:46:05.020765+00:00",
       "last_published_at": "2026-12-12T05:56:19+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -245127,7 +245080,7 @@
       "event_id": "8fe6b85fa0c0de86b7c625d7",
       "title": "Enzo Maresca's Chelsea exit hurt former club and leaves Man City boss facing cold return",
       "first_seen_at": "2026-12-12T07:11:12.014997+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-11T23:01:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -245938,7 +245891,7 @@
       "event_id": "ee9dd3b87ce0684a4a1aa9a8",
       "title": "How Man City reunion can reignite Cole Palmer’s stuttering Chelsea career",
       "first_seen_at": "2026-12-12T07:37:47.537166+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T07:30:09+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -245998,7 +245951,7 @@
       "event_id": "b6fbc1b22ea53ab563a0295c",
       "title": "Alonso on how veteran summer transfers are helping Chelsea’s next generation",
       "first_seen_at": "2026-12-12T08:01:02.653658+00:00",
-      "last_seen_at": "2026-12-12T17:21:14.445147+00:00",
+      "last_seen_at": "2026-12-12T17:46:05.020765+00:00",
       "last_published_at": "2026-12-12T08:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -246058,7 +246011,7 @@
       "event_id": "4b17dbe398e39cc237706e8b",
       "title": "Manchester City and Chelsea show that the old rules of the academy no longer apply",
       "first_seen_at": "2026-12-12T08:01:02.653658+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T08:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -246599,7 +246552,7 @@
       "event_id": "a75485629655041be2b5b850",
       "title": "How Man City reunion can reignite Palmer’s stuttering Chelsea career",
       "first_seen_at": "2026-12-12T08:02:54.793111+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-11T23:30:09+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -246779,7 +246732,7 @@
       "event_id": "ed626b16f3f45c2bebe8c78f",
       "title": "The 5 players that should leave Chelsea in the January transfer window",
       "first_seen_at": "2026-12-12T08:26:03.430295+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T08:00:22+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -247314,7 +247267,7 @@
       "event_id": "fe8347d439aa5c085cac0aa5",
       "title": "Transfer news LIVE: Arsenal make Nusa decision, Haaland move; Man Utd open talks; Chelsea, Liverpool latest",
       "first_seen_at": "2026-12-12T08:51:08.571307+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T15:31:09+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -247804,7 +247757,7 @@
       "event_id": "9f38ab45644ec5a196a24157",
       "title": "Transfer news live: New Arsenal striker target; Scott to Chelsea",
       "first_seen_at": "2026-12-12T08:53:27.434324+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T00:30:12+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -247864,7 +247817,7 @@
       "event_id": "e8bc598eb872c1d2269d465f",
       "title": "Chelsea must terminate Alejandro Garnacho deal as January transfer opportunity rises",
       "first_seen_at": "2026-12-12T08:53:27.434324+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T08:40:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -248344,7 +248297,7 @@
       "event_id": "75892f135d3caa2018d58339",
       "title": "Alonso targeting repetition and resilience in Manchester City challenge | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-12T09:18:11.238438+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T09:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -248802,7 +248755,7 @@
       "event_id": "d59c6cc1522e14a8605127e9",
       "title": "FPL Fixture Ticker GW16 to GW20: Chelsea, Arsenal and Liverpool Run Easiest",
       "first_seen_at": "2026-12-12T09:43:23.165769+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T09:14:32+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -248862,7 +248815,7 @@
       "event_id": "0c45dbd4353dc978950c2b86",
       "title": "How to watch Chelsea vs London City Lionesses: Free Streams and TV channels as Alexia Putellas' side head to Stamford Bridge",
       "first_seen_at": "2026-12-12T09:58:22.305190+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T09:45:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -249419,7 +249372,7 @@
       "event_id": "7555454f64c0da2c5764fe69",
       "title": "The 5 players that should leave Chelsea in the January transfer window",
       "first_seen_at": "2026-12-12T10:28:04.270533+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T00:00:22+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -249539,7 +249492,7 @@
       "event_id": "2c7075541b4dcaab76227af3",
       "title": "Alan Shearer and Jamie Carragher agree on Man City vs Chelsea score prediction",
       "first_seen_at": "2026-12-12T11:02:52.637888+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T11:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -249599,15 +249552,16 @@
       "event_id": "be36ad8b7d696d991be203cb",
       "title": "Enzo Fernandez appears to aim dig at Chelsea ahead of reunion with former club",
       "first_seen_at": "2026-12-12T11:31:11.710462+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T11:28:31+00:00",
-      "last_observation_count": 8,
+      "last_observation_count": 9,
       "publisher_domains": [
         "101greatgoals.com",
         "caughtoffside.com",
         "football-italia.net",
         "msn.com",
         "sports.yahoo.com",
+        "thebiglead.com",
         "thefalse9.com",
         "usatoday.com",
         "weaintgotnohistory.sbnation.com"
@@ -249657,6 +249611,21 @@
           },
           {
             "title": "Italy stars Donnarumma and Palestra start in Man City vs. Chelsea",
+            "summary": "Italy internationals Gianluigi Donnarumma and Marco Palestra will face off this afternoon in the Premier League, as Enzo Maresca’s Manchester City visit Chelsea.",
+            "url": "https://football-italia.net/italy-donnarumma-palestra-man-city-vs-chelsea",
+            "publisher_domain": "football-italia.net",
+            "publisher_name_hint": "football-italia.net",
+            "source_feed": "Bing News discovery: Chelsea Premier League",
+            "published": "2026-12-12T08:37:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_preview",
+            "opponent_key": "manchester_city",
+            "fixture_key": "",
+            "subject_key": ""
+          },
+          {
+            "title": "Italy stars Donnarumma and Palestra start in Man City vs. Chelsea",
             "summary": "Italy internationals Gianluigi Donnarumma and Marco Palestra will face off this afternoon in the Premier...",
             "url": "https://football-italia.net/italy-donnarumma-palestra-man-city-vs-chelsea",
             "publisher_domain": "football-italia.net",
@@ -249672,12 +249641,12 @@
           },
           {
             "title": "How to watch Manchester City vs Chelsea: Live stream English Premier League, TV channel",
-            "summary": "Manchester City has won just one of its last six games ahead of hosting Chelsea in the Premier League on Saturday. How to watch Manchester City vs Chelsea Date: Saturday, December 12, 2026 Time: 12:30 ...",
-            "url": "https://www.msn.com/en-us/sports/soccer/how-to-watch-manchester-city-vs-chelsea-live-stream-english-premier-league-tv-channel/ar-AA2jqffc",
-            "publisher_domain": "msn.com",
-            "publisher_name_hint": "msn.com",
+            "summary": "Manchester City has won just one of its last six games ahead of hosting Chelsea in the Premier League on Saturday. [Subscription Customers Only] Jun 30, 2025; Orlando, Florida, USA; Manchester City ...",
+            "url": "https://www.thebiglead.com/how-to-watch-manchester-city-vs-chelsea-live-stream-english-premier-league-tv-channel",
+            "publisher_domain": "thebiglead.com",
+            "publisher_name_hint": "thebiglead.com",
             "source_feed": "Bing News discovery: Chelsea Champions League",
-            "published": "2026-12-12T08:25:00+00:00",
+            "published": "2026-12-12T08:29:00+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "match_preview",
@@ -249721,8 +249690,8 @@
             "url": "https://www.usatoday.com/story/sports/soccer/epl/2026/12/12/chelsea-man-city-watch-premier-league-score-highlights--live/93206144007",
             "publisher_domain": "usatoday.com",
             "publisher_name_hint": "usatoday.com",
-            "source_feed": "Bing News discovery: Chelsea Premier League",
-            "published": "2026-12-12T09:01:00+00:00",
+            "source_feed": "Bing News discovery: \"Chelsea FC\" latest",
+            "published": "2026-12-12T09:37:00+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "match_preview",
@@ -249752,7 +249721,7 @@
           "https://weaintgotnohistory.sbnation.com/premier-league/174720/manchester-city-vs-chelsea-premier-league-preview-team-news-how-to-watch",
           "https://www.101greatgoals.com/football/premier-league/manchester-city-v-chelsea-confirmed-team-news-line-ups",
           "https://www.caughtoffside.com/2026/12/12/enzo-fernandez-chelsea-dig-manchester-city-transfer-maresca",
-          "https://www.msn.com/en-us/sports/soccer/how-to-watch-manchester-city-vs-chelsea-live-stream-english-premier-league-tv-channel/ar-AA2jqffc",
+          "https://www.thebiglead.com/how-to-watch-manchester-city-vs-chelsea-live-stream-english-premier-league-tv-channel",
           "https://www.usatoday.com/story/sports/soccer/epl/2026/12/12/chelsea-lineup-man-city-premier-league/93196552007",
           "https://www.usatoday.com/story/sports/soccer/epl/2026/12/12/chelsea-man-city-watch-premier-league-score-highlights--live/93206144007"
         ],
@@ -249760,7 +249729,7 @@
           "101greatgoals.com",
           "caughtoffside.com",
           "football-italia.net",
-          "msn.com",
+          "thebiglead.com",
           "thefalse9.com",
           "usatoday.com",
           "weaintgotnohistory.sbnation.com"
@@ -249776,7 +249745,7 @@
           "We Ain't Got No History"
         ],
         "publisher_count": 7,
-        "observation_count": 8,
+        "observation_count": 9,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
       "last_processed_at": null,
@@ -249911,7 +249880,7 @@
       "event_id": "31e26ebba79030cd569d6a5c",
       "title": "Chelsea v London City Lionesses: Women’s Super League – live",
       "first_seen_at": "2026-12-12T11:57:59.467246+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T04:45:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -250481,7 +250450,7 @@
       "event_id": "afedf84bf052be0330ae52a0",
       "title": "Chelsea's stance emerges after Cole Palmer and Morgan Rogers escorted from London hotel by police",
       "first_seen_at": "2026-12-12T11:57:59.467246+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-11T23:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -250601,7 +250570,7 @@
       "event_id": "4c40e79f9a35eb0252d91640",
       "title": "Enzo Fernandez sticks knife into Chelsea AGAIN and says ‘I didn’t hesitate for a second’ before £125m Man City move",
       "first_seen_at": "2026-12-12T11:57:59.467246+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T03:08:00+00:00",
       "last_observation_count": 5,
       "publisher_domains": [
@@ -250920,7 +250889,7 @@
       "event_id": "80b64124b79c3dc8494d15f8",
       "title": "Watch WSL: Dominant Chelsea 4-0 up and cruising against London City Lionesses",
       "first_seen_at": "2026-12-12T12:22:59.215266+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T05:54:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -251101,7 +251070,7 @@
       "event_id": "574865e3677640261a443c60",
       "title": "Manchester City starting lineup vs. Chelsea, team news",
       "first_seen_at": "2026-12-12T12:22:59.215266+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T08:22:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -251221,7 +251190,7 @@
       "event_id": "622e1b429e3c357d4d2c61e4",
       "title": "Chelsea vs. London City, Women’s Super League: Confirmed lineups; how to watch",
       "first_seen_at": "2026-12-12T12:46:07.364012+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T12:19:09+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -251341,7 +251310,7 @@
       "event_id": "791132b6a398947644c840ec",
       "title": "Chelsea Vs London: London City Lionesses four points off the top at Stamford Bridge",
       "first_seen_at": "2026-12-12T12:48:07.198966+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T04:16:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -251401,7 +251370,7 @@
       "event_id": "e4c0b25a102b1b9731c98554",
       "title": "Chelsea FCW vs. London City Lionesses, Women’s Super League: Confirmed lineups; how to watch",
       "first_seen_at": "2026-12-12T12:48:07.198966+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T12:19:09+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -251581,7 +251550,7 @@
       "event_id": "5a9f9a9dd0a3fb05708b804b",
       "title": "Lisandro Martinez reacts after learning Chelsea want to sign him from Man Utd",
       "first_seen_at": "2026-12-12T13:11:08.781603+00:00",
-      "last_seen_at": "2026-12-12T17:21:14.445147+00:00",
+      "last_seen_at": "2026-12-12T17:46:05.020765+00:00",
       "last_published_at": "2026-12-12T13:01:14+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -251701,7 +251670,7 @@
       "event_id": "07ea00dc86c85a4b9ee5d4b2",
       "title": "Revealed: Enzo Fernandez Held Positive Contract Talks With Chelsea Before Manchester City Transfer",
       "first_seen_at": "2026-12-12T13:37:52.719166+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T11:28:31+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -251822,7 +251791,7 @@
       "event_id": "24ae0c935eb03505094136a3",
       "title": "Ranking the six players Chelsea should never have let go: De Bruyne, Salah, Rice…",
       "first_seen_at": "2026-12-12T14:01:10.722009+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T13:50:52+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -252212,7 +252181,7 @@
       "event_id": "ef1025686a51a8a575f7a428",
       "title": "Just 3 Chelsea players included in Man City combined XI, with surprise choice at the back",
       "first_seen_at": "2026-12-12T14:26:02.661143+00:00",
-      "last_seen_at": "2026-12-12T17:21:14.445147+00:00",
+      "last_seen_at": "2026-12-12T17:46:05.020765+00:00",
       "last_published_at": "2026-12-12T14:22:29+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -252272,7 +252241,7 @@
       "event_id": "79f2c2077e685201d8e1958f",
       "title": "Chelsea & Liverpool receive major boost as midfielder is ready to reject contract at his club",
       "first_seen_at": "2026-12-12T14:26:02.661143+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T14:23:06+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -252332,7 +252301,7 @@
       "event_id": "c765317ffe101322b52fadca",
       "title": "Manchester City v Chelsea: Confirmed team news and line-ups as Maresca meets former employers",
       "first_seen_at": "2026-12-12T14:27:45.758364+00:00",
-      "last_seen_at": "2026-12-12T17:21:14.445147+00:00",
+      "last_seen_at": "2026-12-12T17:46:05.020765+00:00",
       "last_published_at": "2026-12-12T16:18:28+00:00",
       "last_observation_count": 8,
       "publisher_domains": [
@@ -252617,7 +252586,7 @@
       "event_id": "cc26cfa223e0d34d833981cc",
       "title": "Chelsea FCW 5-1 London City Lionesses, Women’s Super League: Post-match reaction",
       "first_seen_at": "2026-12-12T14:53:50.386611+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T14:37:11+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -252677,7 +252646,7 @@
       "event_id": "cf6a865d440b1cd9af2627c1",
       "title": "Chelsea thrash London City to go five points clear at top of WSL",
       "first_seen_at": "2026-12-12T15:16:16.236470+00:00",
-      "last_seen_at": "2026-12-12T17:21:14.445147+00:00",
+      "last_seen_at": "2026-12-12T17:46:05.020765+00:00",
       "last_published_at": "2026-12-12T15:00:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -252753,7 +252722,7 @@
       "event_id": "dbbdea7dee86fe7aeb11c6d0",
       "title": "Manchester City vs. Chelsea FC Prediction, Picks, Live Odds – Dec. 12",
       "first_seen_at": "2026-12-12T15:18:19.786676+00:00",
-      "last_seen_at": "2026-12-12T15:18:19.786676+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-11T23:24:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -252813,7 +252782,7 @@
       "event_id": "9f570a549da1e39cdf5e419e",
       "title": "Chelsea FCW 5-1 London City Lionesses, Women’s Super League: Post-match reaction",
       "first_seen_at": "2026-12-12T15:18:19.786676+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T06:37:11+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -252933,7 +252902,7 @@
       "event_id": "488d057e8a6e8321da1d82ef",
       "title": "Ruthless Chelsea thrash London City 5-1 and pull clear at top of WSL table",
       "first_seen_at": "2026-12-12T15:18:19.786676+00:00",
-      "last_seen_at": "2026-12-12T15:43:16.181839+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T06:55:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -252945,7 +252914,7 @@
         "title": "Ruthless Chelsea thrash London City 5-1 and pull clear at top of WSL table",
         "story_type": "general_news",
         "team_scope": "chelsea_women",
-        "published": "2026-12-12T06:55:00+00:00",
+        "published": "2026-12-12T04:45:00+00:00",
         "best_summary": "Sonia Bompastor’s team restated their title credentials, going 3-0 up inside 20 minutes, against the big spenders from Bromley ...",
         "representative_title": "Ruthless Chelsea thrash London City 5-1 and pull clear at top of WSL table",
         "representative_url": "https://www.theguardian.com/football/2026/dec/12/chelsea-london-city-lionesses-wsl-match-report",
@@ -252959,7 +252928,7 @@
             "publisher_domain": "theguardian.com",
             "publisher_name_hint": "theguardian.com",
             "source_feed": "Bing News discovery: Wieke Kaptein Chelsea",
-            "published": "2026-12-12T06:55:00+00:00",
+            "published": "2026-12-12T04:45:00+00:00",
             "publisher_type": "established_domain",
             "team_scope": "chelsea_women",
             "story_type": "general_news",
@@ -253113,7 +253082,7 @@
       "event_id": "6312bc0d588581defbe67c95",
       "title": "Chelsea rout London City Lionesses to power five points clear in WSL",
       "first_seen_at": "2026-12-12T15:18:19.786676+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T07:09:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -253173,7 +253142,7 @@
       "event_id": "3be716400339b15171483e3b",
       "title": "Chelsea's five-star statement win against London City",
       "first_seen_at": "2026-12-12T15:41:10.263409+00:00",
-      "last_seen_at": "2026-12-12T17:21:14.445147+00:00",
+      "last_seen_at": "2026-12-12T17:46:05.020765+00:00",
       "last_published_at": "2026-12-12T15:28:40+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -253601,7 +253570,7 @@
       "event_id": "31cc6fbbf52ffee8d68826bc",
       "title": "Soccer-Chelsea crush London City Lionesses to strengthen grip at top of WSL",
       "first_seen_at": "2026-12-12T15:43:16.181839+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T06:55:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -253626,7 +253595,7 @@
             "url": "https://www.aol.com/articles/soccer-chelsea-crush-london-city-145532000.html",
             "publisher_domain": "aol.com",
             "publisher_name_hint": "aol.com",
-            "source_feed": "Bing News discovery: Chelsea Women WSL",
+            "source_feed": "Bing News discovery: Wieke Kaptein Chelsea",
             "published": "2026-12-12T06:55:00+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "chelsea_women",
@@ -253643,7 +253612,7 @@
           "aol.com"
         ],
         "source_feeds": [
-          "Bing News discovery: Chelsea Women WSL"
+          "Bing News discovery: Wieke Kaptein Chelsea"
         ],
         "publisher_count": 1,
         "observation_count": 1,
@@ -253721,7 +253690,7 @@
       "event_id": "cca334417978d9c03fbb9982",
       "title": "Chelsea thrashes London City Lionesses 5-1, strengthens grip at top of WSL",
       "first_seen_at": "2026-12-12T15:43:16.181839+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T07:25:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -253781,7 +253750,7 @@
       "event_id": "89bdd1ef313461fa01963d77",
       "title": "WSL: Leaders Chelsea make light work of Lionesses",
       "first_seen_at": "2026-12-12T15:43:16.181839+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T07:28:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -253841,7 +253810,7 @@
       "event_id": "3834eb056587a0ed451f1870",
       "title": "Chelsea deliver WSL statement by thrashing shell-shocked London City Lionesses",
       "first_seen_at": "2026-12-12T15:43:16.181839+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T07:31:42+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -253882,7 +253851,7 @@
             "url": "https://www.msn.com/en-us/news/other/chelsea-deliver-wsl-statement-by-thrashing-shell-shocked-london-city/ar-AA2jpG8n",
             "publisher_domain": "msn.com",
             "publisher_name_hint": "msn.com",
-            "source_feed": "Bing News discovery: Wieke Kaptein Chelsea",
+            "source_feed": "Bing News discovery: Chelsea Women WSL",
             "published": "2026-12-12T07:31:42+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "chelsea_women",
@@ -253901,7 +253870,7 @@
           "msn.com"
         ],
         "source_feeds": [
-          "Bing News discovery: Wieke Kaptein Chelsea",
+          "Bing News discovery: Chelsea Women WSL",
           "The Independent Football"
         ],
         "publisher_count": 2,
@@ -253920,7 +253889,7 @@
       "event_id": "441ba945adc02dff2a78c8d2",
       "title": "Match report: Chelsea 5-1 London City Lionesses | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-12T15:43:16.181839+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T14:45:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -253983,7 +253952,7 @@
       "event_id": "226220fb486f664b79fa35f4",
       "title": "'Every team wants to beat us' - Bronze praises Chelsea spirit",
       "first_seen_at": "2026-12-12T16:06:14.145170+00:00",
-      "last_seen_at": "2026-12-12T17:21:14.445147+00:00",
+      "last_seen_at": "2026-12-12T17:46:05.020765+00:00",
       "last_published_at": "2026-12-12T15:45:29+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -254059,7 +254028,7 @@
       "event_id": "5e51461fd5dbb0a87d1cf337",
       "title": "Chelsea ‘put extra staff member on bench to give Enzo Maresca substitution reminders’ during injury row",
       "first_seen_at": "2026-12-12T16:06:14.145170+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T16:03:27+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -254179,7 +254148,7 @@
       "event_id": "eab6fcaef23a375215ef9c18",
       "title": "Chelsea crush London City Lionesses to strengthen grip at top of WSL",
       "first_seen_at": "2026-12-12T16:08:17.662762+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T00:55:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -254239,7 +254208,7 @@
       "event_id": "254fd713af2c2732615f4e78",
       "title": "Manchester City vs Chelsea live updates: Premier League match team news and predictions as Emegha, Bouaddi start",
       "first_seen_at": "2026-12-12T16:08:17.662762+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T01:30:00+00:00",
       "last_observation_count": 3,
       "publisher_domains": [
@@ -254282,7 +254251,7 @@
             "publisher_domain": "msn.com",
             "publisher_name_hint": "msn.com",
             "source_feed": "Bing News discovery: Chelsea Premier League",
-            "published": "2026-12-12T08:33:22+00:00",
+            "published": "2026-12-12T09:02:00+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "match_report",
@@ -254336,7 +254305,7 @@
       "event_id": "a3e2cb9b74dc4fd432ff50f0",
       "title": "Chelsea 5-1 London City Lionesses: Blues dominate derby to extend WSL lead as it happened",
       "first_seen_at": "2026-12-12T16:08:17.662762+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T07:31:26+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -254456,7 +254425,7 @@
       "event_id": "a7c1ef47cfac0cacaa51e2a4",
       "title": "Rayan Cherki to start: Enzo Maresca has no choice but to recall axed Man City star vs Chelsea - verdict",
       "first_seen_at": "2026-12-12T16:08:17.662762+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T08:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -254516,7 +254485,7 @@
       "event_id": "8e4169e4bd9e61584d2382d2",
       "title": "Confirmed Line-Ups: Manchester City vs Chelsea (Premier League)",
       "first_seen_at": "2026-12-12T16:31:10.448719+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T08:15:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -254541,7 +254510,7 @@
             "url": "https://sports.yahoo.com/soccer/articles/confirmed-line-ups-manchester-city-161500434.html",
             "publisher_domain": "sports.yahoo.com",
             "publisher_name_hint": "sports.yahoo.com",
-            "source_feed": "Bing News discovery: Chelsea Premier League",
+            "source_feed": "Bing News discovery: Chelsea Champions League",
             "published": "2026-12-12T08:15:00+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
@@ -254558,7 +254527,7 @@
           "sports.yahoo.com"
         ],
         "source_feeds": [
-          "Bing News discovery: Chelsea Premier League"
+          "Bing News discovery: Chelsea Champions League"
         ],
         "publisher_count": 1,
         "observation_count": 1,
@@ -254696,7 +254665,7 @@
       "event_id": "47b1b44138977a83b5e556c2",
       "title": "Chelsea stars Cole Palmer and Morgan Rogers START for Xabi Alonso's side against Man City days after Mayfair hotel row - as Gary Neville issues warning to partying best friends",
       "first_seen_at": "2026-12-12T16:31:10.448719+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T16:26:58+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -254816,7 +254785,7 @@
       "event_id": "1ac21387d97d12ae4a3faef4",
       "title": "Chelsea Women 5-1 London City Lionesses: Sonia Bompastor's side claim statement WSL win to go five points clear at top",
       "first_seen_at": "2026-12-12T16:33:19.326216+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T07:32:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -254876,7 +254845,7 @@
       "event_id": "84e29c2d7ce8c0a01d87552d",
       "title": "Chelsea 5-1 London City: Blues put Lionesses in their place",
       "first_seen_at": "2026-12-12T16:33:19.326216+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T08:09:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -254936,7 +254905,7 @@
       "event_id": "9f812b6fe02265fce262b2d1",
       "title": "Chelsea DESTROY London City 5-1 EXPOSING Defensive Weaknesses | Blues Running Away with The Title?",
       "first_seen_at": "2026-12-12T16:33:19.326216+00:00",
-      "last_seen_at": "2026-12-12T16:57:51.884637+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T08:10:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -254996,7 +254965,7 @@
       "event_id": "7fc62d2f8daf3019e82ec7f3",
       "title": "Chelsea show London City who's boss in WSL as Mary Earps watches from bench",
       "first_seen_at": "2026-12-12T16:33:19.326216+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T08:10:16+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -255056,7 +255025,7 @@
       "event_id": "c723ab3cd2e25433a136ef32",
       "title": "Under-18 Premier League report: Chelsea 3-2 Southampton | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-12T16:33:19.326216+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T14:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -255122,7 +255091,7 @@
       "event_id": "ce9bed9a5cbac8260465ee62",
       "title": "Alyssa Thompson leads Chelsea to 5-1 victory over London City Lionesses",
       "first_seen_at": "2026-12-12T16:56:05.938419+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T16:17:31+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -255182,7 +255151,7 @@
       "event_id": "cdc9dceab8c4497f9eb216a9",
       "title": "Chelsea ensure London remains royal blue",
       "first_seen_at": "2026-12-12T16:56:05.938419+00:00",
-      "last_seen_at": "2026-12-12T17:21:14.445147+00:00",
+      "last_seen_at": "2026-12-12T17:46:05.020765+00:00",
       "last_published_at": "2026-12-12T16:36:17+00:00",
       "last_observation_count": 3,
       "publisher_domains": [
@@ -255393,7 +255362,7 @@
       "event_id": "098ec15f50f6564021bb7129",
       "title": "Enzo Fernández Nearly Signed Chelsea Renewal Before Forcing Manchester City Move.",
       "first_seen_at": "2026-12-12T16:57:51.884637+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T08:36:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -255453,7 +255422,7 @@
       "event_id": "56b823894c5e95bda1fdcede",
       "title": "Chelsea ensure London remains royal blue",
       "first_seen_at": "2026-12-12T16:57:51.884637+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T08:36:17+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -255513,7 +255482,7 @@
       "event_id": "1fb1e670e2ccf242e8a6abe3",
       "title": "WSL: Chelsea thrash London City to go five points clear",
       "first_seen_at": "2026-12-12T16:57:51.884637+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T08:47:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -255573,7 +255542,7 @@
       "event_id": "640a40cdccfa309a3e5bce1a",
       "title": "Chelsea thrash London City Lionesses in Women's Super League — BBC Sport",
       "first_seen_at": "2026-12-12T17:22:46.476199+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-11T20:55:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -255633,7 +255602,7 @@
       "event_id": "9a9bb6e309f487fc97d84686",
       "title": "Xabi Alonso says Chelsea not fuelled by wanting to beat Man City’s two Enzos",
       "first_seen_at": "2026-12-12T17:22:46.476199+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-11T23:48:57+00:00",
       "last_observation_count": 23,
       "publisher_domains": [
@@ -255651,7 +255620,8 @@
         "sports.yahoo.com",
         "standard.co.uk",
         "talksport.com",
-        "weaintgotnohistory.sbnation.com"
+        "weaintgotnohistory.sbnation.com",
+        "yardbarker.com"
       ],
       "status": "observed_not_processed",
       "candidate_snapshot": {
@@ -255666,21 +255636,6 @@
         "representative_publisher": "independent.co.uk",
         "representative_publisher_type": "established_domain",
         "source_observations": [
-          {
-            "title": "Confirmed lineups for Manchester City vs Chelsea today in 2026-27 Premier League on December 12",
-            "summary": "Manchester City face Chelsea today at Etihad Stadium in the 2026-27 Premier League. Find out here the predicted lineups for this match.",
-            "url": "https://bolavip.com/en/premier-league/lineups-for-manchester-city-vs-chelsea-today-in-2026-27-premier-league-on-december-12",
-            "publisher_domain": "bolavip.com",
-            "publisher_name_hint": "bolavip.com",
-            "source_feed": "Bing News discovery: Chelsea Premier League",
-            "published": "2026-12-12T07:33:00+00:00",
-            "publisher_type": "other_direct_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "match_report",
-            "opponent_key": "manchester_city",
-            "fixture_key": "",
-            "subject_key": ""
-          },
           {
             "title": "Alyssa Thompson leads Chelsea to 5-1 victory over London City Lionesses",
             "summary": "The win is a statement in the title race for Chelsea. The Blues remain unbeaten, and lead by five points pending second-placed Manchester City's visit to Crystal Palace on Sunday. Chelsea now have a ...",
@@ -255712,34 +255667,34 @@
             "subject_key": "cole_palmer"
           },
           {
-            "title": "Man City vs Chelsea: Visitors prepare to face off with former manager Enzo Maresca at the Etihad - as Leeds frustrate Liverpool on tricky Anfield afternoon",
+            "title": "Man City vs Chelsea: Visitors face off with former manager Enzo Maresca - and ex-team-mate Enzo Fernandez - at the Etihad as Cityzens hunt Premier League bounceback",
             "summary": "Follow Daily Mail Sport's live blog as Chelsea travel to the Etihad to face off with former manager Enzo Maresca's Man City.",
             "url": "https://www.dailymail.com/sport/football/article-16363535/liverpool-leeds-premier-league-live-blog.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
             "publisher_domain": "dailymail.com",
             "publisher_name_hint": "Daily Mail Football",
             "source_feed": "Daily Mail Football",
-            "published": "2026-12-12T17:14:07+00:00",
+            "published": "2026-12-12T17:38:36+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "match_report",
             "opponent_key": "manchester_city",
             "fixture_key": "",
-            "subject_key": ""
+            "subject_key": "enzo_fernandez"
           },
           {
-            "title": "Man City vs Chelsea: Visitors prepare to face off with former manager Enzo Maresca at the Etihad - as Leeds frustrate Liverpool on tricky Anfield afternoon",
+            "title": "Man City vs Chelsea: Visitors face off with former manager Enzo Maresca - and ex-team-mate Enzo Fernandez - at the Etihad as Cityzens hunt Premier League bounceback",
             "summary": "Follow Daily Mail Sport's live blog as Chelsea travel to the Etihad to face off with former manager Enzo Maresca's Man City.",
             "url": "https://www.dailymail.com/sport/football/article-16363535/liverpool-leeds-premier-league-live-blog.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
             "publisher_domain": "dailymail.com",
             "publisher_name_hint": "Daily Mail Football",
             "source_feed": "Daily Mail Football",
-            "published": "2026-12-12T17:14:07+00:00",
+            "published": "2026-12-12T17:38:36+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "match_report",
             "opponent_key": "manchester_city",
             "fixture_key": "",
-            "subject_key": ""
+            "subject_key": "enzo_fernandez"
           },
           {
             "title": "I was raging when I first joined Chelsea from Man City – a lot of things were wrong",
@@ -255892,13 +255847,13 @@
             "subject_key": ""
           },
           {
-            "title": "Man City vs. Chelsea: Everybody to play in the Premier League for both clubs",
-            "summary": "Plenty of crossover between the pair. The post Man City vs. Chelsea: Everybody to play in the Premier League for both clubs appeared first on Planet Football .",
-            "url": "https://www.planetfootball.com/quizzes/man-city-chelsea-played-both-clubs-premier-league",
-            "publisher_domain": "planetfootball.com",
-            "publisher_name_hint": "Planet Football",
-            "source_feed": "Planet Football",
-            "published": "2026-12-12T16:18:00+00:00",
+            "title": "How to watch Manchester City vs Chelsea live: Stream, TV, team news, prediction",
+            "summary": "Manchester City remain 2nd in the Premier League through no doing of their own, and Enzo Maresca's side desperately needs three points when his former club, Chelsea, visits Etihad Stadium on Saturday ...",
+            "url": "https://www.msn.com/en-us/news/other/how-to-watch-manchester-city-vs-chelsea-live-stream-tv-team-news-prediction/ar-AA2jpqNY",
+            "publisher_domain": "msn.com",
+            "publisher_name_hint": "msn.com",
+            "source_feed": "Bing News discovery: \"Chelsea FC\" latest",
+            "published": "2026-12-12T06:30:00+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "match_report",
@@ -255907,28 +255862,13 @@
             "subject_key": ""
           },
           {
-            "title": "Fernandez starts for Man City vs Chelsea LIVE!",
-            "summary": "",
-            "url": "https://www.skysports.com/football/manchester-city-vs-chelsea/live/559592",
-            "publisher_domain": "skysports.com",
-            "publisher_name_hint": "Sky Sports Premier League",
-            "source_feed": "Sky Sports Premier League",
-            "published": "2026-12-12T15:30:00+00:00",
-            "publisher_type": "established_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "match_report",
-            "opponent_key": "manchester_city",
-            "fixture_key": "559592",
-            "subject_key": ""
-          },
-          {
-            "title": "Where to watch Man City vs. Chelsea live stream, TV channel, start time and lineups for Premier League match",
-            "summary": "Man City host Chelsea in Premier League. Find out how to watch the match live, including TV channels, streaming options, kick-off time and predicted lineups.",
-            "url": "https://www.sportingnews.com/in/football/news/where-watch-man-city-vs-chelsea-live-stream-tv-channel-start-time/4daad7e7f9aebd7d8f508899",
-            "publisher_domain": "sportingnews.com",
-            "publisher_name_hint": "sportingnews.com",
-            "source_feed": "Bing News discovery: Chelsea Premier League",
-            "published": "2026-12-12T04:00:00+00:00",
+            "title": "Man City vs. Chelsea: Everybody to play in the Premier League for both clubs",
+            "summary": "Plenty of crossover between the pair. The post Man City vs. Chelsea: Everybody to play in the Premier League for both clubs appeared first on Planet Football .",
+            "url": "https://www.planetfootball.com/quizzes/man-city-chelsea-played-both-clubs-premier-league",
+            "publisher_domain": "planetfootball.com",
+            "publisher_name_hint": "Planet Football",
+            "source_feed": "Planet Football",
+            "published": "2026-12-12T16:18:00+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "match_report",
@@ -256010,10 +255950,24 @@
             "opponent_key": "manchester_city",
             "fixture_key": "",
             "subject_key": ""
+          },
+          {
+            "title": "The starting lineups are in as Manchester City get ready to take on Chelsea",
+            "summary": "Manchester City and Chelsea have confirmed their starting lineups for today’s massive Premier League fixture at the Etihad Stadium. Setting aside the fact that Enzo Maresca and Enzo Fernandez will ...",
+            "url": "https://www.yardbarker.com/soccer/articles/the_starting_lineups_are_in_as_manchester_city_get_ready_to_take_on_chelsea/s1_17289_44702051",
+            "publisher_domain": "yardbarker.com",
+            "publisher_name_hint": "yardbarker.com",
+            "source_feed": "Bing News discovery: Enzo Fernandez Chelsea",
+            "published": "2026-12-12T08:18:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "manchester_city",
+            "fixture_key": "",
+            "subject_key": "enzo_fernandez"
           }
         ],
         "source_urls": [
-          "https://bolavip.com/en/premier-league/lineups-for-manchester-city-vs-chelsea-today-in-2026-27-premier-league-on-december-12",
           "https://sports.yahoo.com/soccer/articles/man-city-vs-chelsea-confirmed-162824083.html",
           "https://talksport.com/football/4761623/chelsea-vs-man-city-super-boost-talksport-bet",
           "https://weaintgotnohistory.sbnation.com/premier-league/174744/chelsea-fans-preferred-lineup-against-manchester-city-the-next-strongest-xi",
@@ -256026,18 +255980,17 @@
           "https://www.fourfourtwo.com/competition/watch-manchester-city-vs-chelsea-premier-league-2026-27-free",
           "https://www.goal.com/en/news/manchester-city-threaten-chelsea-with-a-fearsome-run-will-the-champions-league-final-curse-continue/blt579ef36fbb2d0e66",
           "https://www.independent.co.uk/sport/football/xabi-alonso-enzo-maresca-fernandez-chelsea-man-city-b3101476.html",
+          "https://www.msn.com/en-us/news/other/how-to-watch-manchester-city-vs-chelsea-live-stream-tv-team-news-prediction/ar-AA2jpqNY",
           "https://www.msn.com/en-us/news/other/manchester-city-vs-chelsea-projected-lineups-for-the-2026-27-premier-league-match/ar-AA2jps9f",
           "https://www.msn.com/en-us/news/other/maresca-faces-chelsea-reunion-after-bitter-separation/ar-AA2joUoO",
           "https://www.msn.com/en-us/news/other/where-to-watch-man-city-vs-chelsea-live-stream-tv-channel-start-time-for-premier-league-match/ar-AA2jphH3",
           "https://www.msn.com/en-us/sports/soccer/premier-league-live-updates-liverpool-host-leeds-man-city-take-on-chelsea/ar-AA2jp8eU",
           "https://www.planetfootball.com/quizzes/man-city-chelsea-played-both-clubs-premier-league",
-          "https://www.skysports.com/football/manchester-city-vs-chelsea/live/559592",
-          "https://www.sportingnews.com/in/football/news/where-watch-man-city-vs-chelsea-live-stream-tv-channel-start-time/4daad7e7f9aebd7d8f508899",
           "https://www.standard.co.uk/sport/betting/man-city-chelsea-fc-betting-tips-best-bets-odds-2026-b1308534.html",
-          "https://www.standard.co.uk/sport/football/how-to-watch-man-city-vs-chelsea-fc-tv-channel-live-stream-premier-league-today-b1308688.html"
+          "https://www.standard.co.uk/sport/football/how-to-watch-man-city-vs-chelsea-fc-tv-channel-live-stream-premier-league-today-b1308688.html",
+          "https://www.yardbarker.com/soccer/articles/the_starting_lineups_are_in_as_manchester_city_get_ready_to_take_on_chelsea/s1_17289_44702051"
         ],
         "publisher_domains": [
-          "bolavip.com",
           "cbssports.com",
           "dailymail.com",
           "football.london",
@@ -256046,31 +255999,31 @@
           "independent.co.uk",
           "msn.com",
           "planetfootball.com",
-          "skysports.com",
-          "sportingnews.com",
           "sports.yahoo.com",
           "standard.co.uk",
           "talksport.com",
-          "weaintgotnohistory.sbnation.com"
+          "weaintgotnohistory.sbnation.com",
+          "yardbarker.com"
         ],
         "source_feeds": [
+          "Bing News discovery: \"Chelsea FC\" latest",
           "Bing News discovery: Chelsea Champions League",
           "Bing News discovery: Chelsea Premier League",
           "Bing News discovery: Chelsea fixtures results",
           "Bing News discovery: Chelsea manager Enzo Maresca",
+          "Bing News discovery: Enzo Fernandez Chelsea",
           "Bing News discovery: Wieke Kaptein Chelsea",
           "Daily Mail Football",
           "Evening Standard Sport",
           "Football London Chelsea",
           "FourFourTwo",
           "Planet Football",
-          "Sky Sports Premier League",
           "The Independent Football",
           "We Ain't Got No History",
           "talkSPORT Football"
         ],
-        "publisher_count": 15,
-        "observation_count": 23,
+        "publisher_count": 13,
+        "observation_count": 22,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
       "last_processed_at": null,
@@ -256145,7 +256098,7 @@
       "event_id": "14dc856bd2728a36f6bac2ca",
       "title": "Chelsea XI vs Man City: Starting lineup and confirmed team news",
       "first_seen_at": "2026-12-12T17:22:46.476199+00:00",
-      "last_seen_at": "2026-12-12T17:22:46.476199+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
       "last_published_at": "2026-12-12T08:18:17+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -256308,6 +256261,246 @@
         ],
         "source_feeds": [
           "Bing News discovery: Cole Palmer Chelsea"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "aab888c9c44c3971342515ac": {
+      "event_id": "aab888c9c44c3971342515ac",
+      "title": "Chelsea causing Man City problems LIVE!",
+      "first_seen_at": "2026-12-12T17:46:05.020765+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
+      "last_published_at": "2026-12-12T15:30:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "skysports.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "aab888c9c44c3971342515ac",
+        "title": "Chelsea causing Man City problems LIVE!",
+        "story_type": "general_news",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-12T15:30:00+00:00",
+        "best_summary": "",
+        "representative_title": "Chelsea causing Man City problems LIVE!",
+        "representative_url": "https://www.skysports.com/football/manchester-city-vs-chelsea/live/559592",
+        "representative_publisher": "skysports.com",
+        "representative_publisher_type": "established_domain",
+        "source_observations": [
+          {
+            "title": "Chelsea causing Man City problems LIVE!",
+            "summary": "",
+            "url": "https://www.skysports.com/football/manchester-city-vs-chelsea/live/559592",
+            "publisher_domain": "skysports.com",
+            "publisher_name_hint": "Sky Sports Premier League",
+            "source_feed": "Sky Sports Premier League",
+            "published": "2026-12-12T15:30:00+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "general_news",
+            "opponent_key": "manchester_city",
+            "fixture_key": "559592",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.skysports.com/football/manchester-city-vs-chelsea/live/559592"
+        ],
+        "publisher_domains": [
+          "skysports.com"
+        ],
+        "source_feeds": [
+          "Sky Sports Premier League"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "a42cad2766db52d5d0baf2e8": {
+      "event_id": "a42cad2766db52d5d0baf2e8",
+      "title": "Matildas ace shines for Chelsea again in Super League",
+      "first_seen_at": "2026-12-12T17:47:37.599376+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
+      "last_published_at": "2026-12-12T01:23:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "inkl.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "a42cad2766db52d5d0baf2e8",
+        "title": "Matildas ace shines for Chelsea again in Super League",
+        "story_type": "general_news",
+        "team_scope": "chelsea_women",
+        "published": "2026-12-12T01:23:00+00:00",
+        "best_summary": "Australia's Ellie Carpenter has shown why she's the country's premier player as she scored again for WSL leaders Chelsea in their 5-1 hammering of London City.",
+        "representative_title": "Matildas ace shines for Chelsea again in Super League",
+        "representative_url": "https://www.inkl.com/news/matildas-ace-shines-for-chelsea-again-in-super-league",
+        "representative_publisher": "inkl.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Matildas ace shines for Chelsea again in Super League",
+            "summary": "Australia's Ellie Carpenter has shown why she's the country's premier player as she scored again for WSL leaders Chelsea in their 5-1 hammering of London City.",
+            "url": "https://www.inkl.com/news/matildas-ace-shines-for-chelsea-again-in-super-league",
+            "publisher_domain": "inkl.com",
+            "publisher_name_hint": "inkl.com",
+            "source_feed": "Bing News discovery: Chelsea Women WSL",
+            "published": "2026-12-12T01:23:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "chelsea_women",
+            "story_type": "general_news",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.inkl.com/news/matildas-ace-shines-for-chelsea-again-in-super-league"
+        ],
+        "publisher_domains": [
+          "inkl.com"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Chelsea Women WSL"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "67e03ab539913108a4a40d8b": {
+      "event_id": "67e03ab539913108a4a40d8b",
+      "title": "Chelsea stars Cole Palmer and Morgan Rogers START for Xabi Alonso's side against Man City days after Mayfair hotel row - as Gary Neville issues warning to partying best friends",
+      "first_seen_at": "2026-12-12T17:47:37.599376+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
+      "last_published_at": "2026-12-12T08:21:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "dailymail.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "67e03ab539913108a4a40d8b",
+        "title": "Chelsea stars Cole Palmer and Morgan Rogers START for Xabi Alonso's side against Man City days after Mayfair hotel row - as Gary Neville issues warning to partying best friends",
+        "story_type": "team_news",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-12T08:21:00+00:00",
+        "best_summary": "Cole Palmer and Morgan Rogers have both been included in Xabi Alonso's starting XI for Chelsea's clash with Manchester City days after the pair were involved in a 5am London hotel incident.",
+        "representative_title": "Chelsea stars Cole Palmer and Morgan Rogers START for Xabi Alonso's side against Man City days after Mayfair hotel row - as Gary Neville issues warning to partying best friends",
+        "representative_url": "https://www.dailymail.com/sport/football/article-16364593/cole-palmer-morgan-rogers-man-city-start.html",
+        "representative_publisher": "dailymail.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Chelsea stars Cole Palmer and Morgan Rogers START for Xabi Alonso's side against Man City days after Mayfair hotel row - as Gary Neville issues warning to partying best friends",
+            "summary": "Cole Palmer and Morgan Rogers have both been included in Xabi Alonso's starting XI for Chelsea's clash with Manchester City days after the pair were involved in a 5am London hotel incident.",
+            "url": "https://www.dailymail.com/sport/football/article-16364593/cole-palmer-morgan-rogers-man-city-start.html",
+            "publisher_domain": "dailymail.com",
+            "publisher_name_hint": "dailymail.com",
+            "source_feed": "Bing News discovery: Cole Palmer Chelsea",
+            "published": "2026-12-12T08:21:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "team_news",
+            "opponent_key": "manchester_city",
+            "fixture_key": "",
+            "subject_key": "cole_palmer"
+          }
+        ],
+        "source_urls": [
+          "https://www.dailymail.com/sport/football/article-16364593/cole-palmer-morgan-rogers-man-city-start.html"
+        ],
+        "publisher_domains": [
+          "dailymail.com"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Cole Palmer Chelsea"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "8c20e36eee295118873c658f": {
+      "event_id": "8c20e36eee295118873c658f",
+      "title": "Manchester City vs Chelsea live updates: Lineups out as Emegha starts at the Etihad",
+      "first_seen_at": "2026-12-12T17:47:37.599376+00:00",
+      "last_seen_at": "2026-12-12T17:47:37.599376+00:00",
+      "last_published_at": "2026-12-12T09:35:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "nbcsports.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "8c20e36eee295118873c658f",
+        "title": "Manchester City vs Chelsea live updates: Lineups out as Emegha starts at the Etihad",
+        "story_type": "injury_update",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-12T09:35:00+00:00",
+        "best_summary": "Cole Palmer and Morgan Rogers start after an interesting week in the headlines, and Emmanuel Emegha is up top over Danny Welbeck as Joao Pedro again misses out on the 18 through injury. This series is ...",
+        "representative_title": "Manchester City vs Chelsea live updates: Lineups out as Emegha starts at the Etihad",
+        "representative_url": "https://www.nbcsports.com/soccer/live/manchester-city-vs-chelsea-live-updates-score-goals-highlights-stats-2026-december-12",
+        "representative_publisher": "nbcsports.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Manchester City vs Chelsea live updates: Lineups out as Emegha starts at the Etihad",
+            "summary": "Cole Palmer and Morgan Rogers start after an interesting week in the headlines, and Emmanuel Emegha is up top over Danny Welbeck as Joao Pedro again misses out on the 18 through injury. This series is ...",
+            "url": "https://www.nbcsports.com/soccer/live/manchester-city-vs-chelsea-live-updates-score-goals-highlights-stats-2026-december-12",
+            "publisher_domain": "nbcsports.com",
+            "publisher_name_hint": "nbcsports.com",
+            "source_feed": "Bing News discovery: \"Chelsea FC\" latest",
+            "published": "2026-12-12T09:35:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "injury_update",
+            "opponent_key": "manchester_city",
+            "fixture_key": "",
+            "subject_key": "cole_palmer"
+          }
+        ],
+        "source_urls": [
+          "https://www.nbcsports.com/soccer/live/manchester-city-vs-chelsea-live-updates-score-goals-highlights-stats-2026-december-12"
+        ],
+        "publisher_domains": [
+          "nbcsports.com"
+        ],
+        "source_feeds": [
+          "Bing News discovery: \"Chelsea FC\" latest"
         ],
         "publisher_count": 1,
         "observation_count": 1,
