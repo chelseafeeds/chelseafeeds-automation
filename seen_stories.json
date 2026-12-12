@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-12T06:23:44.107597+00:00",
+  "updated_at": "2026-12-12T06:24:16.743900+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -237054,7 +237054,7 @@
         "football.london",
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "e30ffb19f76877bd7a8fcfd6",
         "title": "Enzo Maresca sends message to Chelsea supporters ahead of Man City reunion",
@@ -237138,7 +237138,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4423533688112817031",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/maresca-rallies-fans-as-chelsea-eye.html",
+      "scheduled_for_utc": "2026-12-12T06:26:12Z",
+      "last_blogger_status_updated_at": "2026-12-12T06:24:16.743883+00:00"
     },
     "dc9055a230251396192e84c8": {
       "event_id": "dc9055a230251396192e84c8",
