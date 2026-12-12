@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-12T04:18:43.246059+00:00",
+  "updated_at": "2026-12-12T04:19:14.255987+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -240624,7 +240624,7 @@
         "sports.yahoo.com",
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "d9117f6117e690412b99f5ed",
         "title": "Manchester City vs. Chelsea: Which side has the EDGE? | Premier League PREVIEW - Morning Footy",
@@ -240865,7 +240865,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7050874603166646749",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-eye-topfour-boost-as-enzo.html",
+      "scheduled_for_utc": "2026-12-12T04:21:09Z",
+      "last_blogger_status_updated_at": "2026-12-12T04:19:14.255961+00:00"
     },
     "974c130a2d83ec6e3cca9bdd": {
       "event_id": "974c130a2d83ec6e3cca9bdd",
