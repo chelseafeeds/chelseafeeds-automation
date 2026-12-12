@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-12T10:02:13.161288+00:00",
+  "updated_at": "2026-12-12T10:02:38.620694+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -248232,7 +248232,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "75892f135d3caa2018d58339",
         "title": "Alonso targeting repetition and resilience in Manchester City challenge | News | Official Site - Chelsea Football Club",
@@ -248281,7 +248281,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "146724655856553966",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-stresses-repetition-and.html",
+      "scheduled_for_utc": "2026-12-12T10:04:31Z",
+      "last_blogger_status_updated_at": "2026-12-12T10:02:38.620672+00:00"
     },
     "43e53eed9d2cf7380df30bb8": {
       "event_id": "43e53eed9d2cf7380df30bb8",
