@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-12T20:45:20.361369+00:00",
+  "updated_at": "2026-12-12T20:45:44.647354+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -257000,7 +257000,7 @@
         "football.london",
         "nbcsports.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "8c20e36eee295118873c658f",
         "title": "Premier League forced to address Chelsea decision as VAR take rare action vs Man City",
@@ -257066,7 +257066,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8426851405390399725",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/premier-league-forced-to-address.html",
+      "scheduled_for_utc": "2026-12-12T20:47:39Z",
+      "last_blogger_status_updated_at": "2026-12-12T20:45:44.647330+00:00"
     },
     "e5e594e3a30923b7778e294f": {
       "event_id": "e5e594e3a30923b7778e294f",
