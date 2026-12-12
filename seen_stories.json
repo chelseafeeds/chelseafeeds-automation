@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-12T10:28:41.018521+00:00",
+  "updated_at": "2026-12-12T10:29:02.652876+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -248782,7 +248782,7 @@
         "thesun.co.uk",
         "weaintgotnohistory.sbnation.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "098809c63ad6ad052f2a4261",
         "title": "Xabi Alonso says Chelsea not fuelled by wanting to beat Man City’s two Enzos",
@@ -249173,7 +249173,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1068154112928620228",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-stresses-chelseas-focus-isnt.html",
+      "scheduled_for_utc": "2026-12-12T10:30:58Z",
+      "last_blogger_status_updated_at": "2026-12-12T10:29:02.652849+00:00"
     },
     "be78728e9941c88714e8b0f3": {
       "event_id": "be78728e9941c88714e8b0f3",
