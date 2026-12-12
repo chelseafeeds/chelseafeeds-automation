@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-12T05:08:26.892902+00:00",
+  "updated_at": "2026-12-12T05:08:56.008957+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -243890,7 +243890,7 @@
         "msn.com",
         "si.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "e7a23d2a0d50e3be478f0cbf",
         "title": "Manchester City vs Chelsea: Key statistics and facts | News | Official Site - Chelsea Football Club",
@@ -244114,7 +244114,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2811051041735564277",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-travel-to-etihad-for-titlerace.html",
+      "scheduled_for_utc": "2026-12-12T05:10:48Z",
+      "last_blogger_status_updated_at": "2026-12-12T05:08:56.008929+00:00"
     },
     "549801b818fcaa232402ba1a": {
       "event_id": "549801b818fcaa232402ba1a",
