@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-12T20:44:37.219514+00:00",
+  "updated_at": "2026-12-12T20:45:20.361369+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -254261,7 +254261,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "rejected_quality_gate",
       "candidate_snapshot": {
         "event_id": "5e51461fd5dbb0a87d1cf337",
         "title": "Chelsea ‘put extra staff member on bench to give Enzo Maresca substitution reminders’ during injury row",
@@ -254303,12 +254303,14 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-12T20:45:20.361369+00:00",
+      "last_editorial_outcome": "rejected_quality_gate",
+      "last_processed_headline": "Chelsea ‘put extra staff member on bench to give Enzo Maresca substitution reminders’ during injury row",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
-      "last_quality_failures": [],
+      "last_quality_failures": [
+        "title_present_and_reasonable"
+      ],
       "force_evidence_refresh": false
     },
     "7a7b117ac47db0660c888be7": {
@@ -256998,7 +257000,7 @@
         "football.london",
         "nbcsports.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "8c20e36eee295118873c658f",
         "title": "Premier League forced to address Chelsea decision as VAR take rare action vs Man City",
@@ -257058,9 +257060,9 @@
         "observation_count": 2,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-12T20:45:20.361369+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Premier League forced to address Chelsea decision as VAR take rare action vs Man City",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
