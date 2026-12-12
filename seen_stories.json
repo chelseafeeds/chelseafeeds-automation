@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-12T13:38:28.120260+00:00",
+  "updated_at": "2026-12-12T13:38:52.903831+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -250755,7 +250755,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "dd71c50ed8f02bff7c8a69ba",
         "title": "Arsenal set for tough test and Chelsea play Manchester United as FA Cup third round TV fixtures confirmed",
@@ -250803,7 +250803,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6749109850535653283",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/fa-cup-thirdround-draw-pits-chelsea.html",
+      "scheduled_for_utc": "2026-12-12T13:40:48Z",
+      "last_blogger_status_updated_at": "2026-12-12T13:38:52.903810+00:00"
     },
     "4c5dae0d91f40b8158f8c7f6": {
       "event_id": "4c5dae0d91f40b8158f8c7f6",
