@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-12T00:34:10.205706+00:00",
+  "updated_at": "2026-12-12T00:34:35.665795+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -237631,7 +237631,7 @@
         "sports.yahoo.com",
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "2fd6df5095861ba05be5160b",
         "title": "Xabi Alonso press conference LIVE - Chelsea boss on Man City, Enzo Fernandez, Joao Pedro injury",
@@ -237749,7 +237749,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "985914433175323983",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonsos-injury-briefing-lifts-fog-ahead.html",
+      "scheduled_for_utc": "2026-12-12T00:36:31Z",
+      "last_blogger_status_updated_at": "2026-12-12T00:34:35.665773+00:00"
     },
     "18224b29e6df7c28ea276d29": {
       "event_id": "18224b29e6df7c28ea276d29",
