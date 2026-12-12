@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-12T04:43:30.749343+00:00",
+  "updated_at": "2026-12-12T04:44:02.274416+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -233926,7 +233926,7 @@
         "goal.com",
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "95607433ef58f87c0861b3ff",
         "title": "Enzo Maresca predicts rollercoaster Premier League title race as Man City prepare for Chelsea showdown",
@@ -233992,7 +233992,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7342382603369143376",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/maresca-warns-of-rollercoaster-title.html",
+      "scheduled_for_utc": "2026-12-12T04:45:55Z",
+      "last_blogger_status_updated_at": "2026-12-12T04:44:02.274395+00:00"
     },
     "f644afb511ab7cee18e62fe2": {
       "event_id": "f644afb511ab7cee18e62fe2",
