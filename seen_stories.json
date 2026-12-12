@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-12T14:28:24.909556+00:00",
+  "updated_at": "2026-12-12T14:28:49.190420+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -250263,7 +250263,7 @@
         "thesun.co.uk",
         "weaintgotnohistory.sbnation.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "367105420f7d39af305c39de",
         "title": "Xabi Alonso says Chelsea not fuelled by wanting to beat Man City’s two Enzos",
@@ -250588,7 +250588,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3178339502472639343",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-refutes-beat-enzos-motive-as.html",
+      "scheduled_for_utc": "2026-12-12T14:30:44Z",
+      "last_blogger_status_updated_at": "2026-12-12T14:28:49.190377+00:00"
     },
     "afedf84bf052be0330ae52a0": {
       "event_id": "afedf84bf052be0330ae52a0",
