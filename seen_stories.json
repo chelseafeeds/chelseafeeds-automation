@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-12T02:38:36.705650+00:00",
+  "updated_at": "2026-12-12T02:39:05.239107+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -243291,7 +243291,7 @@
       "publisher_domains": [
         "uefa.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "7043a8b3f9149b7235587980",
         "title": "Women's Champions League Matchday 6 preview: Bayern vs Barcelona, Paris SG vs Juventus, Inter vs Arsenal, OH Leuven vs Chelsea",
@@ -243339,7 +243339,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7320244865067659537",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-women-need-result-against-oh.html",
+      "scheduled_for_utc": "2026-12-12T02:40:59Z",
+      "last_blogger_status_updated_at": "2026-12-12T02:39:05.239086+00:00"
     },
     "ff6df38b6a8237045bd7eef7": {
       "event_id": "ff6df38b6a8237045bd7eef7",
