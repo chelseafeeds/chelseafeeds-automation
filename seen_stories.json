@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-12T04:17:58.184223+00:00",
+  "updated_at": "2026-12-12T04:18:43.246059+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -240624,7 +240624,7 @@
         "sports.yahoo.com",
         "standard.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "d9117f6117e690412b99f5ed",
         "title": "Manchester City vs. Chelsea: Which side has the EDGE? | Premier League PREVIEW - Morning Footy",
@@ -240859,9 +240859,9 @@
         "observation_count": 12,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-12T04:18:43.246059+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Manchester City vs. Chelsea: Which side has the EDGE? | Premier League PREVIEW - Morning Footy",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
