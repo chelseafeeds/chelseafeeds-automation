@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-12T01:23:50.276138+00:00",
+  "updated_at": "2026-12-12T01:24:10.428838+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -237984,7 +237984,7 @@
         "msn.com",
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "316778bff4bd22b7f8640c29",
         "title": "Xabi Alonso press conference LIVE - Chelsea boss on Man City, Enzo Fernandez, Joao Pedro injury",
@@ -238102,7 +238102,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6117232886209872237",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-confirms-joaopedro-unavailable.html",
+      "scheduled_for_utc": "2026-12-12T01:26:06Z",
+      "last_blogger_status_updated_at": "2026-12-12T01:24:10.428812+00:00"
     },
     "3228972dd8d921c42befd153": {
       "event_id": "3228972dd8d921c42befd153",
