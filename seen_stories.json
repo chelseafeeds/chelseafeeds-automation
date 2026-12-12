@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-12T12:48:37.532932+00:00",
+  "updated_at": "2026-12-12T12:49:12.494938+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -247252,7 +247252,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "329ab055a34baebaaa791390",
         "title": "Man City XI vs Chelsea: Predicted lineup, confirmed team news, injury latest for Premier League today",
@@ -247300,7 +247300,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6228902682763246913",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/maresmas-first-test-against-city.html",
+      "scheduled_for_utc": "2026-12-12T12:51:06Z",
+      "last_blogger_status_updated_at": "2026-12-12T12:49:12.494912+00:00"
     },
     "695bf0a295bfa4fad4fba6f8": {
       "event_id": "695bf0a295bfa4fad4fba6f8",
