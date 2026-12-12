@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-12T14:54:26.130841+00:00",
+  "updated_at": "2026-12-12T14:54:58.299408+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -252192,7 +252192,7 @@
         "usatoday.com",
         "weaintgotnohistory.sbnation.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "c765317ffe101322b52fadca",
         "title": "Fernandez pays tribute to Maresca ahead of Chelsea reunion",
@@ -252364,7 +252364,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3230735225532951805",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/enzo-fernandez-salutes-mareska-as.html",
+      "scheduled_for_utc": "2026-12-12T14:56:52Z",
+      "last_blogger_status_updated_at": "2026-12-12T14:54:58.299390+00:00"
     },
     "f59a97233e1d684966c0b6ef": {
       "event_id": "f59a97233e1d684966c0b6ef",
