@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-12T23:44:52.988188+00:00",
+  "updated_at": "2026-12-12T23:45:15.901947+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -254941,7 +254941,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "55235e23f8e4b297d6265c2b",
         "title": "Man City XI vs Chelsea: Starting lineup, confirmed team news, injury latest for Premier League today",
@@ -254989,7 +254989,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3668095427212764233",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/enzo-marescas-first-test-against-his.html",
+      "scheduled_for_utc": "2026-12-12T23:47:11Z",
+      "last_blogger_status_updated_at": "2026-12-12T23:45:15.901926+00:00"
     },
     "4457ac7e0f364c564a1ee44c": {
       "event_id": "4457ac7e0f364c564a1ee44c",
