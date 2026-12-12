@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-12T03:53:08.868750+00:00",
+  "updated_at": "2026-12-12T03:53:50.211455+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -235519,7 +235519,7 @@
         "straitstimes.com",
         "weaintgotnohistory.sbnation.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "b655d6b4118698f9524717c9",
         "title": "Manchester City vs. Chelsea: Which side has the EDGE? | Premier League PREVIEW - Morning Footy",
@@ -235824,9 +235824,9 @@
         "observation_count": 16,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-12T03:53:50.211455+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Manchester City vs. Chelsea: Which side has the EDGE? | Premier League PREVIEW - Morning Footy",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
@@ -237125,7 +237125,7 @@
         "theguardian.com",
         "thesun.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "dc9055a230251396192e84c8",
         "title": "Get 50/1 odds for a goal to be scored in Man City vs Chelsea clash in Premier League | Sky Bet",
@@ -237203,9 +237203,9 @@
         "observation_count": 3,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-12T03:53:50.211455+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Get 50/1 odds for a goal to be scored in Man City vs Chelsea clash in Premier League | Sky Bet",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
