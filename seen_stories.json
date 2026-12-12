@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-12T05:32:34.143532+00:00",
+  "updated_at": "2026-12-12T05:33:06.780762+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -244209,7 +244209,7 @@
         "standard.co.uk",
         "theguardian.com"
       ],
-      "status": "observed_not_processed",
+      "status": "rejected_quality_gate",
       "candidate_snapshot": {
         "event_id": "549801b818fcaa232402ba1a",
         "title": "Premier League news: standards are ‘monster we created’, says Arteta; display at Chelsea was ‘red flag’, says Iraola",
@@ -244269,12 +244269,15 @@
         "observation_count": 2,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-12T05:33:06.780762+00:00",
+      "last_editorial_outcome": "rejected_quality_gate",
+      "last_processed_headline": "Premier League news: standards are ‘monster we created’, says Arteta; display at Chelsea was ‘red flag’, says Iraola",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
-      "last_quality_failures": [],
+      "last_quality_failures": [
+        "title_present_and_reasonable",
+        "substantive_article_body_minimum_400_words"
+      ],
       "force_evidence_refresh": false
     },
     "71f4be445441c8627fe3c50c": {
