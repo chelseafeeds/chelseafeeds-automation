@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-12T07:14:01.422448+00:00",
+  "updated_at": "2026-12-12T07:14:32.723686+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -235403,7 +235403,7 @@
         "sports.yahoo.com",
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "eb8d77c4205cfc91826fe9ea",
         "title": "FA Cup third round TV games confirmed with Arsenal’s trip to Bradford on Friday before Chelsea vs Man Utd showdown",
@@ -235451,7 +235451,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7416593349967845151",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-vs-manchester-united-set-for.html",
+      "scheduled_for_utc": "2026-12-12T07:16:28Z",
+      "last_blogger_status_updated_at": "2026-12-12T07:14:32.723663+00:00"
     },
     "11ca717096e6d3c001b16547": {
       "event_id": "11ca717096e6d3c001b16547",
