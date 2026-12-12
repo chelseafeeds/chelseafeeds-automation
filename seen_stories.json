@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-12T22:28:45.208947+00:00",
+  "updated_at": "2026-12-12T22:29:07.186187+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -254545,7 +254545,7 @@
         "msn.com",
         "nytimes.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "254fd713af2c2732615f4e78",
         "title": "How Cole Palmer and Morgan Rogers starred as Manchester City and Chelsea drew in a six-goal Premier League thriller",
@@ -254629,7 +254629,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "919649735357365286",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/city-and-chelsea-share-sixgoal-thriller.html",
+      "scheduled_for_utc": "2026-12-12T22:31:02Z",
+      "last_blogger_status_updated_at": "2026-12-12T22:29:07.186169+00:00"
     },
     "a3e2cb9b74dc4fd432ff50f0": {
       "event_id": "a3e2cb9b74dc4fd432ff50f0",
