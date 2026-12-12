@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-12T12:23:46.810578+00:00",
+  "updated_at": "2026-12-12T12:24:10.344802+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -249901,7 +249901,7 @@
         "thesun.co.uk",
         "weaintgotnohistory.sbnation.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "75cc1d2b5f74760c54504add",
         "title": "Xabi Alonso says Chelsea not fuelled by wanting to beat Man City’s two Enzos",
@@ -250323,7 +250323,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "814377300463913102",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-says-chelsea-arent-driven-by.html",
+      "scheduled_for_utc": "2026-12-12T12:26:06Z",
+      "last_blogger_status_updated_at": "2026-12-12T12:24:10.344781+00:00"
     },
     "367105420f7d39af305c39de": {
       "event_id": "367105420f7d39af305c39de",
