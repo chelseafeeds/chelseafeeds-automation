@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-13T21:03:34.281166+00:00",
+  "updated_at": "2026-12-13T21:04:06.924174+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -273044,7 +273044,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "3ed3f4aed855ca9b406f05a4",
         "title": "Chelsea's next five fixtures compared with Liverpool and Brighton as top-four race intensifies",
@@ -273092,7 +273092,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6126963793322689499",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-christmas-run-five-fixtures-in.html",
+      "scheduled_for_utc": "2026-12-13T21:06:01Z",
+      "last_blogger_status_updated_at": "2026-12-13T21:04:06.924148+00:00"
     },
     "31f8c6a718e989d9af7efa99": {
       "event_id": "31f8c6a718e989d9af7efa99",
