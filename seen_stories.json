@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-13T13:48:53.129217+00:00",
+  "updated_at": "2026-12-13T13:49:24.073896+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -274645,7 +274645,7 @@
         "thesun.co.uk",
         "weaintgotnohistory.sbnation.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "e171aa386e9733309d93ac5f",
         "title": "Match report: Manchester City 3-3 Chelsea | News | Official Site - Chelsea Football Club",
@@ -275038,7 +275038,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1066402886949391029",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/sixgoal-thriller-at-etihad-chelsea-draw.html",
+      "scheduled_for_utc": "2026-12-13T13:51:18Z",
+      "last_blogger_status_updated_at": "2026-12-13T13:49:24.073862+00:00"
     },
     "600465686c1b7308bffc6b4c": {
       "event_id": "600465686c1b7308bffc6b4c",
