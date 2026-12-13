@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-13T17:43:50.089615+00:00",
+  "updated_at": "2026-12-13T17:44:12.770893+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -276535,7 +276535,7 @@
         "standard.co.uk",
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "c0449662d1e5bdf786b90f31",
         "title": "Match report: Manchester City 3-3 Chelsea | News | Official Site - Chelsea Football Club",
@@ -276823,7 +276823,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2349317313980389646",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-rally-to-3-3-draw-with.html",
+      "scheduled_for_utc": "2026-12-13T17:46:08Z",
+      "last_blogger_status_updated_at": "2026-12-13T17:44:12.770869+00:00"
     },
     "6f4a1b31d19345a285f00365": {
       "event_id": "6f4a1b31d19345a285f00365",
