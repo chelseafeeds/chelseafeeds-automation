@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-13T23:33:17.879341+00:00",
+  "updated_at": "2026-12-13T23:33:46.766124+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -273747,7 +273747,7 @@
       "publisher_domains": [
         "espn.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "2b71014bd6d9d3de6dbe90f4",
         "title": "Man City and Chelsea refuse to 'cry' about VAR after dramatic draw",
@@ -273795,7 +273795,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1764044707761206113",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-and-manchester-city-downplay.html",
+      "scheduled_for_utc": "2026-12-13T23:35:40Z",
+      "last_blogger_status_updated_at": "2026-12-13T23:33:46.766101+00:00"
     },
     "4d7230275256d8e0e31259c1": {
       "event_id": "4d7230275256d8e0e31259c1",
