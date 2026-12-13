@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-13T01:29:09.000690+00:00",
+  "updated_at": "2026-12-13T01:29:36.129229+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -260781,7 +260781,7 @@
         "thesun.co.uk",
         "weaintgotnohistory.sbnation.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "ad3eadb571b078a6ef6d515d",
         "title": "Match report: Manchester City 3-3 Chelsea | News | Official Site - Chelsea Football Club",
@@ -261509,7 +261509,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4710732936174864503",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-salvage-point-in-sixgoal.html",
+      "scheduled_for_utc": "2026-12-13T01:31:30Z",
+      "last_blogger_status_updated_at": "2026-12-13T01:29:36.129209+00:00"
     },
     "bcb456f811879e5f99959954": {
       "event_id": "bcb456f811879e5f99959954",
