@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-13T11:44:11.293345+00:00",
+  "updated_at": "2026-12-13T11:44:35.111632+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -272598,7 +272598,7 @@
         "thesun.co.uk",
         "weaintgotnohistory.sbnation.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "1d36f1cab9e2815d3d542af3",
         "title": "Match report: Manchester City 3-3 Chelsea | News | Official Site - Chelsea Football Club",
@@ -273043,7 +273043,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "993029536163171115",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-held-to-3-3-draw-at-etihad.html",
+      "scheduled_for_utc": "2026-12-13T11:46:30Z",
+      "last_blogger_status_updated_at": "2026-12-13T11:44:35.111609+00:00"
     },
     "3ed3f4aed855ca9b406f05a4": {
       "event_id": "3ed3f4aed855ca9b406f05a4",
