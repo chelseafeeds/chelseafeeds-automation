@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-13T19:24:08.259987+00:00",
+  "updated_at": "2026-12-13T19:24:36.879690+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -277393,7 +277393,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "059824322399f0d26d24ff6a",
         "title": "Attacker voted Star of the Match against London City Lionesses! | News | Official Site - Chelsea Football Club",
@@ -277442,7 +277442,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "9047736882923013737",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-attacker-earns-star-of-match.html",
+      "scheduled_for_utc": "2026-12-13T19:26:33Z",
+      "last_blogger_status_updated_at": "2026-12-13T19:24:36.879667+00:00"
     }
   }
 }
