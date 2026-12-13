@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-13T08:19:04.561981+00:00",
+  "updated_at": "2026-12-13T08:19:33.785797+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -262931,7 +262931,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "44f289cccc027d587a23fe25",
         "title": "Premier League forced to address Chelsea decision as VAR take rare action vs Man City",
@@ -262979,7 +262979,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6970921355232233822",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/var-overturns-offside-call-to-award.html",
+      "scheduled_for_utc": "2026-12-13T08:21:27Z",
+      "last_blogger_status_updated_at": "2026-12-13T08:19:33.785772+00:00"
     },
     "f269f836594a8c46517657d2": {
       "event_id": "f269f836594a8c46517657d2",
