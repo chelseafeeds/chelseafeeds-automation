@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-13T08:18:09.909893+00:00",
+  "updated_at": "2026-12-13T08:19:04.561981+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -262931,7 +262931,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "44f289cccc027d587a23fe25",
         "title": "Premier League forced to address Chelsea decision as VAR take rare action vs Man City",
@@ -262973,9 +262973,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-13T08:19:04.561981+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Premier League forced to address Chelsea decision as VAR take rare action vs Man City",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
@@ -267342,7 +267342,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "observed_not_processed",
+      "status": "rejected_quality_gate",
       "candidate_snapshot": {
         "event_id": "ee662e4ee849337eac1de6bb",
         "title": "Morgan Rogers: We can take plenty of positives | News | Official Site - Chelsea Football Club",
@@ -267385,12 +267385,14 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-13T08:19:04.561981+00:00",
+      "last_editorial_outcome": "rejected_quality_gate",
+      "last_processed_headline": "Morgan Rogers: We can take plenty of positives | News | Official Site - Chelsea Football Club",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
-      "last_quality_failures": [],
+      "last_quality_failures": [
+        "substantive_article_body_minimum_400_words"
+      ],
       "force_evidence_refresh": false
     },
     "32871284357646d48d8fd4a8": {
