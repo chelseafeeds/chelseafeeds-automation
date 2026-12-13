@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-13T12:58:44.047112+00:00",
+  "updated_at": "2026-12-13T12:59:10.146145+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -270343,7 +270343,7 @@
         "cbssports.com",
         "mirror.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "5781b98bbf0fbc563056615c",
         "title": "Man City salvages wild 3-3 draw with Chelsea on bizarre own goal",
@@ -270409,7 +270409,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7209318832526167976",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-concede-late-own-goal-as-man.html",
+      "scheduled_for_utc": "2026-12-13T13:01:03Z",
+      "last_blogger_status_updated_at": "2026-12-13T12:59:10.146124+00:00"
     },
     "601fdde5dcc3321a1797e98b": {
       "event_id": "601fdde5dcc3321a1797e98b",
