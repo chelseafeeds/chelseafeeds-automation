@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-13T04:59:00.545334+00:00",
+  "updated_at": "2026-12-13T04:59:39.722352+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -262528,7 +262528,7 @@
         "mirror.co.uk",
         "msn.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "8d252f40b4955219075b310c",
         "title": "Man City salvages wild 3-3 draw with Chelsea on bizarre own goal",
@@ -262646,7 +262646,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2448324293196677452",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-force-3-3-draw-as-citys-title.html",
+      "scheduled_for_utc": "2026-12-13T05:01:33Z",
+      "last_blogger_status_updated_at": "2026-12-13T04:59:39.722327+00:00"
     },
     "7bff80f7dbfce417fc170331": {
       "event_id": "7bff80f7dbfce417fc170331",
