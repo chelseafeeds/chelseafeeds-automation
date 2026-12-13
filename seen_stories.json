@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-13T23:08:26.953189+00:00",
+  "updated_at": "2026-12-13T23:08:51.259680+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -271509,7 +271509,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "e0834c7a2734185165fb04a3",
         "title": "Cole Palmer's pointed message, Joao Pedro injury boost and a huge Chelsea week for Xabi Alonso",
@@ -271557,7 +271557,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "9036864887160660",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/cole-palmers-pointed-message-joao-pedro.html",
+      "scheduled_for_utc": "2026-12-13T23:10:46Z",
+      "last_blogger_status_updated_at": "2026-12-13T23:08:51.259657+00:00"
     },
     "5e0dd0cf91bc9bacf65b713d": {
       "event_id": "5e0dd0cf91bc9bacf65b713d",
