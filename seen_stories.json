@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-13T11:44:35.111632+00:00",
+  "updated_at": "2026-12-13T12:08:09.843564+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -632,7 +632,7 @@
       "event_id": "5f596cb901f438b5057f6780",
       "title": "Chelsea latest: Rogers explains his and Palmer's goal celebration",
       "first_seen_at": "2026-11-11T12:51:34.962528+00:00",
-      "last_seen_at": "2026-12-13T11:41:12.809181+00:00",
+      "last_seen_at": "2026-12-13T12:06:15.633221+00:00",
       "last_published_at": "2026-12-12T20:35:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -13421,7 +13421,7 @@
       "event_id": "f624ce674540d0601d2c171a",
       "title": "Chelsea latest: Rogers explains his and Palmer's goal celebration",
       "first_seen_at": "2026-11-17T12:26:08.616179+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-12T20:35:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -211329,7 +211329,7 @@
       "event_id": "f2479e9d980d95f5eee7a79a",
       "title": "Enzo Maresca fires title warning to Arsenal despite dropping more points vs Chelsea",
       "first_seen_at": "2026-12-08T23:06:41.490541+00:00",
-      "last_seen_at": "2026-12-13T11:41:12.809181+00:00",
+      "last_seen_at": "2026-12-13T12:06:15.633221+00:00",
       "last_published_at": "2026-12-12T22:26:21+00:00",
       "last_observation_count": 4,
       "publisher_domains": [
@@ -211349,7 +211349,7 @@
         "story_type": "match_report",
         "team_scope": "mens_first_team_or_club",
         "published": "2026-12-12T22:26:21+00:00",
-        "best_summary": "Serie A side Como saw Jacobo Ramon impress once again, as they beat Bologna 2-1 to comeback from a goal down in the second half. The Spaniard got the equaliser and also impressed with his physical app...",
+        "best_summary": "Manchester City missed the chance to cut into Arsenal's lead at the Premier League summit by dropping points against Chelsea but Enzo Maresca says their form will turn",
         "representative_title": "Enzo Maresca fires title warning to Arsenal despite dropping more points vs Chelsea",
         "representative_url": "https://www.mirror.co.uk/sport/football/news/enzo-maresca-man-city-arsenal-37972437",
         "representative_publisher": "mirror.co.uk",
@@ -211399,41 +211399,23 @@
             "opponent_key": "arsenal",
             "fixture_key": "",
             "subject_key": ""
-          },
-          {
-            "title": "Como’s Jacobo Ramon interests Arsenal and Chelsea as Real Madrid prowl",
-            "summary": "Serie A side Como saw Jacobo Ramon impress once again, as they beat Bologna 2-1 to comeback from a goal down in the second half. The Spaniard got the equaliser and also impressed with his physical app...",
-            "url": "https://sports.yahoo.com/soccer/articles/como-jacobo-ramon-interests-arsenal-111900457.html",
-            "publisher_domain": "sports.yahoo.com",
-            "publisher_name_hint": "Get Italian Football News",
-            "source_feed": "Yahoo Sports",
-            "published": "2026-12-13T11:19:00+00:00",
-            "publisher_type": "other_direct_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "match_report",
-            "opponent_key": "arsenal",
-            "fixture_key": "",
-            "subject_key": ""
           }
         ],
         "source_urls": [
-          "https://sports.yahoo.com/soccer/articles/como-jacobo-ramon-interests-arsenal-111900457.html",
           "https://www.football365.com/news/mailbox-chelsea-utterly-staggering-problem-exposed-man-city-amid-real-reason-arsenal-poor-form",
           "https://www.football365.com/news/man-city-3-3-chelsea-haaland-palmer-rogers-alonso-maresca-anderson-16-conclusions",
           "https://www.mirror.co.uk/sport/football/news/enzo-maresca-man-city-arsenal-37972437"
         ],
         "publisher_domains": [
           "football365.com",
-          "mirror.co.uk",
-          "sports.yahoo.com"
+          "mirror.co.uk"
         ],
         "source_feeds": [
           "Football365",
-          "The Mirror Football",
-          "Yahoo Sports"
+          "The Mirror Football"
         ],
-        "publisher_count": 3,
-        "observation_count": 4,
+        "publisher_count": 2,
+        "observation_count": 3,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
       "last_processed_at": "2026-12-09T00:10:05.316583+00:00",
@@ -216806,7 +216788,7 @@
       "event_id": "c19524a2735cb340c9fbdbc1",
       "title": "Watch Manchester City vs Chelsea for FREE: Live streams",
       "first_seen_at": "2026-12-09T13:27:50.721968+00:00",
-      "last_seen_at": "2026-12-13T11:41:12.809181+00:00",
+      "last_seen_at": "2026-12-13T12:06:15.633221+00:00",
       "last_published_at": "2026-12-12T14:30:00+00:00",
       "last_observation_count": 40,
       "publisher_domains": [
@@ -216967,6 +216949,21 @@
             "opponent_key": "manchester_city",
             "fixture_key": "",
             "subject_key": "cole_palmer"
+          },
+          {
+            "title": "Late drama, VAR controversy and goals aplenty: Man City-Chelsea had it all",
+            "summary": "Man City and Chelsea can each take positives from their frenetic draw, which saw five second-half goals and VAR fall under the microscope once more.",
+            "url": "https://www.espn.com/soccer/story/_/id/50762439/manchester-city-chelsea-var-premier-league-reaction",
+            "publisher_domain": "espn.com",
+            "publisher_name_hint": null,
+            "source_feed": "ESPN Soccer",
+            "published": "2026-12-13T11:07:48+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "manchester_city",
+            "fixture_key": "",
+            "subject_key": ""
           },
           {
             "title": "Man City vs Chelsea: Blues denied win late on in six-goal thriller as Palmer and Rogers score",
@@ -217277,6 +217274,7 @@
           "https://www.cbssports.com/soccer/news/manchester-city-and-chelseas-3-3-draw-highlights-flaws-in-top-half-of-premier-league-table",
           "https://www.dailymail.com/sport/football/article-16363535/liverpool-leeds-premier-league-live-blog.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
           "https://www.dailymail.com/sport/football/article-16363545/Man-City-prove-not-willing-Premier-League-fight-six-goal-thriller-Etihad-despite-Chelseas-naughty-schoolboys-attempts-make-Cole-Palmer-Morgan-Rogers-writes-IAN-LADYMAN.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+          "https://www.espn.com/soccer/story/_/id/50762439/manchester-city-chelsea-var-premier-league-reaction",
           "https://www.football.london/chelsea-fc/fixtures-results/man-city-vs-chelsea-live-35045039",
           "https://www.football365.com/news/manchester-city-chelsea-premier-league-debate-decline-spectacle",
           "https://www.fourfourtwo.com/competition/watch-manchester-city-vs-chelsea-premier-league-2026-27-free",
@@ -217301,6 +217299,7 @@
           "bbc.co.uk",
           "cbssports.com",
           "dailymail.com",
+          "espn.com",
           "football.london",
           "football365.com",
           "fourfourtwo.com",
@@ -217319,6 +217318,7 @@
           "BBC Sport Premier League",
           "CBS Sports",
           "Daily Mail Football",
+          "ESPN Soccer",
           "Evening Standard Sport",
           "Football London Chelsea",
           "Football365",
@@ -217333,8 +217333,8 @@
           "The Mirror Football",
           "The Sun Football"
         ],
-        "publisher_count": 15,
-        "observation_count": 28,
+        "publisher_count": 16,
+        "observation_count": 29,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
       "last_processed_at": "2026-12-09T14:59:58.202994+00:00",
@@ -233088,7 +233088,7 @@
       "event_id": "3d200b085b410916dadfcbb0",
       "title": "Colwill own goal after VAR checks denies Chelsea victory in 3-3 draw at Manchester City",
       "first_seen_at": "2026-12-11T11:48:04.014270+00:00",
-      "last_seen_at": "2026-12-13T11:41:12.809181+00:00",
+      "last_seen_at": "2026-12-13T12:06:15.633221+00:00",
       "last_published_at": "2026-12-12T21:23:33+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -251534,7 +251534,7 @@
       "event_id": "e4c0b25a102b1b9731c98554",
       "title": "Chelsea FCW vs. London City Lionesses, Women’s Super League: Confirmed lineups; how to watch",
       "first_seen_at": "2026-12-12T12:48:07.198966+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-12T12:19:09+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -251714,7 +251714,7 @@
       "event_id": "5a9f9a9dd0a3fb05708b804b",
       "title": "Lisandro Martinez reacts after learning Chelsea want to sign him from Man Utd",
       "first_seen_at": "2026-12-12T13:11:08.781603+00:00",
-      "last_seen_at": "2026-12-13T11:41:12.809181+00:00",
+      "last_seen_at": "2026-12-13T12:06:15.633221+00:00",
       "last_published_at": "2026-12-12T13:01:14+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -252345,7 +252345,7 @@
       "event_id": "ef1025686a51a8a575f7a428",
       "title": "Just 3 Chelsea players included in Man City combined XI, with surprise choice at the back",
       "first_seen_at": "2026-12-12T14:26:02.661143+00:00",
-      "last_seen_at": "2026-12-13T11:41:12.809181+00:00",
+      "last_seen_at": "2026-12-13T12:06:15.633221+00:00",
       "last_published_at": "2026-12-12T14:22:29+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -252769,7 +252769,7 @@
       "event_id": "cc26cfa223e0d34d833981cc",
       "title": "Chelsea FCW 5-1 London City Lionesses, Women’s Super League: Post-match reaction",
       "first_seen_at": "2026-12-12T14:53:50.386611+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-12T14:37:11+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -253309,7 +253309,7 @@
       "event_id": "3be716400339b15171483e3b",
       "title": "Chelsea's five-star statement win against London City",
       "first_seen_at": "2026-12-12T15:41:10.263409+00:00",
-      "last_seen_at": "2026-12-13T11:41:12.809181+00:00",
+      "last_seen_at": "2026-12-13T12:06:15.633221+00:00",
       "last_published_at": "2026-12-12T15:28:40+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -253977,7 +253977,7 @@
       "event_id": "3834eb056587a0ed451f1870",
       "title": "Chelsea deliver WSL statement by thrashing shell-shocked London City Lionesses",
       "first_seen_at": "2026-12-12T15:43:16.181839+00:00",
-      "last_seen_at": "2026-12-13T11:41:12.809181+00:00",
+      "last_seen_at": "2026-12-13T12:06:15.633221+00:00",
       "last_published_at": "2026-12-12T15:31:42+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -254038,7 +254038,7 @@
       "event_id": "441ba945adc02dff2a78c8d2",
       "title": "Match report: Chelsea 5-1 London City Lionesses | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-12T15:43:16.181839+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-12T14:45:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -254101,7 +254101,7 @@
       "event_id": "226220fb486f664b79fa35f4",
       "title": "'Every team wants to beat us' - Bronze praises Chelsea spirit",
       "first_seen_at": "2026-12-12T16:06:14.145170+00:00",
-      "last_seen_at": "2026-12-13T11:41:12.809181+00:00",
+      "last_seen_at": "2026-12-13T12:06:15.633221+00:00",
       "last_published_at": "2026-12-12T15:45:29+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -254299,7 +254299,7 @@
       "event_id": "eab6fcaef23a375215ef9c18",
       "title": "Chelsea crush London City Lionesses to strengthen grip at top of WSL",
       "first_seen_at": "2026-12-12T16:08:17.662762+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-12T14:55:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -254542,7 +254542,7 @@
       "event_id": "dc806e2e93cbf6de71bab01b",
       "title": "Chelsea show London City who's boss in WSL as Earps watches from bench",
       "first_seen_at": "2026-12-12T16:08:17.662762+00:00",
-      "last_seen_at": "2026-12-13T08:41:19.953780+00:00",
+      "last_seen_at": "2026-12-13T12:06:15.633221+00:00",
       "last_published_at": "2026-12-12T21:29:46+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -254847,7 +254847,7 @@
       "event_id": "47b1b44138977a83b5e556c2",
       "title": "Cole Palmer's girlfriend Olivia Holder travels to Manchester to watch Chelsea star and close friend Morgan Rogers START against Man City - days after 5am Mayfair hotel bust-up",
       "first_seen_at": "2026-12-12T16:31:10.448719+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-12T18:40:40+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -255222,7 +255222,7 @@
       "event_id": "c723ab3cd2e25433a136ef32",
       "title": "Under-18 Premier League report: Chelsea 3-2 Southampton | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-12T16:33:19.326216+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-12T14:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -255348,7 +255348,7 @@
       "event_id": "cdc9dceab8c4497f9eb216a9",
       "title": "Chelsea ensure London remains royal blue",
       "first_seen_at": "2026-12-12T16:56:05.938419+00:00",
-      "last_seen_at": "2026-12-13T11:41:12.809181+00:00",
+      "last_seen_at": "2026-12-13T12:06:15.633221+00:00",
       "last_published_at": "2026-12-12T16:36:17+00:00",
       "last_observation_count": 3,
       "publisher_domains": [
@@ -257011,7 +257011,7 @@
       "event_id": "8c20e36eee295118873c658f",
       "title": "Cole Palmer's pointed message, Joao Pedro injury boost and a huge Chelsea week for Xabi Alonso",
       "first_seen_at": "2026-12-12T17:47:37.599376+00:00",
-      "last_seen_at": "2026-12-13T11:16:09.696331+00:00",
+      "last_seen_at": "2026-12-13T12:06:15.633221+00:00",
       "last_published_at": "2026-12-13T07:00:00+00:00",
       "last_observation_count": 4,
       "publisher_domains": [
@@ -257078,7 +257078,7 @@
       "event_id": "e5e594e3a30923b7778e294f",
       "title": "Chelsea star left in tears as Xabi Alonso dealt fresh injury blow during Man City clash",
       "first_seen_at": "2026-12-12T18:11:04.306432+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-12T17:59:04+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -257138,7 +257138,7 @@
       "event_id": "7ef5d6e3e213763b37415bee",
       "title": "Chelsea hit with new injury blow against Man City",
       "first_seen_at": "2026-12-12T18:11:04.306432+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-12T18:30:12+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -257198,7 +257198,7 @@
       "event_id": "76fe7717d349237aa9017ad0",
       "title": "Chelsea lose in-form starter to devastating injury against Man City",
       "first_seen_at": "2026-12-12T18:11:04.306432+00:00",
-      "last_seen_at": "2026-12-13T11:41:12.809181+00:00",
+      "last_seen_at": "2026-12-13T12:06:15.633221+00:00",
       "last_published_at": "2026-12-12T18:03:52+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -257258,7 +257258,7 @@
       "event_id": "57c2369dd8fc1a46915421fe",
       "title": "Devastated Chelsea star, 23, carried off in agony just 25 minutes into Man City clash",
       "first_seen_at": "2026-12-12T18:11:04.306432+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-12T18:05:43+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -257438,7 +257438,7 @@
       "event_id": "e76606ba18d58fdd2b51c93f",
       "title": "Bompastor praises Blues' winning culture after London derby triumph | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-12T18:12:40.222459+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-12T16:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -257743,7 +257743,7 @@
       "event_id": "44c8a1f3608b295e0f0f1f8a",
       "title": "Romano confirms Chelsea seek buyer as relationship with winger is “closed”",
       "first_seen_at": "2026-12-12T19:01:08.913028+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-12T18:39:04+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -257803,7 +257803,7 @@
       "event_id": "81e7a9f19b7885925f7a7451",
       "title": "(Video): Man City can’t handle Chelsea’s clever set piece tactic as Blues take the lead",
       "first_seen_at": "2026-12-12T19:01:08.913028+00:00",
-      "last_seen_at": "2026-12-13T11:41:12.809181+00:00",
+      "last_seen_at": "2026-12-13T12:06:15.633221+00:00",
       "last_published_at": "2026-12-12T18:50:11+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -258103,7 +258103,7 @@
       "event_id": "993a9e0feb4fddebe5c50a20",
       "title": "Danny Welbeck subbed off just 39 minutes after coming on for Chelsea as Xabi Alonso makes brutal decision",
       "first_seen_at": "2026-12-12T19:26:17.310817+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-12T19:07:55+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -258163,7 +258163,7 @@
       "event_id": "e8fdb76f78b22732bb8d5f25",
       "title": "Chelsea fans in hysterics as Morgan Rogers and Cole Palmer perform cheeky ‘handcuff’ celebration at Man City",
       "first_seen_at": "2026-12-12T19:26:17.310817+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-12T19:18:20+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -258343,7 +258343,7 @@
       "event_id": "feb8478c6dfdad890670c7e2",
       "title": "Chelsea: Morgan Rogers and Cole Palmer perform ‘handcuffs’ goal celebration after London hotel incident",
       "first_seen_at": "2026-12-12T19:51:14.819965+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-12T22:14:04+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -258403,7 +258403,7 @@
       "event_id": "fa81d85ef4150c68ebcef52b",
       "title": "Man City 3 Chelsea 3: Colwill scores at both ends as Blues play out chaotic thriller against ex-boss Maresca",
       "first_seen_at": "2026-12-12T19:51:14.819965+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-12T19:34:20+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -258523,7 +258523,7 @@
       "event_id": "176bd1b8a1b2e794be915386",
       "title": "Cole Palmer denied the last laugh as Man City hit back against Chelsea in six-goal thriller",
       "first_seen_at": "2026-12-12T19:51:14.819965+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-12T19:34:41+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -258583,7 +258583,7 @@
       "event_id": "0c213d51778c52c13adc52ad",
       "title": "Morgan Rogers and Cole Palmer mock hotel incident in Chelsea celebration as VAR drama strikes",
       "first_seen_at": "2026-12-12T19:51:14.819965+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-12T19:34:51+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -258595,28 +258595,13 @@
         "title": "Morgan Rogers and Cole Palmer mock hotel incident in Chelsea celebration as VAR drama strikes",
         "story_type": "general_news",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-12T11:51:00+00:00",
-        "best_summary": "Morgan Rogers and Cole Palmer gave a jokey nod to their off-pitch antics during a dramatic clash against Manchester City. The Blues pair both netted just days after they were reportedly escorted ...",
+        "published": "2026-12-12T19:34:51+00:00",
+        "best_summary": "",
         "representative_title": "Morgan Rogers and Cole Palmer mock hotel incident in Chelsea celebration as VAR drama strikes",
         "representative_url": "https://talksport.com/football/4764692/morgan-rogers-cole-palmer-celebration-chelsea-manchester-city-var",
         "representative_publisher": "talksport.com",
         "representative_publisher_type": "established_domain",
         "source_observations": [
-          {
-            "title": "Morgan Rogers and Cole Palmer mock hotel incident in Chelsea celebration as VAR drama strikes",
-            "summary": "Morgan Rogers and Cole Palmer gave a jokey nod to their off-pitch antics during a dramatic clash against Manchester City. The Blues pair both netted just days after they were reportedly escorted ...",
-            "url": "https://talksport.com/football/4764692/morgan-rogers-cole-palmer-celebration-chelsea-manchester-city-var",
-            "publisher_domain": "talksport.com",
-            "publisher_name_hint": "talksport.com",
-            "source_feed": "Bing News discovery: Cole Palmer Chelsea",
-            "published": "2026-12-12T11:51:00+00:00",
-            "publisher_type": "established_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "general_news",
-            "opponent_key": "manchester_city",
-            "fixture_key": "",
-            "subject_key": "cole_palmer"
-          },
           {
             "title": "Morgan Rogers and Cole Palmer mock hotel incident in Chelsea celebration as VAR drama strikes",
             "summary": "",
@@ -258640,11 +258625,10 @@
           "talksport.com"
         ],
         "source_feeds": [
-          "Bing News discovery: Cole Palmer Chelsea",
           "talkSPORT Football"
         ],
         "publisher_count": 1,
-        "observation_count": 2,
+        "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
       "last_processed_at": null,
@@ -258659,7 +258643,7 @@
       "event_id": "71388bc2fd0fec080da27156",
       "title": "Chelsea player ratings vs Man City as Palmer and Rogers redeem themselves, Martinez heroics",
       "first_seen_at": "2026-12-12T19:51:14.819965+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-12T19:37:17+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -259031,7 +259015,7 @@
       "event_id": "c526a93f4fa8c3e196d5529b",
       "title": "Man City 3-3 Chelsea PLAYER RATINGS: Who showed 'intelligence beyond his tender years'? Which star conjured up memories of John Terry? And did the late-night partying tell for Cole Palmer?",
       "first_seen_at": "2026-12-12T20:16:06.507819+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-12T20:34:59+00:00",
       "last_observation_count": 4,
       "publisher_domains": [
@@ -259108,7 +259092,7 @@
       "event_id": "8fa8075d8e5ca3ca4e74802a",
       "title": "Chelsea: Morgan Rogers and Cole Palmer perform ‘handcuffs’ goal celebration after London hotel incident",
       "first_seen_at": "2026-12-12T20:18:00.925941+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-12T14:14:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -259288,7 +259272,7 @@
       "event_id": "e027fe83c44aa11971be86c9",
       "title": "Manchester City 3-3 Chelsea, Premier League: Post-match reaction, ratings",
       "first_seen_at": "2026-12-12T20:18:00.925941+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-12T21:01:48+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -259349,7 +259333,7 @@
       "event_id": "e0b0c76c15aadd8685b6eff9",
       "title": "Xabi Alonso - post-match interview - Manchester City v Chelsea",
       "first_seen_at": "2026-12-12T20:41:16.906184+00:00",
-      "last_seen_at": "2026-12-13T11:41:12.809181+00:00",
+      "last_seen_at": "2026-12-13T12:06:15.633221+00:00",
       "last_published_at": "2026-12-12T20:38:12+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -259409,7 +259393,7 @@
       "event_id": "70950ef39204bfa881fe96c3",
       "title": "How Italy players did in Man City 3-3 Chelsea: Palestra positive, but zero Donnarumma saves",
       "first_seen_at": "2026-12-12T20:41:16.906184+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-12T20:39:03+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -259469,7 +259453,7 @@
       "event_id": "5255e2620717f4217c12a626",
       "title": "Enzo Maresca rues Manchester City’s dropped points against Chelsea",
       "first_seen_at": "2026-12-12T20:41:16.906184+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-12T20:39:11+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -259589,7 +259573,7 @@
       "event_id": "3f65e8cc3ac6602ba74d65de",
       "title": "Manchester City vs Chelsea manager reaction: Enzo Maresca, Xabi Alonso on controversial 3-3 thriller",
       "first_seen_at": "2026-12-12T20:44:37.219514+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-12T12:21:12+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -259709,7 +259693,7 @@
       "event_id": "74baab200666789f90d66675",
       "title": "Every word Xabi Alonso said on Palmer and Rogers, Chelsea draw, fresh injury blow, VAR drama",
       "first_seen_at": "2026-12-12T20:44:37.219514+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-12T20:30:29+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -259769,7 +259753,7 @@
       "event_id": "15e556daf1f02e8cddaf68ad",
       "title": "Frustration and boos for ‘the two Enzos’ in thrilling Chelsea reunion",
       "first_seen_at": "2026-12-12T20:44:37.219514+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-12T20:32:14+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -259829,7 +259813,7 @@
       "event_id": "90ac2380bcd908bdfb444f30",
       "title": "Xabi Alonso gives Emegha update and adds midfielder to Chelsea injury list",
       "first_seen_at": "2026-12-12T21:11:10.783527+00:00",
-      "last_seen_at": "2026-12-13T11:41:12.809181+00:00",
+      "last_seen_at": "2026-12-13T12:06:15.633221+00:00",
       "last_published_at": "2026-12-12T20:40:50+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -259889,7 +259873,7 @@
       "event_id": "ca05649ad6aa164fe4e544cb",
       "title": "Chelsea: Xabi Alonso confirms ‘big blow’ as Emmanuel Emegha set for injury scans",
       "first_seen_at": "2026-12-12T21:11:10.783527+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-12T20:42:52+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -260009,7 +259993,7 @@
       "event_id": "bfe6d2dd7f1d2c7c4469ba95",
       "title": "Xabi Alonso reveals Moises Caicedo injury fear as Chelsea assessment planned",
       "first_seen_at": "2026-12-12T21:11:10.783527+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-12T20:58:43+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -260069,7 +260053,7 @@
       "event_id": "950f79151f215daca72b7b59",
       "title": "Xabi Alonso refuses to blame VAR controversy for Chelsea collapse in Man City thriller",
       "first_seen_at": "2026-12-12T21:11:10.783527+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-12T21:01:05+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -260247,9 +260231,9 @@
     },
     "e6b1bc635c5e9e36db7b551e": {
       "event_id": "e6b1bc635c5e9e36db7b551e",
-      "title": "Alonso confirms ‘big’ Chelsea blow as Emegha set for injury scans",
+      "title": "Alonso confirms big Chelsea blow as Emegha set for injury scans",
       "first_seen_at": "2026-12-12T21:13:27.943277+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-12T12:42:52+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -260258,18 +260242,18 @@
       "status": "observed_not_processed",
       "candidate_snapshot": {
         "event_id": "e6b1bc635c5e9e36db7b551e",
-        "title": "Alonso confirms ‘big’ Chelsea blow as Emegha set for injury scans",
+        "title": "Alonso confirms big Chelsea blow as Emegha set for injury scans",
         "story_type": "injury_update",
         "team_scope": "mens_first_team_or_club",
         "published": "2026-12-12T12:42:52+00:00",
         "best_summary": "Chelsea: Xabi Alonso confirms ‘big blow’ as Emmanuel Emegha set for injury scans - Young striker forced off against Manchester City with suspected hamstring injury ...",
-        "representative_title": "Alonso confirms ‘big’ Chelsea blow as Emegha set for injury scans",
+        "representative_title": "Alonso confirms big Chelsea blow as Emegha set for injury scans",
         "representative_url": "https://www.msn.com/en-gb/news/other/alonso-confirms-big-chelsea-blow-as-emegha-set-for-injury-scans/ar-AA2jqD6e",
         "representative_publisher": "msn.com",
         "representative_publisher_type": "other_direct_domain",
         "source_observations": [
           {
-            "title": "Alonso confirms ‘big’ Chelsea blow as Emegha set for injury scans",
+            "title": "Alonso confirms big Chelsea blow as Emegha set for injury scans",
             "summary": "Chelsea: Xabi Alonso confirms ‘big blow’ as Emmanuel Emegha set for injury scans - Young striker forced off against Manchester City with suspected hamstring injury ...",
             "url": "https://www.msn.com/en-gb/news/other/alonso-confirms-big-chelsea-blow-as-emegha-set-for-injury-scans/ar-AA2jqD6e",
             "publisher_domain": "msn.com",
@@ -260309,8 +260293,8 @@
       "event_id": "702446a32d7398821f541b48",
       "title": "Chelsea 'couldn't believe' Haaland missed late chance but Maresca backs striker",
       "first_seen_at": "2026-12-12T21:13:27.943277+00:00",
-      "last_seen_at": "2026-12-13T08:41:19.953780+00:00",
-      "last_published_at": "2026-12-13T04:13:51+00:00",
+      "last_seen_at": "2026-12-13T12:06:15.633221+00:00",
+      "last_published_at": "2026-12-13T10:33:56+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
         "espn.com"
@@ -260321,7 +260305,7 @@
         "title": "Chelsea 'couldn't believe' Haaland missed late chance but Maresca backs striker",
         "story_type": "match_reaction",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-13T04:13:51+00:00",
+        "published": "2026-12-13T10:33:56+00:00",
         "best_summary": "Manchester City manager Enzo Maresca has said Erling Haaland is \"alive\" to score goals after the forward missed two crucial chances during a 3-3 draw against Chelsea at the Etihad.",
         "representative_title": "Chelsea 'couldn't believe' Haaland missed late chance but Maresca backs striker",
         "representative_url": "https://www.espn.com/soccer/story/_/id/50763322/enzo-maresca-erling-haaland-chelsea",
@@ -260335,7 +260319,7 @@
             "publisher_domain": "espn.com",
             "publisher_name_hint": null,
             "source_feed": "ESPN Soccer",
-            "published": "2026-12-13T04:13:51+00:00",
+            "published": "2026-12-13T10:33:56+00:00",
             "publisher_type": "established_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "match_reaction",
@@ -260369,7 +260353,7 @@
       "event_id": "1ee308e699a4aa8bcc0a64eb",
       "title": "Alonso updates on Emegha and Caicedo after Manchester City draw | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-12T21:13:27.943277+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-12T20:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -260552,7 +260536,7 @@
       "event_id": "cc6bfc9c9a5e3a48290bfc82",
       "title": "Enzo Maresca backs Erling Haaland despite costly misses in Chelsea draw",
       "first_seen_at": "2026-12-12T21:38:23.812580+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-12T13:40:27+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -260732,7 +260716,7 @@
       "event_id": "b6add788d5d50281c904b400",
       "title": "Chelsea’s Emiliano Martinez a ‘charmless coward’ as Man Utd get lucky escape",
       "first_seen_at": "2026-12-12T22:51:12.708166+00:00",
-      "last_seen_at": "2026-12-13T11:41:12.809181+00:00",
+      "last_seen_at": "2026-12-13T12:06:15.633221+00:00",
       "last_published_at": "2026-12-12T22:33:01+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -260912,7 +260896,7 @@
       "event_id": "d1fd5f38be4255273071687e",
       "title": "Morgan Rogers hits back at Gary Neville criticism after cheeky Chelsea celebration",
       "first_seen_at": "2026-12-12T23:16:12.051050+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-12T22:59:34+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -261032,7 +261016,7 @@
       "event_id": "f7256df3202ea404f0a744a5",
       "title": "MacPhee proves key as Chelsea enjoy set-piece success - analysis",
       "first_seen_at": "2026-12-12T23:41:13.353050+00:00",
-      "last_seen_at": "2026-12-13T11:41:12.809181+00:00",
+      "last_seen_at": "2026-12-13T12:06:15.633221+00:00",
       "last_published_at": "2026-12-12T23:30:45+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -262810,7 +262794,7 @@
       "event_id": "44f289cccc027d587a23fe25",
       "title": "Premier League forced to address Chelsea decision as VAR take rare action vs Man City",
       "first_seen_at": "2026-12-13T01:28:32.372500+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-12T19:35:00+00:00",
       "last_observation_count": 3,
       "publisher_domains": [
@@ -262844,20 +262828,54 @@
             "opponent_key": "manchester_city",
             "fixture_key": "",
             "subject_key": "cole_palmer"
+          },
+          {
+            "title": "Cole Palmer's pointed message, Joao Pedro injury boost and a huge Chelsea week for Xabi Alonso",
+            "summary": "The main talking points from the Etihad Stadium after Chelsea played out a six-goal thriller with Manchester City on Saturday evening",
+            "url": "https://www.football.london/chelsea-fc/news/cole-palmers-pointed-message-joao-35048905",
+            "publisher_domain": "football.london",
+            "publisher_name_hint": "Football London Chelsea",
+            "source_feed": "Football London Chelsea",
+            "published": "2026-12-13T07:00:00+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "injury_update",
+            "opponent_key": "manchester_city",
+            "fixture_key": "",
+            "subject_key": "cole_palmer"
+          },
+          {
+            "title": "Cole Palmer's pointed message, Joao Pedro injury boost and a huge Chelsea week for Xabi Alonso",
+            "summary": "The main talking points from the Etihad Stadium after Chelsea played out a six-goal thriller with Manchester City on Saturday evening ...",
+            "url": "https://www.msn.com/en-gb/news/other/cole-palmers-pointed-message-joao-pedro-injury-boost-and-a-huge-chelsea-week-for-xabi-alonso/ar-AA2jqYR4",
+            "publisher_domain": "msn.com",
+            "publisher_name_hint": "msn.com",
+            "source_feed": "Bing News discovery: Cole Palmer Chelsea",
+            "published": "2026-12-12T23:00:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "injury_update",
+            "opponent_key": "manchester_city",
+            "fixture_key": "",
+            "subject_key": "cole_palmer"
           }
         ],
         "source_urls": [
-          "https://www.football.london/chelsea-fc/news/cole-palmer-city-chelsea-goal-35048535"
+          "https://www.football.london/chelsea-fc/news/cole-palmer-city-chelsea-goal-35048535",
+          "https://www.football.london/chelsea-fc/news/cole-palmers-pointed-message-joao-35048905",
+          "https://www.msn.com/en-gb/news/other/cole-palmers-pointed-message-joao-pedro-injury-boost-and-a-huge-chelsea-week-for-xabi-alonso/ar-AA2jqYR4"
         ],
         "publisher_domains": [
-          "football.london"
+          "football.london",
+          "msn.com"
         ],
         "source_feeds": [
+          "Bing News discovery: Cole Palmer Chelsea",
           "Football London Chelsea"
         ],
-        "publisher_count": 1,
-        "observation_count": 1,
-        "corroboration_status": "single_publisher_observation"
+        "publisher_count": 2,
+        "observation_count": 3,
+        "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
       "last_processed_at": "2026-12-13T08:19:04.561981+00:00",
       "last_editorial_outcome": "draft_created_unpublished",
@@ -263930,7 +263948,7 @@
       "event_id": "3678c562077c5e23e3f89dcc",
       "title": "Chelsea To Finish In The Top 4 Of The Premier League Odds Cut To +180",
       "first_seen_at": "2026-12-13T02:18:09.011844+00:00",
-      "last_seen_at": "2026-12-13T05:48:00.481796+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-12T17:14:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -264808,7 +264826,7 @@
       "event_id": "3cf886595cd2bd1d8c1aed81",
       "title": "Man City 3-3 Chelsea PLAYER RATINGS: Who showed 'intelligence beyond his tender years'? Which star conjured up memories of John Terry? And did the late-night partying tell for Cole Palmer?",
       "first_seen_at": "2026-12-13T03:43:00.925327+00:00",
-      "last_seen_at": "2026-12-13T11:41:12.809181+00:00",
+      "last_seen_at": "2026-12-13T12:06:15.633221+00:00",
       "last_published_at": "2026-12-12T20:34:59+00:00",
       "last_observation_count": 3,
       "publisher_domains": [
@@ -264884,7 +264902,7 @@
       "event_id": "a9bedc41c717c02a5f834bd2",
       "title": "Enzo Fernandez reveals promise to Chelsea fans after £125m Man City transfer",
       "first_seen_at": "2026-12-13T04:08:01.153701+00:00",
-      "last_seen_at": "2026-12-13T11:41:12.809181+00:00",
+      "last_seen_at": "2026-12-13T12:06:15.633221+00:00",
       "last_published_at": "2026-12-12T13:38:41+00:00",
       "last_observation_count": 3,
       "publisher_domains": [
@@ -265306,7 +265324,7 @@
       "event_id": "d02899febd92e23263522a67",
       "title": "Enzo Maresca had dressing room message for Man City players after Chelsea draw",
       "first_seen_at": "2026-12-13T04:32:47.504252+00:00",
-      "last_seen_at": "2026-12-13T10:52:47.175922+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-12T20:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -265366,7 +265384,7 @@
       "event_id": "3b76386a099320068460f560",
       "title": "England star breaks down how ‘genius’ Chelsea set piece coach terrorised Man City in pulsating Etihad clash",
       "first_seen_at": "2026-12-13T04:58:18.867690+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:06:15.633221+00:00",
       "last_published_at": "2026-12-12T16:18:28+00:00",
       "last_observation_count": 7,
       "publisher_domains": [
@@ -265383,7 +265401,7 @@
         "title": "England star breaks down how ‘genius’ Chelsea set piece coach terrorised Man City in pulsating Etihad clash",
         "story_type": "match_preview",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-12T12:02:00+00:00",
+        "published": "2026-12-12T16:18:28+00:00",
         "best_summary": "CONOR COADY explained the genius behind Chelsea's set-piece success against Manchester City. Xabi Alonso's Blues stunned City with an early goal from a free kick in a seemingly non-threatening position, before later netting from a smart corner trick. Set-piece coach Austin MacPhee, who Morgan Rogers labelled 'a genius' after the match, certainly earned his money...",
         "representative_title": "England star breaks down how ‘genius’ Chelsea set piece coach terrorised Man City in pulsating Etihad clash",
         "representative_url": "https://www.thesun.co.uk/sport/41375076/conor-coady-reveals-chelsea-coach-terrorised-man-city",
@@ -265395,7 +265413,7 @@
             "summary": "Catch up with all the team news ahead of Manchester City vs Chelsea in the Premier League.",
             "url": "https://www.101greatgoals.com/football/premier-league/manchester-city-v-chelsea-confirmed-team-news-line-ups",
             "publisher_domain": "101greatgoals.com",
-            "publisher_name_hint": "101 Great Goals",
+            "publisher_name_hint": null,
             "source_feed": "101 Great Goals",
             "published": "2026-12-12T16:18:28+00:00",
             "publisher_type": "other_direct_domain",
@@ -265410,7 +265428,7 @@
             "summary": "CONOR COADY explained the genius behind Chelsea's set-piece success against Manchester City. Xabi Alonso's Blues stunned City with an early goal from a free kick in a seemingly non-threatening position, before later netting from a smart corner trick. Set-piece coach Austin MacPhee, who Morgan Rogers labelled 'a genius' after the match, certainly earned his money...",
             "url": "https://www.thesun.co.uk/sport/41375076/conor-coady-reveals-chelsea-coach-terrorised-man-city",
             "publisher_domain": "thesun.co.uk",
-            "publisher_name_hint": "The Sun Football",
+            "publisher_name_hint": null,
             "source_feed": "The Sun Football",
             "published": "2026-12-12T23:52:23+00:00",
             "publisher_type": "established_domain",
@@ -265419,40 +265437,22 @@
             "opponent_key": "manchester_city",
             "fixture_key": "",
             "subject_key": "morgan_rogers"
-          },
-          {
-            "title": "Man City-Chelsea ends in crazy draw after second-half goals, VAR reviews",
-            "summary": "Enzo Maresca said ahead of the game that he has \"no regrets\" about his time at Chelsea, which lasted 18 months and featured a Club World Cup win, but ended unceremoniously a year ago. Maresca took ...",
-            "url": "https://www.usatoday.com/story/sports/soccer/epl/2026/12/12/chelsea-man-city-watch-premier-league-score-highlights--live/93206144007",
-            "publisher_domain": "usatoday.com",
-            "publisher_name_hint": "usatoday.com",
-            "source_feed": "Bing News discovery: Chelsea Premier League",
-            "published": "2026-12-12T12:02:00+00:00",
-            "publisher_type": "other_direct_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "match_preview",
-            "opponent_key": "manchester_city",
-            "fixture_key": "",
-            "subject_key": ""
           }
         ],
         "source_urls": [
           "https://www.101greatgoals.com/football/premier-league/manchester-city-v-chelsea-confirmed-team-news-line-ups",
-          "https://www.thesun.co.uk/sport/41375076/conor-coady-reveals-chelsea-coach-terrorised-man-city",
-          "https://www.usatoday.com/story/sports/soccer/epl/2026/12/12/chelsea-man-city-watch-premier-league-score-highlights--live/93206144007"
+          "https://www.thesun.co.uk/sport/41375076/conor-coady-reveals-chelsea-coach-terrorised-man-city"
         ],
         "publisher_domains": [
           "101greatgoals.com",
-          "thesun.co.uk",
-          "usatoday.com"
+          "thesun.co.uk"
         ],
         "source_feeds": [
           "101 Great Goals",
-          "Bing News discovery: Chelsea Premier League",
           "The Sun Football"
         ],
-        "publisher_count": 3,
-        "observation_count": 3,
+        "publisher_count": 2,
+        "observation_count": 2,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
       "last_processed_at": "2026-12-13T05:48:32.140697+00:00",
@@ -265472,7 +265472,7 @@
       "event_id": "98e0de533ec96d7b4dfa8af3",
       "title": "Chelsea need Joao Pedro back. ASAP",
       "first_seen_at": "2026-12-13T05:21:07.860971+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-12T16:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -266318,7 +266318,7 @@
       "event_id": "8874fb6b03ccb01b9a8304a2",
       "title": "Enzo Fernandez reveals promise to Chelsea fans after £125m Man City transfer",
       "first_seen_at": "2026-12-13T05:48:00.481796+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-12T13:38:41+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -266558,7 +266558,7 @@
       "event_id": "3313840a5a734bacef642232",
       "title": "'He knew it!' Jeremy Doku hails Erling Haaland telepathy as Manchester City and Chelsea share six-goal thriller",
       "first_seen_at": "2026-12-13T06:11:08.594180+00:00",
-      "last_seen_at": "2026-12-13T11:17:57.627198+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-13T05:49:41+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -267232,7 +267232,7 @@
       "event_id": "ee662e4ee849337eac1de6bb",
       "title": "Morgan Rogers: We can take plenty of positives | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-13T06:12:57.272317+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-13T06:04:11+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -267927,7 +267927,7 @@
       "event_id": "6a817ebe7e1020e455d4cb2a",
       "title": "Chelsea's Cole Palmer scolded by girlfriend after partying with 12 women",
       "first_seen_at": "2026-12-13T07:03:37.481256+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-12T21:16:26+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -267987,7 +267987,7 @@
       "event_id": "a2b690997bf0a68f19a29f39",
       "title": "Gary Neville's harsh criticism of Chelsea pair Cole Palmer and Morgan Rogers was RIGHT, writes KIERAN GILL - if you're going to pretend you're locked up, you should be locked in on the pitch",
       "first_seen_at": "2026-12-13T07:26:07.665953+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-13T09:00:02+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -268751,7 +268751,7 @@
       "event_id": "ed25a071f0c812e6851f9694",
       "title": "Gary Neville makes huge Arsenal prediction after Man City draw vs Chelsea – ‘not massively special’",
       "first_seen_at": "2026-12-13T07:51:02.987748+00:00",
-      "last_seen_at": "2026-12-13T11:41:12.809181+00:00",
+      "last_seen_at": "2026-12-13T12:06:15.633221+00:00",
       "last_published_at": "2026-12-13T07:47:21+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -268811,7 +268811,7 @@
       "event_id": "ca4f25027b269c4ee98f4008",
       "title": "Chelsea deliver WSL statement by thrashing shell-shocked London City Lionesses",
       "first_seen_at": "2026-12-13T07:52:50.086350+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-12T15:31:42+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -268991,7 +268991,7 @@
       "event_id": "8fc13e05c5271cd88d8e886f",
       "title": "Gary Neville on how 'special' Rogers and Palmer can help Chelsea improve",
       "first_seen_at": "2026-12-13T08:16:16.557386+00:00",
-      "last_seen_at": "2026-12-13T11:41:12.809181+00:00",
+      "last_seen_at": "2026-12-13T12:06:15.633221+00:00",
       "last_published_at": "2026-12-12T21:49:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -270485,7 +270485,7 @@
       "event_id": "601fdde5dcc3321a1797e98b",
       "title": "England star breaks down how ‘genius’ Chelsea set piece coach terrorised Man City in pulsating Etihad clash",
       "first_seen_at": "2026-12-13T08:42:53.463573+00:00",
-      "last_seen_at": "2026-12-13T09:09:31.929001+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-12T16:18:28+00:00",
       "last_observation_count": 3,
       "publisher_domains": [
@@ -270522,21 +270522,6 @@
             "subject_key": ""
           },
           {
-            "title": "Italy stars Donnarumma and Palestra start in Man City vs. Chelsea",
-            "summary": "Italy internationals Gianluigi Donnarumma and Marco Palestra will face off this afternoon in the Premier...",
-            "url": "https://football-italia.net/italy-donnarumma-palestra-man-city-vs-chelsea",
-            "publisher_domain": "football-italia.net",
-            "publisher_name_hint": "Football Italia",
-            "source_feed": "Football Italia",
-            "published": "2026-12-12T16:37:38+00:00",
-            "publisher_type": "other_direct_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "match_preview",
-            "opponent_key": "manchester_city",
-            "fixture_key": "",
-            "subject_key": ""
-          },
-          {
             "title": "England star breaks down how ‘genius’ Chelsea set piece coach terrorised Man City in pulsating Etihad clash",
             "summary": "CONOR COADY explained the genius behind Chelsea's set-piece success against Manchester City. Xabi Alonso's Blues stunned City with an early goal from a free kick in a seemingly non-threatening position, before later netting from a smart corner trick. Set-piece coach Austin MacPhee, who Morgan Rogers labelled 'a genius' after the match, certainly earned his money...",
             "url": "https://www.thesun.co.uk/sport/41375076/conor-coady-reveals-chelsea-coach-terrorised-man-city",
@@ -270553,22 +270538,19 @@
           }
         ],
         "source_urls": [
-          "https://football-italia.net/italy-donnarumma-palestra-man-city-vs-chelsea",
           "https://www.101greatgoals.com/football/premier-league/manchester-city-v-chelsea-confirmed-team-news-line-ups",
           "https://www.thesun.co.uk/sport/41375076/conor-coady-reveals-chelsea-coach-terrorised-man-city"
         ],
         "publisher_domains": [
           "101greatgoals.com",
-          "football-italia.net",
           "thesun.co.uk"
         ],
         "source_feeds": [
           "101 Great Goals",
-          "Football Italia",
           "The Sun Football"
         ],
-        "publisher_count": 3,
-        "observation_count": 3,
+        "publisher_count": 2,
+        "observation_count": 2,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
       "last_processed_at": null,
@@ -270643,7 +270625,7 @@
       "event_id": "f67bfad81768f70eb7b9d043",
       "title": "Ex-Refs chief shares verdict on Man City vs Chelsea goal controversy after re-analysing footage",
       "first_seen_at": "2026-12-13T09:06:06.438407+00:00",
-      "last_seen_at": "2026-12-13T11:41:12.809181+00:00",
+      "last_seen_at": "2026-12-13T12:06:15.633221+00:00",
       "last_published_at": "2026-12-13T08:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -270703,11 +270685,12 @@
       "event_id": "ce1f19c67b367c4917533477",
       "title": "Match report: Manchester City 3-3 Chelsea | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-13T09:09:31.929001+00:00",
-      "last_seen_at": "2026-12-13T11:17:57.627198+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-12T12:10:00+00:00",
-      "last_observation_count": 27,
+      "last_observation_count": 30,
       "publisher_domains": [
         "101greatgoals.com",
+        "aol.co.uk",
         "bbc.com",
         "cbssports.com",
         "chelseafc.com",
@@ -270769,19 +270752,19 @@
             "subject_key": ""
           },
           {
-            "title": "Enzo Maresca post-match interview - Manchester City v Chelsea",
-            "summary": "Manchester City manager Enzo Maresca insists his side aren't getting the results they deserve after drawing 3-3 against Chelsea in the Premier League.",
-            "url": "https://www.bbc.com/sport/football/videos/cvkg5x3l388ko",
-            "publisher_domain": "bbc.com",
-            "publisher_name_hint": "bbc.com",
-            "source_feed": "Bing News discovery: Chelsea manager Enzo Maresca",
-            "published": "2026-12-12T12:41:00+00:00",
-            "publisher_type": "established_domain",
+            "title": "Chelsea duo Cole Palmer and Morgan Rogers force Gary Neville into U-turn live on Sky Sports",
+            "summary": "Cole Palmer and Morgan Rogers ended a turbulent week off the pitch, by starring on it, with both Chelsea stars scoring during the thrilling six-goal draw with Manchester City ...",
+            "url": "https://www.aol.co.uk/articles/chelsea-duo-cole-palmer-morgan-093253000.html",
+            "publisher_domain": "aol.co.uk",
+            "publisher_name_hint": "aol.co.uk",
+            "source_feed": "Bing News discovery: \"Chelsea FC\" latest",
+            "published": "2026-12-13T01:54:00+00:00",
+            "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "match_report",
             "opponent_key": "manchester_city",
             "fixture_key": "",
-            "subject_key": ""
+            "subject_key": "cole_palmer"
           },
           {
             "title": "Manchester City 3-3 Chelsea Premier League THRILLER | Is VAR Being Used Correctly in the EPL? - Scoreline",
@@ -270906,21 +270889,6 @@
           },
           {
             "title": "Premier League issue explanation after VAR interventions in Man City vs Chelsea",
-            "summary": "The Premier League has explained why VAR overruled semi-automated offside technology to allow Chelsea's third goal against Manchester City scored by Cole Palmer ...",
-            "url": "https://www.mirror.co.uk/sport/football/news/man-city-chelsea-var-offside-37972384",
-            "publisher_domain": "mirror.co.uk",
-            "publisher_name_hint": "mirror.co.uk",
-            "source_feed": "Bing News discovery: Chelsea Premier League",
-            "published": "2026-12-12T13:15:00+00:00",
-            "publisher_type": "established_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "match_report",
-            "opponent_key": "manchester_city",
-            "fixture_key": "",
-            "subject_key": "cole_palmer"
-          },
-          {
-            "title": "Premier League issue explanation after VAR interventions in Man City vs Chelsea",
             "summary": "The Premier League has explained why VAR overruled semi-automated offside technology to allow Chelsea's third goal against Manchester City scored by Cole Palmer",
             "url": "https://www.mirror.co.uk/sport/football/news/man-city-chelsea-var-offside-37972384",
             "publisher_domain": "mirror.co.uk",
@@ -270980,13 +270948,43 @@
             "subject_key": ""
           },
           {
+            "title": "Manchester City and Chelsea's 3-3 draw highlights flaws in top half of Premier League table",
+            "summary": "It was an exciting match at the Etihad, but one that exposes a hard truth about the warts in England's top flight ...",
+            "url": "https://www.msn.com/en-us/news/other/manchester-city-and-chelseas-3-3-draw-highlights-flaws-in-top-half-of-premier-league-table/ar-AA2jpWeI",
+            "publisher_domain": "msn.com",
+            "publisher_name_hint": "msn.com",
+            "source_feed": "Bing News discovery: Chelsea Champions League",
+            "published": "2026-12-12T12:32:54+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "manchester_city",
+            "fixture_key": "",
+            "subject_key": ""
+          },
+          {
+            "title": "Manchester City and Chelsea's 3-3 draw highlights flaws in top half of Premier League table",
+            "summary": "It was an exciting match at the Etihad, but one that exposes a hard truth about the warts in England's top flight ...",
+            "url": "https://www.msn.com/en-us/sports/soccer/manchester-city-and-chelsea-s-3-3-draw-highlights-flaws-in-top-half-of-premier-league-table/ar-AA2jpWeI",
+            "publisher_domain": "msn.com",
+            "publisher_name_hint": "msn.com",
+            "source_feed": "Bing News discovery: Chelsea Premier League",
+            "published": "2026-12-12T12:32:54+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "manchester_city",
+            "fixture_key": "",
+            "subject_key": ""
+          },
+          {
             "title": "Was Guehi’s push on Colwill a foul? How was Palmer onside? Analysing the big VAR calls in Man City vs Chelsea",
             "summary": "Former Premier League referee Graham Scott unpicks the late VAR drama at the Etihad as Man City and Chelsea drew 3-3 ...",
             "url": "https://www.nytimes.com/athletic/7857789/2026/12/13/man-city-chelsea-guehi-colwill-palmer-offside-var",
             "publisher_domain": "nytimes.com",
             "publisher_name_hint": "nytimes.com",
             "source_feed": "Bing News discovery: Cole Palmer Chelsea",
-            "published": "2026-12-12T16:00:00+00:00",
+            "published": "2026-12-12T21:14:00+00:00",
             "publisher_type": "established_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "match_report",
@@ -271025,6 +271023,21 @@
             "subject_key": ""
           },
           {
+            "title": "Man City 3-3 Chelsea: Player Ratings From Chaotic Premier League Clash",
+            "summary": "Player Ratings as Premier League Rivals Share PointsThere are occasions in the Premier League when the quality of the football becomes almost secondary to the spectacle.",
+            "url": "https://sports.yahoo.com/soccer/articles/man-city-3-3-chelsea-201800492.html",
+            "publisher_domain": "sports.yahoo.com",
+            "publisher_name_hint": "sports.yahoo.com",
+            "source_feed": "Bing News discovery: Chelsea Premier League",
+            "published": "2026-12-12T12:18:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "manchester_city",
+            "fixture_key": "",
+            "subject_key": ""
+          },
+          {
             "title": "Neto Gets 8, Rogers With 7.5 | Chelsea Players Rated In Hard-Fought Draw Vs Manchester City",
             "summary": "Chelsea clashed heads with Manchester City at the Etihad Stadium earlier this evening as they hoped to earn a win on the road in the Premier League. The Blues made a good start to the game and scored ...",
             "url": "https://sports.yahoo.com/soccer/articles/neto-gets-8-rogers-7-205200503.html",
@@ -271032,6 +271045,21 @@
             "publisher_name_hint": "sports.yahoo.com",
             "source_feed": "Bing News discovery: \"Chelsea FC\" latest",
             "published": "2026-12-12T12:52:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "manchester_city",
+            "fixture_key": "",
+            "subject_key": ""
+          },
+          {
+            "title": "Five Things Learned: Manchester City 3-3 Chelsea (Premier League)",
+            "summary": "Manchester City fought back twice from behind to draw with Chelsea in Saturday's chaotic Premier League encounter at the Etihad Stadium.",
+            "url": "https://sports.yahoo.com/soccer/articles/five-things-learned-manchester-city-080004351.html",
+            "publisher_domain": "sports.yahoo.com",
+            "publisher_name_hint": "sports.yahoo.com",
+            "source_feed": "Bing News discovery: Chelsea Premier League",
+            "published": "2026-12-13T00:00:00+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "match_report",
@@ -271146,11 +271174,13 @@
           }
         ],
         "source_urls": [
+          "https://sports.yahoo.com/soccer/articles/five-things-learned-manchester-city-080004351.html",
+          "https://sports.yahoo.com/soccer/articles/man-city-3-3-chelsea-201800492.html",
           "https://sports.yahoo.com/soccer/articles/neto-gets-8-rogers-7-205200503.html",
           "https://weaintgotnohistory.sbnation.com/premier-league/174777/manchester-city-vs-chelsea-premier-league-confirmed-lineups-how-to-watch",
           "https://www.101greatgoals.com/football/premier-league/watch-levi-colwill-fires-chelsea-ahead-after-brilliantly-worked-set-piece",
           "https://www.101greatgoals.com/match-reports/manchester-city-3-3-chelsea-colwill-own-goal-rescues-point-in-six-goal-thriller",
-          "https://www.bbc.com/sport/football/videos/cvkg5x3l388ko",
+          "https://www.aol.co.uk/articles/chelsea-duo-cole-palmer-morgan-093253000.html",
           "https://www.cbssports.com/soccer/news/manchester-city-and-chelseas-3-3-draw-highlights-flaws-in-top-half-of-premier-league-table",
           "https://www.cbssports.com/watch/soccer/video/manchester-city-3-3-chelsea-premier-league-thriller-is-var-being-used-correctly-in-the-epl-scoreline",
           "https://www.chelseafc.com/en/news/article/match-report-manchester-city-3-3-chelsea",
@@ -271162,6 +271192,8 @@
           "https://www.mirror.co.uk/sport/football/news/cole-palmer-morgan-rogers-neville-37972782",
           "https://www.mirror.co.uk/sport/football/news/man-city-chelsea-var-offside-37972384",
           "https://www.msn.com/en-us/news/other/man-city-chelsea-play-out-six-goal-draw-featuring-var-drama-and-bizarre-own-goal/ar-AA2jqle7",
+          "https://www.msn.com/en-us/news/other/manchester-city-and-chelseas-3-3-draw-highlights-flaws-in-top-half-of-premier-league-table/ar-AA2jpWeI",
+          "https://www.msn.com/en-us/sports/soccer/manchester-city-and-chelsea-s-3-3-draw-highlights-flaws-in-top-half-of-premier-league-table/ar-AA2jpWeI",
           "https://www.nytimes.com/athletic/7857789/2026/12/13/man-city-chelsea-guehi-colwill-palmer-offside-var",
           "https://www.planetfootball.com/quizzes/man-city-chelsea-played-both-clubs-premier-league",
           "https://www.skysports.com/football/manchester-city-vs-chelsea/report/559592",
@@ -271174,7 +271206,7 @@
         ],
         "publisher_domains": [
           "101greatgoals.com",
-          "bbc.com",
+          "aol.co.uk",
           "cbssports.com",
           "chelseafc.com",
           "dailymail.com",
@@ -271194,8 +271226,8 @@
         "source_feeds": [
           "101 Great Goals",
           "Bing News discovery: \"Chelsea FC\" latest",
+          "Bing News discovery: Chelsea Champions League",
           "Bing News discovery: Chelsea Premier League",
-          "Bing News discovery: Chelsea manager Enzo Maresca",
           "Bing News discovery: Cole Palmer Chelsea",
           "CBS Sports",
           "Daily Mail Football",
@@ -271211,7 +271243,7 @@
           "We Ain't Got No History"
         ],
         "publisher_count": 17,
-        "observation_count": 27,
+        "observation_count": 30,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
       "last_processed_at": null,
@@ -271286,7 +271318,7 @@
       "event_id": "e7e67e27fed0056e6b0c44b7",
       "title": "Crystal Palace vs Man Utd Referee: Simon Hooper After Barcola Red (13 December)",
       "first_seen_at": "2026-12-13T09:09:31.929001+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-13T08:43:46+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -271932,7 +271964,7 @@
       "event_id": "a7203892d681aa7cf360dae7",
       "title": "Enzo Maresca fires title warning to Arsenal despite dropping more points vs Chelsea",
       "first_seen_at": "2026-12-13T09:37:46.769495+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-12T22:26:21+00:00",
       "last_observation_count": 3,
       "publisher_domains": [
@@ -271948,7 +271980,7 @@
         "story_type": "match_report",
         "team_scope": "mens_first_team_or_club",
         "published": "2026-12-12T22:26:21+00:00",
-        "best_summary": "Serie A side Como saw Jacobo Ramon impress once again, as they beat Bologna 2-1 to comeback from a goal down in the second half. The Spaniard got the equaliser and also impressed with his physical app...",
+        "best_summary": "By Philip O'Connor Dec 12 (Reuters) - Manchester City and Liverpool suffered frustrating draws on Saturday as they laboured to keep up with Arsenal in the Premier League title race, while in-form ...",
         "representative_title": "Enzo Maresca fires title warning to Arsenal despite dropping more points vs Chelsea",
         "representative_url": "https://www.mirror.co.uk/sport/football/news/enzo-maresca-man-city-arsenal-37972437",
         "representative_publisher": "mirror.co.uk",
@@ -271983,40 +272015,22 @@
             "opponent_key": "arsenal",
             "fixture_key": "",
             "subject_key": ""
-          },
-          {
-            "title": "Como’s Jacobo Ramon interests Arsenal and Chelsea as Real Madrid prowl",
-            "summary": "Serie A side Como saw Jacobo Ramon impress once again, as they beat Bologna 2-1 to comeback from a goal down in the second half. The Spaniard got the equaliser and also impressed with his physical app...",
-            "url": "https://sports.yahoo.com/soccer/articles/como-jacobo-ramon-interests-arsenal-111900457.html",
-            "publisher_domain": "sports.yahoo.com",
-            "publisher_name_hint": "Yahoo Sports",
-            "source_feed": "Yahoo Sports",
-            "published": "2026-12-13T11:19:00+00:00",
-            "publisher_type": "other_direct_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "match_report",
-            "opponent_key": "arsenal",
-            "fixture_key": "",
-            "subject_key": ""
           }
         ],
         "source_urls": [
-          "https://sports.yahoo.com/soccer/articles/como-jacobo-ramon-interests-arsenal-111900457.html",
           "https://www.mirror.co.uk/sport/football/news/enzo-maresca-man-city-arsenal-37972437",
           "https://www.msn.com/en-gb/sport/football/soccer-man-city-held-in-3-3-thriller-by-chelsea-liverpool-draw-with-leeds/ar-AA2jqj1k"
         ],
         "publisher_domains": [
           "mirror.co.uk",
-          "msn.com",
-          "sports.yahoo.com"
+          "msn.com"
         ],
         "source_feeds": [
           "Bing News discovery: Chelsea Premier League",
-          "The Mirror Football",
-          "Yahoo Sports"
+          "The Mirror Football"
         ],
-        "publisher_count": 3,
-        "observation_count": 3,
+        "publisher_count": 2,
+        "observation_count": 2,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
       "last_processed_at": null,
@@ -272091,7 +272105,7 @@
       "event_id": "5e0dd0cf91bc9bacf65b713d",
       "title": "Revealed: Your Player of the Match against Manchester City! | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-13T09:37:46.769495+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-13T09:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -272277,7 +272291,7 @@
       "event_id": "1d601c20656d0bb0e6fbe45b",
       "title": "Transfer news LIVE: Arsenal make Yildiz enquiry, Nusa move; new Man Utd target; Chelsea, Liverpool latest",
       "first_seen_at": "2026-12-13T10:26:13.014721+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-13T11:00:18+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -272397,7 +272411,7 @@
       "event_id": "7aee752276dd0f06869792ec",
       "title": "Transfer news LIVE: Arsenal make Yildiz enquiry, Nusa move; new Man Utd target; Chelsea, Liverpool latest",
       "first_seen_at": "2026-12-13T10:28:05.080336+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-13T03:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -272457,7 +272471,7 @@
       "event_id": "cf796c562bf554629218d264",
       "title": "Bronze: We finally got the goals we deserved | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-13T10:28:05.080336+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-13T10:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -272518,7 +272532,7 @@
       "event_id": "5c19653cd5d0fb0a28e6e3fb",
       "title": "Mauricio Pochettino told three players who must be on Christmas wishlist including ex-Chelsea star",
       "first_seen_at": "2026-12-13T10:51:03.963385+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-13T10:34:08+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -273054,7 +273068,7 @@
       "event_id": "3ed3f4aed855ca9b406f05a4",
       "title": "Chelsea's next five fixtures compared with Liverpool and Brighton as top-four race intensifies",
       "first_seen_at": "2026-12-13T11:16:09.696331+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-13T11:00:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -273130,7 +273144,7 @@
       "event_id": "31f8c6a718e989d9af7efa99",
       "title": "Arsenal and Chelsea monitor €100m Galatasaray star Victor Osimhen ahead of summer move",
       "first_seen_at": "2026-12-13T11:16:09.696331+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-12T19:01:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -273206,8 +273220,8 @@
       "event_id": "124ae6285809c304492a62df",
       "title": "Chelsea's Jordan Henderson rapped for speeding on his way to a Premier League match in £126,000 Range Rover... just days after England team-mate Jordan Pickford was hit with £86,000 fine for careless driving",
       "first_seen_at": "2026-12-13T11:41:12.809181+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
-      "last_published_at": "2026-12-13T11:23:51+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
+      "last_published_at": "2026-12-13T12:02:15+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
         "dailymail.com"
@@ -273218,7 +273232,7 @@
         "title": "Chelsea's Jordan Henderson rapped for speeding on his way to a Premier League match in £126,000 Range Rover... just days after England team-mate Jordan Pickford was hit with £86,000 fine for careless driving",
         "story_type": "match_report",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-13T11:23:51+00:00",
+        "published": "2026-12-13T12:02:15+00:00",
         "best_summary": "Henderson, who was playing for Brentford at the time of his misdemeanour, was found to be driving at 59mph in a 40mph zone.",
         "representative_title": "Chelsea's Jordan Henderson rapped for speeding on his way to a Premier League match in £126,000 Range Rover... just days after England team-mate Jordan Pickford was hit with £86,000 fine for careless driving",
         "representative_url": "https://www.dailymail.com/sport/football/article-16365951/Chelseas-Jordan-Henderson-rapped-speeding-way-Premier-League-match-126-000-Range-Rover-just-days-England-team-mate-Jordan-Pickford-hit-86-000-fine-careless-driving.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
@@ -273232,7 +273246,7 @@
             "publisher_domain": "dailymail.com",
             "publisher_name_hint": "Daily Mail Football",
             "source_feed": "Daily Mail Football",
-            "published": "2026-12-13T11:23:51+00:00",
+            "published": "2026-12-13T12:02:15+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "match_report",
@@ -273856,7 +273870,7 @@
       "event_id": "085359d29babe9fc94d63990",
       "title": "Mary Earps' behaviour after seeing goalkeeper struggle during London City Lionesses game divides supporters",
       "first_seen_at": "2026-12-13T11:43:32.360570+00:00",
-      "last_seen_at": "2026-12-13T11:43:32.360570+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
       "last_published_at": "2026-12-13T03:26:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -273899,6 +273913,366 @@
         ],
         "source_feeds": [
           "Bing News discovery: Wieke Kaptein Chelsea"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "2b71014bd6d9d3de6dbe90f4": {
+      "event_id": "2b71014bd6d9d3de6dbe90f4",
+      "title": "Man City and Chelsea refuse to 'cry' about VAR after dramatic draw",
+      "first_seen_at": "2026-12-13T12:06:15.633221+00:00",
+      "last_seen_at": "2026-12-13T12:06:15.633221+00:00",
+      "last_published_at": "2026-12-13T10:33:56+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "espn.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "2b71014bd6d9d3de6dbe90f4",
+        "title": "Man City and Chelsea refuse to 'cry' about VAR after dramatic draw",
+        "story_type": "match_reaction",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-13T10:33:56+00:00",
+        "best_summary": "Elliot Anderson has said he will not \"sit here and cry\" about VAR decisions, while Xabi Alonso also played down any controversy after Manchester City's 3-3 draw with Chelsea.",
+        "representative_title": "Man City and Chelsea refuse to 'cry' about VAR after dramatic draw",
+        "representative_url": "https://www.espn.com/soccer/story/_/id/50763442/man-city-chelsea-var-premier-league-maresca-alonso-anderson",
+        "representative_publisher": "espn.com",
+        "representative_publisher_type": "established_domain",
+        "source_observations": [
+          {
+            "title": "Man City and Chelsea refuse to 'cry' about VAR after dramatic draw",
+            "summary": "Elliot Anderson has said he will not \"sit here and cry\" about VAR decisions, while Xabi Alonso also played down any controversy after Manchester City's 3-3 draw with Chelsea.",
+            "url": "https://www.espn.com/soccer/story/_/id/50763442/man-city-chelsea-var-premier-league-maresca-alonso-anderson",
+            "publisher_domain": "espn.com",
+            "publisher_name_hint": null,
+            "source_feed": "ESPN Soccer",
+            "published": "2026-12-13T10:33:56+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_reaction",
+            "opponent_key": "manchester_city",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.espn.com/soccer/story/_/id/50763442/man-city-chelsea-var-premier-league-maresca-alonso-anderson"
+        ],
+        "publisher_domains": [
+          "espn.com"
+        ],
+        "source_feeds": [
+          "ESPN Soccer"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "4d7230275256d8e0e31259c1": {
+      "event_id": "4d7230275256d8e0e31259c1",
+      "title": "VAR review: Was Chelsea's Colwill pushed before Man City equalizer?",
+      "first_seen_at": "2026-12-13T12:06:15.633221+00:00",
+      "last_seen_at": "2026-12-13T12:06:15.633221+00:00",
+      "last_published_at": "2026-12-13T11:08:55+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "espn.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "4d7230275256d8e0e31259c1",
+        "title": "VAR review: Was Chelsea's Colwill pushed before Man City equalizer?",
+        "story_type": "general_news",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-13T11:08:55+00:00",
+        "best_summary": "Chelsea felt that Man City's Marc Guéhi fouled Levi Colwill before he scored an own goal. Were they right?",
+        "representative_title": "VAR review: Was Chelsea's Colwill pushed before Man City equalizer?",
+        "representative_url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
+        "representative_publisher": "espn.com",
+        "representative_publisher_type": "established_domain",
+        "source_observations": [
+          {
+            "title": "VAR review: Was Chelsea's Colwill pushed before Man City equalizer?",
+            "summary": "Chelsea felt that Man City's Marc Guéhi fouled Levi Colwill before he scored an own goal. Were they right?",
+            "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
+            "publisher_domain": "espn.com",
+            "publisher_name_hint": null,
+            "source_feed": "ESPN Soccer",
+            "published": "2026-12-13T11:08:55+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "general_news",
+            "opponent_key": "manchester_city",
+            "fixture_key": "",
+            "subject_key": "levi_colwill"
+          }
+        ],
+        "source_urls": [
+          "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology"
+        ],
+        "publisher_domains": [
+          "espn.com"
+        ],
+        "source_feeds": [
+          "ESPN Soccer"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "a03cd1d3cf2eaca28a8d09c9": {
+      "event_id": "a03cd1d3cf2eaca28a8d09c9",
+      "title": "Enzo Maresca hints at Man City rotation for Bradford Carabao Cup clash after chaotic Chelsea draw",
+      "first_seen_at": "2026-12-13T12:06:15.633221+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
+      "last_published_at": "2026-12-13T11:52:16+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "sports.yahoo.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "a03cd1d3cf2eaca28a8d09c9",
+        "title": "Enzo Maresca hints at Man City rotation for Bradford Carabao Cup clash after chaotic Chelsea draw",
+        "story_type": "match_reaction",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-13T11:52:16+00:00",
+        "best_summary": "Manchester City manager Enzo Maresca has suggested he will freshen up his starting line-up for the upcoming Carabao Cup quarter-final against Bradford City. Following a draining six-goal thriller against Chelsea, the Italian coach is looking to balance his squad while maintaining the hunt for silverware at the Etihad Stadium.",
+        "representative_title": "Enzo Maresca hints at Man City rotation for Bradford Carabao Cup clash after chaotic Chelsea draw",
+        "representative_url": "https://sports.yahoo.com/soccer/articles/enzo-maresca-hints-man-city-115216230.html",
+        "representative_publisher": "sports.yahoo.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Enzo Maresca hints at Man City rotation for Bradford Carabao Cup clash after chaotic Chelsea draw",
+            "summary": "Manchester City manager Enzo Maresca has suggested he will freshen up his starting line-up for the upcoming Carabao Cup quarter-final against Bradford City. Following a draining six-goal thriller against Chelsea, the Italian coach is looking to balance his squad while maintaining the hunt for silverware at the Etihad Stadium.",
+            "url": "https://sports.yahoo.com/soccer/articles/enzo-maresca-hints-man-city-115216230.html",
+            "publisher_domain": "sports.yahoo.com",
+            "publisher_name_hint": "Yahoo Sports",
+            "source_feed": "Yahoo Sports",
+            "published": "2026-12-13T11:52:16+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_reaction",
+            "opponent_key": "manchester_city",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://sports.yahoo.com/soccer/articles/enzo-maresca-hints-man-city-115216230.html"
+        ],
+        "publisher_domains": [
+          "sports.yahoo.com"
+        ],
+        "source_feeds": [
+          "Yahoo Sports"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "0e8eb513ee159c2b2e08f095": {
+      "event_id": "0e8eb513ee159c2b2e08f095",
+      "title": "Man City vs. Chelsea player ratings: Chaos reigns supreme in Premier League classic",
+      "first_seen_at": "2026-12-13T12:08:09.843564+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
+      "last_published_at": "2026-12-12T12:11:35+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "msn.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "0e8eb513ee159c2b2e08f095",
+        "title": "Man City vs. Chelsea player ratings: Chaos reigns supreme in Premier League classic",
+        "story_type": "match_report",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-12T12:11:35+00:00",
+        "best_summary": "An outrageous fixture saw six goals shared between the Cityzens and Blues.",
+        "representative_title": "Man City vs. Chelsea player ratings: Chaos reigns supreme in Premier League classic",
+        "representative_url": "https://www.msn.com/en-us/sports/soccer/man-city-vs-chelsea-player-ratings-chaos-reigns-supreme-in-premier-league-classic/ar-AA2jpJdq",
+        "representative_publisher": "msn.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Man City vs. Chelsea player ratings: Chaos reigns supreme in Premier League classic",
+            "summary": "An outrageous fixture saw six goals shared between the Cityzens and Blues.",
+            "url": "https://www.msn.com/en-us/sports/soccer/man-city-vs-chelsea-player-ratings-chaos-reigns-supreme-in-premier-league-classic/ar-AA2jpJdq",
+            "publisher_domain": "msn.com",
+            "publisher_name_hint": "msn.com",
+            "source_feed": "Bing News discovery: Chelsea players interview",
+            "published": "2026-12-12T12:11:35+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "manchester_city",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.msn.com/en-us/sports/soccer/man-city-vs-chelsea-player-ratings-chaos-reigns-supreme-in-premier-league-classic/ar-AA2jpJdq"
+        ],
+        "publisher_domains": [
+          "msn.com"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Chelsea players interview"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "66aefcaea0a9d15b2ee76d0a": {
+      "event_id": "66aefcaea0a9d15b2ee76d0a",
+      "title": "Transfer news LIVE: Arsenal make Nusa decision, Haaland move; Man Utd open talks; Chelsea, Liverpool latest",
+      "first_seen_at": "2026-12-13T12:08:09.843564+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
+      "last_published_at": "2026-12-13T01:52:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "standard.co.uk"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "66aefcaea0a9d15b2ee76d0a",
+        "title": "Transfer news LIVE: Arsenal make Nusa decision, Haaland move; Man Utd open talks; Chelsea, Liverpool latest",
+        "story_type": "transfer_rumour",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-13T01:52:00+00:00",
+        "best_summary": "Man United have been handed a boost in their attempts to land Richarlison as David Raum could become Mauricio Pochettino’s first signing. Liverpool are said to be keen on Tottenham left-back Destiny ...",
+        "representative_title": "Transfer news LIVE: Arsenal make Nusa decision, Haaland move; Man Utd open talks; Chelsea, Liverpool latest",
+        "representative_url": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-yildiz-nusa-verbruggen-b1303142.html?page=7",
+        "representative_publisher": "standard.co.uk",
+        "representative_publisher_type": "established_domain",
+        "source_observations": [
+          {
+            "title": "Transfer news LIVE: Arsenal make Nusa decision, Haaland move; Man Utd open talks; Chelsea, Liverpool latest",
+            "summary": "Man United have been handed a boost in their attempts to land Richarlison as David Raum could become Mauricio Pochettino’s first signing. Liverpool are said to be keen on Tottenham left-back Destiny ...",
+            "url": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-yildiz-nusa-verbruggen-b1303142.html?page=7",
+            "publisher_domain": "standard.co.uk",
+            "publisher_name_hint": "standard.co.uk",
+            "source_feed": "Bing News discovery: Chelsea transfer news",
+            "published": "2026-12-13T01:52:00+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "transfer_rumour",
+            "opponent_key": "arsenal",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-yildiz-nusa-verbruggen-b1303142.html?page=7"
+        ],
+        "publisher_domains": [
+          "standard.co.uk"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Chelsea transfer news"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "5c338762f6d0deb2c63e5b98": {
+      "event_id": "5c338762f6d0deb2c63e5b98",
+      "title": "Enzo Maresca hints at Man City rotation for Bradford Carabao Cup clash after chaotic Chelsea draw",
+      "first_seen_at": "2026-12-13T12:08:09.843564+00:00",
+      "last_seen_at": "2026-12-13T12:08:09.843564+00:00",
+      "last_published_at": "2026-12-13T03:52:16+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "msn.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "5c338762f6d0deb2c63e5b98",
+        "title": "Enzo Maresca hints at Man City rotation for Bradford Carabao Cup clash after chaotic Chelsea draw",
+        "story_type": "match_reaction",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-13T03:52:16+00:00",
+        "best_summary": "Manchester City manager Enzo Maresca has suggested he will freshen up his starting line-up for the upcoming Carabao Cup quarter-final against Bradford City. Following a draining six-goal thriller ...",
+        "representative_title": "Enzo Maresca hints at Man City rotation for Bradford Carabao Cup clash after chaotic Chelsea draw",
+        "representative_url": "https://www.msn.com/en-us/news/other/enzo-maresca-hints-at-man-city-rotation-for-bradford-carabao-cup-clash-after-chaotic-chelsea-draw/ar-AA2jrS1k",
+        "representative_publisher": "msn.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Enzo Maresca hints at Man City rotation for Bradford Carabao Cup clash after chaotic Chelsea draw",
+            "summary": "Manchester City manager Enzo Maresca has suggested he will freshen up his starting line-up for the upcoming Carabao Cup quarter-final against Bradford City. Following a draining six-goal thriller ...",
+            "url": "https://www.msn.com/en-us/news/other/enzo-maresca-hints-at-man-city-rotation-for-bradford-carabao-cup-clash-after-chaotic-chelsea-draw/ar-AA2jrS1k",
+            "publisher_domain": "msn.com",
+            "publisher_name_hint": "msn.com",
+            "source_feed": "Bing News discovery: Chelsea manager Enzo Maresca",
+            "published": "2026-12-13T03:52:16+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_reaction",
+            "opponent_key": "manchester_city",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.msn.com/en-us/news/other/enzo-maresca-hints-at-man-city-rotation-for-bradford-carabao-cup-clash-after-chaotic-chelsea-draw/ar-AA2jrS1k"
+        ],
+        "publisher_domains": [
+          "msn.com"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Chelsea manager Enzo Maresca"
         ],
         "publisher_count": 1,
         "observation_count": 1,
