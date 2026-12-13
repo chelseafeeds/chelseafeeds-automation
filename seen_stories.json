@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-13T16:18:03.383957+00:00",
+  "updated_at": "2026-12-13T16:18:50.340160+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -276028,7 +276028,7 @@
         "thesun.co.uk",
         "weaintgotnohistory.sbnation.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "343c4505a997ce478acd6f59",
         "title": "Match report: Manchester City 3-3 Chelsea | News | Official Site - Chelsea Football Club",
@@ -276313,9 +276313,9 @@
         "observation_count": 15,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-13T16:18:50.340160+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Match report: Manchester City 3-3 Chelsea | News | Official Site - Chelsea Football Club",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
