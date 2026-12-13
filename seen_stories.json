@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-13T05:48:32.140697+00:00",
+  "updated_at": "2026-12-13T05:48:52.824052+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -265489,7 +265489,7 @@
         "thesun.co.uk",
         "usatoday.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "3b76386a099320068460f560",
         "title": "England star breaks down how ‘genius’ Chelsea set piece coach terrorised Man City in pulsating Etihad clash",
@@ -265643,7 +265643,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5216293285782907588",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-setpiece-maestro-austin.html",
+      "scheduled_for_utc": "2026-12-13T05:50:48Z",
+      "last_blogger_status_updated_at": "2026-12-13T05:48:52.824022+00:00"
     },
     "98e0de533ec96d7b4dfa8af3": {
       "event_id": "98e0de533ec96d7b4dfa8af3",
