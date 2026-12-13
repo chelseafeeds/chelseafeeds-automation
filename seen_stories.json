@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-13T22:43:43.772545+00:00",
+  "updated_at": "2026-12-13T22:44:05.736626+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -277753,7 +277753,7 @@
         "dailymail.com",
         "mirror.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "4fbe738b4fc3fa153b43ddd0",
         "title": "Chelsea duo Cole Palmer and Morgan Rogers force Gary Neville into U-turn live on Sky Sports",
@@ -277835,7 +277835,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1258444889240211720",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/cole-palmer-and-morgan-rogers-spark.html",
+      "scheduled_for_utc": "2026-12-13T22:46:01Z",
+      "last_blogger_status_updated_at": "2026-12-13T22:44:05.736604+00:00"
     },
     "4239c618d2098cc005c547e4": {
       "event_id": "4239c618d2098cc005c547e4",
