@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-13T21:53:25.568688+00:00",
+  "updated_at": "2026-12-13T21:53:52.948076+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -274781,7 +274781,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "f5473c461c273e9905c7f677",
         "title": "Emmanuel Emegha breaks silence on Chelsea injury as Xabi Alonso issues update",
@@ -274829,7 +274829,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4683295869616055194",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/emmanuel-emeghas-hamstring-injury.html",
+      "scheduled_for_utc": "2026-12-13T21:55:46Z",
+      "last_blogger_status_updated_at": "2026-12-13T21:53:52.948050+00:00"
     },
     "65099f453e71f5858a427ead": {
       "event_id": "65099f453e71f5858a427ead",
