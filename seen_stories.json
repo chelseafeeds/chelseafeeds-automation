@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-14T03:18:10.423980+00:00",
+  "updated_at": "2026-12-14T03:18:59.110970+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -272368,7 +272368,7 @@
       "publisher_domains": [
         "talksport.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "5c19653cd5d0fb0a28e6e3fb",
         "title": "Mauricio Pochettino told three players who must be on Christmas wishlist including ex-Chelsea star",
@@ -272410,9 +272410,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-14T03:18:59.110970+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Mauricio Pochettino told three players who must be on Christmas wishlist including ex-Chelsea star",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
@@ -273804,7 +273804,7 @@
       "publisher_domains": [
         "espn.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "4d7230275256d8e0e31259c1",
         "title": "VAR review: Was Chelsea's Colwill pushed before Man City equalizer?",
@@ -273846,9 +273846,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-14T03:18:59.110970+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "VAR review: Was Chelsea's Colwill pushed before Man City equalizer?",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
