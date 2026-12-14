@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-14T16:03:31.607068+00:00",
+  "updated_at": "2026-12-14T16:04:03.556809+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -281012,7 +281012,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "b1d966b345f23f718907f3df",
         "title": "CFC+ has you covered this Christmas | News | Official Site - Chelsea Football Club",
@@ -281061,7 +281061,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6811361424979164477",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-confirms-cfc-will-keep-fans.html",
+      "scheduled_for_utc": "2026-12-14T16:05:55Z",
+      "last_blogger_status_updated_at": "2026-12-14T16:04:03.556787+00:00"
     },
     "71622cacd8fcfe5fb4318431": {
       "event_id": "71622cacd8fcfe5fb4318431",
