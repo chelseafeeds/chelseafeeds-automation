@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-14T02:03:41.857135+00:00",
+  "updated_at": "2026-12-14T02:04:17.150314+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -274104,7 +274104,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "8eb7f49ee9cd4bc35b050308",
         "title": "Cole Palmer’s girlfriend Olivia Holder enjoys 1am night out with pals as glam WAG shrugs off Chelsea ace’s partying",
@@ -274146,9 +274146,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-14T02:04:17.150314+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Cole Palmer’s girlfriend Olivia Holder enjoys 1am night out with pals as glam WAG shrugs off Chelsea ace’s partying",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
