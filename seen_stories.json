@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-14T01:38:29.964475+00:00",
+  "updated_at": "2026-12-14T01:38:56.122894+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -274881,7 +274881,7 @@
       "publisher_domains": [
         "skysports.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "519ca5f9b913bac98eed35c5",
         "title": "Man City miss chance to close gap on leaders Chelsea after Palace draw",
@@ -274929,7 +274929,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "210320524236719479",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-retain-wsl-lead-as-man-city.html",
+      "scheduled_for_utc": "2026-12-14T01:40:52Z",
+      "last_blogger_status_updated_at": "2026-12-14T01:38:56.122874+00:00"
     },
     "e648107f267557fdffc5f23c": {
       "event_id": "e648107f267557fdffc5f23c",
