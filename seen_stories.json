@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-14T23:08:23.914252+00:00",
+  "updated_at": "2026-12-14T23:08:52.591936+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -278691,7 +278691,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "1c48f4495d1f2d9f8f10369a",
         "title": "The huge Premier League boost Chelsea must take advantage of",
@@ -278739,7 +278739,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4663709951200800418",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-crucial-rest-window-ahead-of.html",
+      "scheduled_for_utc": "2026-12-14T23:10:45Z",
+      "last_blogger_status_updated_at": "2026-12-14T23:08:52.591915+00:00"
     },
     "446fea463d5aa0fd0990de3d": {
       "event_id": "446fea463d5aa0fd0990de3d",
