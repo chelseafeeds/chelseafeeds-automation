@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-14T17:18:34.208658+00:00",
+  "updated_at": "2026-12-14T17:19:01.938283+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -281923,7 +281923,7 @@
         "espn.co.uk",
         "espn.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "dcb0d442895c242acd3277ea",
         "title": "Wieke Kaptein signs new contract at Chelsea | News | Official Site - Chelsea Football Club",
@@ -282008,7 +282008,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2266318466085960347",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/wieke-kaptein-signs-new-contract-with.html",
+      "scheduled_for_utc": "2026-12-14T17:20:55Z",
+      "last_blogger_status_updated_at": "2026-12-14T17:19:01.938259+00:00"
     },
     "280ba4d001703a79517b444b": {
       "event_id": "280ba4d001703a79517b444b",
