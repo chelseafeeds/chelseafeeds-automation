@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-14T11:03:58.172462+00:00",
+  "updated_at": "2026-12-14T11:04:27.230794+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -279355,7 +279355,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "1f053eadc916097bd33d7468",
         "title": "Bronze thriving on added responsibility from Bompastor | News | Official Site - Chelsea Football Club",
@@ -279404,7 +279404,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1429927459269490203",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-womens-midfield-anchor-bronze.html",
+      "scheduled_for_utc": "2026-12-14T11:06:20Z",
+      "last_blogger_status_updated_at": "2026-12-14T11:04:27.230772+00:00"
     },
     "45623c469ce379727e11e848": {
       "event_id": "45623c469ce379727e11e848",
