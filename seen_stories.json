@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-14T06:13:15.263946+00:00",
+  "updated_at": "2026-12-14T06:13:36.038242+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -278213,7 +278213,7 @@
       "publisher_domains": [
         "nytimes.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "3b46ff9c4de35d5710678484",
         "title": "Chelsea and set pieces - great at attacking them, dreadful at defending them",
@@ -278261,7 +278261,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "498015335226699688",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-setpiece-paradox-attacking.html",
+      "scheduled_for_utc": "2026-12-14T06:15:32Z",
+      "last_blogger_status_updated_at": "2026-12-14T06:13:36.038216+00:00"
     },
     "1b04e4f65bdefed3ccc2aac1": {
       "event_id": "1b04e4f65bdefed3ccc2aac1",
