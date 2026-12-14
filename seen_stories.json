@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-14T19:23:30.567581+00:00",
+  "updated_at": "2026-12-14T19:24:05.365950+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -282770,7 +282770,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "5ac95910346a04924b0db7c7",
         "title": "Women’s FA Cup draw reveals Chelsea’s fourth round opponents | News | Official Site - Chelsea Football Club",
@@ -282819,7 +282819,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1821566607764815229",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-women-learn-fourthround-facup.html",
+      "scheduled_for_utc": "2026-12-14T19:25:59Z",
+      "last_blogger_status_updated_at": "2026-12-14T19:24:05.365935+00:00"
     }
   }
 }
