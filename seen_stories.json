@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-14T13:58:44.887954+00:00",
+  "updated_at": "2026-12-14T13:59:08.613601+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -280051,7 +280051,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "3af7b3acab1d72105deff428",
         "title": "Man Utd RELEGATED and incredible Chelsea resurgence as supercomputer predicts final Premier League table",
@@ -280115,7 +280115,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4254152023787058163",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/supercomputer-forecast-sparks-talk-of.html",
+      "scheduled_for_utc": "2026-12-14T14:01:04Z",
+      "last_blogger_status_updated_at": "2026-12-14T13:59:08.613581+00:00"
     },
     "42cbda8f19e7eea5ed0480c8": {
       "event_id": "42cbda8f19e7eea5ed0480c8",
