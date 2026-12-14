@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-14T13:08:28.529428+00:00",
+  "updated_at": "2026-12-14T13:08:57.638536+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -279299,7 +279299,7 @@
         "football.london",
         "weaintgotnohistory.sbnation.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "c6eef4eb82187ef5bbac3500",
         "title": "Chelsea handed crucial £58m boost with Xabi Alonso pulling star out of 'difficult situation'",
@@ -279365,7 +279365,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "619723948492923247",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-handed-crucial-58m-boost-with.html",
+      "scheduled_for_utc": "2026-12-14T13:10:50Z",
+      "last_blogger_status_updated_at": "2026-12-14T13:08:57.638511+00:00"
     },
     "1f053eadc916097bd33d7468": {
       "event_id": "1f053eadc916097bd33d7468",
