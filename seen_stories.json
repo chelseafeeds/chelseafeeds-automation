@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-14T05:48:51.071381+00:00",
+  "updated_at": "2026-12-14T05:49:13.212622+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -278273,7 +278273,7 @@
       "publisher_domains": [
         "nytimes.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "1b04e4f65bdefed3ccc2aac1",
         "title": "Chelsea are purring and have the rest of the WSL quaking",
@@ -278321,7 +278321,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1204125491063521608",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-womens-decisive-win-over-london.html",
+      "scheduled_for_utc": "2026-12-14T05:51:09Z",
+      "last_blogger_status_updated_at": "2026-12-14T05:49:13.212601+00:00"
     },
     "fd15d9d6e6b7b4b4486234e2": {
       "event_id": "fd15d9d6e6b7b4b4486234e2",
