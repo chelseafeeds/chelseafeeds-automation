@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-14T14:23:10.559254+00:00",
+  "updated_at": "2026-12-14T14:23:43.889203+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -280861,7 +280861,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "8b61417457a7bf11e987b286",
         "title": "Chelsea's road to 7,000-goal milestone | News | Official Site - Chelsea Football Club",
@@ -280910,7 +280910,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5123082949936212544",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-chase-7000goal-landmark-as-club.html",
+      "scheduled_for_utc": "2026-12-14T14:25:37Z",
+      "last_blogger_status_updated_at": "2026-12-14T14:23:43.889178+00:00"
     }
   }
 }
