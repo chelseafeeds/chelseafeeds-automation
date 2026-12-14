@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-14T23:33:21.879128+00:00",
+  "updated_at": "2026-12-14T23:33:50.977489+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -280411,7 +280411,7 @@
       "publisher_domains": [
         "football365.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "ef3d13a76571a59e15baac9e",
         "title": "Nicolas Jackson sticking it to Chelsea, Sherwood and Bayern Munich after their ‘no chance’ dig",
@@ -280459,7 +280459,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8303799762648943760",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/jacksons-nochance-saga-villa-striker.html",
+      "scheduled_for_utc": "2026-12-14T23:35:44Z",
+      "last_blogger_status_updated_at": "2026-12-14T23:33:50.977467+00:00"
     },
     "92009f72bb2236b2d611fed8": {
       "event_id": "92009f72bb2236b2d611fed8",
