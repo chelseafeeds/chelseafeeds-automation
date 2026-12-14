@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-14T11:53:21.327945+00:00",
+  "updated_at": "2026-12-14T12:17:45.050956+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -216752,9 +216752,9 @@
     },
     "c19524a2735cb340c9fbdbc1": {
       "event_id": "c19524a2735cb340c9fbdbc1",
-      "title": "Chelsea handed crucial £58m boost with Xabi Alonso pulling star out of 'difficult situation'",
+      "title": "Late drama, VAR controversy and goals aplenty: Man City-Chelsea had it all",
       "first_seen_at": "2026-12-09T13:27:50.721968+00:00",
-      "last_seen_at": "2026-12-14T11:51:02.649238+00:00",
+      "last_seen_at": "2026-12-14T12:16:04.931235+00:00",
       "last_published_at": "2026-12-14T11:36:06+00:00",
       "last_observation_count": 40,
       "publisher_domains": [
@@ -216786,16 +216786,31 @@
       "status": "published",
       "candidate_snapshot": {
         "event_id": "c19524a2735cb340c9fbdbc1",
-        "title": "Chelsea handed crucial £58m boost with Xabi Alonso pulling star out of 'difficult situation'",
+        "title": "Late drama, VAR controversy and goals aplenty: Man City-Chelsea had it all",
         "story_type": "match_report",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-14T11:36:06+00:00",
+        "published": "2026-12-13T14:01:32+00:00",
         "best_summary": "Xabi Alonso's Chelsea side have turned around their form over the last three matches and were left disappointed with a draw away at Manchester City over the weekend",
-        "representative_title": "Chelsea handed crucial £58m boost with Xabi Alonso pulling star out of 'difficult situation'",
-        "representative_url": "https://www.football.london/chelsea-fc/news/chelsea-handed-crucial-58m-boost-35051717",
-        "representative_publisher": "football.london",
+        "representative_title": "Late drama, VAR controversy and goals aplenty: Man City-Chelsea had it all",
+        "representative_url": "https://www.espn.com/soccer/story/_/id/50762439/manchester-city-chelsea-var-premier-league-reaction",
+        "representative_publisher": "espn.com",
         "representative_publisher_type": "established_domain",
         "source_observations": [
+          {
+            "title": "Late drama, VAR controversy and goals aplenty: Man City-Chelsea had it all",
+            "summary": "Man City and Chelsea can each take positives from their frenetic draw, which saw five second-half goals and VAR fall under the microscope once more.",
+            "url": "https://www.espn.com/soccer/story/_/id/50762439/manchester-city-chelsea-var-premier-league-reaction",
+            "publisher_domain": "espn.com",
+            "publisher_name_hint": null,
+            "source_feed": "ESPN Soccer",
+            "published": "2026-12-13T14:01:32+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "manchester_city",
+            "fixture_key": "",
+            "subject_key": ""
+          },
           {
             "title": "Chelsea handed crucial £58m boost with Xabi Alonso pulling star out of 'difficult situation'",
             "summary": "Xabi Alonso's Chelsea side have turned around their form over the last three matches and were left disappointed with a draw away at Manchester City over the weekend",
@@ -216813,17 +216828,20 @@
           }
         ],
         "source_urls": [
+          "https://www.espn.com/soccer/story/_/id/50762439/manchester-city-chelsea-var-premier-league-reaction",
           "https://www.football.london/chelsea-fc/news/chelsea-handed-crucial-58m-boost-35051717"
         ],
         "publisher_domains": [
+          "espn.com",
           "football.london"
         ],
         "source_feeds": [
+          "ESPN Soccer",
           "Football London Chelsea"
         ],
-        "publisher_count": 1,
-        "observation_count": 1,
-        "corroboration_status": "single_publisher_observation"
+        "publisher_count": 2,
+        "observation_count": 2,
+        "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
       "last_processed_at": "2026-12-09T14:59:58.202994+00:00",
       "last_editorial_outcome": "draft_created_unpublished",
@@ -267414,7 +267432,7 @@
       "event_id": "a2b690997bf0a68f19a29f39",
       "title": "Gary Neville's harsh criticism of Chelsea pair Cole Palmer and Morgan Rogers was RIGHT, writes KIERAN GILL - if you're going to pretend you're locked up, you should be locked in on the pitch",
       "first_seen_at": "2026-12-13T07:26:07.665953+00:00",
-      "last_seen_at": "2026-12-14T11:52:48.714877+00:00",
+      "last_seen_at": "2026-12-14T12:17:45.050956+00:00",
       "last_published_at": "2026-12-13T15:53:10+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -267447,21 +267465,6 @@
             "opponent_key": "",
             "fixture_key": "",
             "subject_key": "cole_palmer"
-          },
-          {
-            "title": "Gary Neville's harsh criticism of Chelsea pair Cole Palmer and Morgan Rogers was RIGHT, writes KIERAN GILL - if you're going to pretend you're locked up, you should be locked in on the pitch",
-            "summary": "Neville told Rogers and Palmer there is a 'fine line between confidence and arrogance' and that they have had a 'look about them in the last month like they're better than their team-mates'.",
-            "url": "https://www.dailymail.com/sport/football/article-16363549/Gary-Neville-Cole-Palmer-Morgan-Rogers-handcuffs-celebration-Chelsea.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-            "publisher_domain": "dailymail.com",
-            "publisher_name_hint": "Daily Mail Football",
-            "source_feed": "Daily Mail Football",
-            "published": "2026-12-13T15:53:10+00:00",
-            "publisher_type": "other_direct_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "general_news",
-            "opponent_key": "",
-            "fixture_key": "",
-            "subject_key": "cole_palmer"
           }
         ],
         "source_urls": [
@@ -267474,7 +267477,7 @@
           "Daily Mail Football"
         ],
         "publisher_count": 1,
-        "observation_count": 2,
+        "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
       "last_processed_at": null,
@@ -274574,7 +274577,7 @@
       "event_id": "600465686c1b7308bffc6b4c",
       "title": "Alonso: Blues hard work paid off at Manchester City | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-13T13:23:12.264336+00:00",
-      "last_seen_at": "2026-12-14T11:52:48.714877+00:00",
+      "last_seen_at": "2026-12-14T12:17:45.050956+00:00",
       "last_published_at": "2026-12-13T13:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -274697,7 +274700,7 @@
       "event_id": "f5473c461c273e9905c7f677",
       "title": "Emmanuel Emegha breaks silence on Chelsea injury as Xabi Alonso issues update",
       "first_seen_at": "2026-12-13T14:11:15.059952+00:00",
-      "last_seen_at": "2026-12-14T11:52:48.714877+00:00",
+      "last_seen_at": "2026-12-14T12:17:45.050956+00:00",
       "last_published_at": "2026-12-13T14:03:27+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -275535,7 +275538,7 @@
       "event_id": "e2668d0e5a76d854c7f3892b",
       "title": "Romeo Lavia praises Chelsea character after Man City display | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-13T15:28:25.243338+00:00",
-      "last_seen_at": "2026-12-14T11:52:48.714877+00:00",
+      "last_seen_at": "2026-12-14T12:17:45.050956+00:00",
       "last_published_at": "2026-12-13T15:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -276595,7 +276598,7 @@
       "event_id": "2b1b0d75256e8666bd4ff54f",
       "title": "Liverpool held 0-0 by Leeds as winless run reaches three games before Chelsea host Villa",
       "first_seen_at": "2026-12-13T17:16:11.410161+00:00",
-      "last_seen_at": "2026-12-14T11:51:02.649238+00:00",
+      "last_seen_at": "2026-12-14T12:16:04.931235+00:00",
       "last_published_at": "2026-12-13T15:18:35+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -276997,7 +277000,7 @@
       "event_id": "202be1cf7d93251ea26da969",
       "title": "Alyssa Thompson: Being a Chelsea player is an honour | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-13T18:08:09.214716+00:00",
-      "last_seen_at": "2026-12-14T11:52:48.714877+00:00",
+      "last_seen_at": "2026-12-14T12:17:45.050956+00:00",
       "last_published_at": "2026-12-13T17:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -277060,7 +277063,7 @@
       "event_id": "059824322399f0d26d24ff6a",
       "title": "Attacker voted Star of the Match against London City Lionesses! | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-13T18:32:47.085989+00:00",
-      "last_seen_at": "2026-12-14T11:52:48.714877+00:00",
+      "last_seen_at": "2026-12-14T12:17:45.050956+00:00",
       "last_published_at": "2026-12-13T15:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -278293,7 +278296,7 @@
       "event_id": "1b04e4f65bdefed3ccc2aac1",
       "title": "Chelsea are purring and have the rest of the WSL quaking",
       "first_seen_at": "2026-12-14T05:21:08.928617+00:00",
-      "last_seen_at": "2026-12-14T11:52:48.714877+00:00",
+      "last_seen_at": "2026-12-14T12:17:45.050956+00:00",
       "last_published_at": "2026-12-14T05:19:30+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -278418,7 +278421,7 @@
       "event_id": "cb30b7e2eea13db523cce846",
       "title": "Paul Merson explains why Nicolas Jackson struggled at Chelsea",
       "first_seen_at": "2026-12-14T05:46:09.357267+00:00",
-      "last_seen_at": "2026-12-14T11:51:02.649238+00:00",
+      "last_seen_at": "2026-12-14T12:16:04.931235+00:00",
       "last_published_at": "2026-12-14T05:38:37+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -278478,7 +278481,7 @@
       "event_id": "a4c98a42a6c82fadbec0f59d",
       "title": "The Score: Arsenal’s new groove, Chelsea’s Mr Fumble and Newcastle’s great oddity",
       "first_seen_at": "2026-12-14T06:11:05.859632+00:00",
-      "last_seen_at": "2026-12-14T11:52:48.714877+00:00",
+      "last_seen_at": "2026-12-14T12:17:45.050956+00:00",
       "last_published_at": "2026-12-14T06:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -278598,7 +278601,7 @@
       "event_id": "801394d48b21de59b9ffcd82",
       "title": "Chelsea injury update: Moises Caicedo, Joao Pedro, Emmanuel Emegha latest news and return dates",
       "first_seen_at": "2026-12-14T06:38:07.191813+00:00",
-      "last_seen_at": "2026-12-14T11:52:48.714877+00:00",
+      "last_seen_at": "2026-12-14T12:17:45.050956+00:00",
       "last_published_at": "2026-12-14T06:15:51+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -278682,7 +278685,7 @@
       "event_id": "1c48f4495d1f2d9f8f10369a",
       "title": "The huge Premier League boost Chelsea must take advantage of",
       "first_seen_at": "2026-12-14T07:16:00.788725+00:00",
-      "last_seen_at": "2026-12-14T11:52:48.714877+00:00",
+      "last_seen_at": "2026-12-14T12:17:45.050956+00:00",
       "last_published_at": "2026-12-14T07:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -278926,7 +278929,7 @@
       "event_id": "d2e832cb97583963c012e363",
       "title": "Transfer news LIVE: Arsenal get Nusa boost, Vinicius Jr twist; Osimhen to Man Utd; Chelsea, Liverpool latest",
       "first_seen_at": "2026-12-14T08:06:08.275292+00:00",
-      "last_seen_at": "2026-12-14T11:52:48.714877+00:00",
+      "last_seen_at": "2026-12-14T12:17:45.050956+00:00",
       "last_published_at": "2026-12-14T11:30:58+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -279044,9 +279047,9 @@
     },
     "f7fc35e085372deb517136d7": {
       "event_id": "f7fc35e085372deb517136d7",
-      "title": "Chavarria confident Blues hard work is starting to pay off | News | Official Site - Chelsea Football Club",
+      "title": "Chavarria confident Blues' hard work is starting to pay off | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-14T08:07:50.315807+00:00",
-      "last_seen_at": "2026-12-14T11:52:48.714877+00:00",
+      "last_seen_at": "2026-12-14T12:17:45.050956+00:00",
       "last_published_at": "2026-12-14T08:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -279055,19 +279058,19 @@
       "status": "rejected_quality_gate",
       "candidate_snapshot": {
         "event_id": "f7fc35e085372deb517136d7",
-        "title": "Chavarria confident Blues hard work is starting to pay off | News | Official Site - Chelsea Football Club",
+        "title": "Chavarria confident Blues' hard work is starting to pay off | News | Official Site - Chelsea Football Club",
         "story_type": "general_news",
         "team_scope": "mens_first_team_or_club",
         "published": "2026-12-14T08:00:00+00:00",
-        "best_summary": "Chavarria confident Blues hard work is starting to pay off | News | Official Site Chelsea Football Club",
-        "representative_title": "Chavarria confident Blues hard work is starting to pay off | News | Official Site - Chelsea Football Club",
+        "best_summary": "Chavarria confident Blues' hard work is starting to pay off | News | Official Site Chelsea Football Club",
+        "representative_title": "Chavarria confident Blues' hard work is starting to pay off | News | Official Site - Chelsea Football Club",
         "representative_url": "https://www.chelseafc.com/en/news/article/chavarria-confident-blues-hard-work-is-starting-to-pay-off",
         "representative_publisher": "chelseafc.com",
         "representative_publisher_type": "official_domain",
         "source_observations": [
           {
-            "title": "Chavarria confident Blues hard work is starting to pay off | News | Official Site - Chelsea Football Club",
-            "summary": "Chavarria confident Blues hard work is starting to pay off | News | Official Site Chelsea Football Club",
+            "title": "Chavarria confident Blues' hard work is starting to pay off | News | Official Site - Chelsea Football Club",
+            "summary": "Chavarria confident Blues' hard work is starting to pay off | News | Official Site Chelsea Football Club",
             "url": "https://www.chelseafc.com/en/news/article/chavarria-confident-blues-hard-work-is-starting-to-pay-off",
             "publisher_domain": "chelseafc.com",
             "publisher_name_hint": "Chelsea Football Club",
@@ -279109,7 +279112,7 @@
       "event_id": "5c10b5c9f399b4b99165129f",
       "title": "Transfer news LIVE: Arsenal get Nusa boost, Vinicius Jr twist; Osimhen to Man Utd; Chelsea, Liverpool latest",
       "first_seen_at": "2026-12-14T08:33:01.617556+00:00",
-      "last_seen_at": "2026-12-14T11:52:48.714877+00:00",
+      "last_seen_at": "2026-12-14T12:17:45.050956+00:00",
       "last_published_at": "2026-12-14T03:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -279229,7 +279232,7 @@
       "event_id": "122a525f6b0fa083ae5fc1e8",
       "title": "Chelsea cannot make £100m Alex Scott mistake, Bournemouth are hiding secret",
       "first_seen_at": "2026-12-14T09:46:06.027970+00:00",
-      "last_seen_at": "2026-12-14T11:52:48.714877+00:00",
+      "last_seen_at": "2026-12-14T12:16:04.931235+00:00",
       "last_published_at": "2026-12-14T09:17:23+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -279239,10 +279242,10 @@
       "candidate_snapshot": {
         "event_id": "122a525f6b0fa083ae5fc1e8",
         "title": "Chelsea cannot make £100m Alex Scott mistake, Bournemouth are hiding secret",
-        "story_type": "transfer_rumour",
+        "story_type": "general_news",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-14T01:17:00+00:00",
-        "best_summary": "Chelsea are thought to be the front-runners in the race to sign Bournemouth midfielder Alex Scott in January. The midfielder is expected to leave the Cherries i ...",
+        "published": "2026-12-14T09:17:23+00:00",
+        "best_summary": "",
         "representative_title": "Chelsea cannot make £100m Alex Scott mistake, Bournemouth are hiding secret",
         "representative_url": "https://www.footballinsider247.com/chelsea/chelsea-cannot-make-100m-alex-scott-mistake-bournemouth-are-hiding-secret",
         "representative_publisher": "footballinsider247.com",
@@ -279250,15 +279253,15 @@
         "source_observations": [
           {
             "title": "Chelsea cannot make £100m Alex Scott mistake, Bournemouth are hiding secret",
-            "summary": "Chelsea are thought to be the front-runners in the race to sign Bournemouth midfielder Alex Scott in January. The midfielder is expected to leave the Cherries i ...",
+            "summary": "",
             "url": "https://www.footballinsider247.com/chelsea/chelsea-cannot-make-100m-alex-scott-mistake-bournemouth-are-hiding-secret",
             "publisher_domain": "footballinsider247.com",
-            "publisher_name_hint": "footballinsider247.com",
-            "source_feed": "Bing News discovery: Chelsea transfer news",
-            "published": "2026-12-14T01:17:00+00:00",
+            "publisher_name_hint": null,
+            "source_feed": "Football Insider",
+            "published": "2026-12-14T09:17:23+00:00",
             "publisher_type": "established_domain",
             "team_scope": "mens_first_team_or_club",
-            "story_type": "transfer_rumour",
+            "story_type": "general_news",
             "opponent_key": "",
             "fixture_key": "",
             "subject_key": ""
@@ -279271,7 +279274,7 @@
           "footballinsider247.com"
         ],
         "source_feeds": [
-          "Bing News discovery: Chelsea transfer news"
+          "Football Insider"
         ],
         "publisher_count": 1,
         "observation_count": 1,
@@ -279289,7 +279292,7 @@
       "event_id": "c6eef4eb82187ef5bbac3500",
       "title": "Chelsea handed crucial £58m boost with Xabi Alonso pulling star out of 'difficult situation'",
       "first_seen_at": "2026-12-14T09:47:56.479775+00:00",
-      "last_seen_at": "2026-12-14T11:52:48.714877+00:00",
+      "last_seen_at": "2026-12-14T12:17:45.050956+00:00",
       "last_published_at": "2026-12-14T06:35:28+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -279368,7 +279371,7 @@
       "event_id": "1f053eadc916097bd33d7468",
       "title": "Bronze thriving on added responsibility from Bompastor | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-14T10:13:00.009249+00:00",
-      "last_seen_at": "2026-12-14T11:52:48.714877+00:00",
+      "last_seen_at": "2026-12-14T12:17:45.050956+00:00",
       "last_published_at": "2026-12-14T10:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -279494,7 +279497,7 @@
       "event_id": "ab8b98d86d1885e07d427fff",
       "title": "Ref Watch: Incidents from Man City-Chelsea thriller analysed LIVE!",
       "first_seen_at": "2026-12-14T11:01:11.691672+00:00",
-      "last_seen_at": "2026-12-14T11:51:02.649238+00:00",
+      "last_seen_at": "2026-12-14T12:16:04.931235+00:00",
       "last_published_at": "2026-12-14T10:55:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -279554,7 +279557,7 @@
       "event_id": "89cb636f01354c2a499dc7eb",
       "title": "Ref Watch: Incidents from Man City-Chelsea thriller analysed LIVE!",
       "first_seen_at": "2026-12-14T11:01:11.691672+00:00",
-      "last_seen_at": "2026-12-14T11:51:02.649238+00:00",
+      "last_seen_at": "2026-12-14T12:16:04.931235+00:00",
       "last_published_at": "2026-12-14T10:55:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -279614,7 +279617,7 @@
       "event_id": "3a53cc2d464cbcea1768882a",
       "title": "Ref Watch: Incidents from Man City-Chelsea thriller analysed LIVE!",
       "first_seen_at": "2026-12-14T11:01:11.691672+00:00",
-      "last_seen_at": "2026-12-14T11:52:48.714877+00:00",
+      "last_seen_at": "2026-12-14T12:17:45.050956+00:00",
       "last_published_at": "2026-12-14T10:55:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -279734,7 +279737,7 @@
       "event_id": "3c67ebdb3d598171ec3b4d4c",
       "title": "Chelsea disagreement as verdicts reached on three Man City VAR controversies",
       "first_seen_at": "2026-12-14T11:51:02.649238+00:00",
-      "last_seen_at": "2026-12-14T11:52:48.714877+00:00",
+      "last_seen_at": "2026-12-14T12:17:45.050956+00:00",
       "last_published_at": "2026-12-14T11:33:12+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -279777,6 +279780,127 @@
         ],
         "source_feeds": [
           "Football London Chelsea"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "97c5afb11bce3d452e3042ba": {
+      "event_id": "97c5afb11bce3d452e3042ba",
+      "title": "Chelsea disagreement as verdicts reached on three Man City VAR controversies",
+      "first_seen_at": "2026-12-14T12:17:45.050956+00:00",
+      "last_seen_at": "2026-12-14T12:17:45.050956+00:00",
+      "last_published_at": "2026-12-14T03:39:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "msn.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "97c5afb11bce3d452e3042ba",
+        "title": "Chelsea disagreement as verdicts reached on three Man City VAR controversies",
+        "story_type": "opinion_analysis",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-14T03:39:00+00:00",
+        "best_summary": "Referee Sam Barrott and VAR official Paul Tierney were scrutinised during Chelsea's thrilling 3-3 draw with Manchester City on Saturday ...",
+        "representative_title": "Chelsea disagreement as verdicts reached on three Man City VAR controversies",
+        "representative_url": "https://www.msn.com/en-gb/news/other/chelsea-disagreement-as-verdicts-reached-on-three-man-city-var-controversies/ar-AA2jvLEl",
+        "representative_publisher": "msn.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Chelsea disagreement as verdicts reached on three Man City VAR controversies",
+            "summary": "Referee Sam Barrott and VAR official Paul Tierney were scrutinised during Chelsea's thrilling 3-3 draw with Manchester City on Saturday ...",
+            "url": "https://www.msn.com/en-gb/news/other/chelsea-disagreement-as-verdicts-reached-on-three-man-city-var-controversies/ar-AA2jvLEl",
+            "publisher_domain": "msn.com",
+            "publisher_name_hint": "msn.com",
+            "source_feed": "Bing News discovery: \"Chelsea FC\" latest",
+            "published": "2026-12-14T03:39:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "opinion_analysis",
+            "opponent_key": "manchester_city",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.msn.com/en-gb/news/other/chelsea-disagreement-as-verdicts-reached-on-three-man-city-var-controversies/ar-AA2jvLEl"
+        ],
+        "publisher_domains": [
+          "msn.com"
+        ],
+        "source_feeds": [
+          "Bing News discovery: \"Chelsea FC\" latest"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "3e066c03ae0cf89f60da8c93": {
+      "event_id": "3e066c03ae0cf89f60da8c93",
+      "title": "Chelsea Diary: Women's European trip, Brighton clash and Aston Villa build-up | News | Official Site - Chelsea Football Club",
+      "first_seen_at": "2026-12-14T12:17:45.050956+00:00",
+      "last_seen_at": "2026-12-14T12:17:45.050956+00:00",
+      "last_published_at": "2026-12-14T11:55:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "chelseafc.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "3e066c03ae0cf89f60da8c93",
+        "title": "Chelsea Diary: Women's European trip, Brighton clash and Aston Villa build-up | News | Official Site - Chelsea Football Club",
+        "story_type": "general_news",
+        "team_scope": "chelsea_women",
+        "published": "2026-12-14T11:55:00+00:00",
+        "best_summary": "Chelsea Diary: Women's European trip, Brighton clash and Aston Villa build-up | News | Official Site Chelsea Football Club",
+        "representative_title": "Chelsea Diary: Women's European trip, Brighton clash and Aston Villa build-up | News | Official Site - Chelsea Football Club",
+        "representative_url": "https://www.chelseafc.com/en/news/article/chelsea-diary-womens-european-trip-brighton-clash-and-aston-villa-build-up",
+        "representative_publisher": "chelseafc.com",
+        "representative_publisher_type": "official_domain",
+        "source_observations": [
+          {
+            "title": "Chelsea Diary: Women's European trip, Brighton clash and Aston Villa build-up | News | Official Site - Chelsea Football Club",
+            "summary": "Chelsea Diary: Women's European trip, Brighton clash and Aston Villa build-up | News | Official Site Chelsea Football Club",
+            "url": "https://www.chelseafc.com/en/news/article/chelsea-diary-womens-european-trip-brighton-clash-and-aston-villa-build-up",
+            "publisher_domain": "chelseafc.com",
+            "publisher_name_hint": "Chelsea Football Club",
+            "source_feed": "Google News official-source discovery",
+            "published": "2026-12-14T11:55:00+00:00",
+            "publisher_type": "official_domain",
+            "team_scope": "chelsea_women",
+            "story_type": "general_news",
+            "opponent_key": "aston_villa",
+            "fixture_key": "",
+            "subject_key": "",
+            "discovery_timestamp_source": "Google News RSS; discovery only"
+          }
+        ],
+        "source_urls": [
+          "https://www.chelseafc.com/en/news/article/chelsea-diary-womens-european-trip-brighton-clash-and-aston-villa-build-up"
+        ],
+        "publisher_domains": [
+          "chelseafc.com"
+        ],
+        "source_feeds": [
+          "Google News official-source discovery"
         ],
         "publisher_count": 1,
         "observation_count": 1,
