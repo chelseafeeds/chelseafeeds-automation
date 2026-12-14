@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-14T08:58:20.674887+00:00",
+  "updated_at": "2026-12-14T08:58:44.633757+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -278749,7 +278749,7 @@
         "msn.com",
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "446fea463d5aa0fd0990de3d",
         "title": "Chelsea injury update: Moises Caicedo, Joao Pedro, Emmanuel Emegha latest news and return dates",
@@ -278831,7 +278831,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3369839553659407087",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-injury-update-reece-james-knee.html",
+      "scheduled_for_utc": "2026-12-14T09:00:40Z",
+      "last_blogger_status_updated_at": "2026-12-14T08:58:44.633732+00:00"
     },
     "946cdf6571f2f54c8bb0fbf5": {
       "event_id": "946cdf6571f2f54c8bb0fbf5",
