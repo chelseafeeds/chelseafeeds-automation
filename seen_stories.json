@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-14T23:32:39.922213+00:00",
+  "updated_at": "2026-12-14T23:33:21.879128+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -280411,7 +280411,7 @@
       "publisher_domains": [
         "football365.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "ef3d13a76571a59e15baac9e",
         "title": "Nicolas Jackson sticking it to Chelsea, Sherwood and Bayern Munich after their ‘no chance’ dig",
@@ -280453,9 +280453,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-14T23:33:21.879128+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Nicolas Jackson sticking it to Chelsea, Sherwood and Bayern Munich after their ‘no chance’ dig",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
