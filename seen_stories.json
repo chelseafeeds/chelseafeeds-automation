@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-14T06:13:36.038242+00:00",
+  "updated_at": "2026-12-14T06:38:07.191813+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -211329,7 +211329,7 @@
       "event_id": "f2479e9d980d95f5eee7a79a",
       "title": "Chelsea ‘utterly staggering’ problem exposed vs Man City amid real reason for Arsenal poor form",
       "first_seen_at": "2026-12-08T23:06:41.490541+00:00",
-      "last_seen_at": "2026-12-14T06:11:05.859632+00:00",
+      "last_seen_at": "2026-12-14T06:36:15.237708+00:00",
       "last_published_at": "2026-12-13T10:10:25+00:00",
       "last_observation_count": 4,
       "publisher_domains": [
@@ -216754,7 +216754,7 @@
       "event_id": "c19524a2735cb340c9fbdbc1",
       "title": "Chelsea duo Cole Palmer and Morgan Rogers force Gary Neville into U-turn live on Sky Sports",
       "first_seen_at": "2026-12-09T13:27:50.721968+00:00",
-      "last_seen_at": "2026-12-14T06:11:05.859632+00:00",
+      "last_seen_at": "2026-12-14T06:36:15.237708+00:00",
       "last_published_at": "2026-12-13T09:32:47+00:00",
       "last_observation_count": 40,
       "publisher_domains": [
@@ -216797,6 +216797,21 @@
         "representative_publisher_type": "established_domain",
         "source_observations": [
           {
+            "title": "Late drama, VAR controversy and goals aplenty: Man City-Chelsea had it all",
+            "summary": "Man City and Chelsea can each take positives from their frenetic draw, which saw five second-half goals and VAR fall under the microscope once more.",
+            "url": "https://www.espn.com/soccer/story/_/id/50762439/manchester-city-chelsea-var-premier-league-reaction",
+            "publisher_domain": "espn.com",
+            "publisher_name_hint": null,
+            "source_feed": "ESPN Soccer",
+            "published": "2026-12-13T14:01:32+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "manchester_city",
+            "fixture_key": "",
+            "subject_key": ""
+          },
+          {
             "title": "Chelsea duo Cole Palmer and Morgan Rogers force Gary Neville into U-turn live on Sky Sports",
             "summary": "Cole Palmer and Morgan Rogers ended a turbulent week off the pitch, by starring on it, with both Chelsea stars scoring during the thrilling six-goal draw with Manchester City",
             "url": "https://www.mirror.co.uk/sport/football/news/cole-palmer-morgan-rogers-neville-37972782",
@@ -216813,17 +216828,20 @@
           }
         ],
         "source_urls": [
+          "https://www.espn.com/soccer/story/_/id/50762439/manchester-city-chelsea-var-premier-league-reaction",
           "https://www.mirror.co.uk/sport/football/news/cole-palmer-morgan-rogers-neville-37972782"
         ],
         "publisher_domains": [
+          "espn.com",
           "mirror.co.uk"
         ],
         "source_feeds": [
+          "ESPN Soccer",
           "The Mirror Football"
         ],
-        "publisher_count": 1,
-        "observation_count": 1,
-        "corroboration_status": "single_publisher_observation"
+        "publisher_count": 2,
+        "observation_count": 2,
+        "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
       "last_processed_at": "2026-12-09T14:59:58.202994+00:00",
       "last_editorial_outcome": "draft_created_unpublished",
@@ -238087,10 +238105,10 @@
     },
     "316778bff4bd22b7f8640c29": {
       "event_id": "316778bff4bd22b7f8640c29",
-      "title": "'A big blow for everyone' - Xabi Alonso reveals Chelsea concern over Emmanuel Emegha as in-form striker awaits scans after 3-3 Man City draw",
+      "title": "Chelsea injury update: Moises Caicedo, Joao Pedro, Emmanuel Emegha latest news and return dates",
       "first_seen_at": "2026-12-11T17:43:48.150889+00:00",
-      "last_seen_at": "2026-12-12T22:01:18.328184+00:00",
-      "last_published_at": "2026-12-12T21:44:00+00:00",
+      "last_seen_at": "2026-12-14T06:36:15.237708+00:00",
+      "last_published_at": "2026-12-14T06:15:51+00:00",
       "last_observation_count": 5,
       "publisher_domains": [
         "football.london",
@@ -238103,25 +238121,25 @@
       "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "316778bff4bd22b7f8640c29",
-        "title": "'A big blow for everyone' - Xabi Alonso reveals Chelsea concern over Emmanuel Emegha as in-form striker awaits scans after 3-3 Man City draw",
+        "title": "Chelsea injury update: Moises Caicedo, Joao Pedro, Emmanuel Emegha latest news and return dates",
         "story_type": "injury_update",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-12T21:44:00+00:00",
-        "best_summary": "Xabi Alonso has admitted Emmanuel Emegha's injury is \"a big blow for everyone\" at Chelsea, with the striker set for tests after limping off in the first half of the 3-3 draw at Manchester City. The forward had been in fine form, scoring four goals in his previous five games, and the Blues are already without Joao Pedro as he recovers from a hamstring problem.",
-        "representative_title": "'A big blow for everyone' - Xabi Alonso reveals Chelsea concern over Emmanuel Emegha as in-form striker awaits scans after 3-3 Man City draw",
-        "representative_url": "https://sports.yahoo.com/soccer/articles/big-blow-everyone-xabi-alonso-214400047.html",
-        "representative_publisher": "sports.yahoo.com",
-        "representative_publisher_type": "other_direct_domain",
+        "published": "2026-12-14T06:15:51+00:00",
+        "best_summary": "Two star performers forced off during Man City draw",
+        "representative_title": "Chelsea injury update: Moises Caicedo, Joao Pedro, Emmanuel Emegha latest news and return dates",
+        "representative_url": "https://www.standard.co.uk/sport/football/chelsea-fc-injury-update-caicedo-joao-pedro-emegha-james-latest-news-return-dates-b1308790.html",
+        "representative_publisher": "standard.co.uk",
+        "representative_publisher_type": "established_domain",
         "source_observations": [
           {
-            "title": "'A big blow for everyone' - Xabi Alonso reveals Chelsea concern over Emmanuel Emegha as in-form striker awaits scans after 3-3 Man City draw",
-            "summary": "Xabi Alonso has admitted Emmanuel Emegha's injury is \"a big blow for everyone\" at Chelsea, with the striker set for tests after limping off in the first half of the 3-3 draw at Manchester City. The forward had been in fine form, scoring four goals in his previous five games, and the Blues are already without Joao Pedro as he recovers from a hamstring problem.",
-            "url": "https://sports.yahoo.com/soccer/articles/big-blow-everyone-xabi-alonso-214400047.html",
-            "publisher_domain": "sports.yahoo.com",
-            "publisher_name_hint": "GOAL.com",
-            "source_feed": "Yahoo Sports",
-            "published": "2026-12-12T21:44:00+00:00",
-            "publisher_type": "other_direct_domain",
+            "title": "Chelsea injury update: Moises Caicedo, Joao Pedro, Emmanuel Emegha latest news and return dates",
+            "summary": "Two star performers forced off during Man City draw",
+            "url": "https://www.standard.co.uk/sport/football/chelsea-fc-injury-update-caicedo-joao-pedro-emegha-james-latest-news-return-dates-b1308790.html",
+            "publisher_domain": "standard.co.uk",
+            "publisher_name_hint": null,
+            "source_feed": "Evening Standard Sport",
+            "published": "2026-12-14T06:15:51+00:00",
+            "publisher_type": "established_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "injury_update",
             "opponent_key": "manchester_city",
@@ -238130,13 +238148,13 @@
           }
         ],
         "source_urls": [
-          "https://sports.yahoo.com/soccer/articles/big-blow-everyone-xabi-alonso-214400047.html"
+          "https://www.standard.co.uk/sport/football/chelsea-fc-injury-update-caicedo-joao-pedro-emegha-james-latest-news-return-dates-b1308790.html"
         ],
         "publisher_domains": [
-          "sports.yahoo.com"
+          "standard.co.uk"
         ],
         "source_feeds": [
-          "Yahoo Sports"
+          "Evening Standard Sport"
         ],
         "publisher_count": 1,
         "observation_count": 1,
@@ -256480,7 +256498,7 @@
       "event_id": "8c20e36eee295118873c658f",
       "title": "Cole Palmer's pointed message, Joao Pedro injury boost and a huge Chelsea week for Xabi Alonso",
       "first_seen_at": "2026-12-12T17:47:37.599376+00:00",
-      "last_seen_at": "2026-12-14T06:11:05.859632+00:00",
+      "last_seen_at": "2026-12-14T06:36:15.237708+00:00",
       "last_published_at": "2026-12-13T07:00:00+00:00",
       "last_observation_count": 4,
       "publisher_domains": [
@@ -267414,7 +267432,7 @@
       "event_id": "a2b690997bf0a68f19a29f39",
       "title": "Gary Neville's harsh criticism of Chelsea pair Cole Palmer and Morgan Rogers was RIGHT, writes KIERAN GILL - if you're going to pretend you're locked up, you should be locked in on the pitch",
       "first_seen_at": "2026-12-13T07:26:07.665953+00:00",
-      "last_seen_at": "2026-12-14T06:12:44.503431+00:00",
+      "last_seen_at": "2026-12-14T06:38:07.191813+00:00",
       "last_published_at": "2026-12-13T15:53:10+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -268178,7 +268196,7 @@
       "event_id": "ed25a071f0c812e6851f9694",
       "title": "Gary Neville makes huge Arsenal prediction after Man City draw vs Chelsea – ‘not massively special’",
       "first_seen_at": "2026-12-13T07:51:02.987748+00:00",
-      "last_seen_at": "2026-12-14T06:11:05.859632+00:00",
+      "last_seen_at": "2026-12-14T06:36:15.237708+00:00",
       "last_published_at": "2026-12-13T07:47:21+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -271464,7 +271482,7 @@
       "event_id": "e0834c7a2734185165fb04a3",
       "title": "Cole Palmer's pointed message, Joao Pedro injury boost and a huge Chelsea week for Xabi Alonso",
       "first_seen_at": "2026-12-13T09:37:46.769495+00:00",
-      "last_seen_at": "2026-12-14T06:12:44.503431+00:00",
+      "last_seen_at": "2026-12-14T06:38:07.191813+00:00",
       "last_published_at": "2026-12-13T07:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -271529,7 +271547,7 @@
       "event_id": "5e0dd0cf91bc9bacf65b713d",
       "title": "Revealed: Your Player of the Match against Manchester City! | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-13T09:37:46.769495+00:00",
-      "last_seen_at": "2026-12-14T06:12:44.503431+00:00",
+      "last_seen_at": "2026-12-14T06:38:07.191813+00:00",
       "last_published_at": "2026-12-13T09:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -272106,7 +272124,7 @@
       "event_id": "1d601c20656d0bb0e6fbe45b",
       "title": "Transfer news LIVE: Arsenal make Yildiz enquiry, Nusa move; new Man Utd target; Chelsea, Liverpool latest",
       "first_seen_at": "2026-12-13T10:26:13.014721+00:00",
-      "last_seen_at": "2026-12-14T06:12:44.503431+00:00",
+      "last_seen_at": "2026-12-14T06:38:07.191813+00:00",
       "last_published_at": "2026-12-13T13:23:23+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -272229,7 +272247,7 @@
       "event_id": "7aee752276dd0f06869792ec",
       "title": "Transfer news LIVE: Arsenal make Yildiz enquiry, Nusa move; new Man Utd target; Chelsea, Liverpool latest",
       "first_seen_at": "2026-12-13T10:28:05.080336+00:00",
-      "last_seen_at": "2026-12-14T06:12:44.503431+00:00",
+      "last_seen_at": "2026-12-14T06:38:07.191813+00:00",
       "last_published_at": "2026-12-13T14:45:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -272291,7 +272309,7 @@
       "event_id": "cf796c562bf554629218d264",
       "title": "Bronze: We finally got the goals we deserved | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-13T10:28:05.080336+00:00",
-      "last_seen_at": "2026-12-14T06:12:44.503431+00:00",
+      "last_seen_at": "2026-12-14T06:38:07.191813+00:00",
       "last_published_at": "2026-12-13T10:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -272354,7 +272372,7 @@
       "event_id": "5c19653cd5d0fb0a28e6e3fb",
       "title": "Mauricio Pochettino told three players who must be on Christmas wishlist including ex-Chelsea star",
       "first_seen_at": "2026-12-13T10:51:03.963385+00:00",
-      "last_seen_at": "2026-12-14T06:12:44.503431+00:00",
+      "last_seen_at": "2026-12-14T06:38:07.191813+00:00",
       "last_published_at": "2026-12-13T10:34:08+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -272895,7 +272913,7 @@
       "event_id": "3ed3f4aed855ca9b406f05a4",
       "title": "Chelsea's next five fixtures compared with Liverpool and Brighton as top-four race intensifies",
       "first_seen_at": "2026-12-13T11:16:09.696331+00:00",
-      "last_seen_at": "2026-12-14T06:12:44.503431+00:00",
+      "last_seen_at": "2026-12-14T06:38:07.191813+00:00",
       "last_published_at": "2026-12-13T11:00:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -273020,7 +273038,7 @@
       "event_id": "124ae6285809c304492a62df",
       "title": "Chelsea's Jordan Henderson rapped for speeding on his way to a Premier League match in £126,000 Range Rover... just days after England team-mate Jordan Pickford was hit with £86,000 fine for careless driving",
       "first_seen_at": "2026-12-13T11:41:12.809181+00:00",
-      "last_seen_at": "2026-12-14T06:12:44.503431+00:00",
+      "last_seen_at": "2026-12-14T06:38:07.191813+00:00",
       "last_published_at": "2026-12-13T12:02:15+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -274574,7 +274592,7 @@
       "event_id": "600465686c1b7308bffc6b4c",
       "title": "Alonso: Blues hard work paid off at Manchester City | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-13T13:23:12.264336+00:00",
-      "last_seen_at": "2026-12-14T06:12:44.503431+00:00",
+      "last_seen_at": "2026-12-14T06:38:07.191813+00:00",
       "last_published_at": "2026-12-13T13:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -274697,7 +274715,7 @@
       "event_id": "f5473c461c273e9905c7f677",
       "title": "Emmanuel Emegha breaks silence on Chelsea injury as Xabi Alonso issues update",
       "first_seen_at": "2026-12-13T14:11:15.059952+00:00",
-      "last_seen_at": "2026-12-14T06:12:44.503431+00:00",
+      "last_seen_at": "2026-12-14T06:38:07.191813+00:00",
       "last_published_at": "2026-12-13T14:03:27+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -275535,7 +275553,7 @@
       "event_id": "e2668d0e5a76d854c7f3892b",
       "title": "Romeo Lavia praises Chelsea character after Man City display | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-13T15:28:25.243338+00:00",
-      "last_seen_at": "2026-12-14T06:12:44.503431+00:00",
+      "last_seen_at": "2026-12-14T06:38:07.191813+00:00",
       "last_published_at": "2026-12-13T15:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -276098,7 +276116,7 @@
       "event_id": "5fa49b5d85e3ac0ec9bc2f11",
       "title": "Chelsea Cobham Next Gen vs Wolves U21: How to watch it live | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-13T15:53:04.656666+00:00",
-      "last_seen_at": "2026-12-14T06:12:44.503431+00:00",
+      "last_seen_at": "2026-12-14T06:38:07.191813+00:00",
       "last_published_at": "2026-12-13T12:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -276595,7 +276613,7 @@
       "event_id": "2b1b0d75256e8666bd4ff54f",
       "title": "Liverpool held 0-0 by Leeds as winless run reaches three games before Chelsea host Villa",
       "first_seen_at": "2026-12-13T17:16:11.410161+00:00",
-      "last_seen_at": "2026-12-14T06:11:05.859632+00:00",
+      "last_seen_at": "2026-12-14T06:36:15.237708+00:00",
       "last_published_at": "2026-12-13T15:18:35+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -276997,7 +277015,7 @@
       "event_id": "202be1cf7d93251ea26da969",
       "title": "Alyssa Thompson: Being a Chelsea player is an honour | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-13T18:08:09.214716+00:00",
-      "last_seen_at": "2026-12-14T06:12:44.503431+00:00",
+      "last_seen_at": "2026-12-14T06:38:07.191813+00:00",
       "last_published_at": "2026-12-13T17:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -277060,7 +277078,7 @@
       "event_id": "059824322399f0d26d24ff6a",
       "title": "Attacker voted Star of the Match against London City Lionesses! | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-13T18:32:47.085989+00:00",
-      "last_seen_at": "2026-12-14T06:12:44.503431+00:00",
+      "last_seen_at": "2026-12-14T06:38:07.191813+00:00",
       "last_published_at": "2026-12-13T15:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -277962,7 +277980,7 @@
       "event_id": "795a041e5684d1477c8492d5",
       "title": "Transfer rumors, news: Chelsea eye Como's Ramón to strengthen back line",
       "first_seen_at": "2026-12-13T23:32:43.634484+00:00",
-      "last_seen_at": "2026-12-14T05:48:16.501740+00:00",
+      "last_seen_at": "2026-12-14T06:38:07.191813+00:00",
       "last_published_at": "2026-12-13T11:58:40+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -278022,7 +278040,7 @@
       "event_id": "6251ca3df11bc057c80ca45e",
       "title": "Chelsea duo Cole Palmer and Morgan Rogers force Gary Neville into U-turn live on Sky Sports",
       "first_seen_at": "2026-12-13T23:58:02.839156+00:00",
-      "last_seen_at": "2026-12-14T06:12:44.503431+00:00",
+      "last_seen_at": "2026-12-14T06:38:07.191813+00:00",
       "last_published_at": "2026-12-13T09:32:47+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -278087,7 +278105,7 @@
       "event_id": "14514054bec2e3295283f948",
       "title": "WSL: Chelsea turn London derby hype vs London City Lionesses into 5-1 statement win",
       "first_seen_at": "2026-12-14T00:23:04.511107+00:00",
-      "last_seen_at": "2026-12-14T06:12:44.503431+00:00",
+      "last_seen_at": "2026-12-14T06:38:07.191813+00:00",
       "last_published_at": "2026-12-13T08:29:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -278112,7 +278130,7 @@
             "url": "https://sports.yahoo.com/womens-college-basketball/articles/wsl-chelsea-turn-london-derby-162900345.html",
             "publisher_domain": "sports.yahoo.com",
             "publisher_name_hint": "sports.yahoo.com",
-            "source_feed": "Bing News discovery: Chelsea Women Champions League",
+            "source_feed": "Bing News discovery: \"Chelsea FC\" latest",
             "published": "2026-12-13T08:29:00+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "chelsea_women",
@@ -278129,7 +278147,7 @@
           "sports.yahoo.com"
         ],
         "source_feeds": [
-          "Bing News discovery: Chelsea Women Champions League"
+          "Bing News discovery: \"Chelsea FC\" latest"
         ],
         "publisher_count": 1,
         "observation_count": 1,
@@ -278207,7 +278225,7 @@
       "event_id": "3b46ff9c4de35d5710678484",
       "title": "Chelsea and set pieces - great at attacking them, dreadful at defending them",
       "first_seen_at": "2026-12-14T05:21:08.928617+00:00",
-      "last_seen_at": "2026-12-14T06:11:05.859632+00:00",
+      "last_seen_at": "2026-12-14T06:36:15.237708+00:00",
       "last_published_at": "2026-12-14T05:08:46+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -278272,7 +278290,7 @@
       "event_id": "1b04e4f65bdefed3ccc2aac1",
       "title": "Chelsea are purring and have the rest of the WSL quaking",
       "first_seen_at": "2026-12-14T05:21:08.928617+00:00",
-      "last_seen_at": "2026-12-14T06:12:44.503431+00:00",
+      "last_seen_at": "2026-12-14T06:38:07.191813+00:00",
       "last_published_at": "2026-12-14T05:19:30+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -278397,7 +278415,7 @@
       "event_id": "cb30b7e2eea13db523cce846",
       "title": "Paul Merson explains why Nicolas Jackson struggled at Chelsea",
       "first_seen_at": "2026-12-14T05:46:09.357267+00:00",
-      "last_seen_at": "2026-12-14T06:11:05.859632+00:00",
+      "last_seen_at": "2026-12-14T06:36:15.237708+00:00",
       "last_published_at": "2026-12-14T05:38:37+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -278457,7 +278475,7 @@
       "event_id": "a4c98a42a6c82fadbec0f59d",
       "title": "The Score: Arsenal’s new groove, Chelsea’s Mr Fumble and Newcastle’s great oddity",
       "first_seen_at": "2026-12-14T06:11:05.859632+00:00",
-      "last_seen_at": "2026-12-14T06:12:44.503431+00:00",
+      "last_seen_at": "2026-12-14T06:38:07.191813+00:00",
       "last_published_at": "2026-12-14T06:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -278504,6 +278522,145 @@
         "publisher_count": 1,
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "85de71cb708c5b787dcc030c": {
+      "event_id": "85de71cb708c5b787dcc030c",
+      "title": "Transfer rumors, news: Chelsea eye Como defender to strengthen back line",
+      "first_seen_at": "2026-12-14T06:36:15.237708+00:00",
+      "last_seen_at": "2026-12-14T06:36:15.237708+00:00",
+      "last_published_at": "2026-12-14T06:26:01+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "espn.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "85de71cb708c5b787dcc030c",
+        "title": "Transfer rumors, news: Chelsea eye Como defender to strengthen back line",
+        "story_type": "transfer_rumour",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-14T06:26:01+00:00",
+        "best_summary": "Chelsea have sights on Como's Jacobo Ramón to strengthen their back line. Transfer Talk has the latest.",
+        "representative_title": "Transfer rumors, news: Chelsea eye Como defender to strengthen back line",
+        "representative_url": "https://www.espn.com/soccer/story/_/id/50768278/transfer-rumors-news-manchester-united-verbruggen-brighton-lammens",
+        "representative_publisher": "espn.com",
+        "representative_publisher_type": "established_domain",
+        "source_observations": [
+          {
+            "title": "Transfer rumors, news: Chelsea eye Como defender to strengthen back line",
+            "summary": "Chelsea have sights on Como's Jacobo Ramón to strengthen their back line. Transfer Talk has the latest.",
+            "url": "https://www.espn.com/soccer/story/_/id/50768278/transfer-rumors-news-manchester-united-verbruggen-brighton-lammens",
+            "publisher_domain": "espn.com",
+            "publisher_name_hint": null,
+            "source_feed": "ESPN Soccer",
+            "published": "2026-12-14T06:26:01+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "transfer_rumour",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.espn.com/soccer/story/_/id/50768278/transfer-rumors-news-manchester-united-verbruggen-brighton-lammens"
+        ],
+        "publisher_domains": [
+          "espn.com"
+        ],
+        "source_feeds": [
+          "ESPN Soccer"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "801394d48b21de59b9ffcd82": {
+      "event_id": "801394d48b21de59b9ffcd82",
+      "title": "Chelsea injury update: Moises Caicedo, Joao Pedro, Emmanuel Emegha latest news and return dates",
+      "first_seen_at": "2026-12-14T06:38:07.191813+00:00",
+      "last_seen_at": "2026-12-14T06:38:07.191813+00:00",
+      "last_published_at": "2026-12-13T22:15:51+00:00",
+      "last_observation_count": 2,
+      "publisher_domains": [
+        "msn.com",
+        "standard.co.uk"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "801394d48b21de59b9ffcd82",
+        "title": "Chelsea injury update: Moises Caicedo, Joao Pedro, Emmanuel Emegha latest news and return dates",
+        "story_type": "injury_update",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-13T22:15:51+00:00",
+        "best_summary": "Chelsea injury update: Moises Caicedo, Joao Pedro, Emmanuel Emegha latest news and return dates - Two star performers forced off during Man City draw ...",
+        "representative_title": "Chelsea injury update: Moises Caicedo, Joao Pedro, Emmanuel Emegha latest news and return dates",
+        "representative_url": "https://www.standard.co.uk/sport/football/chelsea-fc-injury-update-caicedo-joao-pedro-emegha-james-latest-news-return-dates-b1308790.html",
+        "representative_publisher": "standard.co.uk",
+        "representative_publisher_type": "established_domain",
+        "source_observations": [
+          {
+            "title": "Chelsea injury update: Caicedo, Joao Pedro, Emegha latest return dates",
+            "summary": "Chelsea injury update: Moises Caicedo, Joao Pedro, Emmanuel Emegha latest news and return dates - Two star performers forced off during Man City draw ...",
+            "url": "https://www.msn.com/en-us/news/other/chelsea-injury-update-caicedo-joao-pedro-emegha-latest-return-dates/ar-AA2j0uMZ",
+            "publisher_domain": "msn.com",
+            "publisher_name_hint": "msn.com",
+            "source_feed": "Bing News discovery: Chelsea injury team news",
+            "published": "2026-12-13T22:15:51+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "injury_update",
+            "opponent_key": "manchester_city",
+            "fixture_key": "",
+            "subject_key": "joao_pedro"
+          },
+          {
+            "title": "Chelsea injury update: Moises Caicedo, Joao Pedro, Emmanuel Emegha latest news and return dates",
+            "summary": "Two star performers forced off during Man City draw",
+            "url": "https://www.standard.co.uk/sport/football/chelsea-fc-injury-update-caicedo-joao-pedro-emegha-james-latest-news-return-dates-b1308790.html",
+            "publisher_domain": "standard.co.uk",
+            "publisher_name_hint": "Evening Standard Sport",
+            "source_feed": "Evening Standard Sport",
+            "published": "2026-12-14T06:15:51+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "injury_update",
+            "opponent_key": "manchester_city",
+            "fixture_key": "",
+            "subject_key": "joao_pedro"
+          }
+        ],
+        "source_urls": [
+          "https://www.msn.com/en-us/news/other/chelsea-injury-update-caicedo-joao-pedro-emegha-latest-return-dates/ar-AA2j0uMZ",
+          "https://www.standard.co.uk/sport/football/chelsea-fc-injury-update-caicedo-joao-pedro-emegha-james-latest-news-return-dates-b1308790.html"
+        ],
+        "publisher_domains": [
+          "msn.com",
+          "standard.co.uk"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Chelsea injury team news",
+          "Evening Standard Sport"
+        ],
+        "publisher_count": 2,
+        "observation_count": 2,
+        "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
       "last_processed_at": null,
       "last_editorial_outcome": null,
