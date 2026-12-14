@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-14T04:59:02.779419+00:00",
+  "updated_at": "2026-12-14T04:59:24.885082+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -264960,7 +264960,7 @@
       "publisher_domains": [
         "sports.yahoo.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "3100fa41748a9595ba940485",
         "title": "'I'm not going to sit here and cry!' - Elliot Anderson makes bold VAR vow after Manchester City's chaotic 3-3 Chelsea draw",
@@ -265008,7 +265008,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6698187639615689576",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/anderson-vows-not-to-cry-as-city-scrape.html",
+      "scheduled_for_utc": "2026-12-14T05:01:20Z",
+      "last_blogger_status_updated_at": "2026-12-14T04:59:24.885062+00:00"
     },
     "97ef127c5de6f4eadd9b69d5": {
       "event_id": "97ef127c5de6f4eadd9b69d5",
