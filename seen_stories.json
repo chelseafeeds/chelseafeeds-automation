@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-14T20:14:20.766709+00:00",
+  "updated_at": "2026-12-14T20:14:48.079524+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -281169,7 +281169,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "07e41b638b05611ed0bc1738",
         "title": "Wieke Kaptein on Chelsea's 'new legacy', personal growth and team targets | News | Official Site - Chelsea Football Club",
@@ -281218,7 +281218,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7524029851274157960",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/wieke-kaptein-on-chelsea-womens-new.html",
+      "scheduled_for_utc": "2026-12-14T20:16:43Z",
+      "last_blogger_status_updated_at": "2026-12-14T20:14:48.079498+00:00"
     },
     "00a6dae8ae997982a22a2c37": {
       "event_id": "00a6dae8ae997982a22a2c37",
