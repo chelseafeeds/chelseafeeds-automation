@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-14T00:48:27.400769+00:00",
+  "updated_at": "2026-12-14T00:49:05.179951+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -259802,7 +259802,7 @@
       "publisher_domains": [
         "espn.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "702446a32d7398821f541b48",
         "title": "Chelsea 'couldn't believe' Haaland missed late chance but Maresca backs striker",
@@ -259844,9 +259844,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-14T00:49:05.179951+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Chelsea 'couldn't believe' Haaland missed late chance but Maresca backs striker",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
@@ -268192,7 +268192,7 @@
       "publisher_domains": [
         "football365.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "ed25a071f0c812e6851f9694",
         "title": "Gary Neville makes huge Arsenal prediction after Man City draw vs Chelsea – ‘not massively special’",
@@ -268234,9 +268234,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-14T00:49:05.179951+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Gary Neville makes huge Arsenal prediction after Man City draw vs Chelsea – ‘not massively special’",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
