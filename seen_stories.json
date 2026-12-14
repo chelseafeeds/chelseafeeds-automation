@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-14T03:18:59.110970+00:00",
+  "updated_at": "2026-12-14T03:19:28.530656+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -272368,7 +272368,7 @@
       "publisher_domains": [
         "talksport.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "5c19653cd5d0fb0a28e6e3fb",
         "title": "Mauricio Pochettino told three players who must be on Christmas wishlist including ex-Chelsea star",
@@ -272416,7 +272416,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6649462904873811019",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/pochettinos-christmas-wishlist-three.html",
+      "scheduled_for_utc": "2026-12-14T03:21:18Z",
+      "last_blogger_status_updated_at": "2026-12-14T03:19:23.585428+00:00"
     },
     "1d36f1cab9e2815d3d542af3": {
       "event_id": "1d36f1cab9e2815d3d542af3",
@@ -273804,7 +273809,7 @@
       "publisher_domains": [
         "espn.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "4d7230275256d8e0e31259c1",
         "title": "VAR review: Was Chelsea's Colwill pushed before Man City equalizer?",
@@ -273852,7 +273857,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6612572876549840121",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/var-review-did-marc-guehi-foul-levi.html",
+      "scheduled_for_utc": "2026-12-14T03:23:18Z",
+      "last_blogger_status_updated_at": "2026-12-14T03:19:28.530633+00:00"
     },
     "a03cd1d3cf2eaca28a8d09c9": {
       "event_id": "a03cd1d3cf2eaca28a8d09c9",
