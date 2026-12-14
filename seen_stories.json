@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-14T18:33:21.122712+00:00",
+  "updated_at": "2026-12-14T18:33:45.789504+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -281662,7 +281662,7 @@
         "chelseafc.com",
         "westlondonsport.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "abb61bc9f85ef806af03ef89",
         "title": "Wieke Kaptein signs new contract at Chelsea | News | Official Site - Chelsea Football Club",
@@ -281729,7 +281729,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "241966365093686409",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/wieke-kaptein-commits-to-chelsea-women.html",
+      "scheduled_for_utc": "2026-12-14T18:35:40Z",
+      "last_blogger_status_updated_at": "2026-12-14T18:33:45.789473+00:00"
     },
     "b355dc9d5654775b7b16a7d4": {
       "event_id": "b355dc9d5654775b7b16a7d4",
