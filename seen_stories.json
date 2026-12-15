@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-15T18:28:09.176436+00:00",
+  "updated_at": "2026-12-15T18:28:33.566510+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -288174,7 +288174,7 @@
       "publisher_domains": [
         "football365.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "40a8dee886ade3b8cb5798c0",
         "title": "Tottenham plans to raid rivals Chelsea for Estevao revealed – report",
@@ -288222,7 +288222,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2002484221541536165",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/tottenham-eye-chelsea-winger-estevao-as.html",
+      "scheduled_for_utc": "2026-12-15T18:30:26Z",
+      "last_blogger_status_updated_at": "2026-12-15T18:28:33.566484+00:00"
     },
     "e1bd8cd41aa03eba90df2545": {
       "event_id": "e1bd8cd41aa03eba90df2545",
