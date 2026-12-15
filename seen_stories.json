@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-15T09:18:20.270236+00:00",
+  "updated_at": "2026-12-15T09:18:55.220729+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -285825,7 +285825,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "e362f2bafa1b3c82ca76dad8",
         "title": "Chelsea and Arsenal lock horns for 18-year-old League One breakout star shining under ex-Gunners hero Aaron Ramsey",
@@ -285873,7 +285873,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8864648058507883726",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-and-arsenal-vie-for-oxford.html",
+      "scheduled_for_utc": "2026-12-15T09:20:49Z",
+      "last_blogger_status_updated_at": "2026-12-15T09:18:55.220712+00:00"
     }
   }
 }
