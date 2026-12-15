@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-15T17:13:01.849961+00:00",
+  "updated_at": "2026-12-15T17:13:34.635482+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -288042,7 +288042,7 @@
       "publisher_domains": [
         "nytimes.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "04e11cde0bf05a4e65bdd6a1",
         "title": "Moises Caicedo is irreplaceable for Chelsea. His latest knock presents a familiar dilemma",
@@ -288084,9 +288084,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-15T17:13:34.635482+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Moises Caicedo is irreplaceable for Chelsea. His latest knock presents a familiar dilemma",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
