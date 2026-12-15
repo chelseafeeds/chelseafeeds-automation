@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-15T15:07:56.609559+00:00",
+  "updated_at": "2026-12-15T15:08:27.754556+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -287979,7 +287979,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "observed_not_processed",
+      "status": "rejected_quality_gate",
       "candidate_snapshot": {
         "event_id": "649f36175f300d430970ff72",
         "title": "Roberto Di Matteo: History Maker | News | Official Site - Chelsea Football Club",
@@ -288022,12 +288022,14 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-15T15:08:27.754556+00:00",
+      "last_editorial_outcome": "rejected_quality_gate",
+      "last_processed_headline": "Roberto Di Matteo: History Maker | News | Official Site - Chelsea Football Club",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
-      "last_quality_failures": [],
+      "last_quality_failures": [
+        "substantive_article_body_minimum_400_words"
+      ],
       "force_evidence_refresh": false
     },
     "04e11cde0bf05a4e65bdd6a1": {
