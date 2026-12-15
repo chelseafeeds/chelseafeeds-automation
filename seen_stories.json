@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-15T13:02:56.714239+00:00",
+  "updated_at": "2026-12-15T13:03:33.758464+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -286565,7 +286565,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "d4bc62cc8c101d6491e50897",
         "title": "Local charities receive surprise visits from Chelsea players | News | Official Site - Chelsea Football Club",
@@ -286608,9 +286608,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-15T13:03:33.758464+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Local charities receive surprise visits from Chelsea players | News | Official Site - Chelsea Football Club",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
@@ -286747,7 +286747,7 @@
         "standard.co.uk",
         "weaintgotnohistory.sbnation.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "f890ff76eb24ea407e8b9ff7",
         "title": "Chelsea get new review of controversial decision that left Gary Neville stunned",
@@ -286807,9 +286807,9 @@
         "observation_count": 2,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-15T13:03:33.758464+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Chelsea get new review of controversial decision that left Gary Neville stunned",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
