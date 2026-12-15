@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-15T08:53:27.883333+00:00",
+  "updated_at": "2026-12-15T08:54:02.462803+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -285778,7 +285778,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "dc2fabc0e976c183e9498a5f",
         "title": "Cole Palmer & Morgan Rogers' Etihad celebration was instantly iconic - but Chelsea duo should be on thin ice at Stamford Bridge",
@@ -285826,7 +285826,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5021445989375964551",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/palmer-and-rogers-etihad-goal-sparks.html",
+      "scheduled_for_utc": "2026-12-15T08:55:56Z",
+      "last_blogger_status_updated_at": "2026-12-15T08:54:02.462776+00:00"
     }
   }
 }
