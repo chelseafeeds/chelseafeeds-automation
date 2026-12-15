@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-15T18:27:31.810655+00:00",
+  "updated_at": "2026-12-15T18:28:09.176436+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -288174,7 +288174,7 @@
       "publisher_domains": [
         "football365.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "40a8dee886ade3b8cb5798c0",
         "title": "Tottenham plans to raid rivals Chelsea for Estevao revealed – report",
@@ -288216,9 +288216,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-15T18:28:09.176436+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Tottenham plans to raid rivals Chelsea for Estevao revealed – report",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
