@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-15T17:13:34.635482+00:00",
+  "updated_at": "2026-12-15T17:13:56.966288+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -288042,7 +288042,7 @@
       "publisher_domains": [
         "nytimes.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "04e11cde0bf05a4e65bdd6a1",
         "title": "Moises Caicedo is irreplaceable for Chelsea. His latest knock presents a familiar dilemma",
@@ -288090,7 +288090,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6217652020854385107",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/caicedos-fresh-injury-forces-alonso-to.html",
+      "scheduled_for_utc": "2026-12-15T17:15:52Z",
+      "last_blogger_status_updated_at": "2026-12-15T17:13:56.966267+00:00"
     },
     "11b8811d343f36e9b1bffc0d": {
       "event_id": "11b8811d343f36e9b1bffc0d",
