@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-15T12:13:13.291544+00:00",
+  "updated_at": "2026-12-15T12:13:43.403684+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -286316,7 +286316,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "0caeef6c436cbc71d3a1b70e",
         "title": "Vote for Chelsea’s eight nominees in the EA Sports FC 27 Team of the Year! | News | Official Site - Chelsea Football Club",
@@ -286365,7 +286365,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1052509532903120828",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-fans-called-to-vote-for-eight.html",
+      "scheduled_for_utc": "2026-12-15T12:15:36Z",
+      "last_blogger_status_updated_at": "2026-12-15T12:13:43.403664+00:00"
     },
     "0c06838903e5109a7813a102": {
       "event_id": "0c06838903e5109a7813a102",
