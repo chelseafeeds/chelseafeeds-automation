@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-15T07:12:56.724629+00:00",
+  "updated_at": "2026-12-15T07:13:33.630087+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -284905,7 +284905,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "47fb55732e56923a2ec70f7a",
         "title": "OH Leuven vs Chelsea Women: How to watch, kick-off time, live stream info | News | Official Site - Chelsea Football Club",
@@ -284948,9 +284948,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-15T07:13:33.630087+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "OH Leuven vs Chelsea Women: How to watch, kick-off time, live stream info | News | Official Site - Chelsea Football Club",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
