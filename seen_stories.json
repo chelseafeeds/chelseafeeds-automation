@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-15T18:52:59.028591+00:00",
+  "updated_at": "2026-12-15T18:53:42.467000+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -287018,7 +287018,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "8951980e0341ae8b839cabb3",
         "title": "Xabi Alonso is about to get what he's been crying out for at Chelsea",
@@ -287066,7 +287066,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1349695170800452003",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonsos-tactical-patience-may-finally.html",
+      "scheduled_for_utc": "2026-12-15T18:55:36Z",
+      "last_blogger_status_updated_at": "2026-12-15T18:53:42.466982+00:00"
     },
     "5a91f6c9baeaf3ce6fafd1f6": {
       "event_id": "5a91f6c9baeaf3ce6fafd1f6",
