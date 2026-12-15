@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-15T18:03:20.882718+00:00",
+  "updated_at": "2026-12-15T18:03:48.642818+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -287321,7 +287321,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "b00b6e20849623768c51dcf5",
         "title": "Cole Palmer gives young Chelsea fans a Christmas treat dishing out gifts to kids at Evelina Hospital",
@@ -287369,7 +287369,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7987749833363118925",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/cole-palmers-hospital-visit-adds.html",
+      "scheduled_for_utc": "2026-12-15T18:05:40Z",
+      "last_blogger_status_updated_at": "2026-12-15T18:03:48.642795+00:00"
     },
     "975e9de7f77a83a348694d72": {
       "event_id": "975e9de7f77a83a348694d72",
