@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-15T10:33:02.138852+00:00",
+  "updated_at": "2026-12-15T10:33:39.683010+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -284832,7 +284832,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "5cc988f2c7617bb828596f67",
         "title": "Cole Palmer & Morgan Rogers' Etihad celebration was instantly iconic - but Chelsea duo should be on thin ice at Stamford Bridge",
@@ -284874,9 +284874,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-15T10:33:39.683010+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Cole Palmer & Morgan Rogers' Etihad celebration was instantly iconic - but Chelsea duo should be on thin ice at Stamford Bridge",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
