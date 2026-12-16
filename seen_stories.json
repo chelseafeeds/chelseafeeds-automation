@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-16T17:23:29.554431+00:00",
+  "updated_at": "2026-12-16T17:23:52.883422+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -295176,7 +295176,7 @@
         "msn.com",
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "7ced38d965e2fdfa08822ab8",
         "title": "Arsenal and Chelsea boost but trouble for Tottenham as easiest festive fixture schedules ranked",
@@ -295242,7 +295242,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8777026216828302916",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-enjoy-festive-fixture-boost-as.html",
+      "scheduled_for_utc": "2026-12-16T17:25:48Z",
+      "last_blogger_status_updated_at": "2026-12-16T17:23:52.883397+00:00"
     },
     "53af1fe4b9aad519d12669b6": {
       "event_id": "53af1fe4b9aad519d12669b6",
