@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-16T19:57:27.074922+00:00",
+  "updated_at": "2026-12-16T19:57:53.472792+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -294166,7 +294166,7 @@
       "publisher_domains": [
         "mirror.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "bbd6f1d6c8e21fa9968241a9",
         "title": "Elliot Anderson moment during Man City vs Chelsea named as best of the weekend",
@@ -294214,7 +294214,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "9160946683017102812",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/elliot-andersons-decision-crowned.html",
+      "scheduled_for_utc": "2026-12-16T19:59:48Z",
+      "last_blogger_status_updated_at": "2026-12-16T19:57:53.472778+00:00"
     },
     "50466c6d114bd380ec44cc26": {
       "event_id": "50466c6d114bd380ec44cc26",
