@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-16T18:13:32.050295+00:00",
+  "updated_at": "2026-12-16T18:14:06.071211+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -295939,7 +295939,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "a21eaea2502152fc56bf8ab2",
         "title": "Top 10 Christmas gifts for any Chelsea fan | News | Official Site - Chelsea Football Club",
@@ -295988,7 +295988,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7621113563567646529",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-fc-unveils-official-top10.html",
+      "scheduled_for_utc": "2026-12-16T18:16:00Z",
+      "last_blogger_status_updated_at": "2026-12-16T18:14:06.071185+00:00"
     }
   }
 }
