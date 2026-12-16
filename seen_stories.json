@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-16T06:03:27.463605+00:00",
+  "updated_at": "2026-12-16T06:04:01.772293+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -287860,7 +287860,7 @@
       "publisher_domains": [
         "football365.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "5774809a295ace71299c74e8",
         "title": "Chelsea director makes play to snatch Phil Foden after Maresca comments at Man City",
@@ -287908,7 +287908,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4431281807310297306",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-director-joe-shields-contacts.html",
+      "scheduled_for_utc": "2026-12-16T06:05:57Z",
+      "last_blogger_status_updated_at": "2026-12-16T06:04:01.772265+00:00"
     },
     "2a32fbf409f64c590f4bb5e1": {
       "event_id": "2a32fbf409f64c590f4bb5e1",
