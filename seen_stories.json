@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-16T05:38:51.088789+00:00",
+  "updated_at": "2026-12-16T05:39:13.610004+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -287555,7 +287555,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "a0c039dc2b634eb1aeb12810",
         "title": "Omari Kellyman interview: ‘Xabi Alonso told me to show my true level away from Chelsea’",
@@ -287603,7 +287603,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4183515599973883653",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/omari-kellyman-says-xabi-alonso-urged.html",
+      "scheduled_for_utc": "2026-12-16T05:41:08Z",
+      "last_blogger_status_updated_at": "2026-12-16T05:39:13.609983+00:00"
     },
     "e2af121c965de99e0fc48e65": {
       "event_id": "e2af121c965de99e0fc48e65",
