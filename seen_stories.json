@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-16T16:34:13.856945+00:00",
+  "updated_at": "2026-12-16T16:57:36.538131+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -632,7 +632,7 @@
       "event_id": "5f596cb901f438b5057f6780",
       "title": "Chelsea latest: Blues unlikely to sign midfielder in January",
       "first_seen_at": "2026-11-11T12:51:34.962528+00:00",
-      "last_seen_at": "2026-12-16T16:31:04.628599+00:00",
+      "last_seen_at": "2026-12-16T16:56:03.920240+00:00",
       "last_published_at": "2026-12-15T21:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -13421,7 +13421,7 @@
       "event_id": "f624ce674540d0601d2c171a",
       "title": "Chelsea latest: Blues unlikely to sign midfielder in January",
       "first_seen_at": "2026-11-17T12:26:08.616179+00:00",
-      "last_seen_at": "2026-12-16T16:33:44.473259+00:00",
+      "last_seen_at": "2026-12-16T16:57:36.538131+00:00",
       "last_published_at": "2026-12-15T21:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -216752,9 +216752,9 @@
     },
     "c19524a2735cb340c9fbdbc1": {
       "event_id": "c19524a2735cb340c9fbdbc1",
-      "title": "Colwill’s opener at Manchester City was Chelsea’s 7,000th league goal",
+      "title": "Elliot Anderson moment during Man City vs Chelsea named as best of the weekend",
       "first_seen_at": "2026-12-09T13:27:50.721968+00:00",
-      "last_seen_at": "2026-12-16T16:31:04.628599+00:00",
+      "last_seen_at": "2026-12-16T16:56:03.920240+00:00",
       "last_published_at": "2026-12-16T07:18:43+00:00",
       "last_observation_count": 40,
       "publisher_domains": [
@@ -216787,15 +216787,15 @@
       "status": "published",
       "candidate_snapshot": {
         "event_id": "c19524a2735cb340c9fbdbc1",
-        "title": "Colwill’s opener at Manchester City was Chelsea’s 7,000th league goal",
+        "title": "Elliot Anderson moment during Man City vs Chelsea named as best of the weekend",
         "story_type": "match_report",
         "team_scope": "mens_first_team_or_club",
         "published": "2026-12-16T07:18:43+00:00",
         "best_summary": "Levi Colwill's 20th-minute finish in the 3-3 draw at Manchester City was Chelsea's 7,000th league goal. Colwill joins a milestone list that began with John Robertson in 1905, though his late own goal shaped the result. The post Colwill’s opener at Manchester City was Chelsea’s 7,000th league goal appeared first on Chelsea News .",
-        "representative_title": "Colwill’s opener at Manchester City was Chelsea’s 7,000th league goal",
-        "representative_url": "https://chelsea.news/2026/12/colwills-opener-at-manchester-city-was-chelseas-7000th-league-goal",
-        "representative_publisher": "chelsea.news",
-        "representative_publisher_type": "other_direct_domain",
+        "representative_title": "Elliot Anderson moment during Man City vs Chelsea named as best of the weekend",
+        "representative_url": "https://www.mirror.co.uk/sport/football/news/elliot-anderson-moment-during-man-37984430",
+        "representative_publisher": "mirror.co.uk",
+        "representative_publisher_type": "established_domain",
         "source_observations": [
           {
             "title": "Colwill’s opener at Manchester City was Chelsea’s 7,000th league goal",
@@ -216811,20 +216811,38 @@
             "opponent_key": "manchester_city",
             "fixture_key": "",
             "subject_key": "levi_colwill"
+          },
+          {
+            "title": "Elliot Anderson moment during Man City vs Chelsea named as best of the weekend",
+            "summary": "A new weekly data feature scores each decision and ranks it by how much it changed a team’s chance of scoring in that passage of play",
+            "url": "https://www.mirror.co.uk/sport/football/news/elliot-anderson-moment-during-man-37984430",
+            "publisher_domain": "mirror.co.uk",
+            "publisher_name_hint": null,
+            "source_feed": "The Mirror Football",
+            "published": "2026-12-16T14:19:51+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "manchester_city",
+            "fixture_key": "",
+            "subject_key": ""
           }
         ],
         "source_urls": [
-          "https://chelsea.news/2026/12/colwills-opener-at-manchester-city-was-chelseas-7000th-league-goal"
+          "https://chelsea.news/2026/12/colwills-opener-at-manchester-city-was-chelseas-7000th-league-goal",
+          "https://www.mirror.co.uk/sport/football/news/elliot-anderson-moment-during-man-37984430"
         ],
         "publisher_domains": [
-          "chelsea.news"
+          "chelsea.news",
+          "mirror.co.uk"
         ],
         "source_feeds": [
-          "Chelsea.news"
+          "Chelsea.news",
+          "The Mirror Football"
         ],
-        "publisher_count": 1,
-        "observation_count": 1,
-        "corroboration_status": "single_publisher_observation"
+        "publisher_count": 2,
+        "observation_count": 2,
+        "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
       "last_processed_at": "2026-12-09T14:59:58.202994+00:00",
       "last_editorial_outcome": "draft_created_unpublished",
@@ -280524,8 +280542,8 @@
       "event_id": "235b12e3e45ca0496e8a3570",
       "title": "Arsenal and Chelsea boost but trouble for Tottenham as easiest festive fixture schedules ranked",
       "first_seen_at": "2026-12-14T13:07:53.575283+00:00",
-      "last_seen_at": "2026-12-16T16:31:04.628599+00:00",
-      "last_published_at": "2026-12-16T16:19:58+00:00",
+      "last_seen_at": "2026-12-16T16:56:03.920240+00:00",
+      "last_published_at": "2026-12-16T16:33:27+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
         "sports.yahoo.com",
@@ -280538,7 +280556,7 @@
         "title": "Arsenal and Chelsea boost but trouble for Tottenham as easiest festive fixture schedules ranked",
         "story_type": "match_report",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-16T16:19:58+00:00",
+        "published": "2026-12-16T16:33:27+00:00",
         "best_summary": "Gunners can stay home for Christmas, but things look tougher for Spurs",
         "representative_title": "Arsenal and Chelsea boost but trouble for Tottenham as easiest festive fixture schedules ranked",
         "representative_url": "https://www.standard.co.uk/sport/football/arsenal-fc-chelsea-tottenham-festive-fixtures-b1309244.html",
@@ -280552,7 +280570,7 @@
             "publisher_domain": "standard.co.uk",
             "publisher_name_hint": null,
             "source_feed": "Evening Standard Sport",
-            "published": "2026-12-16T16:19:58+00:00",
+            "published": "2026-12-16T16:33:27+00:00",
             "publisher_type": "established_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "match_report",
@@ -288987,7 +289005,7 @@
       "event_id": "25826c18e01870bf595e9f37",
       "title": "Chelsea willing to sell €56m winger after 5 Premier League starts",
       "first_seen_at": "2026-12-15T18:01:07.311126+00:00",
-      "last_seen_at": "2026-12-16T16:31:04.628599+00:00",
+      "last_seen_at": "2026-12-16T16:56:03.920240+00:00",
       "last_published_at": "2026-12-15T17:56:35+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -289347,7 +289365,7 @@
       "event_id": "0426fda84506f810f0d8bf60",
       "title": "Chelsea Women travelling squad confirmed for OH Leuven | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-15T19:18:07.430374+00:00",
-      "last_seen_at": "2026-12-16T16:33:44.473259+00:00",
+      "last_seen_at": "2026-12-16T16:57:36.538131+00:00",
       "last_published_at": "2026-12-15T19:15:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -289652,7 +289670,7 @@
       "event_id": "fcd977be3ffff002f91958bd",
       "title": "Chelsea could be forced to make unplanned January striker signing by double injury",
       "first_seen_at": "2026-12-15T20:06:05.732759+00:00",
-      "last_seen_at": "2026-12-16T16:31:04.628599+00:00",
+      "last_seen_at": "2026-12-16T16:56:03.920240+00:00",
       "last_published_at": "2026-12-15T20:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -290166,7 +290184,7 @@
       "event_id": "c176a4b7742104d93f6739cc",
       "title": "Bompastor provides updates on Baltimore, Nusken and Ramirez for Leuven | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-15T21:22:55.587042+00:00",
-      "last_seen_at": "2026-12-16T16:33:44.473259+00:00",
+      "last_seen_at": "2026-12-16T16:57:36.538131+00:00",
       "last_published_at": "2026-12-15T21:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -290289,7 +290307,7 @@
       "event_id": "c5b3d43f047fa359d3187a8c",
       "title": "Key talking points from Sonia Bompastor ahead of Leuven clash | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-15T21:47:48.652770+00:00",
-      "last_seen_at": "2026-12-16T16:33:44.473259+00:00",
+      "last_seen_at": "2026-12-16T16:57:36.538131+00:00",
       "last_published_at": "2026-12-15T21:28:14+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -290412,7 +290430,7 @@
       "event_id": "31f5d4a340bbd4abc2c9051d",
       "title": "Chelsea and Man Utd monitor Quansah",
       "first_seen_at": "2026-12-15T22:11:05.080096+00:00",
-      "last_seen_at": "2026-12-16T16:31:04.628599+00:00",
+      "last_seen_at": "2026-12-16T16:56:03.920240+00:00",
       "last_published_at": "2026-12-15T21:16:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -290477,7 +290495,7 @@
       "event_id": "bffa45aced926cb4172a0e8c",
       "title": "Chelsea and Man Utd monitor Quansah",
       "first_seen_at": "2026-12-15T22:11:05.080096+00:00",
-      "last_seen_at": "2026-12-16T16:33:44.473259+00:00",
+      "last_seen_at": "2026-12-16T16:57:36.538131+00:00",
       "last_published_at": "2026-12-15T21:16:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -290722,7 +290740,7 @@
       "event_id": "4d3857089be1cff9419e736c",
       "title": "Antonio Nusa reaches decision on joining Arsenal ASAP as ‘one thing for certain’ on Chelsea hijack",
       "first_seen_at": "2026-12-15T22:55:17.087426+00:00",
-      "last_seen_at": "2026-12-16T16:31:04.628599+00:00",
+      "last_seen_at": "2026-12-16T16:56:03.920240+00:00",
       "last_published_at": "2026-12-15T22:54:31+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -290967,7 +290985,7 @@
       "event_id": "dfe9cc13b5844896f71fe631",
       "title": "Ex-Chelsea youngster could switch international allegiance from England",
       "first_seen_at": "2026-12-15T23:46:09.922403+00:00",
-      "last_seen_at": "2026-12-16T16:33:44.473259+00:00",
+      "last_seen_at": "2026-12-16T16:57:36.538131+00:00",
       "last_published_at": "2026-12-15T23:19:54+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -291277,7 +291295,7 @@
       "event_id": "3e492f03be2403a17b74d587",
       "title": "Chelsea eye €40m Strasbourg defender Karim Coulibaly in January",
       "first_seen_at": "2026-12-16T06:01:18.278218+00:00",
-      "last_seen_at": "2026-12-16T16:31:04.628599+00:00",
+      "last_seen_at": "2026-12-16T16:56:03.920240+00:00",
       "last_published_at": "2026-12-16T05:39:58+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -291522,7 +291540,7 @@
       "event_id": "2cb6c972be741bcb609631e0",
       "title": "Transfer news LIVE: Arsenal deal announced, Nusa boost; Man Utd sign striker; Chelsea, Liverpool latest",
       "first_seen_at": "2026-12-16T07:41:09.098406+00:00",
-      "last_seen_at": "2026-12-16T16:33:44.473259+00:00",
+      "last_seen_at": "2026-12-16T16:57:36.538131+00:00",
       "last_published_at": "2026-12-16T15:24:58+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -291851,7 +291869,7 @@
       "event_id": "6300b26d469ff8b2ab6dd666",
       "title": "Chelsea's £288m transfer flurry scrutinised with Morgan Rogers situation addressed",
       "first_seen_at": "2026-12-16T08:32:49.654753+00:00",
-      "last_seen_at": "2026-12-16T16:07:43.841188+00:00",
+      "last_seen_at": "2026-12-16T16:57:36.538131+00:00",
       "last_published_at": "2026-12-15T23:00:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -291995,7 +292013,7 @@
       "event_id": "4a000beca66fcd7ba2d2b3c5",
       "title": "Liverpool react to Chelsea attempt for Ryan Gravenberch with transfer ‘plans’ revealed",
       "first_seen_at": "2026-12-16T08:56:16.906969+00:00",
-      "last_seen_at": "2026-12-16T16:31:04.628599+00:00",
+      "last_seen_at": "2026-12-16T16:56:03.920240+00:00",
       "last_published_at": "2026-12-16T08:45:50+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -292426,7 +292444,7 @@
       "event_id": "aa08e3a4569c48be4d15632e",
       "title": "Chelsea vs Aston Villa preview: TV channel, kick-off time and how to watch | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-16T09:45:52.365086+00:00",
-      "last_seen_at": "2026-12-16T16:33:44.473259+00:00",
+      "last_seen_at": "2026-12-16T16:57:36.538131+00:00",
       "last_published_at": "2026-12-16T09:41:56+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -292489,7 +292507,7 @@
       "event_id": "1ee5e3f2a3eeb5b4ea22da8e",
       "title": "Chelsea mistake confirmed after Xabi Alonso fury as Premier League panel go against ref and VAR",
       "first_seen_at": "2026-12-16T10:36:20.255926+00:00",
-      "last_seen_at": "2026-12-16T16:07:43.841188+00:00",
+      "last_seen_at": "2026-12-16T16:57:36.538131+00:00",
       "last_published_at": "2026-12-16T10:17:48+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -292549,7 +292567,7 @@
       "event_id": "5a7dbf2c4e2420a5d35e899a",
       "title": "Chelsea make risky transfer decision ahead of January",
       "first_seen_at": "2026-12-16T10:36:20.255926+00:00",
-      "last_seen_at": "2026-12-16T16:33:44.473259+00:00",
+      "last_seen_at": "2026-12-16T16:57:36.538131+00:00",
       "last_published_at": "2026-12-16T10:21:07+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -292559,10 +292577,10 @@
       "candidate_snapshot": {
         "event_id": "5a7dbf2c4e2420a5d35e899a",
         "title": "Chelsea make risky transfer decision ahead of January",
-        "story_type": "transfer_rumour",
+        "story_type": "match_preview",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-16T10:21:07+00:00",
-        "best_summary": "Chelsea reportedly now seem unlikely to sign a new midfielder in the upcoming January transfer window despite links with the likes of Bournemouth’s Alex Scott. The Blues had been keen to strengthen in the middle of the park as a priority this winter, but it now seems they could be prepared to risk not making […] The post Chelsea make risky transfer decision ahead of January appeared first on CaughtOffside .",
+        "published": "2026-12-15T18:22:00+00:00",
+        "best_summary": "Chelsea now seem unlikely to sign a new midfielder in the upcoming January transfer window despite links with the likes of Alex Scott.",
         "representative_title": "Chelsea make risky transfer decision ahead of January",
         "representative_url": "https://www.caughtoffside.com/2026/12/16/chelsea-unlikely-to-sign-midfielders-in-january",
         "representative_publisher": "caughtoffside.com",
@@ -292570,15 +292588,15 @@
         "source_observations": [
           {
             "title": "Chelsea make risky transfer decision ahead of January",
-            "summary": "Chelsea reportedly now seem unlikely to sign a new midfielder in the upcoming January transfer window despite links with the likes of Bournemouth’s Alex Scott. The Blues had been keen to strengthen in the middle of the park as a priority this winter, but it now seems they could be prepared to risk not making […] The post Chelsea make risky transfer decision ahead of January appeared first on CaughtOffside .",
+            "summary": "Chelsea now seem unlikely to sign a new midfielder in the upcoming January transfer window despite links with the likes of Alex Scott.",
             "url": "https://www.caughtoffside.com/2026/12/16/chelsea-unlikely-to-sign-midfielders-in-january",
             "publisher_domain": "caughtoffside.com",
-            "publisher_name_hint": "CaughtOffside",
-            "source_feed": "CaughtOffside",
-            "published": "2026-12-16T10:21:07+00:00",
+            "publisher_name_hint": "caughtoffside.com",
+            "source_feed": "Bing News discovery: Chelsea transfer news",
+            "published": "2026-12-15T18:22:00+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
-            "story_type": "transfer_rumour",
+            "story_type": "match_preview",
             "opponent_key": "",
             "fixture_key": "",
             "subject_key": ""
@@ -292591,7 +292609,7 @@
           "caughtoffside.com"
         ],
         "source_feeds": [
-          "CaughtOffside"
+          "Bing News discovery: Chelsea transfer news"
         ],
         "publisher_count": 1,
         "observation_count": 1,
@@ -292609,7 +292627,7 @@
       "event_id": "cdb08b6dcdb76ba50436d28c",
       "title": "Chelsea mistake confirmed after Xabi Alonso fury as Premier League panel go against ref and VAR",
       "first_seen_at": "2026-12-16T11:02:48.329802+00:00",
-      "last_seen_at": "2026-12-16T16:07:43.841188+00:00",
+      "last_seen_at": "2026-12-16T16:57:36.538131+00:00",
       "last_published_at": "2026-12-16T02:53:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -292669,7 +292687,7 @@
       "event_id": "20640a4ae66d401e3b88f59b",
       "title": "OH Leuven vs. Chelsea FCW, UEFA Women’s Champions League: Preview, team news, how to watch",
       "first_seen_at": "2026-12-16T12:17:54.829590+00:00",
-      "last_seen_at": "2026-12-16T16:33:44.473259+00:00",
+      "last_seen_at": "2026-12-16T16:57:36.538131+00:00",
       "last_published_at": "2026-12-16T04:00:14+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -292694,7 +292712,7 @@
             "url": "https://www.msn.com/en-us/news/other/oh-leuven-vs-chelsea-fcw-uefa-women-s-champions-league-preview-team-news-how-to-watch/ar-AA2jGnmr",
             "publisher_domain": "msn.com",
             "publisher_name_hint": "msn.com",
-            "source_feed": "Bing News discovery: Chelsea Champions League",
+            "source_feed": "Bing News discovery: \"Chelsea FC\" latest",
             "published": "2026-12-16T04:00:14+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "chelsea_women",
@@ -292711,7 +292729,7 @@
           "msn.com"
         ],
         "source_feeds": [
-          "Bing News discovery: Chelsea Champions League"
+          "Bing News discovery: \"Chelsea FC\" latest"
         ],
         "publisher_count": 1,
         "observation_count": 1,
@@ -292789,7 +292807,7 @@
       "event_id": "2e85d846fc580e15e371bc82",
       "title": "OH Leuven vs. Chelsea FCW, UEFA Women’s Champions League: Preview, team news, how to watch",
       "first_seen_at": "2026-12-16T12:17:54.829590+00:00",
-      "last_seen_at": "2026-12-16T16:33:44.473259+00:00",
+      "last_seen_at": "2026-12-16T16:57:36.538131+00:00",
       "last_published_at": "2026-12-16T12:00:14+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -292849,7 +292867,7 @@
       "event_id": "50b28f69e10a3eaf9f9777d7",
       "title": "Chelsea, Tottenham and Liverpool stars at risk of ban before key fixtures",
       "first_seen_at": "2026-12-16T12:41:09.313668+00:00",
-      "last_seen_at": "2026-12-16T16:33:44.473259+00:00",
+      "last_seen_at": "2026-12-16T16:57:36.538131+00:00",
       "last_published_at": "2026-12-16T12:33:03+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -292914,7 +292932,7 @@
       "event_id": "63714e643915da3f71e49e72",
       "title": "Fresh Moises Caicedo Injury Update Makes Chelsea’s January Transfer Priority Clear",
       "first_seen_at": "2026-12-16T12:42:57.261215+00:00",
-      "last_seen_at": "2026-12-16T16:07:43.841188+00:00",
+      "last_seen_at": "2026-12-16T16:57:36.538131+00:00",
       "last_published_at": "2026-12-16T04:00:09+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -293035,7 +293053,7 @@
       "event_id": "a158842393fd7626373b6bb5",
       "title": "Como interested in January loan for Chelsea striker Emegha",
       "first_seen_at": "2026-12-16T13:06:20.133412+00:00",
-      "last_seen_at": "2026-12-16T16:33:44.473259+00:00",
+      "last_seen_at": "2026-12-16T16:57:36.538131+00:00",
       "last_published_at": "2026-12-16T12:32:10+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -293047,13 +293065,28 @@
         "title": "Como interested in January loan for Chelsea striker Emegha",
         "story_type": "transfer_rumour",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-16T12:32:10+00:00",
-        "best_summary": "Moise Kean’s long-term injury absence could force Como to turn to the transfer market in...",
+        "published": "2026-12-16T04:32:00+00:00",
+        "best_summary": "Moise Kean’s long-term injury absence could force Como to turn to the transfer market in January, and the latest reports suggest that a deal for Chelsea’s ...",
         "representative_title": "Como interested in January loan for Chelsea striker Emegha",
         "representative_url": "https://football-italia.net/como-interested-in-january-loan-for-emegha",
         "representative_publisher": "football-italia.net",
         "representative_publisher_type": "other_direct_domain",
         "source_observations": [
+          {
+            "title": "Como interested in January loan for Chelsea striker Emegha",
+            "summary": "Moise Kean’s long-term injury absence could force Como to turn to the transfer market in January, and the latest reports suggest that a deal for Chelsea’s ...",
+            "url": "https://football-italia.net/como-interested-in-january-loan-for-emegha",
+            "publisher_domain": "football-italia.net",
+            "publisher_name_hint": "football-italia.net",
+            "source_feed": "Bing News discovery: Chelsea injury team news",
+            "published": "2026-12-16T04:32:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "transfer_rumour",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          },
           {
             "title": "Como interested in January loan for Chelsea striker Emegha",
             "summary": "Moise Kean’s long-term injury absence could force Como to turn to the transfer market in...",
@@ -293077,10 +293110,11 @@
           "football-italia.net"
         ],
         "source_feeds": [
+          "Bing News discovery: Chelsea injury team news",
           "Football Italia"
         ],
         "publisher_count": 1,
-        "observation_count": 1,
+        "observation_count": 2,
         "corroboration_status": "single_publisher_observation"
       },
       "last_processed_at": null,
@@ -293095,7 +293129,7 @@
       "event_id": "1d4bb9d32ec017c36d37a216",
       "title": "Chelsea can fix major issue by signing 94-cap England international",
       "first_seen_at": "2026-12-16T13:06:20.133412+00:00",
-      "last_seen_at": "2026-12-16T16:33:44.473259+00:00",
+      "last_seen_at": "2026-12-16T16:57:36.538131+00:00",
       "last_published_at": "2026-12-16T13:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -293278,7 +293312,7 @@
       "event_id": "e0b5a5f058405d65214c47b0",
       "title": "Chelsea news: KMI Panel acknowledges major referee, VAR errors in Liverpool Premier League fixture",
       "first_seen_at": "2026-12-16T13:32:54.940685+00:00",
-      "last_seen_at": "2026-12-16T16:33:44.473259+00:00",
+      "last_seen_at": "2026-12-16T16:57:36.538131+00:00",
       "last_published_at": "2026-12-16T04:42:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -293336,9 +293370,9 @@
     },
     "bb3390ab28e01b9a5ebd5298": {
       "event_id": "bb3390ab28e01b9a5ebd5298",
-      "title": "“There is movement” – Fabrizio Romano provides update on Man United & Chelsea transfer target",
+      "title": "\"There is movement\" - Fabrizio Romano provides update on Man United & Chelsea transfer target",
       "first_seen_at": "2026-12-16T13:56:03.434309+00:00",
-      "last_seen_at": "2026-12-16T16:33:44.473259+00:00",
+      "last_seen_at": "2026-12-16T16:57:36.538131+00:00",
       "last_published_at": "2026-12-16T13:45:35+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -293347,16 +293381,31 @@
       "status": "observed_not_processed",
       "candidate_snapshot": {
         "event_id": "bb3390ab28e01b9a5ebd5298",
-        "title": "“There is movement” – Fabrizio Romano provides update on Man United & Chelsea transfer target",
+        "title": "\"There is movement\" - Fabrizio Romano provides update on Man United & Chelsea transfer target",
         "story_type": "transfer_rumour",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-16T13:45:35+00:00",
+        "published": "2026-12-16T05:00:00+00:00",
         "best_summary": "Fabrizio Romano has provided an update on the future of Club Brugge striker Nicolo Tresoldi, who has been linked with the likes of Manchester United and Chelsea. The talented young forward has an impressive record of 17 goals in 22 games in all competitions so far this season, including six in six in the Champions […] The post “There is movement” – Fabrizio Romano provides update on Man United & Chelsea transfer target appeared first on CaughtOffside .",
-        "representative_title": "“There is movement” – Fabrizio Romano provides update on Man United & Chelsea transfer target",
+        "representative_title": "\"There is movement\" - Fabrizio Romano provides update on Man United & Chelsea transfer target",
         "representative_url": "https://www.caughtoffside.com/2026/12/16/nicolo-tresoldi-transfer-update-from-fabrizio-romano",
         "representative_publisher": "caughtoffside.com",
         "representative_publisher_type": "other_direct_domain",
         "source_observations": [
+          {
+            "title": "\"There is movement\" - Fabrizio Romano provides update on Man United & Chelsea transfer target",
+            "summary": "Fabrizio Romano has provided an update on the future of Club Brugge striker Nicolo Tresoldi, who has been linked with Man United & Chelsea ...",
+            "url": "https://www.caughtoffside.com/2026/12/16/nicolo-tresoldi-transfer-update-from-fabrizio-romano",
+            "publisher_domain": "caughtoffside.com",
+            "publisher_name_hint": "caughtoffside.com",
+            "source_feed": "Bing News discovery: Chelsea transfer news",
+            "published": "2026-12-16T05:00:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "transfer_rumour",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "nicolo_tresoldi"
+          },
           {
             "title": "“There is movement” – Fabrizio Romano provides update on Man United & Chelsea transfer target",
             "summary": "Fabrizio Romano has provided an update on the future of Club Brugge striker Nicolo Tresoldi, who has been linked with the likes of Manchester United and Chelsea. The talented young forward has an impressive record of 17 goals in 22 games in all competitions so far this season, including six in six in the Champions […] The post “There is movement” – Fabrizio Romano provides update on Man United & Chelsea transfer target appeared first on CaughtOffside .",
@@ -293380,10 +293429,11 @@
           "caughtoffside.com"
         ],
         "source_feeds": [
+          "Bing News discovery: Chelsea transfer news",
           "CaughtOffside"
         ],
         "publisher_count": 1,
-        "observation_count": 1,
+        "observation_count": 2,
         "corroboration_status": "single_publisher_observation"
       },
       "last_processed_at": null,
@@ -293398,7 +293448,7 @@
       "event_id": "93f3f274d8c74115417dfc79",
       "title": "Chelsea get review after Liverpool controversy as new verdict revealed",
       "first_seen_at": "2026-12-16T13:56:03.434309+00:00",
-      "last_seen_at": "2026-12-16T16:33:44.473259+00:00",
+      "last_seen_at": "2026-12-16T16:57:36.538131+00:00",
       "last_published_at": "2026-12-16T13:55:49+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -293458,7 +293508,7 @@
       "event_id": "396c69f81b374f7e169ebc62",
       "title": "Como interested in January loan for Chelsea striker Emegha",
       "first_seen_at": "2026-12-16T13:57:39.219453+00:00",
-      "last_seen_at": "2026-12-16T16:07:43.841188+00:00",
+      "last_seen_at": "2026-12-16T16:57:36.538131+00:00",
       "last_published_at": "2026-12-16T04:32:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -293578,7 +293628,7 @@
       "event_id": "535144e663e7df6b76e2a166",
       "title": "Como considering loan offer for Chelsea player, Xabi Alonso called so powerful",
       "first_seen_at": "2026-12-16T13:57:39.219453+00:00",
-      "last_seen_at": "2026-12-16T16:33:44.473259+00:00",
+      "last_seen_at": "2026-12-16T16:57:36.538131+00:00",
       "last_published_at": "2026-12-16T05:47:38+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -293638,7 +293688,7 @@
       "event_id": "cb30f797c3976a4c1f94c072",
       "title": "Erin Cuthbert on Leuven: We know what is at stake | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-16T13:57:39.219453+00:00",
-      "last_seen_at": "2026-12-16T16:33:44.473259+00:00",
+      "last_seen_at": "2026-12-16T16:57:36.538131+00:00",
       "last_published_at": "2026-12-16T13:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -293701,7 +293751,7 @@
       "event_id": "b861088396cabd8196b93a76",
       "title": "Report: Inter offered Dortmund and former Chelsea midfielder Chuwuemeka",
       "first_seen_at": "2026-12-16T14:21:04.183444+00:00",
-      "last_seen_at": "2026-12-16T16:33:44.473259+00:00",
+      "last_seen_at": "2026-12-16T16:57:36.538131+00:00",
       "last_published_at": "2026-12-16T13:59:14+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -293761,7 +293811,7 @@
       "event_id": "843ef7a136a091c8d3dc0ceb",
       "title": "Chelsea files: Wonderkid Chizzy Ezenwata knocking on first-team door and fans face festive fixture travel chaos",
       "first_seen_at": "2026-12-16T14:21:04.183444+00:00",
-      "last_seen_at": "2026-12-16T16:33:44.473259+00:00",
+      "last_seen_at": "2026-12-16T16:57:36.538131+00:00",
       "last_published_at": "2026-12-16T13:59:33+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -293773,13 +293823,28 @@
         "title": "Chelsea files: Wonderkid Chizzy Ezenwata knocking on first-team door and fans face festive fixture travel chaos",
         "story_type": "injury_update",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-16T13:59:33+00:00",
+        "published": "2026-12-16T05:59:00+00:00",
         "best_summary": "CHIZZY Ezenwata is the latest Chelsea wonderkid knocking on the door of first-team recognition. And the injury to Emmanuel Emegha could lead to an opportunity for the young centre forward to make it at least to the bench for Xabi Alonso’s team over the festive season or early in the new year. Ezenwata, 18, continued...",
         "representative_title": "Chelsea files: Wonderkid Chizzy Ezenwata knocking on first-team door and fans face festive fixture travel chaos",
         "representative_url": "https://www.thesun.co.uk/sport/41410430/chelsea-ezenwata-welbeck-emegha-joao-pedro",
         "representative_publisher": "thesun.co.uk",
         "representative_publisher_type": "established_domain",
         "source_observations": [
+          {
+            "title": "Chelsea files: Wonderkid Chizzy Ezenwata knocking on first-team door and fans face festive fixture travel chaos",
+            "summary": "CHIZZY Ezenwata is the latest Chelsea wonderkid knocking on the door of first-team recognition. And the injury to Emmanuel Emegha could lead to an opportunity for the young centre forward to make ...",
+            "url": "https://www.thesun.co.uk/sport/41410430/chelsea-ezenwata-welbeck-emegha-joao-pedro",
+            "publisher_domain": "thesun.co.uk",
+            "publisher_name_hint": "thesun.co.uk",
+            "source_feed": "Bing News discovery: Chelsea injury team news",
+            "published": "2026-12-16T05:59:00+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "injury_update",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          },
           {
             "title": "Chelsea files: Wonderkid Chizzy Ezenwata knocking on first-team door and fans face festive fixture travel chaos",
             "summary": "CHIZZY Ezenwata is the latest Chelsea wonderkid knocking on the door of first-team recognition. And the injury to Emmanuel Emegha could lead to an opportunity for the young centre forward to make it at least to the bench for Xabi Alonso’s team over the festive season or early in the new year. Ezenwata, 18, continued...",
@@ -293803,10 +293868,11 @@
           "thesun.co.uk"
         ],
         "source_feeds": [
+          "Bing News discovery: Chelsea injury team news",
           "The Sun Football"
         ],
         "publisher_count": 1,
-        "observation_count": 1,
+        "observation_count": 2,
         "corroboration_status": "single_publisher_observation"
       },
       "last_processed_at": "2026-12-16T14:23:16.103163+00:00",
@@ -293826,7 +293892,7 @@
       "event_id": "f6dbac370dbf89be6bcfd23e",
       "title": "Liverpool eye Monaco midfielder previously targeted by Chelsea",
       "first_seen_at": "2026-12-16T14:46:05.856409+00:00",
-      "last_seen_at": "2026-12-16T16:31:04.628599+00:00",
+      "last_seen_at": "2026-12-16T16:56:03.920240+00:00",
       "last_published_at": "2026-12-16T14:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -293886,7 +293952,7 @@
       "event_id": "e3a08928ffd82b06b60a2cb7",
       "title": "Liverpool eye Monaco midfielder previously targeted by Chelsea",
       "first_seen_at": "2026-12-16T14:46:05.856409+00:00",
-      "last_seen_at": "2026-12-16T16:31:04.628599+00:00",
+      "last_seen_at": "2026-12-16T16:56:03.920240+00:00",
       "last_published_at": "2026-12-16T14:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -293946,7 +294012,7 @@
       "event_id": "bfc85a67bbfaf99fa7398c09",
       "title": "Liverpool eye Monaco midfielder previously targeted by Chelsea",
       "first_seen_at": "2026-12-16T14:46:05.856409+00:00",
-      "last_seen_at": "2026-12-16T16:33:44.473259+00:00",
+      "last_seen_at": "2026-12-16T16:57:36.538131+00:00",
       "last_published_at": "2026-12-16T14:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -294006,7 +294072,7 @@
       "event_id": "e659a4fd43785e4d1575476e",
       "title": "Chelsea reminded of Stamford Bridge dilemma as Newcastle make new stadium announcement",
       "first_seen_at": "2026-12-16T14:46:05.856409+00:00",
-      "last_seen_at": "2026-12-16T16:07:43.841188+00:00",
+      "last_seen_at": "2026-12-16T16:57:36.538131+00:00",
       "last_published_at": "2026-12-16T14:24:26+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -294066,7 +294132,7 @@
       "event_id": "ac903aca96f46b4f050b0040",
       "title": "Chelsea must now unleash Valentin Barco as midfield woes intensify",
       "first_seen_at": "2026-12-16T14:46:05.856409+00:00",
-      "last_seen_at": "2026-12-16T16:31:04.628599+00:00",
+      "last_seen_at": "2026-12-16T16:56:03.920240+00:00",
       "last_published_at": "2026-12-16T14:36:21+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -294126,7 +294192,7 @@
       "event_id": "bbd6f1d6c8e21fa9968241a9",
       "title": "Elliot Anderson moment during Man City vs Chelsea named as best of the weekend",
       "first_seen_at": "2026-12-16T14:47:42.874878+00:00",
-      "last_seen_at": "2026-12-16T16:07:43.841188+00:00",
+      "last_seen_at": "2026-12-16T16:57:36.538131+00:00",
       "last_published_at": "2026-12-16T14:19:51+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -294324,7 +294390,7 @@
       "event_id": "d0157c2348ba0d2d2ef90b8b",
       "title": "Official: Wieke Kaptein signs new Chelsea FCW contract",
       "first_seen_at": "2026-12-16T15:12:52.500153+00:00",
-      "last_seen_at": "2026-12-16T16:33:44.473259+00:00",
+      "last_seen_at": "2026-12-16T16:57:36.538131+00:00",
       "last_published_at": "2026-12-16T14:55:14+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -294384,7 +294450,7 @@
       "event_id": "5c2a80103f538acdf605ddf3",
       "title": "Bandero welcomed as Official Tequila Supplier | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-16T15:12:52.500153+00:00",
-      "last_seen_at": "2026-12-16T16:33:44.473259+00:00",
+      "last_seen_at": "2026-12-16T16:57:36.538131+00:00",
       "last_published_at": "2026-12-16T15:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -294450,7 +294516,7 @@
       "event_id": "ac5182995a38cd4eeacb0e08",
       "title": "Official: Wieke Kaptein signs new Chelsea FCW contract",
       "first_seen_at": "2026-12-16T15:39:28.011302+00:00",
-      "last_seen_at": "2026-12-16T16:07:43.841188+00:00",
+      "last_seen_at": "2026-12-16T16:57:36.538131+00:00",
       "last_published_at": "2026-12-16T06:55:14+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -294510,7 +294576,7 @@
       "event_id": "b0cdb37fcd9fb87a1a6599fd",
       "title": "Official: Wieke Kaptein signs new Chelsea FCW contract",
       "first_seen_at": "2026-12-16T15:39:28.011302+00:00",
-      "last_seen_at": "2026-12-16T16:33:44.473259+00:00",
+      "last_seen_at": "2026-12-16T16:57:36.538131+00:00",
       "last_published_at": "2026-12-16T06:55:14+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -294690,7 +294756,7 @@
       "event_id": "ff45aca811c89fde41a72f11",
       "title": "FA Cup ticket news: Manchester United at home | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-16T16:07:43.841188+00:00",
-      "last_seen_at": "2026-12-16T16:33:44.473259+00:00",
+      "last_seen_at": "2026-12-16T16:57:36.538131+00:00",
       "last_published_at": "2026-12-16T14:45:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -294756,7 +294822,7 @@
       "event_id": "32ba634e15f7e9c573c45c1e",
       "title": "Liverpool eye Monaco midfielder previously targeted by Chelsea",
       "first_seen_at": "2026-12-16T16:31:04.628599+00:00",
-      "last_seen_at": "2026-12-16T16:33:44.473259+00:00",
+      "last_seen_at": "2026-12-16T16:57:36.538131+00:00",
       "last_published_at": "2026-12-16T14:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -294942,6 +295008,446 @@
         "publisher_count": 2,
         "observation_count": 2,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "e186e4f90c2609681e3e3b25": {
+      "event_id": "e186e4f90c2609681e3e3b25",
+      "title": "Chelsea, Spurs and Liverpool stars at risk of ban before key fixtures",
+      "first_seen_at": "2026-12-16T16:57:36.538131+00:00",
+      "last_seen_at": "2026-12-16T16:57:36.538131+00:00",
+      "last_published_at": "2026-12-16T04:33:03+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "msn.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "e186e4f90c2609681e3e3b25",
+        "title": "Chelsea, Spurs and Liverpool stars at risk of ban before key fixtures",
+        "story_type": "match_report",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-16T04:33:03+00:00",
+        "best_summary": "Chelsea, Tottenham and Liverpool stars at risk of ban before key fixtures - 28 Premier League players are walking disciplinary tightrope this weekend ...",
+        "representative_title": "Chelsea, Spurs and Liverpool stars at risk of ban before key fixtures",
+        "representative_url": "https://www.msn.com/en-us/news/other/chelsea-spurs-and-liverpool-stars-at-risk-of-ban-before-key-fixtures/ar-AA2jGnPD",
+        "representative_publisher": "msn.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Chelsea, Spurs and Liverpool stars at risk of ban before key fixtures",
+            "summary": "Chelsea, Tottenham and Liverpool stars at risk of ban before key fixtures - 28 Premier League players are walking disciplinary tightrope this weekend ...",
+            "url": "https://www.msn.com/en-us/news/other/chelsea-spurs-and-liverpool-stars-at-risk-of-ban-before-key-fixtures/ar-AA2jGnPD",
+            "publisher_domain": "msn.com",
+            "publisher_name_hint": "msn.com",
+            "source_feed": "Bing News discovery: Chelsea fixtures results",
+            "published": "2026-12-16T04:33:03+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.msn.com/en-us/news/other/chelsea-spurs-and-liverpool-stars-at-risk-of-ban-before-key-fixtures/ar-AA2jGnPD"
+        ],
+        "publisher_domains": [
+          "msn.com"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Chelsea fixtures results"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "75d31580471b85130c0ff4a0": {
+      "event_id": "75d31580471b85130c0ff4a0",
+      "title": "Chelsea face January raid that could gift Alonso his two top transfer targets",
+      "first_seen_at": "2026-12-16T16:57:36.538131+00:00",
+      "last_seen_at": "2026-12-16T16:57:36.538131+00:00",
+      "last_published_at": "2026-12-16T06:10:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "footballtransfers.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "75d31580471b85130c0ff4a0",
+        "title": "Chelsea face January raid that could gift Alonso his two top transfer targets",
+        "story_type": "transfer_rumour",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-16T06:10:00+00:00",
+        "best_summary": "Chelsea could face interest in one of their in-form stars in the January transfer window in a move which could unlock a blockbuster deal for two of the club’s top targets.",
+        "representative_title": "Chelsea face January raid that could gift Alonso his two top transfer targets",
+        "representative_url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/chelsea-january-raid-gift-alonso-top-transfer-targets",
+        "representative_publisher": "footballtransfers.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Chelsea face January raid that could gift Alonso his two top transfer targets",
+            "summary": "Chelsea could face interest in one of their in-form stars in the January transfer window in a move which could unlock a blockbuster deal for two of the club’s top targets.",
+            "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/chelsea-january-raid-gift-alonso-top-transfer-targets",
+            "publisher_domain": "footballtransfers.com",
+            "publisher_name_hint": "footballtransfers.com",
+            "source_feed": "Bing News discovery: Malo Gusto Chelsea",
+            "published": "2026-12-16T06:10:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "transfer_rumour",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/chelsea-january-raid-gift-alonso-top-transfer-targets"
+        ],
+        "publisher_domains": [
+          "footballtransfers.com"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Malo Gusto Chelsea"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "a37ccabf03edacc68aa15982": {
+      "event_id": "a37ccabf03edacc68aa15982",
+      "title": "Chelsea open talks to sign £50m Roma star in January transfer window",
+      "first_seen_at": "2026-12-16T16:57:36.538131+00:00",
+      "last_seen_at": "2026-12-16T16:57:36.538131+00:00",
+      "last_published_at": "2026-12-16T07:09:57+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "msn.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "a37ccabf03edacc68aa15982",
+        "title": "Chelsea open talks to sign £50m Roma star in January transfer window",
+        "story_type": "transfer_rumour",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-16T07:09:57+00:00",
+        "best_summary": "Chelsea have opened talks with Roma over a deal for midfielder Manu Kone, according to reports in Italy. Kone, who was part of France’s World Cup squad in the summer, is in his third season with Roma ...",
+        "representative_title": "Chelsea open talks to sign £50m Roma star in January transfer window",
+        "representative_url": "https://www.msn.com/en-au/news/other/chelsea-open-talks-to-sign-50m-roma-star-in-january-transfer-window/ar-AA2jHAfJ",
+        "representative_publisher": "msn.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Chelsea open talks to sign £50m Roma star in January transfer window",
+            "summary": "Chelsea have opened talks with Roma over a deal for midfielder Manu Kone, according to reports in Italy. Kone, who was part of France’s World Cup squad in the summer, is in his third season with Roma ...",
+            "url": "https://www.msn.com/en-au/news/other/chelsea-open-talks-to-sign-50m-roma-star-in-january-transfer-window/ar-AA2jHAfJ",
+            "publisher_domain": "msn.com",
+            "publisher_name_hint": "msn.com",
+            "source_feed": "Bing News discovery: Chelsea transfer news",
+            "published": "2026-12-16T07:09:57+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "transfer_rumour",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.msn.com/en-au/news/other/chelsea-open-talks-to-sign-50m-roma-star-in-january-transfer-window/ar-AA2jHAfJ"
+        ],
+        "publisher_domains": [
+          "msn.com"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Chelsea transfer news"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "7ced38d965e2fdfa08822ab8": {
+      "event_id": "7ced38d965e2fdfa08822ab8",
+      "title": "Arsenal and Chelsea boost but trouble for Tottenham as easiest festive fixture schedules ranked",
+      "first_seen_at": "2026-12-16T16:57:36.538131+00:00",
+      "last_seen_at": "2026-12-16T16:57:36.538131+00:00",
+      "last_published_at": "2026-12-16T08:12:46+00:00",
+      "last_observation_count": 2,
+      "publisher_domains": [
+        "msn.com",
+        "standard.co.uk"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "7ced38d965e2fdfa08822ab8",
+        "title": "Arsenal and Chelsea boost but trouble for Tottenham as easiest festive fixture schedules ranked",
+        "story_type": "match_report",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-16T08:12:46+00:00",
+        "best_summary": "Arsenal and Chelsea boost but trouble for Tottenham as easiest festive fixture schedules ranked - Gunners can stay home for Christmas, but things look tougher for Spurs ...",
+        "representative_title": "Arsenal and Chelsea boost but trouble for Tottenham as easiest festive fixture schedules ranked",
+        "representative_url": "https://www.standard.co.uk/sport/football/arsenal-fc-chelsea-tottenham-festive-fixtures-b1309244.html",
+        "representative_publisher": "standard.co.uk",
+        "representative_publisher_type": "established_domain",
+        "source_observations": [
+          {
+            "title": "Arsenal and Chelsea boost as easiest festive fixture schedules ranked",
+            "summary": "Arsenal and Chelsea boost but trouble for Tottenham as easiest festive fixture schedules ranked - Gunners can stay home for Christmas, but things look tougher for Spurs ...",
+            "url": "https://www.msn.com/en-gb/sport/football/arsenal-and-chelsea-boost-as-easiest-festive-fixture-schedules-ranked/ar-AA2jHKcC",
+            "publisher_domain": "msn.com",
+            "publisher_name_hint": "msn.com",
+            "source_feed": "Bing News discovery: Chelsea Premier League",
+            "published": "2026-12-16T08:12:46+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "arsenal",
+            "fixture_key": "",
+            "subject_key": ""
+          },
+          {
+            "title": "Arsenal and Chelsea boost but trouble for Tottenham as easiest festive fixture schedules ranked",
+            "summary": "Gunners can stay home for Christmas, but things look tougher for Spurs",
+            "url": "https://www.standard.co.uk/sport/football/arsenal-fc-chelsea-tottenham-festive-fixtures-b1309244.html",
+            "publisher_domain": "standard.co.uk",
+            "publisher_name_hint": "Evening Standard Sport",
+            "source_feed": "Evening Standard Sport",
+            "published": "2026-12-16T16:33:27+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "arsenal",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.msn.com/en-gb/sport/football/arsenal-and-chelsea-boost-as-easiest-festive-fixture-schedules-ranked/ar-AA2jHKcC",
+          "https://www.standard.co.uk/sport/football/arsenal-fc-chelsea-tottenham-festive-fixtures-b1309244.html"
+        ],
+        "publisher_domains": [
+          "msn.com",
+          "standard.co.uk"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Chelsea Premier League",
+          "Evening Standard Sport"
+        ],
+        "publisher_count": 2,
+        "observation_count": 2,
+        "corroboration_status": "multiple_publishers_observed_independence_not_proven"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "53af1fe4b9aad519d12669b6": {
+      "event_id": "53af1fe4b9aad519d12669b6",
+      "title": "Arsenal and Chelsea boost as easiest festive fixture schedules ranked",
+      "first_seen_at": "2026-12-16T16:57:36.538131+00:00",
+      "last_seen_at": "2026-12-16T16:57:36.538131+00:00",
+      "last_published_at": "2026-12-16T08:19:58+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "msn.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "53af1fe4b9aad519d12669b6",
+        "title": "Arsenal and Chelsea boost as easiest festive fixture schedules ranked",
+        "story_type": "match_report",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-16T08:19:58+00:00",
+        "best_summary": "Arsenal and Chelsea boost but trouble for Tottenham as easiest festive fixture schedules ranked - Gunners can stay home for Christmas, but things look tougher for Spurs ...",
+        "representative_title": "Arsenal and Chelsea boost as easiest festive fixture schedules ranked",
+        "representative_url": "https://www.msn.com/en-us/news/other/arsenal-and-chelsea-boost-as-easiest-festive-fixture-schedules-ranked/ar-AA2jHxMp",
+        "representative_publisher": "msn.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Arsenal and Chelsea boost as easiest festive fixture schedules ranked",
+            "summary": "Arsenal and Chelsea boost but trouble for Tottenham as easiest festive fixture schedules ranked - Gunners can stay home for Christmas, but things look tougher for Spurs ...",
+            "url": "https://www.msn.com/en-us/news/other/arsenal-and-chelsea-boost-as-easiest-festive-fixture-schedules-ranked/ar-AA2jHxMp",
+            "publisher_domain": "msn.com",
+            "publisher_name_hint": "msn.com",
+            "source_feed": "Bing News discovery: Chelsea fixtures results",
+            "published": "2026-12-16T08:19:58+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "arsenal",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.msn.com/en-us/news/other/arsenal-and-chelsea-boost-as-easiest-festive-fixture-schedules-ranked/ar-AA2jHxMp"
+        ],
+        "publisher_domains": [
+          "msn.com"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Chelsea fixtures results"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "a609bcdccb9db3c650a456ca": {
+      "event_id": "a609bcdccb9db3c650a456ca",
+      "title": "Como holds talks with Chelsea over Emmanuel Emegha and Malo Gusto loans",
+      "first_seen_at": "2026-12-16T16:57:36.538131+00:00",
+      "last_seen_at": "2026-12-16T16:57:36.538131+00:00",
+      "last_published_at": "2026-12-16T08:28:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "soccernews.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "a609bcdccb9db3c650a456ca",
+        "title": "Como holds talks with Chelsea over Emmanuel Emegha and Malo Gusto loans",
+        "story_type": "transfer_rumour",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-16T08:28:00+00:00",
+        "best_summary": "Como has held talks with Chelsea over January loans for Emmanuel Emegha and Malo Gusto as Cesc Fàbregas looks for a striker to cover for the injured Moise Kean.",
+        "representative_title": "Como holds talks with Chelsea over Emmanuel Emegha and Malo Gusto loans",
+        "representative_url": "https://www.soccernews.com/como-chelsea-emmanuel-emegha-malo-gusto-january-loans/410189",
+        "representative_publisher": "soccernews.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Como holds talks with Chelsea over Emmanuel Emegha and Malo Gusto loans",
+            "summary": "Como has held talks with Chelsea over January loans for Emmanuel Emegha and Malo Gusto as Cesc Fàbregas looks for a striker to cover for the injured Moise Kean.",
+            "url": "https://www.soccernews.com/como-chelsea-emmanuel-emegha-malo-gusto-january-loans/410189",
+            "publisher_domain": "soccernews.com",
+            "publisher_name_hint": "soccernews.com",
+            "source_feed": "Bing News discovery: Malo Gusto Chelsea",
+            "published": "2026-12-16T08:28:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "transfer_rumour",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "malo_gusto"
+          }
+        ],
+        "source_urls": [
+          "https://www.soccernews.com/como-chelsea-emmanuel-emegha-malo-gusto-january-loans/410189"
+        ],
+        "publisher_domains": [
+          "soccernews.com"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Malo Gusto Chelsea"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "d7a499fff2b4b0c156e6cdac": {
+      "event_id": "d7a499fff2b4b0c156e6cdac",
+      "title": "Still time to win with December at the Bridge! | News | Official Site - Chelsea Football Club",
+      "first_seen_at": "2026-12-16T16:57:36.538131+00:00",
+      "last_seen_at": "2026-12-16T16:57:36.538131+00:00",
+      "last_published_at": "2026-12-16T15:00:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "chelseafc.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "d7a499fff2b4b0c156e6cdac",
+        "title": "Still time to win with December at the Bridge! | News | Official Site - Chelsea Football Club",
+        "story_type": "match_report",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-16T15:00:00+00:00",
+        "best_summary": "Still time to win with December at the Bridge! | News | Official Site Chelsea Football Club",
+        "representative_title": "Still time to win with December at the Bridge! | News | Official Site - Chelsea Football Club",
+        "representative_url": "https://www.chelseafc.com/en/news/article/still-time-to-win-with-december-at-the-bridge",
+        "representative_publisher": "chelseafc.com",
+        "representative_publisher_type": "official_domain",
+        "source_observations": [
+          {
+            "title": "Still time to win with December at the Bridge! | News | Official Site - Chelsea Football Club",
+            "summary": "Still time to win with December at the Bridge! | News | Official Site Chelsea Football Club",
+            "url": "https://www.chelseafc.com/en/news/article/still-time-to-win-with-december-at-the-bridge",
+            "publisher_domain": "chelseafc.com",
+            "publisher_name_hint": "Chelsea Football Club",
+            "source_feed": "Google News official-source discovery",
+            "published": "2026-12-16T15:00:00+00:00",
+            "publisher_type": "official_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "",
+            "discovery_timestamp_source": "Google News RSS; discovery only"
+          }
+        ],
+        "source_urls": [
+          "https://www.chelseafc.com/en/news/article/still-time-to-win-with-december-at-the-bridge"
+        ],
+        "publisher_domains": [
+          "chelseafc.com"
+        ],
+        "source_feeds": [
+          "Google News official-source discovery"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
       },
       "last_processed_at": null,
       "last_editorial_outcome": null,
