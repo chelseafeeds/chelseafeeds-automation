@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-16T16:08:20.295936+00:00",
+  "updated_at": "2026-12-16T16:08:45.288737+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -294745,7 +294745,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "ff45aca811c89fde41a72f11",
         "title": "FA Cup ticket news: Manchester United at home | News | Official Site - Chelsea Football Club",
@@ -294794,7 +294794,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "9186344329499622690",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-announce-ticket-details-for.html",
+      "scheduled_for_utc": "2026-12-16T16:10:40Z",
+      "last_blogger_status_updated_at": "2026-12-16T16:08:45.288711+00:00"
     }
   }
 }
