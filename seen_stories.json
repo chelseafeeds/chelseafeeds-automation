@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-16T01:28:00.869880+00:00",
+  "updated_at": "2026-12-16T01:28:37.495299+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -290873,7 +290873,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "334ced3b3ca182bd63c2a4cb",
         "title": "Watch Oud-Heverlee Leuven vs Chelsea FC Women live today: Who is broadcasting the match on TV and via live stream?",
@@ -290915,9 +290915,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-16T01:28:37.495299+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Watch Oud-Heverlee Leuven vs Chelsea FC Women live today: Who is broadcasting the match on TV and via live stream?",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
