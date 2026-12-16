@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-16T06:53:17.256526+00:00",
+  "updated_at": "2026-12-16T06:53:42.741067+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -290451,7 +290451,7 @@
       "publisher_domains": [
         "skysports.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "31f5d4a340bbd4abc2c9051d",
         "title": "Chelsea and Man Utd monitor Quansah",
@@ -290499,7 +290499,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2536894437673333906",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-and-man-united-eye-bayer.html",
+      "scheduled_for_utc": "2026-12-16T06:55:37Z",
+      "last_blogger_status_updated_at": "2026-12-16T06:53:42.741041+00:00"
     },
     "bffa45aced926cb4172a0e8c": {
       "event_id": "bffa45aced926cb4172a0e8c",
