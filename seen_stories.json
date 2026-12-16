@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-16T21:12:59.061853+00:00",
+  "updated_at": "2026-12-16T21:13:36.763261+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -288951,7 +288951,7 @@
       "publisher_domains": [
         "mancity.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "9101fb42c47060a8bf8c8517",
         "title": "Chelsea clash among four WSL January fixture updates",
@@ -288993,9 +288993,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-16T21:13:36.763261+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "WCL LIVE! Arsenal, Chelsea and Man City all winning and heading for knockouts",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
