@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-16T01:03:03.579281+00:00",
+  "updated_at": "2026-12-16T01:03:25.943997+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -289881,7 +289881,7 @@
       "publisher_domains": [
         "skysports.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "c8afe01e693def943ab38588",
         "title": "Carpenter ready for Chelsea's ‘must-win’ match in Champions League",
@@ -289929,7 +289929,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "234482745758414851",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/carpenter-set-to-feature-as-chelsea.html",
+      "scheduled_for_utc": "2026-12-16T01:05:20Z",
+      "last_blogger_status_updated_at": "2026-12-16T01:03:25.943973+00:00"
     },
     "e5f11a0d82a6fe45893e214c": {
       "event_id": "e5f11a0d82a6fe45893e214c",
