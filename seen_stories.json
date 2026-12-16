@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-16T13:33:32.341544+00:00",
+  "updated_at": "2026-12-16T13:33:59.235420+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -292854,7 +292854,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "50b28f69e10a3eaf9f9777d7",
         "title": "Chelsea, Tottenham and Liverpool stars at risk of ban before key fixtures",
@@ -292902,7 +292902,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1618569864497030870",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-face-potential-bans-ahead-of.html",
+      "scheduled_for_utc": "2026-12-16T13:35:52Z",
+      "last_blogger_status_updated_at": "2026-12-16T13:33:59.235395+00:00"
     },
     "63714e643915da3f71e49e72": {
       "event_id": "63714e643915da3f71e49e72",
