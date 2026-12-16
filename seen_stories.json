@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-16T23:17:41.208168+00:00",
+  "updated_at": "2026-12-16T23:18:19.413032+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -297786,7 +297786,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "observed_not_processed",
+      "status": "rejected_quality_gate",
       "candidate_snapshot": {
         "event_id": "2ba65d3f83d74c4ec0c7127b",
         "title": "Vote for your Star of the Match against OH Leuven! | News | Official Site - Chelsea Football Club",
@@ -297829,12 +297829,14 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-16T23:18:19.413032+00:00",
+      "last_editorial_outcome": "rejected_quality_gate",
+      "last_processed_headline": "Vote for your Star of the Match against OH Leuven! | News | Official Site - Chelsea Football Club",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
-      "last_quality_failures": [],
+      "last_quality_failures": [
+        "substantive_article_body_minimum_400_words"
+      ],
       "force_evidence_refresh": false
     },
     "aa09c8df8d7df99d5ff61afb": {
