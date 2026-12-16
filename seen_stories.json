@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-16T21:13:36.763261+00:00",
+  "updated_at": "2026-12-16T21:14:00.047946+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -288951,7 +288951,7 @@
       "publisher_domains": [
         "mancity.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "9101fb42c47060a8bf8c8517",
         "title": "Chelsea clash among four WSL January fixture updates",
@@ -288999,7 +288999,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4802486008562141874",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-women-secure-crucial-wcl-win-as.html",
+      "scheduled_for_utc": "2026-12-16T21:15:55Z",
+      "last_blogger_status_updated_at": "2026-12-16T21:14:00.047916+00:00"
     },
     "25826c18e01870bf595e9f37": {
       "event_id": "25826c18e01870bf595e9f37",
