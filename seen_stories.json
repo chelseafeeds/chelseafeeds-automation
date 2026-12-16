@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-16T04:48:02.800761+00:00",
+  "updated_at": "2026-12-16T04:48:24.065000+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -290986,7 +290986,7 @@
       "publisher_domains": [
         "talksport.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "dfe9cc13b5844896f71fe631",
         "title": "Ex-Chelsea youngster could switch international allegiance from England",
@@ -291034,7 +291034,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4641718278347860886",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/exchelsea-academy-product-considers.html",
+      "scheduled_for_utc": "2026-12-16T04:50:19Z",
+      "last_blogger_status_updated_at": "2026-12-16T04:48:24.064968+00:00"
     },
     "b52523ad406edbce48c89e61": {
       "event_id": "b52523ad406edbce48c89e61",
