@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-16T11:53:29.966093+00:00",
+  "updated_at": "2026-12-16T11:53:58.311978+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -291790,7 +291790,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "4684b4f2fd3810a44cb7f5a7",
         "title": "Transfer news LIVE: Arsenal announce deal, Nusa twist; Man Utd confirm signing; Chelsea, Liverpool latest",
@@ -291838,7 +291838,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8148577555422645199",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-named-in-live-transfer-roundup.html",
+      "scheduled_for_utc": "2026-12-16T11:57:49Z",
+      "last_blogger_status_updated_at": "2026-12-16T11:53:58.311951+00:00"
     },
     "6300b26d469ff8b2ab6dd666": {
       "event_id": "6300b26d469ff8b2ab6dd666",
@@ -291851,7 +291856,7 @@
         "football.london",
         "msn.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "6300b26d469ff8b2ab6dd666",
         "title": "Chelsea's £288m transfer flurry scrutinised with Morgan Rogers situation addressed",
@@ -291917,7 +291922,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3821883537688027158",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-288m-transfer-spree-under.html",
+      "scheduled_for_utc": "2026-12-16T11:55:49Z",
+      "last_blogger_status_updated_at": "2026-12-16T11:53:53.912733+00:00"
     },
     "f065301c0653faad3b9eed65": {
       "event_id": "f065301c0653faad3b9eed65",
