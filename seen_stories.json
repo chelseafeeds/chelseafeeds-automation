@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-16T14:23:16.103163+00:00",
+  "updated_at": "2026-12-16T14:23:50.208230+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -293782,7 +293782,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "843ef7a136a091c8d3dc0ceb",
         "title": "Chelsea files: Wonderkid Chizzy Ezenwata knocking on first-team door and fans face festive fixture travel chaos",
@@ -293846,7 +293846,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3390580686557771073",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chizzy-ezenwata-on-brink-of-firstteam.html",
+      "scheduled_for_utc": "2026-12-16T14:25:44Z",
+      "last_blogger_status_updated_at": "2026-12-16T14:23:50.208210+00:00"
     }
   }
 }
