@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-16T00:13:18.484526+00:00",
+  "updated_at": "2026-12-16T00:13:47.164276+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -289816,7 +289816,7 @@
       "publisher_domains": [
         "skysports.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "eabc87670df3072f35af4af7",
         "title": "Carpenter ready for Chelsea's ‘must-win’ match in Champions League",
@@ -289864,7 +289864,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5055034443849717689",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/carpenter-poised-for-chelsea-womens.html",
+      "scheduled_for_utc": "2026-12-16T00:15:39Z",
+      "last_blogger_status_updated_at": "2026-12-16T00:13:47.164254+00:00"
     },
     "c8afe01e693def943ab38588": {
       "event_id": "c8afe01e693def943ab38588",
