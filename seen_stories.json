@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-16T08:08:57.197812+00:00",
+  "updated_at": "2026-12-16T08:09:26.308465+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -291587,7 +291587,7 @@
         "aol.co.uk",
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "038af0fe878ccf46285bb53a",
         "title": "Chelsea's £288m transfer flurry scrutinised with Morgan Rogers situation addressed",
@@ -291653,7 +291653,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5065389069757960774",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-288m-summer-overhaul-faces.html",
+      "scheduled_for_utc": "2026-12-16T08:11:19Z",
+      "last_blogger_status_updated_at": "2026-12-16T08:09:26.308442+00:00"
     },
     "82d06c3a7c0797516d1539f7": {
       "event_id": "82d06c3a7c0797516d1539f7",
