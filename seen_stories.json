@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-16T22:28:24.919082+00:00",
+  "updated_at": "2026-12-16T22:29:01.873481+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -297718,7 +297718,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "165709f84c29bdb242919146",
         "title": "Match report: OH Leuven 0-4 Chelsea | News | Official Site - Chelsea Football Club",
@@ -297767,7 +297767,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "612417421471816080",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-dominate-oh-leuven-with-4-0.html",
+      "scheduled_for_utc": "2026-12-16T22:30:56Z",
+      "last_blogger_status_updated_at": "2026-12-16T22:29:01.873450+00:00"
     },
     "2ba65d3f83d74c4ec0c7127b": {
       "event_id": "2ba65d3f83d74c4ec0c7127b",
