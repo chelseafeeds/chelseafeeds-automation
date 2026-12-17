@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-17T10:59:18.696242+00:00",
+  "updated_at": "2026-12-17T10:59:42.893326+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -299779,7 +299779,7 @@
       "publisher_domains": [
         "bbc.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "f528047b68dbb97449e0325b",
         "title": "Can Palmer salvage his season with Chelsea?",
@@ -299843,7 +299843,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "329930087852406643",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/can-cole-palmer-turn-tide-at-chelsea.html",
+      "scheduled_for_utc": "2026-12-17T11:01:38Z",
+      "last_blogger_status_updated_at": "2026-12-17T10:59:42.893301+00:00"
     },
     "798774ace1771fb3fdb0021a": {
       "event_id": "798774ace1771fb3fdb0021a",
