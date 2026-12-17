@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-17T21:29:25.355777+00:00",
+  "updated_at": "2026-12-17T21:30:01.157333+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -307465,7 +307465,7 @@
         "sportsmole.co.uk",
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "8cb72b8850a4a4b041b53534",
         "title": "Xabi Alonso press conference LIVE - Chelsea boss on team news, Joao Pedro injury, Caicedo fitness",
@@ -307729,7 +307729,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5516913551208696646",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/joao-pedro-injury-update-ahead-of-aston.html",
+      "scheduled_for_utc": "2026-12-17T21:31:55Z",
+      "last_blogger_status_updated_at": "2026-12-17T21:30:01.157307+00:00"
     },
     "97bad0912640226320aded28": {
       "event_id": "97bad0912640226320aded28",
