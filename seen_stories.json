@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-17T15:59:32.307575+00:00",
+  "updated_at": "2026-12-17T16:23:43.495807+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -278604,10 +278604,11 @@
       "event_id": "801394d48b21de59b9ffcd82",
       "title": "Xabi Alonso press conference LIVE - Chelsea boss on team news, Joao Pedro injury, Caicedo fitness",
       "first_seen_at": "2026-12-14T06:38:07.191813+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-16T22:15:45+00:00",
       "last_observation_count": 13,
       "publisher_domains": [
+        "dazn.com",
         "football.london",
         "independent.co.uk",
         "msn.com",
@@ -278628,6 +278629,21 @@
         "representative_publisher": "football.london",
         "representative_publisher_type": "established_domain",
         "source_observations": [
+          {
+            "title": "Xabi Alonso gives Chelsea an early Christmas present with positive news on Joao Pedro",
+            "summary": "Blues boss offers positive news on star striker, and also gives an injury update on key squad members ahead of meeting with Aston Villa on Monday. Read more on DAZN News.",
+            "url": "https://www.dazn.com/en-US/news/soccer/chelsea-joao-pedro-xabi-alonso-injury-premier-league/1c1c4k5hcnv7l1o021po87bc0p",
+            "publisher_domain": "dazn.com",
+            "publisher_name_hint": "dazn.com",
+            "source_feed": "Bing News discovery: Chelsea Premier League",
+            "published": "2026-12-17T07:40:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "injury_update",
+            "opponent_key": "aston_villa",
+            "fixture_key": "",
+            "subject_key": "joao_pedro"
+          },
           {
             "title": "Xabi Alonso press conference LIVE - Chelsea boss on team news, Joao Pedro injury, Caicedo fitness",
             "summary": "Full coverage from Xabi Alonso's pre-match press conference ahead of Chelsea's Premier League clash with Aston Villa on Monday evening ...",
@@ -278721,7 +278737,7 @@
           {
             "title": "Chelsea XI vs Aston Villa: Confirmed team news and predicted lineup",
             "summary": "Chelsea XI vs Aston Villa: Confirmed team news, predicted lineup and injury latest for Premier League - Blues will hope Joao Pedro and Moises Caicedo are available for tough clash ...",
-            "url": "https://www.msn.com/en-us/news/other/chelsea-xi-vs-aston-villa-confirmed-team-news-and-predicted-lineup/ar-AA2jLXpx",
+            "url": "https://www.msn.com/en-us/sports/soccer/chelsea-xi-vs-aston-villa-confirmed-team-news-and-predicted-lineup/ar-AA2jLXpx",
             "publisher_domain": "msn.com",
             "publisher_name_hint": "msn.com",
             "source_feed": "Bing News discovery: Chelsea injury team news",
@@ -278730,36 +278746,6 @@
             "team_scope": "mens_first_team_or_club",
             "story_type": "injury_update",
             "opponent_key": "aston_villa",
-            "fixture_key": "",
-            "subject_key": "joao_pedro"
-          },
-          {
-            "title": "Chelsea XI vs Aston Villa: Confirmed team news and predicted lineup",
-            "summary": "Chelsea XI vs Aston Villa: Confirmed team news, predicted lineup and injury latest for Premier League - Blues will hope Joao Pedro and Moises Caicedo are available for tough clash ...",
-            "url": "https://www.msn.com/en-us/sports/soccer/chelsea-xi-vs-aston-villa-confirmed-team-news-and-predicted-lineup/ar-AA2jLXpx",
-            "publisher_domain": "msn.com",
-            "publisher_name_hint": "msn.com",
-            "source_feed": "Bing News discovery: Chelsea Premier League",
-            "published": "2026-12-17T07:20:58+00:00",
-            "publisher_type": "other_direct_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "injury_update",
-            "opponent_key": "aston_villa",
-            "fixture_key": "",
-            "subject_key": "joao_pedro"
-          },
-          {
-            "title": "Alonso optimistic of Pedro's return for Chelsea's clash against Villa",
-            "summary": "Chelsea forward Joao Pedro could return from injury for Monday's Premier ​League home clash against Aston ‌Villa, manager Xabi Alonso said on Thursday.",
-            "url": "https://www.reuters.com/sports/soccer/alonso-optimistic-pedros-return-chelseas-clash-against-villa-2026-12-17",
-            "publisher_domain": "reuters.com",
-            "publisher_name_hint": "reuters.com",
-            "source_feed": "Bing News discovery: Chelsea Premier League",
-            "published": "2026-12-17T06:12:00+00:00",
-            "publisher_type": "established_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "injury_update",
-            "opponent_key": "",
             "fixture_key": "",
             "subject_key": "joao_pedro"
           },
@@ -278825,24 +278811,23 @@
           }
         ],
         "source_urls": [
+          "https://www.dazn.com/en-US/news/soccer/chelsea-joao-pedro-xabi-alonso-injury-premier-league/1c1c4k5hcnv7l1o021po87bc0p",
           "https://www.football.london/chelsea-fc/news/joao-pedro-emmanuel-emegha-injury-35069379",
           "https://www.football.london/chelsea-fc/news/joao-pedro-latest-january-transfer-35064649",
           "https://www.football.london/chelsea-fc/news/xabi-alonso-press-conference-live-35063100",
           "https://www.independent.co.uk/sport/football/joao-pedro-injury-update-chelsea-xabi-alonso-b3104635.html",
           "https://www.msn.com/en-us/news/other/chelsea-injury-update-caicedo-joao-pedro-emegha-latest-return-dates/ar-AA2j0uMZ",
-          "https://www.msn.com/en-us/news/other/chelsea-xi-vs-aston-villa-confirmed-team-news-and-predicted-lineup/ar-AA2jLXpx",
           "https://www.msn.com/en-us/sports/soccer/chelsea-xi-vs-aston-villa-confirmed-team-news-and-predicted-lineup/ar-AA2jLXpx",
-          "https://www.reuters.com/sports/soccer/alonso-optimistic-pedros-return-chelseas-clash-against-villa-2026-12-17",
           "https://www.sportsmole.co.uk/football/chelsea/injury-news/news/alonso-delivers-triple-chelsea-injury-update-ahead-of-aston-villa-showdown_611374.html",
           "https://www.standard.co.uk/sport/football/chelsea-fc-injury-update-caicedo-joao-pedro-emegha-james-latest-news-return-dates-b1309332.html",
           "https://www.standard.co.uk/sport/football/chelsea-fc-joao-pedro-caicedo-injury-update-b1309423.html",
           "https://www.standard.co.uk/sport/football/chelsea-fc-xi-vs-aston-villa-confirmed-team-news-predicted-lineup-injury-latest-premier-league-2026-b1309363.html"
         ],
         "publisher_domains": [
+          "dazn.com",
           "football.london",
           "independent.co.uk",
           "msn.com",
-          "reuters.com",
           "sportsmole.co.uk",
           "standard.co.uk"
         ],
@@ -278854,7 +278839,7 @@
           "The Independent Football"
         ],
         "publisher_count": 6,
-        "observation_count": 13,
+        "observation_count": 12,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
       "last_processed_at": "2026-12-14T06:52:14.215640+00:00",
@@ -288213,7 +288198,7 @@
       "event_id": "04e11cde0bf05a4e65bdd6a1",
       "title": "Every word Xabi Alonso said on Moises Caicedo injury latest and if Chelsea will sign new striker",
       "first_seen_at": "2026-12-15T15:06:12.987912+00:00",
-      "last_seen_at": "2026-12-17T15:56:08.398279+00:00",
+      "last_seen_at": "2026-12-17T16:21:11.106326+00:00",
       "last_published_at": "2026-12-17T14:29:22+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -294320,7 +294305,7 @@
       "event_id": "bbd6f1d6c8e21fa9968241a9",
       "title": "How Alonso Might FINALLY Make Chelsea Elite",
       "first_seen_at": "2026-12-16T14:47:42.874878+00:00",
-      "last_seen_at": "2026-12-17T15:56:08.398279+00:00",
+      "last_seen_at": "2026-12-17T16:21:11.106326+00:00",
       "last_published_at": "2026-12-17T09:18:49+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -295695,8 +295680,8 @@
       "event_id": "ac9eb5744eda466e96d9e6ee",
       "title": "Chelsea Confidential: Xabi Alonso's emergency option to fix striker injury crisis, Blues' January transfer plans and squad ditch half-time ritual",
       "first_seen_at": "2026-12-16T17:21:09.353527+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
-      "last_published_at": "2026-12-16T21:25:04+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
+      "last_published_at": "2026-12-17T16:12:21+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
         "dailymail.com"
@@ -295707,7 +295692,7 @@
         "title": "Chelsea Confidential: Xabi Alonso's emergency option to fix striker injury crisis, Blues' January transfer plans and squad ditch half-time ritual",
         "story_type": "injury_update",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-16T21:25:04+00:00",
+        "published": "2026-12-17T16:12:21+00:00",
         "best_summary": "Thanks to a clause, Chelsea can bring back a familiar face this winter if they want cover after Emmanuel Emegha's injury - and no, it isn't Nicolas Jackson.",
         "representative_title": "Chelsea Confidential: Xabi Alonso's emergency option to fix striker injury crisis, Blues' January transfer plans and squad ditch half-time ritual",
         "representative_url": "https://www.dailymail.com/sport/football/article-16373903/Chelsea-striker-injury-transfers-ritual.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
@@ -295721,7 +295706,7 @@
             "publisher_domain": "dailymail.com",
             "publisher_name_hint": "Daily Mail Football",
             "source_feed": "Daily Mail Football",
-            "published": "2026-12-16T21:25:04+00:00",
+            "published": "2026-12-17T16:12:21+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "injury_update",
@@ -295875,7 +295860,7 @@
       "event_id": "f4ddedabffd5e748081449e0",
       "title": "Arsenal and Chelsea boost but trouble for Tottenham as easiest festive fixture schedules ranked",
       "first_seen_at": "2026-12-16T17:22:53.711513+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-16T16:33:27+00:00",
       "last_observation_count": 3,
       "publisher_domains": [
@@ -296098,7 +296083,7 @@
       "event_id": "2e35af307ade61b59a26432b",
       "title": "Four clubs want Chelsea’s ‘Moroccan Messi’ as Blues fight to keep wonderkid",
       "first_seen_at": "2026-12-16T17:46:03.084844+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-16T17:34:39+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -296483,7 +296468,7 @@
       "event_id": "be439ee145c6e67ebabdf342",
       "title": "Confirmed Chelsea line up vs OH Leuven | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-16T19:02:57.713807+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-16T18:45:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -296729,7 +296714,7 @@
       "event_id": "5cb60e403213a9f3b96c38e0",
       "title": "OH Leuven vs. Chelsea FCW, UEFA Women’s Champions League: Confirmed lineups; how to watch",
       "first_seen_at": "2026-12-16T19:43:11.264213+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-16T18:58:41+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -297029,7 +297014,7 @@
       "event_id": "9dadcc766ae70521cb19e3ef",
       "title": "Chelsea not likely to consider loan recall despite clause",
       "first_seen_at": "2026-12-16T20:21:04.918022+00:00",
-      "last_seen_at": "2026-12-17T15:56:08.398279+00:00",
+      "last_seen_at": "2026-12-17T16:21:11.106326+00:00",
       "last_published_at": "2026-12-16T20:08:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -297149,7 +297134,7 @@
       "event_id": "ee0b97591dfaa7e80231a0f1",
       "title": "Chelsea aiming to avoid spending big on central midfielder in January – despite rumours to the contrary",
       "first_seen_at": "2026-12-16T20:46:01.122648+00:00",
-      "last_seen_at": "2026-12-17T15:56:08.398279+00:00",
+      "last_seen_at": "2026-12-17T16:21:11.106326+00:00",
       "last_published_at": "2026-12-16T20:26:40+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -297689,7 +297674,7 @@
       "event_id": "5518c6257fc3fdeae52918a8",
       "title": "OH Leuven 0-4 Chelsea FCW, UEFA Women’s Champions League: Post-match reaction",
       "first_seen_at": "2026-12-16T22:03:03.149813+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-16T21:52:35+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -297989,7 +297974,7 @@
       "event_id": "165709f84c29bdb242919146",
       "title": "Match report: OH Leuven 0-4 Chelsea | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-16T22:27:44.595350+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-16T22:05:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -298055,7 +298040,7 @@
       "event_id": "2ba65d3f83d74c4ec0c7127b",
       "title": "Vote for your Star of the Match against OH Leuven! | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-16T22:27:44.595350+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-16T22:07:58+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -298389,7 +298374,7 @@
       "event_id": "0fbf30c291238ce9e179c49a",
       "title": "Chelsea's savvy transfer decision gives Xabi Alonso new attacking option for January window",
       "first_seen_at": "2026-12-16T22:51:34.982000+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-16T22:35:08+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -298777,7 +298762,7 @@
       "event_id": "7de754ae462296d75f4cf08b",
       "title": "Soccer-Chelsea cruise into Women's Champions League quarters as Arsenal hit Inter for six",
       "first_seen_at": "2026-12-16T23:43:08.579375+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-16T23:04:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -298837,7 +298822,7 @@
       "event_id": "64d9936aa0d4f8411d2fdb9f",
       "title": "Nelly Las: A goal and win are the best birthday presents | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-16T23:43:08.579375+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-16T22:45:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -298900,7 +298885,7 @@
       "event_id": "698fa1eb4f29941193a1c77a",
       "title": "Bompastor on sealing quarter-final spot and bonus for Brighton | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-17T00:08:27.044299+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-16T23:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -299739,7 +299724,7 @@
       "event_id": "a5cd62f2289747e2339a4206",
       "title": "Joao Pedro latest, January transfer window plans and five more Chelsea injury updates",
       "first_seen_at": "2026-12-17T06:24:12.399511+00:00",
-      "last_seen_at": "2026-12-17T15:56:08.398279+00:00",
+      "last_seen_at": "2026-12-17T16:21:11.106326+00:00",
       "last_published_at": "2026-12-17T06:15:45+00:00",
       "last_observation_count": 9,
       "publisher_domains": [
@@ -299927,7 +299912,7 @@
       "event_id": "f81bb0659afc9171cd2f23c9",
       "title": "Cuthbert: I'm buzzing for Nelly and Lola | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-17T06:24:12.399511+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-17T06:01:22+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -300050,7 +300035,7 @@
       "event_id": "f6acd8e9ee4e5b4e36116d02",
       "title": "Trey Nyoni: Redknapp draws parallel with Chelsea hero as Iraola confirms Liverpool teen’s ‘best position’",
       "first_seen_at": "2026-12-17T07:16:15.055527+00:00",
-      "last_seen_at": "2026-12-17T15:56:08.398279+00:00",
+      "last_seen_at": "2026-12-17T16:21:11.106326+00:00",
       "last_published_at": "2026-12-17T06:59:01+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -300170,7 +300155,7 @@
       "event_id": "f528047b68dbb97449e0325b",
       "title": "Can Palmer salvage his season with Chelsea?",
       "first_seen_at": "2026-12-17T07:16:15.055527+00:00",
-      "last_seen_at": "2026-12-17T15:56:08.398279+00:00",
+      "last_seen_at": "2026-12-17T16:21:11.106326+00:00",
       "last_published_at": "2026-12-17T07:13:29+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -300386,7 +300371,7 @@
       "event_id": "3b36de05ddd9d2ddd44308f7",
       "title": "Chelsea, Villa and Leeds mistakes among eight summer signings who could already move again in January",
       "first_seen_at": "2026-12-17T07:31:33.567594+00:00",
-      "last_seen_at": "2026-12-17T15:56:08.398279+00:00",
+      "last_seen_at": "2026-12-17T16:21:11.106326+00:00",
       "last_published_at": "2026-12-17T07:26:20+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -300446,7 +300431,7 @@
       "event_id": "b8a01c3e5bb369059fb00438",
       "title": "John Stones to Chelsea claim emerges amid Everton possibility",
       "first_seen_at": "2026-12-17T07:31:33.567594+00:00",
-      "last_seen_at": "2026-12-17T15:56:08.398279+00:00",
+      "last_seen_at": "2026-12-17T16:21:11.106326+00:00",
       "last_published_at": "2026-12-17T07:27:55+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -300506,7 +300491,7 @@
       "event_id": "cb724bf786380d959b695c4c",
       "title": "Arsenal and Chelsea boost but trouble for Tottenham as easiest festive fixture schedules ranked",
       "first_seen_at": "2026-12-17T07:33:13.308274+00:00",
-      "last_seen_at": "2026-12-17T15:56:08.398279+00:00",
+      "last_seen_at": "2026-12-17T16:21:11.106326+00:00",
       "last_published_at": "2026-12-16T16:33:27+00:00",
       "last_observation_count": 4,
       "publisher_domains": [
@@ -300689,7 +300674,7 @@
       "event_id": "61f9cd813b1e0df27e53d368",
       "title": "Can Palmer salvage his season with Chelsea?",
       "first_seen_at": "2026-12-17T07:33:13.308274+00:00",
-      "last_seen_at": "2026-12-17T15:29:40.745227+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-16T23:13:29+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -300749,7 +300734,7 @@
       "event_id": "93af019c00692cc26b4ffc5d",
       "title": "Transfer news LIVE: Arsenal in £67m bid; Man Utd begin new talks; Chelsea agree deal; Liverpool latest",
       "first_seen_at": "2026-12-17T07:56:04.888816+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-17T15:31:27+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -301150,10 +301135,10 @@
     },
     "8768b73a6fa3fd1633dff023": {
       "event_id": "8768b73a6fa3fd1633dff023",
-      "title": "Transfer news LIVE: Arsenal in £67m bid; Man Utd have Vinicius plan; Chelsea agree deal; Liverpool latest",
+      "title": "Transfer news LIVE: Arsenal in £67m bid; Man Utd begin new talks; Chelsea agree deal; Liverpool latest",
       "first_seen_at": "2026-12-17T08:24:02.943166+00:00",
-      "last_seen_at": "2026-12-17T13:04:16.183235+00:00",
-      "last_published_at": "2026-12-17T04:27:00+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
+      "last_published_at": "2026-12-17T08:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
         "standard.co.uk"
@@ -301161,24 +301146,24 @@
       "status": "observed_not_processed",
       "candidate_snapshot": {
         "event_id": "8768b73a6fa3fd1633dff023",
-        "title": "Transfer news LIVE: Arsenal in £67m bid; Man Utd have Vinicius plan; Chelsea agree deal; Liverpool latest",
+        "title": "Transfer news LIVE: Arsenal in £67m bid; Man Utd begin new talks; Chelsea agree deal; Liverpool latest",
         "story_type": "transfer_rumour",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-17T04:27:00+00:00",
+        "published": "2026-12-17T08:00:00+00:00",
         "best_summary": "Arsenal, Manchester United, Chelsea, Liverpool and Tottenham are preparing for a busy January transfer window as they look to strengthen their squads. Arsenal are reportedly favourites to sign Antonio ...",
-        "representative_title": "Transfer news LIVE: Arsenal in £67m bid; Man Utd have Vinicius plan; Chelsea agree deal; Liverpool latest",
+        "representative_title": "Transfer news LIVE: Arsenal in £67m bid; Man Utd begin new talks; Chelsea agree deal; Liverpool latest",
         "representative_url": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-baena-vinicius-kone-b1303142.html?page=5",
         "representative_publisher": "standard.co.uk",
         "representative_publisher_type": "established_domain",
         "source_observations": [
           {
-            "title": "Transfer news LIVE: Arsenal in £67m bid; Man Utd have Vinicius plan; Chelsea agree deal; Liverpool latest",
+            "title": "Transfer news LIVE: Arsenal in £67m bid; Man Utd begin new talks; Chelsea agree deal; Liverpool latest",
             "summary": "Arsenal, Manchester United, Chelsea, Liverpool and Tottenham are preparing for a busy January transfer window as they look to strengthen their squads. Arsenal are reportedly favourites to sign Antonio ...",
             "url": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-baena-vinicius-kone-b1303142.html?page=5",
             "publisher_domain": "standard.co.uk",
             "publisher_name_hint": "standard.co.uk",
             "source_feed": "Bing News discovery: Chelsea transfer news",
-            "published": "2026-12-17T04:27:00+00:00",
+            "published": "2026-12-17T08:00:00+00:00",
             "publisher_type": "established_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "transfer_rumour",
@@ -301212,7 +301197,7 @@
       "event_id": "8ea6b204ae037953a058a131",
       "title": "Rotated Liverpool beat Bournemouth 4-2 to reach semis, but McConnell banned for first leg",
       "first_seen_at": "2026-12-17T08:46:08.986164+00:00",
-      "last_seen_at": "2026-12-17T15:56:08.398279+00:00",
+      "last_seen_at": "2026-12-17T16:21:11.106326+00:00",
       "last_published_at": "2026-12-17T08:33:53+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -301520,7 +301505,7 @@
       "event_id": "bb807a98bc43a0660a781249",
       "title": "Cole Palmer’s girlfriend Olivia Holder sprawls on bed in sexy red dress at hotel days after Chelsea star’s 5am antics",
       "first_seen_at": "2026-12-17T09:18:52.622957+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-17T09:16:07+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -301594,9 +301579,9 @@
     },
     "35664ad7ee97b30f3ef62866": {
       "event_id": "35664ad7ee97b30f3ef62866",
-      "title": "Man Utd: Jacobs confirms Red Devils interest in Chelsea star as key to January move revealed",
+      "title": "Manchester United could potentially explore a loan with an option to buy for Chelsea defender Malo Gusto",
       "first_seen_at": "2026-12-17T09:43:45.645249+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-17T09:21:00+00:00",
       "last_observation_count": 6,
       "publisher_domains": [
@@ -301608,15 +301593,15 @@
       "status": "observed_not_processed",
       "candidate_snapshot": {
         "event_id": "35664ad7ee97b30f3ef62866",
-        "title": "Man Utd: Jacobs confirms Red Devils interest in Chelsea star as key to January move revealed",
+        "title": "Manchester United could potentially explore a loan with an option to buy for Chelsea defender Malo Gusto",
         "story_type": "transfer_rumour",
         "team_scope": "mens_first_team_or_club",
         "published": "2026-12-17T01:21:00+00:00",
         "best_summary": "Manchester United are reportedly admirers of Chelsea right-back Malo Gusto, though his £70m summer valuation would have to come down for a move to be realistic. According to Ben Jacobs, speaking to The United Stand, there is genuine interest from Man Utd in Gusto, with the club ready to advance on a deal if the […] The post Journalist claims Man United ready to “advance” on Chelsea transfer raid if £70m price comes down appeared first on CaughtOffside .",
-        "representative_title": "Man Utd: Jacobs confirms Red Devils interest in Chelsea star as key to January move revealed",
-        "representative_url": "https://www.football365.com/news/man-utd-jacobs-red-devils-interest-chelsea-star-key-january-move",
-        "representative_publisher": "football365.com",
-        "representative_publisher_type": "established_domain",
+        "representative_title": "Manchester United could potentially explore a loan with an option to buy for Chelsea defender Malo Gusto",
+        "representative_url": "https://sports.yahoo.com/soccer/articles/manchester-united-could-potentially-explore-092100817.html",
+        "representative_publisher": "sports.yahoo.com",
+        "representative_publisher_type": "other_direct_domain",
         "source_observations": [
           {
             "title": "Journalist claims Man United ready to \"advance\" on Chelsea transfer raid if £70m price comes down",
@@ -301642,21 +301627,6 @@
             "source_feed": "CaughtOffside",
             "published": "2026-12-17T13:32:18+00:00",
             "publisher_type": "other_direct_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "transfer_rumour",
-            "opponent_key": "",
-            "fixture_key": "",
-            "subject_key": "malo_gusto"
-          },
-          {
-            "title": "Man Utd: Jacobs confirms Red Devils interest in Chelsea star as key to January move revealed",
-            "summary": "Ben Jacobs have confirmed that Manchester United are still keeping tabs on Chelsea star Malo Gusto, who was valued by the Blues at £70m in the summer. The Red Devils are 19th in the Premier League, ...",
-            "url": "https://www.football365.com/news/man-utd-jacobs-red-devils-interest-chelsea-star-key-january-move",
-            "publisher_domain": "football365.com",
-            "publisher_name_hint": "football365.com",
-            "source_feed": "Bing News discovery: Malo Gusto Chelsea",
-            "published": "2026-12-17T04:18:00+00:00",
-            "publisher_type": "established_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "transfer_rumour",
             "opponent_key": "",
@@ -301713,12 +301683,10 @@
           "https://sports.yahoo.com/soccer/articles/desperate-manchester-united-could-play-132400600.html",
           "https://sports.yahoo.com/soccer/articles/manchester-united-could-potentially-explore-092100817.html",
           "https://tribuna.com/en/news/2026-12-17-manchester-united-considering-chelsea-defender-malo-gusto-for-january-move-reports",
-          "https://www.caughtoffside.com/2026/12/17/malo-gusto-transfer-man-united",
-          "https://www.football365.com/news/man-utd-jacobs-red-devils-interest-chelsea-star-key-january-move"
+          "https://www.caughtoffside.com/2026/12/17/malo-gusto-transfer-man-united"
         ],
         "publisher_domains": [
           "caughtoffside.com",
-          "football365.com",
           "sports.yahoo.com",
           "tribuna.com"
         ],
@@ -301726,8 +301694,8 @@
           "Bing News discovery: Malo Gusto Chelsea",
           "CaughtOffside"
         ],
-        "publisher_count": 4,
-        "observation_count": 6,
+        "publisher_count": 3,
+        "observation_count": 5,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
       "last_processed_at": null,
@@ -301802,7 +301770,7 @@
       "event_id": "01ffeb160349a1ceeb8c151b",
       "title": "Bompastor delighted as Chelsea make it straight through to Champions League quarter-finals",
       "first_seen_at": "2026-12-17T10:06:14.024763+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-17T01:44:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -301862,7 +301830,7 @@
       "event_id": "876fff2225d826a01fc06438",
       "title": "Chelsea ease past OH Leuven to reach Champions League quarter-finals",
       "first_seen_at": "2026-12-17T10:06:14.024763+00:00",
-      "last_seen_at": "2026-12-17T15:56:08.398279+00:00",
+      "last_seen_at": "2026-12-17T16:21:11.106326+00:00",
       "last_published_at": "2026-12-17T09:49:31+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -302023,7 +301991,7 @@
       "event_id": "1aefa11a659df71ab16b8fae",
       "title": "Chelsea ease past OH Leuven to reach Champions League quarter-finals",
       "first_seen_at": "2026-12-17T10:08:42.606850+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-17T01:49:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -302083,7 +302051,7 @@
       "event_id": "7a79171673555f5ea2d64456",
       "title": "Four players Chelsea should sell in January transfer plan",
       "first_seen_at": "2026-12-17T10:31:21.683646+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-17T10:26:24+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -302143,7 +302111,7 @@
       "event_id": "f9105d38b23adb9334f44767",
       "title": "Chelsea reopen talks to sign midfielder as Italian giants reveal asking price",
       "first_seen_at": "2026-12-17T10:31:21.683646+00:00",
-      "last_seen_at": "2026-12-17T15:56:08.398279+00:00",
+      "last_seen_at": "2026-12-17T16:21:11.106326+00:00",
       "last_published_at": "2026-12-17T10:26:38+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -302263,7 +302231,7 @@
       "event_id": "1d18b4d91c143ae547411fc5",
       "title": "Four players Chelsea should sell in January transfer plan",
       "first_seen_at": "2026-12-17T10:58:38.702613+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-17T02:26:24+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -302619,7 +302587,7 @@
       "event_id": "56e4c47a0f87f099068b55ff",
       "title": "Fran Kirby: Brighton Women midfielder on Chelsea Women career and Seagulls progress ahead of WSL clash",
       "first_seen_at": "2026-12-17T11:23:42.540938+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-17T03:04:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -302859,7 +302827,7 @@
       "event_id": "9ccfe5c8f3a49a8c45593cdf",
       "title": "Linglong and Azpilicueta host third Chelsea FC event in Chengdu",
       "first_seen_at": "2026-12-17T11:48:36.014998+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-17T03:07:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -302919,7 +302887,7 @@
       "event_id": "7b2eb19683a29dbbf9f8c399",
       "title": "Attacker voted Star of the Match against OH Leuven! | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-17T11:48:36.014998+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-17T10:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -302985,7 +302953,7 @@
       "event_id": "10a9bdb5f6b59eb62ca45c4d",
       "title": "Vote for your favourite Frank Lampard goal | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-17T11:48:36.014998+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-17T11:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -303051,7 +303019,7 @@
       "event_id": "05a6f5fea0a0b77a3f46bf03",
       "title": "Bompastor: I'm really happy for Las and Brown | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-17T11:48:36.014998+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-17T11:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -303114,7 +303082,7 @@
       "event_id": "d1f7b74c5329ca180f165c0e",
       "title": "Chelsea face fight to keep wonderkid, 17, dubbed the ‘Moroccan Messi’ as ‘four teams circle for transfer’",
       "first_seen_at": "2026-12-17T12:11:15.437722+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-17T11:46:59+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -303294,9 +303262,9 @@
       "event_id": "46aa7e9d5c79eca1ce6d41b6",
       "title": "Former Chelsea and Tottenham boss Andre Villas-Boas slapped with 30-day ban amid claims he told 'sons of b****es' rivals to 'go back to your holes'",
       "first_seen_at": "2026-12-17T13:01:43.689805+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-17T13:07:12+00:00",
-      "last_observation_count": 1,
+      "last_observation_count": 2,
       "publisher_domains": [
         "dailymail.com"
       ],
@@ -303327,6 +303295,21 @@
             "opponent_key": "",
             "fixture_key": "",
             "subject_key": ""
+          },
+          {
+            "title": "Former Chelsea and Tottenham boss Andre Villas-Boas slapped with 30-day ban amid claims he told 'sons of b****es' rivals to 'go back to your holes'",
+            "summary": "Villas-Boas, 49, is the president of Porto in his homeland having previously managed the club before his time at Chelsea and Tottenham between 2011 and 2013.",
+            "url": "https://www.dailymail.com/sport/football/article-16376815/Former-Chelsea-Tottenham-boss-Andre-Villas-Boas-slapped-30-day-ban-amid-claims-told-sons-b-es-rivals-holes.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+            "publisher_domain": "dailymail.com",
+            "publisher_name_hint": "Daily Mail Football",
+            "source_feed": "Daily Mail Football",
+            "published": "2026-12-17T13:07:12+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "opinion_analysis",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
           }
         ],
         "source_urls": [
@@ -303339,7 +303322,7 @@
           "Daily Mail Football"
         ],
         "publisher_count": 1,
-        "observation_count": 1,
+        "observation_count": 2,
         "corroboration_status": "single_publisher_observation"
       },
       "last_processed_at": null,
@@ -303414,7 +303397,7 @@
       "event_id": "8cbeca373eb5e87248e845e7",
       "title": "Wonderkid linked with Chelsea exit as contract ticks down",
       "first_seen_at": "2026-12-17T13:31:13.333465+00:00",
-      "last_seen_at": "2026-12-17T15:56:08.398279+00:00",
+      "last_seen_at": "2026-12-17T16:21:11.106326+00:00",
       "last_published_at": "2026-12-17T13:16:12+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -303591,7 +303574,7 @@
       "event_id": "cb6ed68e5ec7cc9d43d0a730",
       "title": "Cole Palmer: Four Goals in 15 Games, but the Etihad Showed the Fix (17 December)",
       "first_seen_at": "2026-12-17T13:33:28.336386+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-17T07:40:51+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -303670,7 +303653,7 @@
       "event_id": "9ca2573a70cdac72b36446ae",
       "title": "Transfer news LIVE: Arsenal in £67m bid; Man Utd have Vinicius plan; Chelsea agree deal; Liverpool latest",
       "first_seen_at": "2026-12-17T13:59:20.535284+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-17T02:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -303850,7 +303833,7 @@
       "event_id": "958fc3165f7ef7780fde75e2",
       "title": "Wonderkid linked with Chelsea exit as contract ticks down",
       "first_seen_at": "2026-12-17T13:59:20.535284+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-17T05:16:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -303970,7 +303953,7 @@
       "event_id": "d1b146c5c1292174fde8c820",
       "title": "Chelsea could try hijacking major Arsenal transfer with swap deal offer",
       "first_seen_at": "2026-12-17T14:26:13.534610+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-17T14:03:41+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -304450,7 +304433,7 @@
       "event_id": "83f02dd0e56cac196d364fa0",
       "title": "How Alonso Might FINALLY Make Chelsea Elite",
       "first_seen_at": "2026-12-17T14:29:20.234539+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-17T09:18:49+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -304511,7 +304494,7 @@
       "event_id": "c09dafb05352272ef42d6220",
       "title": "Xabi Alonso confirms Chelsea team news for Aston Villa | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-17T14:29:20.234539+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-17T14:15:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -304574,7 +304557,7 @@
       "event_id": "6c08f52e1e40ab6e9c0c1289",
       "title": "Club-to-club talks held as Chelsea work on signing €50m-rated Arsenal & Man Utd target",
       "first_seen_at": "2026-12-17T14:36:03.389444+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-17T14:27:41+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -304634,7 +304617,7 @@
       "event_id": "ffee596c27cf30520873664f",
       "title": "Every word Xabi Alonso said on Moises Caicedo injury latest and if Chelsea will sign new striker",
       "first_seen_at": "2026-12-17T14:39:01.437944+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-17T14:29:22+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -304694,7 +304677,7 @@
       "event_id": "89e6c6d5fb336d12d740c99e",
       "title": "Alonso: Chelsea don't need a new striker - and I don't regret selling Jackson",
       "first_seen_at": "2026-12-17T15:01:05.203657+00:00",
-      "last_seen_at": "2026-12-17T15:56:08.398279+00:00",
+      "last_seen_at": "2026-12-17T16:21:11.106326+00:00",
       "last_published_at": "2026-12-17T14:14:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -304754,7 +304737,7 @@
       "event_id": "f99490d4edbc708dcb6ba9c1",
       "title": "Alonso: Chelsea don't need a new striker - and I don't regret selling Jackson",
       "first_seen_at": "2026-12-17T15:01:05.203657+00:00",
-      "last_seen_at": "2026-12-17T15:56:08.398279+00:00",
+      "last_seen_at": "2026-12-17T16:21:11.106326+00:00",
       "last_published_at": "2026-12-17T14:14:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -304814,7 +304797,7 @@
       "event_id": "b2514638fde115a7fbfbcb11",
       "title": "Alonso: Chelsea don't need a new striker - and I don't regret selling Jackson",
       "first_seen_at": "2026-12-17T15:01:05.203657+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-17T14:14:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -304874,7 +304857,7 @@
       "event_id": "1a86cd30b749f4fe7ef8ba27",
       "title": "Nicolas Jackson’s stunning stats make mockery of Chelsea sale decision with even Joao Pedro outshone by £65m star",
       "first_seen_at": "2026-12-17T15:01:05.203657+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-17T14:45:38+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -304934,7 +304917,7 @@
       "event_id": "1ea7df0871c2192882f71571",
       "title": "Over 75 per cent of Chelsea fans have negative view of ownership, survey finds",
       "first_seen_at": "2026-12-17T15:01:05.203657+00:00",
-      "last_seen_at": "2026-12-17T15:56:08.398279+00:00",
+      "last_seen_at": "2026-12-17T16:21:11.106326+00:00",
       "last_published_at": "2026-12-17T14:56:38+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -305303,7 +305286,7 @@
       "event_id": "75ac3aac916bf12235366c29",
       "title": "Meet Premier League set piece guru chalking up even better stats than Chelsea’s Austin MacPhee",
       "first_seen_at": "2026-12-17T15:04:02.509155+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-17T06:34:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -305379,7 +305362,7 @@
       "event_id": "5db65b8a5b97e57af85d2583",
       "title": "Lola Brown: As a Chelsea fan, it means everything to score for the club | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-17T15:04:02.509155+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-17T15:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -305445,7 +305428,7 @@
       "event_id": "52d95cda7e19ec76834f9a74",
       "title": "Xabi Alonso draws up Chelsea transfer wishlist as Alex Scott decision made",
       "first_seen_at": "2026-12-17T15:26:16.737362+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-17T15:04:35+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -305505,7 +305488,7 @@
       "event_id": "7f5f90913ca50e8e26c1105d",
       "title": "Former Chelsea and Tottenham manager Andre Villas-Boas BANNED for 30 days after tunnel clash",
       "first_seen_at": "2026-12-17T15:26:16.737362+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-17T15:08:10+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -305644,7 +305627,7 @@
       "event_id": "b2ec0d70a42e725cbf098d5d",
       "title": "Chelsea transfer news: Xabi Alonso insists the Blues do not need a new striker in January and he does not regret letting Nicolas Jackson leave",
       "first_seen_at": "2026-12-17T15:29:40.745227+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-17T06:55:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -305704,7 +305687,7 @@
       "event_id": "d5d07b3f8f03d440e2eb2016",
       "title": "Alonso draws up Chelsea transfer wishlist as Scott decision made",
       "first_seen_at": "2026-12-17T15:29:40.745227+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-17T07:04:35+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -305764,7 +305747,7 @@
       "event_id": "2932cf7cc2e1b5baeee4b56b",
       "title": "Back-to-back sell outs in Bottomless at the Bridge | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-17T15:29:40.745227+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-17T15:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -305825,7 +305808,7 @@
       "event_id": "b578d227b8770a12f0e0bc4c",
       "title": "Former Chelsea, Arsenal Midfielder Jorginho Learns Failed Drug Test Punishment",
       "first_seen_at": "2026-12-17T15:56:08.398279+00:00",
-      "last_seen_at": "2026-12-17T15:58:57.565259+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
       "last_published_at": "2026-12-17T15:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -305928,6 +305911,126 @@
         ],
         "source_feeds": [
           "Yahoo Sports"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "9aae56c437c65a1bd9ece875": {
+      "event_id": "9aae56c437c65a1bd9ece875",
+      "title": "Man Utd: Jacobs confirms Red Devils interest in Chelsea star as key to January move revealed",
+      "first_seen_at": "2026-12-17T16:23:43.495807+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
+      "last_published_at": "2026-12-17T04:18:28+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "msn.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "9aae56c437c65a1bd9ece875",
+        "title": "Man Utd: Jacobs confirms Red Devils interest in Chelsea star as key to January move revealed",
+        "story_type": "transfer_rumour",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-17T04:18:28+00:00",
+        "best_summary": "Ben Jacobs have confirmed that Manchester United are still interested in the Chelsea star and detailed a possible January deal.",
+        "representative_title": "Man Utd: Jacobs confirms Red Devils interest in Chelsea star as key to January move revealed",
+        "representative_url": "https://www.msn.com/en-gb/sport/football/man-utd-jacobs-confirms-red-devils-interest-in-chelsea-star-as-key-to-january-move-revealed/ar-AA2jN4pd",
+        "representative_publisher": "msn.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Man Utd: Jacobs confirms Red Devils interest in Chelsea star as key to January move revealed",
+            "summary": "Ben Jacobs have confirmed that Manchester United are still interested in the Chelsea star and detailed a possible January deal.",
+            "url": "https://www.msn.com/en-gb/sport/football/man-utd-jacobs-confirms-red-devils-interest-in-chelsea-star-as-key-to-january-move-revealed/ar-AA2jN4pd",
+            "publisher_domain": "msn.com",
+            "publisher_name_hint": "msn.com",
+            "source_feed": "Bing News discovery: Malo Gusto Chelsea",
+            "published": "2026-12-17T04:18:28+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "transfer_rumour",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.msn.com/en-gb/sport/football/man-utd-jacobs-confirms-red-devils-interest-in-chelsea-star-as-key-to-january-move-revealed/ar-AA2jN4pd"
+        ],
+        "publisher_domains": [
+          "msn.com"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Malo Gusto Chelsea"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "4ce332aab268a2d2b61abe4b": {
+      "event_id": "4ce332aab268a2d2b61abe4b",
+      "title": "Alonso optimistic of Pedro's return for Chelsea's clash against Villa",
+      "first_seen_at": "2026-12-17T16:23:43.495807+00:00",
+      "last_seen_at": "2026-12-17T16:23:43.495807+00:00",
+      "last_published_at": "2026-12-17T08:09:39+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "msn.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "4ce332aab268a2d2b61abe4b",
+        "title": "Alonso optimistic of Pedro's return for Chelsea's clash against Villa",
+        "story_type": "match_report",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-17T08:09:39+00:00",
+        "best_summary": "Brazilian Joao Pedro has not played since Chelsea's 2-0 win over Everton on October 17.",
+        "representative_title": "Alonso optimistic of Pedro's return for Chelsea's clash against Villa",
+        "representative_url": "https://www.msn.com/en-us/video/other/alonso-optimistic-of-pedro-s-return-for-chelsea-s-clash-against-villa/ar-AA2jNEOh",
+        "representative_publisher": "msn.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Alonso optimistic of Pedro's return for Chelsea's clash against Villa",
+            "summary": "Brazilian Joao Pedro has not played since Chelsea's 2-0 win over Everton on October 17.",
+            "url": "https://www.msn.com/en-us/video/other/alonso-optimistic-of-pedro-s-return-for-chelsea-s-clash-against-villa/ar-AA2jNEOh",
+            "publisher_domain": "msn.com",
+            "publisher_name_hint": "msn.com",
+            "source_feed": "Bing News discovery: Chelsea Premier League",
+            "published": "2026-12-17T08:09:39+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "everton",
+            "fixture_key": "",
+            "subject_key": "joao_pedro"
+          }
+        ],
+        "source_urls": [
+          "https://www.msn.com/en-us/video/other/alonso-optimistic-of-pedro-s-return-for-chelsea-s-clash-against-villa/ar-AA2jNEOh"
+        ],
+        "publisher_domains": [
+          "msn.com"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Chelsea Premier League"
         ],
         "publisher_count": 1,
         "observation_count": 1,
