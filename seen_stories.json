@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-17T11:49:12.022588+00:00",
+  "updated_at": "2026-12-17T11:49:36.630412+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -302422,7 +302422,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "7b2eb19683a29dbbf9f8c399",
         "title": "Attacker voted Star of the Match against OH Leuven! | News | Official Site - Chelsea Football Club",
@@ -302471,7 +302471,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6669632318947644519",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-attacker-named-star-of-match-in.html",
+      "scheduled_for_utc": "2026-12-17T11:51:32Z",
+      "last_blogger_status_updated_at": "2026-12-17T11:49:36.630388+00:00"
     },
     "10a9bdb5f6b59eb62ca45c4d": {
       "event_id": "10a9bdb5f6b59eb62ca45c4d",
