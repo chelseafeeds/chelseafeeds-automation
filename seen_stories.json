@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-17T08:49:50.424824+00:00",
+  "updated_at": "2026-12-17T08:50:17.347731+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -300508,7 +300508,7 @@
         "msn.com",
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "d390b87eabc77d40fb968fd9",
         "title": "Chelsea injury update: Moises Caicedo, Joao Pedro, Emmanuel Emegha latest news and return dates",
@@ -300574,7 +300574,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4325117815527233485",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/injury-roundup-ahead-of-villa-clash.html",
+      "scheduled_for_utc": "2026-12-17T08:52:10Z",
+      "last_blogger_status_updated_at": "2026-12-17T08:50:17.347709+00:00"
     },
     "8768b73a6fa3fd1633dff023": {
       "event_id": "8768b73a6fa3fd1633dff023",
