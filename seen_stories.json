@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-17T02:38:51.357257+00:00",
+  "updated_at": "2026-12-17T02:39:26.440362+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -298642,7 +298642,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "698fa1eb4f29941193a1c77a",
         "title": "Bompastor on sealing quarter-final spot and bonus for Brighton | News | Official Site - Chelsea Football Club",
@@ -298685,9 +298685,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-17T02:39:26.440362+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Bompastor on sealing quarter-final spot and bonus for Brighton | News | Official Site - Chelsea Football Club",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
