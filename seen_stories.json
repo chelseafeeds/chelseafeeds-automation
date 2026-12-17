@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-17T07:58:41.827556+00:00",
+  "updated_at": "2026-12-17T07:59:04.211851+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -300055,7 +300055,7 @@
         "bbc.com",
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "cb724bf786380d959b695c4c",
         "title": "Women’s Champions League: Chelsea make last eight, Arsenal & Man City into play-offs",
@@ -300121,7 +300121,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "9186664328421952162",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-women-reach-champions-league.html",
+      "scheduled_for_utc": "2026-12-17T08:00:59Z",
+      "last_blogger_status_updated_at": "2026-12-17T07:59:04.211830+00:00"
     },
     "372b718193c40c0bd6d4c29c": {
       "event_id": "372b718193c40c0bd6d4c29c",
