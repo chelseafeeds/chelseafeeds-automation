@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-17T22:45:24.409004+00:00",
+  "updated_at": "2026-12-17T22:46:08.796438+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -306123,7 +306123,7 @@
         "football.london",
         "mirror.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "0f8264a9cd4c79eb875315b9",
         "title": "Ex-Arsenal and Chelsea star Jorginho handed ban after failed drugs test",
@@ -306207,7 +306207,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "464305347592262210",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/jorginho-handed-ban-after-antidoping.html",
+      "scheduled_for_utc": "2026-12-17T22:48:02Z",
+      "last_blogger_status_updated_at": "2026-12-17T22:46:08.796412+00:00"
     },
     "aa2b15ee9037b35922ee49b0": {
       "event_id": "aa2b15ee9037b35922ee49b0",
