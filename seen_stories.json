@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-17T23:53:52.684742+00:00",
+  "updated_at": "2026-12-17T23:54:23.619724+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -304720,7 +304720,7 @@
       "publisher_domains": [
         "skysports.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "f99490d4edbc708dcb6ba9c1",
         "title": "Alonso: Chelsea don't need a new striker - and I don't regret selling Jackson",
@@ -304762,9 +304762,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-17T23:54:23.619724+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Alonso: Chelsea don't need a new striker - and I don't regret selling Jackson",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
