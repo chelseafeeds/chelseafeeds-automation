@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-17T10:33:43.683347+00:00",
+  "updated_at": "2026-12-17T10:34:31.982242+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -301440,7 +301440,7 @@
         "reuters.com",
         "straitstimes.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "de9c9b3f630402fb317cc5d3",
         "title": "Chelsea cruise into Women's Champions League quarters as Arsenal hit Inter for six",
@@ -301500,9 +301500,9 @@
         "observation_count": 2,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-17T10:34:31.982242+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Chelsea cruise into Women's Champions League quarters as Arsenal hit Inter for six",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
