@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-17T18:38:38.133125+00:00",
+  "updated_at": "2026-12-17T18:39:02.837156+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -307044,7 +307044,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "c9a5ee0e70def53fdb73510d",
         "title": "Football hospitality: Club Chelsea packages now on sale for big cup clash | News | Official Site - Chelsea Football Club",
@@ -307093,7 +307093,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7327916139344074028",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-launches-hospitality-packages.html",
+      "scheduled_for_utc": "2026-12-17T18:40:58Z",
+      "last_blogger_status_updated_at": "2026-12-17T18:39:02.837127+00:00"
     }
   }
 }
