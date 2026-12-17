@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-17T21:54:52.276965+00:00",
+  "updated_at": "2026-12-17T21:55:14.082057+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -304107,7 +304107,7 @@
         "sportsmole.co.uk",
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "6e32f2bd9a1f32699ad3bf81",
         "title": "Xabi Alonso press conference LIVE - Chelsea boss on team news, Joao Pedro injury, Caicedo fitness",
@@ -304337,7 +304337,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6991104865066219453",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonsos-injury-briefing-joaopedro.html",
+      "scheduled_for_utc": "2026-12-17T21:57:09Z",
+      "last_blogger_status_updated_at": "2026-12-17T21:55:14.082028+00:00"
     },
     "3a29802e9aea31f4524f1525": {
       "event_id": "3a29802e9aea31f4524f1525",
