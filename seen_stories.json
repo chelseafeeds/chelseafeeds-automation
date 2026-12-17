@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-17T03:53:25.062484+00:00",
+  "updated_at": "2026-12-17T03:54:00.019432+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -299100,7 +299100,7 @@
         "msn.com",
         "standard.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "41f525728fea44985fc87402",
         "title": "Arsenal and Chelsea boost as easiest festive fixture schedules ranked",
@@ -299142,9 +299142,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-17T03:54:00.019432+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Women’s Champions League: Chelsea make last eight, Arsenal & Man City into play-offs",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
