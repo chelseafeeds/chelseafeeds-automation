@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-17T21:04:30.955349+00:00",
+  "updated_at": "2026-12-17T21:04:54.305234+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -304976,7 +304976,7 @@
         "standard.co.uk",
         "straitstimes.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "fe6b3bc8ee575014d9bafe05",
         "title": "Xabi Alonso press conference LIVE - Chelsea boss on team news, Joao Pedro injury, Caicedo fitness",
@@ -305208,7 +305208,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4769762922750336339",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-flags-striker-shortage-as.html",
+      "scheduled_for_utc": "2026-12-17T21:06:49Z",
+      "last_blogger_status_updated_at": "2026-12-17T21:04:54.305208+00:00"
     },
     "9a539d1b19d1af0f6599bec2": {
       "event_id": "9a539d1b19d1af0f6599bec2",
