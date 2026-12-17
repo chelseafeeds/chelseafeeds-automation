@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-17T05:33:32.895699+00:00",
+  "updated_at": "2026-12-17T05:33:57.622017+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -297956,7 +297956,7 @@
         "msn.com",
         "sports.yahoo.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "e2252dbde5aa1b23f490c39b",
         "title": "Women’s Champions League: Bayern beats Barcelona to join Chelsea in sealing quarterfinal spot",
@@ -298056,7 +298056,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "17897584959857166",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/womens-champions-league-bayern-beats.html",
+      "scheduled_for_utc": "2026-12-17T05:35:53Z",
+      "last_blogger_status_updated_at": "2026-12-17T05:33:57.621998+00:00"
     },
     "0fbf30c291238ce9e179c49a": {
       "event_id": "0fbf30c291238ce9e179c49a",
