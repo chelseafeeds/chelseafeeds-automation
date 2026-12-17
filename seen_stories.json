@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-17T03:54:00.019432+00:00",
+  "updated_at": "2026-12-17T03:54:27.235271+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -299100,7 +299100,7 @@
         "msn.com",
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "41f525728fea44985fc87402",
         "title": "Arsenal and Chelsea boost as easiest festive fixture schedules ranked",
@@ -299148,7 +299148,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4707841039626236270",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-womens-40-victory-over-oh.html",
+      "scheduled_for_utc": "2026-12-17T03:56:21Z",
+      "last_blogger_status_updated_at": "2026-12-17T03:54:27.235247+00:00"
     }
   }
 }
