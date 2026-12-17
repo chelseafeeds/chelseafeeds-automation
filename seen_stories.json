@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-17T22:57:52.257193+00:00",
+  "updated_at": "2026-12-17T22:58:19.928313+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -304476,7 +304476,7 @@
         "independent.co.uk",
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "83f02dd0e56cac196d364fa0",
         "title": "How Alonso Might FINALLY Make Chelsea Elite",
@@ -304524,7 +304524,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6481128111579888812",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-unbeaten-run-highlights.html",
+      "scheduled_for_utc": "2026-12-17T23:00:13Z",
+      "last_blogger_status_updated_at": "2026-12-17T22:58:19.928289+00:00"
     },
     "c09dafb05352272ef42d6220": {
       "event_id": "c09dafb05352272ef42d6220",
