@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-17T10:58:38.702613+00:00",
+  "updated_at": "2026-12-17T10:59:18.696242+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -299659,7 +299659,7 @@
       "publisher_domains": [
         "football365.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "f6acd8e9ee4e5b4e36116d02",
         "title": "Trey Nyoni: Redknapp draws parallel with Chelsea hero as Iraola confirms Liverpool teen’s ‘best position’",
@@ -299701,9 +299701,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-17T10:59:18.696242+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Trey Nyoni: Redknapp draws parallel with Chelsea hero as Iraola confirms Liverpool teen’s ‘best position’",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
@@ -299779,7 +299779,7 @@
       "publisher_domains": [
         "bbc.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "f528047b68dbb97449e0325b",
         "title": "Can Palmer salvage his season with Chelsea?",
@@ -299837,9 +299837,9 @@
         "observation_count": 2,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-17T10:59:18.696242+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Can Palmer salvage his season with Chelsea?",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
