@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-17T09:18:52.622957+00:00",
+  "updated_at": "2026-12-17T09:19:27.247891+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -300731,7 +300731,7 @@
         "msn.com",
         "nytimes.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "835f63baf1f7b0e5aa31a7ef",
         "title": "Women’s Champions League: Lyon, Bayern, Barcelona and Chelsea finish top four. Here’s what’s next",
@@ -300825,9 +300825,9 @@
         "observation_count": 4,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-17T09:19:27.247891+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Women’s Champions League: Lyon, Bayern, Barcelona and Chelsea finish top four. Here’s what’s next",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
