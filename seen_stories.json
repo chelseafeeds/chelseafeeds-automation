@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-17T05:33:00.457817+00:00",
+  "updated_at": "2026-12-17T05:33:32.895699+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -297956,7 +297956,7 @@
         "msn.com",
         "sports.yahoo.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "e2252dbde5aa1b23f490c39b",
         "title": "Women’s Champions League: Bayern beats Barcelona to join Chelsea in sealing quarterfinal spot",
@@ -298050,9 +298050,9 @@
         "observation_count": 4,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-17T05:33:32.895699+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Women’s Champions League: Bayern beats Barcelona to join Chelsea in sealing quarterfinal spot",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
