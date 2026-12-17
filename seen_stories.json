@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-17T21:54:06.482826+00:00",
+  "updated_at": "2026-12-17T21:54:52.276965+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -304107,7 +304107,7 @@
         "sportsmole.co.uk",
         "standard.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "6e32f2bd9a1f32699ad3bf81",
         "title": "Xabi Alonso press conference LIVE - Chelsea boss on team news, Joao Pedro injury, Caicedo fitness",
@@ -304331,9 +304331,9 @@
         "observation_count": 12,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-17T21:54:52.276965+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Xabi Alonso press conference LIVE - Chelsea boss on team news, Joao Pedro injury, Caicedo fitness",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
