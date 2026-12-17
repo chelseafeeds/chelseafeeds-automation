@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-17T09:19:27.247891+00:00",
+  "updated_at": "2026-12-17T09:19:58.806904+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -300731,7 +300731,7 @@
         "msn.com",
         "nytimes.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "835f63baf1f7b0e5aa31a7ef",
         "title": "Women’s Champions League: Lyon, Bayern, Barcelona and Chelsea finish top four. Here’s what’s next",
@@ -300831,7 +300831,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6856065923068268846",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-women-seal-topfour-finish-with.html",
+      "scheduled_for_utc": "2026-12-17T09:21:53Z",
+      "last_blogger_status_updated_at": "2026-12-17T09:19:58.806882+00:00"
     },
     "8ae563b774717c3f60d7bccd": {
       "event_id": "8ae563b774717c3f60d7bccd",
