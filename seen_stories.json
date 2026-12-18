@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-18T04:04:41.039742+00:00",
+  "updated_at": "2026-12-18T04:05:22.905633+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -307840,7 +307840,7 @@
         "thesun.co.uk",
         "thesun.ie"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "b878febb954c6464981ae804",
         "title": "Bizarre moment Xabi Alonso’s Chelsea press conference is interrupted by DARTS",
@@ -307906,7 +307906,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6976766355303886149",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/darts-distraction-xabi-alonsos-prematch.html",
+      "scheduled_for_utc": "2026-12-18T04:07:16Z",
+      "last_blogger_status_updated_at": "2026-12-18T04:05:22.905617+00:00"
     },
     "83591deff76052dd5af218fa": {
       "event_id": "83591deff76052dd5af218fa",
