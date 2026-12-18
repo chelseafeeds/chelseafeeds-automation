@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-18T07:14:18.238060+00:00",
+  "updated_at": "2026-12-18T07:15:16.117625+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -310201,7 +310201,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "b1e9efdda938fc38abd3308f",
         "title": "Kendry Paez is ready to explode, Chelsea have to unleash him soon",
@@ -310249,7 +310249,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "9011238878430532553",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-urged-to-unleash-kendry-paez-as.html",
+      "scheduled_for_utc": "2026-12-18T07:17:11Z",
+      "last_blogger_status_updated_at": "2026-12-18T07:15:16.117597+00:00"
     },
     "8309bbd409b3b2d7144415eb": {
       "event_id": "8309bbd409b3b2d7144415eb",
