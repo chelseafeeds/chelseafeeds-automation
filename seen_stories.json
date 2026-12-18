@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-18T03:35:11.363690+00:00",
+  "updated_at": "2026-12-18T03:36:00.923835+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -292612,7 +292612,7 @@
         "chelseafc.com",
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "aa08e3a4569c48be4d15632e",
         "title": "Bizarre moment Xabi Alonso’s Chelsea press conference is interrupted by DARTS",
@@ -292660,7 +292660,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3335573796381818292",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/darts-roar-hijacks-xabi-alonsos-chelsea.html",
+      "scheduled_for_utc": "2026-12-18T03:37:54Z",
+      "last_blogger_status_updated_at": "2026-12-18T03:36:00.923818+00:00"
     },
     "1ee5e3f2a3eeb5b4ea22da8e": {
       "event_id": "1ee5e3f2a3eeb5b4ea22da8e",
