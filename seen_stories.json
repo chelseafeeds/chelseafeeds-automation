@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-18T08:34:59.661712+00:00",
+  "updated_at": "2026-12-18T08:35:30.428193+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -310763,7 +310763,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "0d66a2a8d1df899e9bc02656",
         "title": "Joao Pedro boost but Emmanuel Emegha blow in three-player Chelsea injury update for Aston Villa",
@@ -310811,7 +310811,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8614268673041689620",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-injury-update-ahead-of-aston.html",
+      "scheduled_for_utc": "2026-12-18T08:37:25Z",
+      "last_blogger_status_updated_at": "2026-12-18T08:35:30.428169+00:00"
     },
     "2b9885224cb693a29309f30d": {
       "event_id": "2b9885224cb693a29309f30d",
