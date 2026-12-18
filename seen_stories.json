@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-18T10:43:58.983324+00:00",
+  "updated_at": "2026-12-18T10:44:29.182494+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -311476,7 +311476,7 @@
         "mirror.co.uk",
         "sports.yahoo.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "7c7f55841ef1d049dafa3230",
         "title": "Former Arsenal and Chelsea star Jorginho discovers ban after positive drugs test",
@@ -311560,7 +311560,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6301514272970708378",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/jorginho-handed-ban-after-positive.html",
+      "scheduled_for_utc": "2026-12-18T10:46:22Z",
+      "last_blogger_status_updated_at": "2026-12-18T10:44:29.182468+00:00"
     },
     "a9f4ce08153182b4f4e829bf": {
       "event_id": "a9f4ce08153182b4f4e829bf",
