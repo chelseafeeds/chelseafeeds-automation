@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-18T05:19:58.928683+00:00",
+  "updated_at": "2026-12-18T05:20:49.980668+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -300916,7 +300916,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "a63c0f40666bd564e1667ebf",
         "title": "Former Chelsea and Arsenal star Jorginho handed shock ban after failing drug test",
@@ -300964,7 +300964,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "343979311640392123",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/former-chelsea-and-arsenal-star.html",
+      "scheduled_for_utc": "2026-12-18T05:22:43Z",
+      "last_blogger_status_updated_at": "2026-12-18T05:20:49.980654+00:00"
     },
     "066f47ceb223b269e3e46572": {
       "event_id": "066f47ceb223b269e3e46572",
