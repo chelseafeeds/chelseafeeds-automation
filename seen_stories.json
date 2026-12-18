@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-18T03:34:13.521520+00:00",
+  "updated_at": "2026-12-18T03:35:11.363690+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -292612,7 +292612,7 @@
         "chelseafc.com",
         "thesun.co.uk"
       ],
-      "status": "rejected_quality_gate",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "aa08e3a4569c48be4d15632e",
         "title": "Bizarre moment Xabi Alonso’s Chelsea press conference is interrupted by DARTS",
@@ -292654,14 +292654,12 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": "2026-12-16T09:46:31.480163+00:00",
-      "last_editorial_outcome": "rejected_quality_gate",
-      "last_processed_headline": "Chelsea vs Aston Villa preview: TV channel, kick-off time and how to watch | News | Official Site - Chelsea Football Club",
+      "last_processed_at": "2026-12-18T03:35:11.363690+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Bizarre moment Xabi Alonso’s Chelsea press conference is interrupted by DARTS",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
-      "last_quality_failures": [
-        "substantive_article_body_minimum_400_words"
-      ],
+      "last_quality_failures": [],
       "force_evidence_refresh": false
     },
     "1ee5e3f2a3eeb5b4ea22da8e": {
