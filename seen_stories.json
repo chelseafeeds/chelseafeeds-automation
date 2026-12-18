@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-18T04:54:44.916510+00:00",
+  "updated_at": "2026-12-18T04:55:10.368378+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -300445,7 +300445,7 @@
       "publisher_domains": [
         "football365.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "b8a01c3e5bb369059fb00438",
         "title": "John Stones to Chelsea claim emerges amid Everton possibility",
@@ -300493,7 +300493,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6293213390719247243",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/john-stones-linked-with-chelsea-as.html",
+      "scheduled_for_utc": "2026-12-18T04:57:06Z",
+      "last_blogger_status_updated_at": "2026-12-18T04:55:10.368356+00:00"
     },
     "cb724bf786380d959b695c4c": {
       "event_id": "cb724bf786380d959b695c4c",
