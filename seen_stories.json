@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-18T20:29:28.379097+00:00",
+  "updated_at": "2026-12-18T20:29:58.600960+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -315269,7 +315269,7 @@
         "msn.com",
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "5403d73ef94d3ee8465b1c0b",
         "title": "Chelsea XI vs Aston Villa: Confirmed team news, predicted lineup and injury latest for Premier League",
@@ -315335,7 +315335,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6344498466924172122",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/injury-update-hints-at-joao-pedros.html",
+      "scheduled_for_utc": "2026-12-18T20:31:51Z",
+      "last_blogger_status_updated_at": "2026-12-18T20:29:58.600937+00:00"
     },
     "6d73310355e8b73200693ff2": {
       "event_id": "6d73310355e8b73200693ff2",
