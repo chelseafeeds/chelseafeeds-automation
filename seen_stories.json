@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-18T05:49:01.012368+00:00",
+  "updated_at": "2026-12-18T05:49:42.938321+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -301530,7 +301530,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "bb807a98bc43a0660a781249",
         "title": "Cole Palmer’s girlfriend Olivia Holder sprawls on bed in sexy red dress at hotel days after Chelsea star’s 5am antics",
@@ -301572,9 +301572,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-18T05:49:42.938321+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Cole Palmer’s girlfriend Olivia Holder sprawls on bed in sexy red dress at hotel days after Chelsea star’s 5am antics",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
