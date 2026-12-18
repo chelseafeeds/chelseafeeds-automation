@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-18T22:58:41.034778+00:00",
+  "updated_at": "2026-12-18T22:59:13.489205+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -316223,7 +316223,7 @@
         "msn.com",
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "4a5612123827ee2876816548",
         "title": "Reece James returns to training as Chelsea release new Joao Pedro footage after injury update",
@@ -316289,7 +316289,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7598567240574572918",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/james-back-on-training-pitch-as-chelsea.html",
+      "scheduled_for_utc": "2026-12-18T23:01:09Z",
+      "last_blogger_status_updated_at": "2026-12-18T22:59:13.489188+00:00"
     },
     "a6b1e4489504239115a9527b": {
       "event_id": "a6b1e4489504239115a9527b",
