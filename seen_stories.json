@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-18T19:38:53.153957+00:00",
+  "updated_at": "2026-12-18T19:39:23.750065+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -314290,7 +314290,7 @@
         "sports.yahoo.com",
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "aeaf73b11e72671d388eb627",
         "title": "Chelsea XI vs Aston Villa: Confirmed team news, predicted lineup and injury latest for Premier League",
@@ -314390,7 +314390,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "601930609945512775",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/joaopedro-and-moisescaicedo-expected.html",
+      "scheduled_for_utc": "2026-12-18T19:41:19Z",
+      "last_blogger_status_updated_at": "2026-12-18T19:39:23.750042+00:00"
     },
     "a7d911e7002b9a8f072c351b": {
       "event_id": "a7d911e7002b9a8f072c351b",
