@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-18T08:04:43.733176+00:00",
+  "updated_at": "2026-12-18T08:05:12.623168+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -310664,7 +310664,7 @@
         "soyfutbol.com",
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "dbcee0c58277e729f7a4d1c9",
         "title": "Xabi Alonso press conference LIVE - Chelsea boss on team news, Joao Pedro injury, Caicedo fitness",
@@ -310815,7 +310815,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5535959305593170580",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-optimistic-on-joao-pedros-return.html",
+      "scheduled_for_utc": "2026-12-18T08:07:07Z",
+      "last_blogger_status_updated_at": "2026-12-18T08:05:12.623143+00:00"
     },
     "0d66a2a8d1df899e9bc02656": {
       "event_id": "0d66a2a8d1df899e9bc02656",
