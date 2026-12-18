@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-18T12:05:10.930401+00:00",
+  "updated_at": "2026-12-18T12:05:35.775395+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -312238,7 +312238,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "613b9f75f03c30af4cd3d244",
         "title": "Chelsea Under-18s vs Tottenham Hotspur: How to watch it live | News | Official Site - Chelsea Football Club",
@@ -312287,7 +312287,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1192207574006279801",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-under18s-face-tottenham-hotspur.html",
+      "scheduled_for_utc": "2026-12-18T12:07:31Z",
+      "last_blogger_status_updated_at": "2026-12-18T12:05:35.775370+00:00"
     },
     "fd44246ae9784d6a5ccf3f80": {
       "event_id": "fd44246ae9784d6a5ccf3f80",
