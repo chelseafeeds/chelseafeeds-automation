@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-18T03:05:00.765218+00:00",
+  "updated_at": "2026-12-18T03:05:24.596210+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -301781,7 +301781,7 @@
       "publisher_domains": [
         "bbc.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "876fff2225d826a01fc06438",
         "title": "Chelsea ease past OH Leuven to reach Champions League quarter-finals",
@@ -301845,7 +301845,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2957557937096747337",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-women-dispatch-oh-leuven-4-0-to.html",
+      "scheduled_for_utc": "2026-12-18T03:07:19Z",
+      "last_blogger_status_updated_at": "2026-12-18T03:05:24.596186+00:00"
     },
     "de9c9b3f630402fb317cc5d3": {
       "event_id": "de9c9b3f630402fb317cc5d3",
