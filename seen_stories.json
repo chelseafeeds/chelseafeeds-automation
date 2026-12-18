@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-18T02:35:02.583192+00:00",
+  "updated_at": "2026-12-18T02:35:27.468111+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -300242,7 +300242,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "798774ace1771fb3fdb0021a",
         "title": "Chelsea should make Shim Mheuka U-turn after journalist's reveal",
@@ -300290,7 +300290,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6804658383617145898",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/why-chelsea-should-resist-urge-to.html",
+      "scheduled_for_utc": "2026-12-18T02:37:22Z",
+      "last_blogger_status_updated_at": "2026-12-18T02:35:27.468087+00:00"
     },
     "4a1934fbd6ccd52a152ee28c": {
       "event_id": "4a1934fbd6ccd52a152ee28c",
