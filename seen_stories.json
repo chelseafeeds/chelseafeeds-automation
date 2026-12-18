@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-18T12:34:21.639945+00:00",
+  "updated_at": "2026-12-18T12:34:53.480308+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -312121,7 +312121,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "b86ddddf8ab75cc45111cb40",
         "title": "Alonso: When Rogers and Palmer connect 'good things happen' | News | Official Site - Chelsea Football Club",
@@ -312170,7 +312170,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "543171308946484032",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-hints-at-coaching-synergy-when.html",
+      "scheduled_for_utc": "2026-12-18T12:36:46Z",
+      "last_blogger_status_updated_at": "2026-12-18T12:34:53.480287+00:00"
     },
     "4a7bb6964e6c6bcc03c83d99": {
       "event_id": "4a7bb6964e6c6bcc03c83d99",
