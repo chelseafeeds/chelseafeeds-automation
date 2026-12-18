@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-18T15:53:47.903766+00:00",
+  "updated_at": "2026-12-18T15:54:18.022252+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -314236,7 +314236,7 @@
         "sports.yahoo.com",
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "a019ace7d993bc7ce3cc23a3",
         "title": "Chelsea XI vs Aston Villa: Confirmed team news, predicted lineup and injury latest for Premier League",
@@ -314336,7 +314336,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4645305325881247403",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-brace-for-aston-villa-clash-as.html",
+      "scheduled_for_utc": "2026-12-18T15:56:13Z",
+      "last_blogger_status_updated_at": "2026-12-18T15:54:18.022228+00:00"
     },
     "aeaf73b11e72671d388eb627": {
       "event_id": "aeaf73b11e72671d388eb627",
