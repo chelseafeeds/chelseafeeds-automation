@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-18T15:28:08.384221+00:00",
+  "updated_at": "2026-12-18T15:28:34.009034+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -313710,7 +313710,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "684426194629e205a464dcca",
         "title": "Freddy Bernal on growing up at Cobham and lessons learned this season | News | Official Site - Chelsea Football Club",
@@ -313759,7 +313759,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3500077070740223891",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/freddy-bernal-reflects-on-cobham.html",
+      "scheduled_for_utc": "2026-12-18T15:30:29Z",
+      "last_blogger_status_updated_at": "2026-12-18T15:28:34.009011+00:00"
     },
     "a43343e46bc2dec33f77b78d": {
       "event_id": "a43343e46bc2dec33f77b78d",
