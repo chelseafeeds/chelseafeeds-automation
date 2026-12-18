@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-18T02:03:44.232208+00:00",
+  "updated_at": "2026-12-18T02:04:11.467264+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -305214,7 +305214,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "75ac3aac916bf12235366c29",
         "title": "Meet Premier League set piece guru chalking up even better stats than Chelsea’s Austin MacPhee",
@@ -305278,7 +305278,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8957614591198909206",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/austinmacphees-setpiece-surge-sparks.html",
+      "scheduled_for_utc": "2026-12-18T02:06:06Z",
+      "last_blogger_status_updated_at": "2026-12-18T02:04:11.467236+00:00"
     },
     "5db65b8a5b97e57af85d2583": {
       "event_id": "5db65b8a5b97e57af85d2583",
