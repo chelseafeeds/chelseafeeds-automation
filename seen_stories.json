@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-18T14:38:25.306201+00:00",
+  "updated_at": "2026-12-18T15:00:06.954866+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -13421,7 +13421,7 @@
       "event_id": "f624ce674540d0601d2c171a",
       "title": "Chelsea latest: Blues prioritising summer window to recruit top targets",
       "first_seen_at": "2026-11-17T12:26:08.616179+00:00",
-      "last_seen_at": "2026-12-18T14:37:52.551101+00:00",
+      "last_seen_at": "2026-12-18T15:00:06.954866+00:00",
       "last_published_at": "2026-12-17T21:11:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -295665,7 +295665,7 @@
       "event_id": "ac9eb5744eda466e96d9e6ee",
       "title": "Chelsea Confidential: Xabi Alonso's emergency option to fix striker injury crisis, Blues' January transfer plans and squad ditch half-time ritual",
       "first_seen_at": "2026-12-16T17:21:09.353527+00:00",
-      "last_seen_at": "2026-12-18T14:37:52.551101+00:00",
+      "last_seen_at": "2026-12-18T15:00:06.954866+00:00",
       "last_published_at": "2026-12-17T16:12:21+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -299707,10 +299707,10 @@
     },
     "a5cd62f2289747e2339a4206": {
       "event_id": "a5cd62f2289747e2339a4206",
-      "title": "Chelsea 'optimistic' Joao Pedro will return against Aston Villa - Xabi Alonso",
+      "title": "Chelsea XI vs Aston Villa: Confirmed team news, predicted lineup and injury latest for Premier League",
       "first_seen_at": "2026-12-17T06:24:12.399511+00:00",
-      "last_seen_at": "2026-12-18T14:36:14.907957+00:00",
-      "last_published_at": "2026-12-17T14:43:12+00:00",
+      "last_seen_at": "2026-12-18T14:58:43.152702+00:00",
+      "last_published_at": "2026-12-17T15:20:58+00:00",
       "last_observation_count": 10,
       "publisher_domains": [
         "football.london",
@@ -299724,31 +299724,16 @@
       "status": "published",
       "candidate_snapshot": {
         "event_id": "a5cd62f2289747e2339a4206",
-        "title": "Chelsea 'optimistic' Joao Pedro will return against Aston Villa - Xabi Alonso",
+        "title": "Chelsea XI vs Aston Villa: Confirmed team news, predicted lineup and injury latest for Premier League",
         "story_type": "injury_update",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-17T14:43:12+00:00",
+        "published": "2026-12-17T15:20:58+00:00",
         "best_summary": "Chelsea had a positive update on Joao Pedro from Xabi Alonso’s latest press conference, yesterday afternoon. If you enjoy Talk Chelsea coverage and want to…",
-        "representative_title": "Chelsea 'optimistic' Joao Pedro will return against Aston Villa - Xabi Alonso",
-        "representative_url": "https://www.nytimes.com/athletic/7870143/2026/12/17/joao-pedro-chelsea-injury-return",
-        "representative_publisher": "nytimes.com",
+        "representative_title": "Chelsea XI vs Aston Villa: Confirmed team news, predicted lineup and injury latest for Premier League",
+        "representative_url": "https://www.standard.co.uk/sport/football/chelsea-fc-xi-vs-aston-villa-confirmed-team-news-predicted-lineup-injury-latest-premier-league-2026-b1309363.html",
+        "representative_publisher": "standard.co.uk",
         "representative_publisher_type": "established_domain",
         "source_observations": [
-          {
-            "title": "Chelsea 'optimistic' Joao Pedro will return against Aston Villa - Xabi Alonso",
-            "summary": "The Brazil international has missed the last two months due to suffering a thigh injury, having scored five league goals earlier this season",
-            "url": "https://www.nytimes.com/athletic/7870143/2026/12/17/joao-pedro-chelsea-injury-return",
-            "publisher_domain": "nytimes.com",
-            "publisher_name_hint": null,
-            "source_feed": "The Athletic",
-            "published": "2026-12-17T14:43:12+00:00",
-            "publisher_type": "established_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "injury_update",
-            "opponent_key": "aston_villa",
-            "fixture_key": "",
-            "subject_key": "joao_pedro"
-          },
           {
             "title": "Chelsea XI vs Aston Villa: Confirmed team news, predicted lineup and injury latest for Premier League",
             "summary": "Blues will hope Joao Pedro and Moises Caicedo are available for tough clash",
@@ -299781,22 +299766,19 @@
           }
         ],
         "source_urls": [
-          "https://www.nytimes.com/athletic/7870143/2026/12/17/joao-pedro-chelsea-injury-return",
           "https://www.standard.co.uk/sport/football/chelsea-fc-xi-vs-aston-villa-confirmed-team-news-predicted-lineup-injury-latest-premier-league-2026-b1309363.html",
           "https://www.talkchelsea.net/news-now/chelsea-injury-update-press-conference-key-man-a-chance"
         ],
         "publisher_domains": [
-          "nytimes.com",
           "standard.co.uk",
           "talkchelsea.net"
         ],
         "source_feeds": [
           "Evening Standard Sport",
-          "TalkChelsea",
-          "The Athletic"
+          "TalkChelsea"
         ],
-        "publisher_count": 3,
-        "observation_count": 3,
+        "publisher_count": 2,
+        "observation_count": 2,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
       "last_processed_at": "2026-12-17T07:34:15.391465+00:00",
@@ -303542,7 +303524,7 @@
       "event_id": "cb6ed68e5ec7cc9d43d0a730",
       "title": "Joao Pedro close to Chelsea return but Emegha out for a few weeks",
       "first_seen_at": "2026-12-17T13:33:28.336386+00:00",
-      "last_seen_at": "2026-12-18T14:36:14.907957+00:00",
+      "last_seen_at": "2026-12-18T14:58:43.152702+00:00",
       "last_published_at": "2026-12-17T15:34:47+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -305192,7 +305174,7 @@
       "event_id": "5db65b8a5b97e57af85d2583",
       "title": "Lola Brown: As a Chelsea fan, it means everything to score for the club | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-17T15:04:02.509155+00:00",
-      "last_seen_at": "2026-12-18T14:37:52.551101+00:00",
+      "last_seen_at": "2026-12-18T15:00:06.954866+00:00",
       "last_published_at": "2026-12-17T15:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -305258,7 +305240,7 @@
       "event_id": "52d95cda7e19ec76834f9a74",
       "title": "Xabi Alonso draws up Chelsea transfer wishlist as Alex Scott decision made",
       "first_seen_at": "2026-12-17T15:26:16.737362+00:00",
-      "last_seen_at": "2026-12-18T14:37:52.551101+00:00",
+      "last_seen_at": "2026-12-18T15:00:06.954866+00:00",
       "last_published_at": "2026-12-17T15:04:35+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -305582,7 +305564,7 @@
       "event_id": "2932cf7cc2e1b5baeee4b56b",
       "title": "Back-to-back sell outs in Bottomless at the Bridge | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-17T15:29:40.745227+00:00",
-      "last_seen_at": "2026-12-18T14:37:52.551101+00:00",
+      "last_seen_at": "2026-12-18T15:00:06.954866+00:00",
       "last_published_at": "2026-12-17T15:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -306032,7 +306014,7 @@
       "event_id": "aa2b15ee9037b35922ee49b0",
       "title": "Joao Pedro close to Chelsea return but Emegha out for a few weeks",
       "first_seen_at": "2026-12-17T16:48:31.721041+00:00",
-      "last_seen_at": "2026-12-18T14:37:52.551101+00:00",
+      "last_seen_at": "2026-12-18T15:00:06.954866+00:00",
       "last_published_at": "2026-12-17T15:34:47+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -306094,7 +306076,7 @@
       "event_id": "bb4365242932a0cce7091f1e",
       "title": "Xabi Alonso on what Danny Welbeck brings to the Chelsea attack | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-17T16:48:31.721041+00:00",
-      "last_seen_at": "2026-12-18T14:37:52.551101+00:00",
+      "last_seen_at": "2026-12-18T15:00:06.954866+00:00",
       "last_published_at": "2026-12-17T16:23:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -306577,7 +306559,7 @@
       "event_id": "3b2d2afcbf1ffba57fe54146",
       "title": "Sonia Bompastor pleased as Chelsea Women get the job done in Belgium",
       "first_seen_at": "2026-12-17T18:09:27.065055+00:00",
-      "last_seen_at": "2026-12-18T14:37:52.551101+00:00",
+      "last_seen_at": "2026-12-18T15:00:06.954866+00:00",
       "last_published_at": "2026-12-17T17:27:13+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -306637,7 +306619,7 @@
       "event_id": "1068fd37056fb17ec291d6b8",
       "title": "Levi Colwill and Timothee Chalamet discuss their shared love of Chelsea | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-17T18:09:27.065055+00:00",
-      "last_seen_at": "2026-12-18T14:37:52.551101+00:00",
+      "last_seen_at": "2026-12-18T15:00:06.954866+00:00",
       "last_published_at": "2026-12-17T18:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -306889,7 +306871,7 @@
       "event_id": "c9a5ee0e70def53fdb73510d",
       "title": "Football hospitality: Club Chelsea packages now on sale for big cup clash | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-17T18:38:02.864016+00:00",
-      "last_seen_at": "2026-12-18T14:37:52.551101+00:00",
+      "last_seen_at": "2026-12-18T15:00:06.954866+00:00",
       "last_published_at": "2026-12-17T17:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -306955,7 +306937,7 @@
       "event_id": "f8a79c8aa020fc6c2c1ae804",
       "title": "Chelsea now ‘intensify’ move to sign Liverpool star in January and key ‘promise’ could seal transfer",
       "first_seen_at": "2026-12-17T19:01:03.810115+00:00",
-      "last_seen_at": "2026-12-18T14:36:14.907957+00:00",
+      "last_seen_at": "2026-12-18T14:58:43.152702+00:00",
       "last_published_at": "2026-12-17T18:56:32+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -308012,7 +307994,7 @@
       "event_id": "69a89b481958f7c97e227dd3",
       "title": "Colwill visits York Road Project to bring festive cheer ahead of Christmas | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-17T20:13:41.610942+00:00",
-      "last_seen_at": "2026-12-18T14:37:52.551101+00:00",
+      "last_seen_at": "2026-12-18T15:00:06.954866+00:00",
       "last_published_at": "2026-12-17T16:45:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -308078,7 +308060,7 @@
       "event_id": "eadf5c1539207d102025db02",
       "title": "Alonso rules out a January striker as Jackson returns to Stamford Bridge with Villa",
       "first_seen_at": "2026-12-17T20:36:35.473834+00:00",
-      "last_seen_at": "2026-12-18T14:36:14.907957+00:00",
+      "last_seen_at": "2026-12-18T14:58:43.152702+00:00",
       "last_published_at": "2026-12-18T08:33:43+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -308559,7 +308541,7 @@
       "event_id": "475c01863793fbb476ff7ec5",
       "title": "Julian Alvarez reaches shock decision on joining Chelsea as Blues ‘have green light’ for blockbuster deal",
       "first_seen_at": "2026-12-17T23:26:10.121637+00:00",
-      "last_seen_at": "2026-12-18T14:36:14.907957+00:00",
+      "last_seen_at": "2026-12-18T14:58:43.152702+00:00",
       "last_published_at": "2026-12-17T23:16:32+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -309229,7 +309211,7 @@
       "event_id": "ba6a504f69f53a306ca61c0f",
       "title": "Xabi Alonso sheds light on Chelsea's January transfer plans as club's clear stance revealed",
       "first_seen_at": "2026-12-18T06:11:13.898144+00:00",
-      "last_seen_at": "2026-12-18T14:37:52.551101+00:00",
+      "last_seen_at": "2026-12-18T15:00:06.954866+00:00",
       "last_published_at": "2026-12-18T06:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -309949,7 +309931,7 @@
       "event_id": "1a0a866a77b8eb1d2aa81d7c",
       "title": "Xabi Alonso says Chelsea won’t sign a striker in January transfer",
       "first_seen_at": "2026-12-18T07:11:07.392398+00:00",
-      "last_seen_at": "2026-12-18T14:36:14.907957+00:00",
+      "last_seen_at": "2026-12-18T14:58:43.152702+00:00",
       "last_published_at": "2026-12-18T06:49:19+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -310440,7 +310422,7 @@
       "event_id": "7417400513e4cb139055cd50",
       "title": "Time to buy Chelsea attackers? FPL gameweek 16 dilemmas",
       "first_seen_at": "2026-12-18T07:36:10.631043+00:00",
-      "last_seen_at": "2026-12-18T14:36:14.907957+00:00",
+      "last_seen_at": "2026-12-18T14:58:43.152702+00:00",
       "last_published_at": "2026-12-18T07:11:21+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -310579,7 +310561,7 @@
       "event_id": "7e627187641dfe8ba5f1b0fe",
       "title": "Transfer news LIVE: Arsenal agree Nusa deal, Chelsea rival bid; Man Utd £45m talks; Liverpool latest",
       "first_seen_at": "2026-12-18T07:36:10.631043+00:00",
-      "last_seen_at": "2026-12-18T14:37:52.551101+00:00",
+      "last_seen_at": "2026-12-18T15:00:06.954866+00:00",
       "last_published_at": "2026-12-18T11:28:35+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -310983,7 +310965,7 @@
       "event_id": "2b9885224cb693a29309f30d",
       "title": "Brighton and Leeds double-up plus Chelsea star brought back in from the cold: The best FPL Free Hit XI for Gameweek 16",
       "first_seen_at": "2026-12-18T08:05:28.551412+00:00",
-      "last_seen_at": "2026-12-18T14:37:52.551101+00:00",
+      "last_seen_at": "2026-12-18T15:00:06.954866+00:00",
       "last_published_at": "2026-12-18T08:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -311103,7 +311085,7 @@
       "event_id": "d24711116c23f2f5625cd5ae",
       "title": "Chelsea make stance on a new striker clear ahead of January transfer window",
       "first_seen_at": "2026-12-18T09:03:46.132485+00:00",
-      "last_seen_at": "2026-12-18T13:48:12.086311+00:00",
+      "last_seen_at": "2026-12-18T15:00:06.954866+00:00",
       "last_published_at": "2026-12-18T00:28:09+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -311529,8 +311511,8 @@
       "event_id": "7c7f55841ef1d049dafa3230",
       "title": "Former Arsenal and Chelsea star Jorginho discovers ban after positive drugs test",
       "first_seen_at": "2026-12-18T09:53:14.291400+00:00",
-      "last_seen_at": "2026-12-18T14:37:52.551101+00:00",
-      "last_published_at": "2026-12-17T14:44:28+00:00",
+      "last_seen_at": "2026-12-18T14:58:43.152702+00:00",
+      "last_published_at": "2026-12-17T17:56:39+00:00",
       "last_observation_count": 3,
       "publisher_domains": [
         "101greatgoals.com",
@@ -311543,7 +311525,7 @@
         "title": "Former Arsenal and Chelsea star Jorginho discovers ban after positive drugs test",
         "story_type": "match_report",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-17T14:44:28+00:00",
+        "published": "2026-12-17T17:56:39+00:00",
         "best_summary": "Jorginho recently failed an anti-doping test and the 34-year-old, who starred for Arsenal and Chelsea across seven years in the Premier League, has now been handed his punishment",
         "representative_title": "Former Arsenal and Chelsea star Jorginho discovers ban after positive drugs test",
         "representative_url": "https://www.mirror.co.uk/sport/football/news/arsenal-chelsea-jorginho-drugs-ban-37989722",
@@ -311551,26 +311533,11 @@
         "representative_publisher_type": "established_domain",
         "source_observations": [
           {
-            "title": "Premier League Predictions: Liverpool and Chelsea win and Man Utd sit bottom after Arsenal thumping",
-            "summary": "Who will go into Christmas with a spring in their step and who will need an extra mince pie? It is time for our Premier League Predictions!",
-            "url": "https://www.101greatgoals.com/football/premier-league/premier-league-predictions-liverpool-chelsea-win-man-utd-sit-bottom-after-arsenal-thumping",
-            "publisher_domain": "101greatgoals.com",
-            "publisher_name_hint": "101 Great Goals",
-            "source_feed": "101 Great Goals",
-            "published": "2026-12-17T14:44:28+00:00",
-            "publisher_type": "other_direct_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "match_report",
-            "opponent_key": "arsenal",
-            "fixture_key": "",
-            "subject_key": ""
-          },
-          {
             "title": "Former Arsenal and Chelsea star Jorginho discovers ban after positive drugs test",
             "summary": "Jorginho recently failed an anti-doping test and the 34-year-old, who starred for Arsenal and Chelsea across seven years in the Premier League, has now been handed his punishment",
             "url": "https://www.mirror.co.uk/sport/football/news/arsenal-chelsea-jorginho-drugs-ban-37989722",
             "publisher_domain": "mirror.co.uk",
-            "publisher_name_hint": "The Mirror Football",
+            "publisher_name_hint": null,
             "source_feed": "The Mirror Football",
             "published": "2026-12-17T17:56:39+00:00",
             "publisher_type": "established_domain",
@@ -311582,20 +311549,17 @@
           }
         ],
         "source_urls": [
-          "https://www.101greatgoals.com/football/premier-league/premier-league-predictions-liverpool-chelsea-win-man-utd-sit-bottom-after-arsenal-thumping",
           "https://www.mirror.co.uk/sport/football/news/arsenal-chelsea-jorginho-drugs-ban-37989722"
         ],
         "publisher_domains": [
-          "101greatgoals.com",
           "mirror.co.uk"
         ],
         "source_feeds": [
-          "101 Great Goals",
           "The Mirror Football"
         ],
-        "publisher_count": 2,
-        "observation_count": 2,
-        "corroboration_status": "multiple_publishers_observed_independence_not_proven"
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
       },
       "last_processed_at": "2026-12-18T10:43:58.983324+00:00",
       "last_editorial_outcome": "draft_created_unpublished",
@@ -311794,7 +311758,7 @@
       "event_id": "87893b0ab64414e94a932097",
       "title": "Chelsea transfer news: Emmanuel Emegha loan, Jesse Derry on the move, Lisandro Martinez latest and more",
       "first_seen_at": "2026-12-18T09:53:14.291400+00:00",
-      "last_seen_at": "2026-12-18T14:37:52.551101+00:00",
+      "last_seen_at": "2026-12-18T15:00:06.954866+00:00",
       "last_published_at": "2026-12-18T01:34:49+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -311974,7 +311938,7 @@
       "event_id": "38f4543b69194c04ebcfa0e2",
       "title": "Supporters' Trust survey shows Chelsea fans unhappy with owners",
       "first_seen_at": "2026-12-18T11:08:38.340112+00:00",
-      "last_seen_at": "2026-12-18T14:37:52.551101+00:00",
+      "last_seen_at": "2026-12-18T15:00:06.954866+00:00",
       "last_published_at": "2026-12-18T01:35:57+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -312034,7 +311998,7 @@
       "event_id": "ca34ddfedf4e8aa4c8c55edf",
       "title": "Veerle Buurman wins prestigious award | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-18T11:08:38.340112+00:00",
-      "last_seen_at": "2026-12-18T14:37:52.551101+00:00",
+      "last_seen_at": "2026-12-18T15:00:06.954866+00:00",
       "last_published_at": "2026-12-18T10:40:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -312100,7 +312064,7 @@
       "event_id": "b86ddddf8ab75cc45111cb40",
       "title": "Alonso: When Rogers and Palmer connect 'good things happen' | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-18T11:08:38.340112+00:00",
-      "last_seen_at": "2026-12-18T14:37:52.551101+00:00",
+      "last_seen_at": "2026-12-18T15:00:06.954866+00:00",
       "last_published_at": "2026-12-18T11:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -312166,7 +312130,7 @@
       "event_id": "4a7bb6964e6c6bcc03c83d99",
       "title": "Who is Mohamed Simakan? Former Arsenal and Chelsea target now ‘in talks with Manchester United’",
       "first_seen_at": "2026-12-18T11:31:15.605680+00:00",
-      "last_seen_at": "2026-12-18T14:37:52.551101+00:00",
+      "last_seen_at": "2026-12-18T15:00:06.954866+00:00",
       "last_published_at": "2026-12-18T11:09:07+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -312226,7 +312190,7 @@
       "event_id": "d66845912c491858cd568406",
       "title": "Nine players could miss Chelsea vs Aston Villa but Xabi Alonso handed crucial injury boost",
       "first_seen_at": "2026-12-18T11:31:15.605680+00:00",
-      "last_seen_at": "2026-12-18T14:37:52.551101+00:00",
+      "last_seen_at": "2026-12-18T15:00:06.954866+00:00",
       "last_published_at": "2026-12-18T11:13:49+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -312346,7 +312310,7 @@
       "event_id": "613b9f75f03c30af4cd3d244",
       "title": "Chelsea Under-18s vs Tottenham Hotspur: How to watch it live | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-18T12:04:15.562959+00:00",
-      "last_seen_at": "2026-12-18T14:37:52.551101+00:00",
+      "last_seen_at": "2026-12-18T15:00:06.954866+00:00",
       "last_published_at": "2026-12-18T11:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -312412,7 +312376,7 @@
       "event_id": "fd44246ae9784d6a5ccf3f80",
       "title": "Emmanuel Ayinde signs professional contract | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-18T12:04:15.562959+00:00",
-      "last_seen_at": "2026-12-18T14:37:52.551101+00:00",
+      "last_seen_at": "2026-12-18T15:00:06.954866+00:00",
       "last_published_at": "2026-12-18T12:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -312674,7 +312638,7 @@
       "event_id": "1bacdef2bb2ce252dfec8226",
       "title": "From Spain: Barcelona make plans for major Chelsea transfer raid",
       "first_seen_at": "2026-12-18T12:56:15.373457+00:00",
-      "last_seen_at": "2026-12-18T14:37:52.551101+00:00",
+      "last_seen_at": "2026-12-18T15:00:06.954866+00:00",
       "last_published_at": "2026-12-18T12:55:14+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -312810,7 +312774,7 @@
       "event_id": "dd1abd173c8f518956ff6859",
       "title": "Arsenal, Chelsea and Man City discover Women's Champions League knockout round opponents",
       "first_seen_at": "2026-12-18T12:58:32.095220+00:00",
-      "last_seen_at": "2026-12-18T14:37:52.551101+00:00",
+      "last_seen_at": "2026-12-18T15:00:06.954866+00:00",
       "last_published_at": "2026-12-18T05:00:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -312889,7 +312853,7 @@
       "event_id": "cd9e8c25bb0dba06442a7af1",
       "title": "Alonso says Chelsea have no regrets over big summer transfer which weakened them",
       "first_seen_at": "2026-12-18T13:21:17.713787+00:00",
-      "last_seen_at": "2026-12-18T14:36:14.907957+00:00",
+      "last_seen_at": "2026-12-18T14:58:43.152702+00:00",
       "last_published_at": "2026-12-18T13:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -313129,7 +313093,7 @@
       "event_id": "275c2901a2e6884821bcf73a",
       "title": "Alonso shuts down major Chelsea January transfer rumours with one word",
       "first_seen_at": "2026-12-18T13:46:33.946556+00:00",
-      "last_seen_at": "2026-12-18T14:36:14.907957+00:00",
+      "last_seen_at": "2026-12-18T14:58:43.152702+00:00",
       "last_published_at": "2026-12-18T13:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -313189,7 +313153,7 @@
       "event_id": "5bec92dbca443db24fd1892c",
       "title": "Alonso shuts down major Chelsea January transfer rumours with one word",
       "first_seen_at": "2026-12-18T13:46:33.946556+00:00",
-      "last_seen_at": "2026-12-18T14:37:52.551101+00:00",
+      "last_seen_at": "2026-12-18T15:00:06.954866+00:00",
       "last_published_at": "2026-12-18T05:30:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -313249,7 +313213,7 @@
       "event_id": "fcd51bd060a220007964c242",
       "title": "Chelsea handed favourable women's Champions League route to the final as knockout draw is made",
       "first_seen_at": "2026-12-18T13:48:12.086311+00:00",
-      "last_seen_at": "2026-12-18T14:37:52.551101+00:00",
+      "last_seen_at": "2026-12-18T15:00:06.954866+00:00",
       "last_published_at": "2026-12-18T05:17:09+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -313740,7 +313704,7 @@
       "event_id": "684426194629e205a464dcca",
       "title": "Freddy Bernal on growing up at Cobham and lessons learned this season | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-18T14:13:20.238851+00:00",
-      "last_seen_at": "2026-12-18T14:37:52.551101+00:00",
+      "last_seen_at": "2026-12-18T15:00:06.954866+00:00",
       "last_published_at": "2026-12-18T14:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -313861,7 +313825,7 @@
       "event_id": "660740d7fdacf4fda930a923",
       "title": "Chelsea handed triple injury boost as three stars ruled out for Aston Villa",
       "first_seen_at": "2026-12-18T14:36:14.907957+00:00",
-      "last_seen_at": "2026-12-18T14:37:52.551101+00:00",
+      "last_seen_at": "2026-12-18T15:00:06.954866+00:00",
       "last_published_at": "2026-12-18T14:33:59+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -313874,7 +313838,7 @@
         "story_type": "injury_update",
         "team_scope": "mens_first_team_or_club",
         "published": "2026-12-18T14:33:59+00:00",
-        "best_summary": "Unai Emery has confirmed that two stars will miss Aston Villa's Premier League match against Chelsea",
+        "best_summary": "Unai Emery has confirmed that big-name stars will miss Aston Villa's Premier League match against Chelsea",
         "representative_title": "Chelsea handed triple injury boost as three stars ruled out for Aston Villa",
         "representative_url": "https://www.football.london/chelsea-fc/news/aston-villa-chelsea-injury-news-35075552",
         "representative_publisher": "football.london",
@@ -313882,7 +313846,7 @@
         "source_observations": [
           {
             "title": "Chelsea handed triple injury boost as three stars ruled out for Aston Villa",
-            "summary": "Unai Emery has confirmed that two stars will miss Aston Villa's Premier League match against Chelsea",
+            "summary": "Unai Emery has confirmed that big-name stars will miss Aston Villa's Premier League match against Chelsea",
             "url": "https://www.football.london/chelsea-fc/news/aston-villa-chelsea-injury-news-35075552",
             "publisher_domain": "football.london",
             "publisher_name_hint": "Football London Chelsea",
@@ -313921,7 +313885,7 @@
       "event_id": "ce14f6adcc8f736e6c5df8fa",
       "title": "Chelsea XI vs Aston Villa: Confirmed team news, predicted lineup and injury latest for Premier League",
       "first_seen_at": "2026-12-18T14:37:52.551101+00:00",
-      "last_seen_at": "2026-12-18T14:37:52.551101+00:00",
+      "last_seen_at": "2026-12-18T15:00:06.954866+00:00",
       "last_published_at": "2026-12-17T15:20:58+00:00",
       "last_observation_count": 3,
       "publisher_domains": [
@@ -313945,7 +313909,7 @@
           {
             "title": "Huge Chelsea boost as Xabi Alonso confirms Joao Pedro return date following two-month injury absence",
             "summary": "Chelsea manager Xabi Alonso has confirmed that star striker Joao Pedro is in contention to make his long-awaited return to the starting line-up for Monday's Premier League clash with Aston Villa. The ...",
-            "url": "https://www.msn.com/en-us/sports/soccer/huge-chelsea-boost-as-xabi-alonso-confirms-joao-pedro-return-date-following-two-month-injury-absence/ar-AA2jQ4Ap",
+            "url": "https://www.msn.com/en-us/news/other/huge-chelsea-boost-as-xabi-alonso-confirms-joao-pedro-return-date-following-two-month-injury-absence/ar-AA2jQ4Ap",
             "publisher_domain": "msn.com",
             "publisher_name_hint": "msn.com",
             "source_feed": "Bing News discovery: Chelsea injury team news",
@@ -313990,7 +313954,7 @@
         ],
         "source_urls": [
           "https://sports.yahoo.com/soccer/articles/chelsea-big-injury-press-conference-123900942.html",
-          "https://www.msn.com/en-us/sports/soccer/huge-chelsea-boost-as-xabi-alonso-confirms-joao-pedro-return-date-following-two-month-injury-absence/ar-AA2jQ4Ap",
+          "https://www.msn.com/en-us/news/other/huge-chelsea-boost-as-xabi-alonso-confirms-joao-pedro-return-date-following-two-month-injury-absence/ar-AA2jQ4Ap",
           "https://www.standard.co.uk/sport/football/chelsea-fc-xi-vs-aston-villa-confirmed-team-news-predicted-lineup-injury-latest-premier-league-2026-b1309363.html"
         ],
         "publisher_domains": [
@@ -314019,7 +313983,7 @@
       "event_id": "d8eb8ed26649164d92fdc652",
       "title": "Man Utd interest in shock Chelsea signing CONFIRMED as Blues say yes to deal",
       "first_seen_at": "2026-12-18T14:37:52.551101+00:00",
-      "last_seen_at": "2026-12-18T14:37:52.551101+00:00",
+      "last_seen_at": "2026-12-18T15:00:06.954866+00:00",
       "last_published_at": "2026-12-18T06:28:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -314062,6 +314026,186 @@
         ],
         "source_feeds": [
           "Bing News discovery: Malo Gusto Chelsea"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "b8ed7a5505d0bf8ed98560dd": {
+      "event_id": "b8ed7a5505d0bf8ed98560dd",
+      "title": "Former Arsenal and Chelsea star Jorginho discovers ban after positive drugs test",
+      "first_seen_at": "2026-12-18T15:00:06.954866+00:00",
+      "last_seen_at": "2026-12-18T15:00:06.954866+00:00",
+      "last_published_at": "2026-12-17T17:56:39+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "mirror.co.uk"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "b8ed7a5505d0bf8ed98560dd",
+        "title": "Former Arsenal and Chelsea star Jorginho discovers ban after positive drugs test",
+        "story_type": "match_report",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-17T17:56:39+00:00",
+        "best_summary": "Jorginho recently failed an anti-doping test and the 34-year-old, who starred for Arsenal and Chelsea across seven years in the Premier League, has now been handed his punishment",
+        "representative_title": "Former Arsenal and Chelsea star Jorginho discovers ban after positive drugs test",
+        "representative_url": "https://www.mirror.co.uk/sport/football/news/arsenal-chelsea-jorginho-drugs-ban-37989722",
+        "representative_publisher": "mirror.co.uk",
+        "representative_publisher_type": "established_domain",
+        "source_observations": [
+          {
+            "title": "Former Arsenal and Chelsea star Jorginho discovers ban after positive drugs test",
+            "summary": "Jorginho recently failed an anti-doping test and the 34-year-old, who starred for Arsenal and Chelsea across seven years in the Premier League, has now been handed his punishment",
+            "url": "https://www.mirror.co.uk/sport/football/news/arsenal-chelsea-jorginho-drugs-ban-37989722",
+            "publisher_domain": "mirror.co.uk",
+            "publisher_name_hint": "The Mirror Football",
+            "source_feed": "The Mirror Football",
+            "published": "2026-12-17T17:56:39+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "arsenal",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.mirror.co.uk/sport/football/news/arsenal-chelsea-jorginho-drugs-ban-37989722"
+        ],
+        "publisher_domains": [
+          "mirror.co.uk"
+        ],
+        "source_feeds": [
+          "The Mirror Football"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "c3895a3f1b80d249fa7aa3c7": {
+      "event_id": "c3895a3f1b80d249fa7aa3c7",
+      "title": "Women's Champions League knockout phase draw: Arsenal to play PSG, Chelsea get favourable run - as it happened",
+      "first_seen_at": "2026-12-18T15:00:06.954866+00:00",
+      "last_seen_at": "2026-12-18T15:00:06.954866+00:00",
+      "last_published_at": "2026-12-18T03:25:44+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "msn.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "c3895a3f1b80d249fa7aa3c7",
+        "title": "Women's Champions League knockout phase draw: Arsenal to play PSG, Chelsea get favourable run - as it happened",
+        "story_type": "match_report",
+        "team_scope": "chelsea_women",
+        "published": "2026-12-18T03:25:44+00:00",
+        "best_summary": "Arsenal, Chelsea and Manchester City discover their potential routes to European glory. Follow live with ESPN.",
+        "representative_title": "Women's Champions League knockout phase draw: Arsenal to play PSG, Chelsea get favourable run - as it happened",
+        "representative_url": "https://www.msn.com/en-us/sports/soccer/women-s-champions-league-knockout-phase-draw-live-updates-as-route-to-final-confirmed/ar-AA2jQPQP",
+        "representative_publisher": "msn.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Women's Champions League knockout phase draw: Arsenal to play PSG, Chelsea get favourable run - as it happened",
+            "summary": "Arsenal, Chelsea and Manchester City discover their potential routes to European glory. Follow live with ESPN.",
+            "url": "https://www.msn.com/en-us/sports/soccer/women-s-champions-league-knockout-phase-draw-live-updates-as-route-to-final-confirmed/ar-AA2jQPQP",
+            "publisher_domain": "msn.com",
+            "publisher_name_hint": "msn.com",
+            "source_feed": "Bing News discovery: Chelsea Champions League",
+            "published": "2026-12-18T03:25:44+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "chelsea_women",
+            "story_type": "match_report",
+            "opponent_key": "arsenal",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.msn.com/en-us/sports/soccer/women-s-champions-league-knockout-phase-draw-live-updates-as-route-to-final-confirmed/ar-AA2jQPQP"
+        ],
+        "publisher_domains": [
+          "msn.com"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Chelsea Champions League"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "742a5690b219680bd706c337": {
+      "event_id": "742a5690b219680bd706c337",
+      "title": "Matteo Ruggeri Injury: Available against Chelsea",
+      "first_seen_at": "2026-12-18T15:00:06.954866+00:00",
+      "last_seen_at": "2026-12-18T15:00:06.954866+00:00",
+      "last_published_at": "2026-12-18T06:24:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "rotowire.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "742a5690b219680bd706c337",
+        "title": "Matteo Ruggeri Injury: Available against Chelsea",
+        "story_type": "injury_update",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-18T06:24:00+00:00",
+        "best_summary": "Ruggeri (hamstring) is training normally and is available for Monday's Premier League clash against Chelsea, according to coach Unai Emery. \"Other players, they are being available, training normally, ...",
+        "representative_title": "Matteo Ruggeri Injury: Available against Chelsea",
+        "representative_url": "https://www.rotowire.com/soccer/headlines/matteo-ruggeri-injury-available-against-chelsea-554255",
+        "representative_publisher": "rotowire.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Matteo Ruggeri Injury: Available against Chelsea",
+            "summary": "Ruggeri (hamstring) is training normally and is available for Monday's Premier League clash against Chelsea, according to coach Unai Emery. \"Other players, they are being available, training normally, ...",
+            "url": "https://www.rotowire.com/soccer/headlines/matteo-ruggeri-injury-available-against-chelsea-554255",
+            "publisher_domain": "rotowire.com",
+            "publisher_name_hint": "rotowire.com",
+            "source_feed": "Bing News discovery: Chelsea Premier League",
+            "published": "2026-12-18T06:24:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "injury_update",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.rotowire.com/soccer/headlines/matteo-ruggeri-injury-available-against-chelsea-554255"
+        ],
+        "publisher_domains": [
+          "rotowire.com"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Chelsea Premier League"
         ],
         "publisher_count": 1,
         "observation_count": 1,
