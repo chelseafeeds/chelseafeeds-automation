@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-18T16:18:21.123418+00:00",
+  "updated_at": "2026-12-18T16:18:47.374394+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -312196,7 +312196,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "d66845912c491858cd568406",
         "title": "Nine players could miss Chelsea vs Aston Villa but Xabi Alonso handed crucial injury boost",
@@ -312244,7 +312244,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "154110141155799118",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-face-potential-nineman-shortage.html",
+      "scheduled_for_utc": "2026-12-18T16:20:42Z",
+      "last_blogger_status_updated_at": "2026-12-18T16:18:47.374369+00:00"
     },
     "fcbf945fd5c0bc282350e14e": {
       "event_id": "fcbf945fd5c0bc282350e14e",
