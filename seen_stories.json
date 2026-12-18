@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-18T04:29:49.942480+00:00",
+  "updated_at": "2026-12-18T04:30:22.034357+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -306984,7 +306984,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "05b43f13e668e45a5bebe71c",
         "title": "Bizarre moment Xabi Alonso’s Chelsea press conference is interrupted by World Darts Championship",
@@ -307048,7 +307048,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8215047378932998114",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/darts-noise-disrupts-xabi-alonsos.html",
+      "scheduled_for_utc": "2026-12-18T04:32:15Z",
+      "last_blogger_status_updated_at": "2026-12-18T04:30:22.034335+00:00"
     },
     "c9a5ee0e70def53fdb73510d": {
       "event_id": "c9a5ee0e70def53fdb73510d",
