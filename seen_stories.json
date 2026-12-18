@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-18T06:44:11.970042+00:00",
+  "updated_at": "2026-12-18T06:44:49.103708+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -309321,7 +309321,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "observed_not_processed",
+      "status": "rejected_quality_gate",
       "candidate_snapshot": {
         "event_id": "ba6a504f69f53a306ca61c0f",
         "title": "Xabi Alonso sheds light on Chelsea's January transfer plans as club's clear stance revealed",
@@ -309363,12 +309363,14 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-18T06:44:49.103708+00:00",
+      "last_editorial_outcome": "rejected_quality_gate",
+      "last_processed_headline": "Xabi Alonso sheds light on Chelsea's January transfer plans as club's clear stance revealed",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
-      "last_quality_failures": [],
+      "last_quality_failures": [
+        "substantive_article_body_minimum_400_words"
+      ],
       "force_evidence_refresh": false
     },
     "9cadc249c8d477842fb4518f": {
