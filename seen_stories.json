@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-18T00:49:05.655257+00:00",
+  "updated_at": "2026-12-18T00:49:52.682684+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -304650,7 +304650,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "ffee596c27cf30520873664f",
         "title": "Every word Xabi Alonso said on Moises Caicedo injury latest and if Chelsea will sign new striker",
@@ -304698,7 +304698,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3707486022189585559",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-tackles-caicedos-injury-and.html",
+      "scheduled_for_utc": "2026-12-18T00:51:46Z",
+      "last_blogger_status_updated_at": "2026-12-18T00:49:52.682663+00:00"
     },
     "89e6c6d5fb336d12d740c99e": {
       "event_id": "89e6c6d5fb336d12d740c99e",
