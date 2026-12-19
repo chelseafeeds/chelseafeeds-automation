@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-19T15:08:17.090028+00:00",
+  "updated_at": "2026-12-19T15:08:53.995190+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -321399,7 +321399,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "observed_not_processed",
+      "status": "rejected_quality_gate",
       "candidate_snapshot": {
         "event_id": "8f02b2460471ae0969f23cda",
         "title": "Marco Palestra: Team spirit key to Chelsea success | News | Official Site - Chelsea Football Club",
@@ -321442,12 +321442,14 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-19T15:08:53.995190+00:00",
+      "last_editorial_outcome": "rejected_quality_gate",
+      "last_processed_headline": "Marco Palestra: Team spirit key to Chelsea success | News | Official Site - Chelsea Football Club",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
-      "last_quality_failures": [],
+      "last_quality_failures": [
+        "substantive_article_body_minimum_400_words"
+      ],
       "force_evidence_refresh": false
     }
   }
