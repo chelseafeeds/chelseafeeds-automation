@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-19T21:58:18.881221+00:00",
+  "updated_at": "2026-12-19T21:59:13.207040+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -322469,7 +322469,7 @@
       "publisher_domains": [
         "reuters.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "ed1c3e461184e075b662988d",
         "title": "Chelsea beat Brighton to maintain unbeaten WSL run",
@@ -322511,9 +322511,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-19T21:59:13.207040+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Chelsea beat Brighton to maintain unbeaten WSL run",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
@@ -323035,7 +323035,7 @@
       "publisher_domains": [
         "bbc.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "7790abad3173f475814baf0b",
         "title": "WSL leaders Chelsea beat gutsy Brighton to extend unbeaten run",
@@ -323077,9 +323077,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-19T21:59:13.207040+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "WSL leaders Chelsea beat gutsy Brighton to extend unbeaten run",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
