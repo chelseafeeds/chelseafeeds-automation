@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-19T21:31:38.990671+00:00",
+  "updated_at": "2026-12-19T21:32:23.825127+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -322987,7 +322987,7 @@
       "publisher_domains": [
         "bbc.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "dd658aeeef65343d756f1755",
         "title": "WSL leaders Chelsea beat gutsy Brighton to extend unbeaten run",
@@ -323029,9 +323029,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-19T21:32:23.825127+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "WSL leaders Chelsea beat gutsy Brighton to extend unbeaten run",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
