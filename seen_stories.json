@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-19T22:48:46.518955+00:00",
+  "updated_at": "2026-12-19T22:49:18.503670+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -321892,7 +321892,7 @@
       "publisher_domains": [
         "independent.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "1616f4e488d883269885baca",
         "title": "Chelsea extend lead at top of WSL table with win over Brighton",
@@ -321940,7 +321940,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "9078283469557169123",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-women-extend-wsl-lead-with.html",
+      "scheduled_for_utc": "2026-12-19T22:51:10Z",
+      "last_blogger_status_updated_at": "2026-12-19T22:49:14.693417+00:00"
     },
     "8425dfd12fbf20b674ec25f2": {
       "event_id": "8425dfd12fbf20b674ec25f2",
@@ -322749,7 +322754,7 @@
       "publisher_domains": [
         "bbc.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "f9ddbaa527d79710f65d67a9",
         "title": "WSL leaders Chelsea beat gutsy Brighton to extend unbeaten run",
@@ -322813,7 +322818,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "9216134079467804037",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-women-extend-unbeaten-wsl-run.html",
+      "scheduled_for_utc": "2026-12-19T22:53:10Z",
+      "last_blogger_status_updated_at": "2026-12-19T22:49:18.503646+00:00"
     },
     "29e005987d95cf28fc494837": {
       "event_id": "29e005987d95cf28fc494837",
