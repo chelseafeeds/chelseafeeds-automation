@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-19T05:08:04.190460+00:00",
+  "updated_at": "2026-12-19T05:08:32.766053+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -315664,7 +315664,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "534756da3693dc9ab7679773",
         "title": "Andoni Iraola addresses Liverpool midfield signing as Chelsea make Alex Scott transfer decision",
@@ -315712,7 +315712,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "688499057828247538",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/andoni-iraola-addresses-liverpool.html",
+      "scheduled_for_utc": "2026-12-19T05:10:28Z",
+      "last_blogger_status_updated_at": "2026-12-19T05:08:32.766021+00:00"
     },
     "9a0dcd31abafb096a070054f": {
       "event_id": "9a0dcd31abafb096a070054f",
