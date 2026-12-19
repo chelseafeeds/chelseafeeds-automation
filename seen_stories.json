@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-19T13:23:05.181476+00:00",
+  "updated_at": "2026-12-19T13:23:37.098740+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -319911,7 +319911,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "442025f44f63c5b2d97bde56",
         "title": "Chelsea guaranteed to be without six players for Aston Villa as squad confirmed",
@@ -319959,7 +319959,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5874953107603857011",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-face-aston-villa-with-six.html",
+      "scheduled_for_utc": "2026-12-19T13:25:29Z",
+      "last_blogger_status_updated_at": "2026-12-19T13:23:37.098716+00:00"
     },
     "79c85a3345a9baeb9be8a48f": {
       "event_id": "79c85a3345a9baeb9be8a48f",
