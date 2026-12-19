@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-19T11:43:15.323392+00:00",
+  "updated_at": "2026-12-19T11:43:43.809117+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -319552,7 +319552,7 @@
         "football.london",
         "msn.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "ed627c7b4c0fcbed50099374",
         "title": "Joao Pedro agreement reached and Estevao decision made - Chelsea line-ups for Aston Villa",
@@ -319634,7 +319634,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7913429074826577142",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-face-aston-villa-shorthanded-as.html",
+      "scheduled_for_utc": "2026-12-19T11:45:38Z",
+      "last_blogger_status_updated_at": "2026-12-19T11:43:43.809094+00:00"
     },
     "64d9832273376cb2d72cea89": {
       "event_id": "64d9832273376cb2d72cea89",
