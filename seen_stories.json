@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-19T20:23:44.012699+00:00",
+  "updated_at": "2026-12-19T20:24:11.739196+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -320368,7 +320368,7 @@
         "msn.com",
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "8ceb095d8c4fd8ea17278c4d",
         "title": "Chelsea XI vs Aston Villa: Predicted lineup, confirmed team news, injury latest for Premier League",
@@ -320434,7 +320434,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6274427698903511113",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-hope-joao-pedro-and-moises_0222519311.html",
+      "scheduled_for_utc": "2026-12-19T20:26:07Z",
+      "last_blogger_status_updated_at": "2026-12-19T20:24:11.739175+00:00"
     },
     "0f16f971e5efbf41751db442": {
       "event_id": "0f16f971e5efbf41751db442",
