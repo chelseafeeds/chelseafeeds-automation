@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-19T19:32:44.037692+00:00",
+  "updated_at": "2026-12-19T19:33:22.576358+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -322791,7 +322791,7 @@
       "publisher_domains": [
         "football365.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "29e005987d95cf28fc494837",
         "title": "The 20 most expensive January signings ever, dominated by Chelsea and Manchester City",
@@ -322833,9 +322833,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-19T19:33:22.576358+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "The 20 most expensive January signings ever, dominated by Chelsea and Manchester City",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
