@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-19T14:18:18.600361+00:00",
+  "updated_at": "2026-12-19T14:18:53.903283+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -302403,7 +302403,7 @@
       "publisher_domains": [
         "skysports.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "56e4c47a0f87f099068b55ff",
         "title": "Fran Kirby: Brighton Women midfielder on Chelsea Women career and Seagulls progress ahead of WSL clash",
@@ -302445,9 +302445,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-19T14:18:53.903283+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Fran Kirby: Brighton Women midfielder on Chelsea Women career and Seagulls progress ahead of WSL clash",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
