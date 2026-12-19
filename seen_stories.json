@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-19T12:58:18.499322+00:00",
+  "updated_at": "2026-12-19T12:59:07.322782+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -319400,7 +319400,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "c02acbbf648e9f0ab7e2bddd",
         "title": "Aston Villa hit with double injury blow ahead of Chelsea clash",
@@ -319448,7 +319448,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7404220472547424161",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/aston-villa-lose-key-duo-ahead-of.html",
+      "scheduled_for_utc": "2026-12-19T13:01:01Z",
+      "last_blogger_status_updated_at": "2026-12-19T12:59:07.322759+00:00"
     },
     "7e1103e140acaf82181376c0": {
       "event_id": "7e1103e140acaf82181376c0",
