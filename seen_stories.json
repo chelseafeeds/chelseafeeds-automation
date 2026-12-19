@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-19T10:53:51.214014+00:00",
+  "updated_at": "2026-12-19T10:54:17.007287+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -315626,7 +315626,7 @@
         "football.london",
         "squawka.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "9a0dcd31abafb096a070054f",
         "title": "Joao Pedro agreement reached and Estevao decision made - Chelsea line-ups for Aston Villa",
@@ -315674,7 +315674,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3330674259107856425",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-xabi-alonso-faces-lineup.html",
+      "scheduled_for_utc": "2026-12-19T10:56:12Z",
+      "last_blogger_status_updated_at": "2026-12-19T10:54:17.007259+00:00"
     },
     "e28357ffd2ccf1dfea76eb03": {
       "event_id": "e28357ffd2ccf1dfea76eb03",
