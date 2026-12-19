@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-19T14:18:53.903283+00:00",
+  "updated_at": "2026-12-19T14:19:32.875289+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -302403,7 +302403,7 @@
       "publisher_domains": [
         "skysports.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "56e4c47a0f87f099068b55ff",
         "title": "Fran Kirby: Brighton Women midfielder on Chelsea Women career and Seagulls progress ahead of WSL clash",
@@ -302451,7 +302451,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7482569461655732556",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/kirby-reflects-on-chelsea-past-as.html",
+      "scheduled_for_utc": "2026-12-19T14:21:27Z",
+      "last_blogger_status_updated_at": "2026-12-19T14:19:32.875260+00:00"
     },
     "0db98a2ecc68826eb676807d": {
       "event_id": "0db98a2ecc68826eb676807d",
