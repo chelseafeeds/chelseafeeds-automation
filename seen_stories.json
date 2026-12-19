@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-19T10:03:53.694561+00:00",
+  "updated_at": "2026-12-19T10:27:44.807039+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -299709,7 +299709,7 @@
       "event_id": "a5cd62f2289747e2339a4206",
       "title": "Chelsea XI vs Aston Villa: Predicted lineup, confirmed team news, injury latest for Premier League",
       "first_seen_at": "2026-12-17T06:24:12.399511+00:00",
-      "last_seen_at": "2026-12-19T10:01:05.529496+00:00",
+      "last_seen_at": "2026-12-19T10:26:07.410687+00:00",
       "last_published_at": "2026-12-18T12:39:03+00:00",
       "last_observation_count": 10,
       "publisher_domains": [
@@ -302140,10 +302140,10 @@
     },
     "0aff3517b91eb5e10bc36bfa": {
       "event_id": "0aff3517b91eb5e10bc36bfa",
-      "title": "Chelsea XI vs Aston Villa: Confirmed team news, predicted lineup and injury latest for Premier League",
+      "title": "Chelsea XI vs Aston Villa: Confirmed team news and predicted lineup",
       "first_seen_at": "2026-12-17T10:58:38.702613+00:00",
-      "last_seen_at": "2026-12-19T06:48:26.784972+00:00",
-      "last_published_at": "2026-12-18T06:54:25+00:00",
+      "last_seen_at": "2026-12-19T10:27:44.807039+00:00",
+      "last_published_at": "2026-12-19T00:58:24+00:00",
       "last_observation_count": 4,
       "publisher_domains": [
         "football.london",
@@ -302153,40 +302153,25 @@
       "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "0aff3517b91eb5e10bc36bfa",
-        "title": "Chelsea XI vs Aston Villa: Confirmed team news, predicted lineup and injury latest for Premier League",
+        "title": "Chelsea XI vs Aston Villa: Confirmed team news and predicted lineup",
         "story_type": "injury_update",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-18T06:54:25+00:00",
-        "best_summary": "Chelsea XI vs Aston Villa: Confirmed team news, predicted lineup and injury latest for Premier League - Blues will hope Joao Pedro and Moises Caicedo are available for tough clash ...",
-        "representative_title": "Chelsea XI vs Aston Villa: Confirmed team news, predicted lineup and injury latest for Premier League",
-        "representative_url": "https://www.standard.co.uk/sport/football/chelsea-fc-xi-vs-aston-villa-confirmed-team-news-predicted-lineup-injury-latest-premier-league-2026-b1309363.html",
-        "representative_publisher": "standard.co.uk",
-        "representative_publisher_type": "established_domain",
+        "published": "2026-12-19T00:58:24+00:00",
+        "best_summary": "Chelsea XI vs Aston Villa: Predicted lineup, confirmed team news, injury latest for Premier League - Blues hope to have both Joao Pedro and Moises Caicedo available ...",
+        "representative_title": "Chelsea XI vs Aston Villa: Confirmed team news and predicted lineup",
+        "representative_url": "https://www.msn.com/en-us/news/other/chelsea-xi-vs-aston-villa-confirmed-team-news-and-predicted-lineup/ar-AA2jLXpx",
+        "representative_publisher": "msn.com",
+        "representative_publisher_type": "other_direct_domain",
         "source_observations": [
           {
             "title": "Chelsea XI vs Aston Villa: Confirmed team news and predicted lineup",
-            "summary": "Chelsea XI vs Aston Villa: Confirmed team news, predicted lineup and injury latest for Premier League - Blues will hope Joao Pedro and Moises Caicedo are available for tough clash ...",
+            "summary": "Chelsea XI vs Aston Villa: Predicted lineup, confirmed team news, injury latest for Premier League - Blues hope to have both Joao Pedro and Moises Caicedo available ...",
             "url": "https://www.msn.com/en-us/news/other/chelsea-xi-vs-aston-villa-confirmed-team-news-and-predicted-lineup/ar-AA2jLXpx",
             "publisher_domain": "msn.com",
             "publisher_name_hint": "msn.com",
-            "source_feed": "Bing News discovery: Chelsea injury team news",
-            "published": "2026-12-18T06:54:25+00:00",
+            "source_feed": "Bing News discovery: Chelsea training press conference",
+            "published": "2026-12-19T00:58:24+00:00",
             "publisher_type": "other_direct_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "injury_update",
-            "opponent_key": "aston_villa",
-            "fixture_key": "",
-            "subject_key": "joao_pedro"
-          },
-          {
-            "title": "Chelsea XI vs Aston Villa: Confirmed team news, predicted lineup and injury latest for Premier League",
-            "summary": "Blues will hope Joao Pedro and Moises Caicedo are available for tough clash",
-            "url": "https://www.standard.co.uk/sport/football/chelsea-fc-xi-vs-aston-villa-confirmed-team-news-predicted-lineup-injury-latest-premier-league-2026-b1309363.html",
-            "publisher_domain": "standard.co.uk",
-            "publisher_name_hint": "Evening Standard Sport",
-            "source_feed": "Evening Standard Sport",
-            "published": "2026-12-18T14:54:25+00:00",
-            "publisher_type": "established_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "injury_update",
             "opponent_key": "aston_villa",
@@ -302195,20 +302180,17 @@
           }
         ],
         "source_urls": [
-          "https://www.msn.com/en-us/news/other/chelsea-xi-vs-aston-villa-confirmed-team-news-and-predicted-lineup/ar-AA2jLXpx",
-          "https://www.standard.co.uk/sport/football/chelsea-fc-xi-vs-aston-villa-confirmed-team-news-predicted-lineup-injury-latest-premier-league-2026-b1309363.html"
+          "https://www.msn.com/en-us/news/other/chelsea-xi-vs-aston-villa-confirmed-team-news-and-predicted-lineup/ar-AA2jLXpx"
         ],
         "publisher_domains": [
-          "msn.com",
-          "standard.co.uk"
+          "msn.com"
         ],
         "source_feeds": [
-          "Bing News discovery: Chelsea injury team news",
-          "Evening Standard Sport"
+          "Bing News discovery: Chelsea training press conference"
         ],
-        "publisher_count": 2,
-        "observation_count": 2,
-        "corroboration_status": "multiple_publishers_observed_independence_not_proven"
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
       },
       "last_processed_at": "2026-12-17T22:19:08.121780+00:00",
       "last_editorial_outcome": "draft_created_unpublished",
@@ -302347,7 +302329,7 @@
       "event_id": "0c0801bef009b90b06e6bda9",
       "title": "Chelsea XI vs Aston Villa: Predicted lineup, confirmed team news, injury latest for Premier League",
       "first_seen_at": "2026-12-17T11:23:42.540938+00:00",
-      "last_seen_at": "2026-12-19T10:02:28.401916+00:00",
+      "last_seen_at": "2026-12-19T10:27:44.807039+00:00",
       "last_published_at": "2026-12-19T00:58:24+00:00",
       "last_observation_count": 7,
       "publisher_domains": [
@@ -302375,7 +302357,7 @@
             "url": "https://www.msn.com/en-us/sports/soccer/chelsea-xi-vs-aston-villa-confirmed-team-news-and-predicted-lineup/ar-AA2jLXpx",
             "publisher_domain": "msn.com",
             "publisher_name_hint": "msn.com",
-            "source_feed": "Bing News discovery: \"Chelsea FC\" latest",
+            "source_feed": "Bing News discovery: Chelsea injury team news",
             "published": "2026-12-19T00:58:24+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
@@ -302409,7 +302391,7 @@
           "standard.co.uk"
         ],
         "source_feeds": [
-          "Bing News discovery: \"Chelsea FC\" latest",
+          "Bing News discovery: Chelsea injury team news",
           "Evening Standard Sport"
         ],
         "publisher_count": 2,
@@ -302433,8 +302415,8 @@
       "event_id": "56e4c47a0f87f099068b55ff",
       "title": "Fran Kirby: Brighton Women midfielder on Chelsea Women career and Seagulls progress ahead of WSL clash",
       "first_seen_at": "2026-12-17T11:23:42.540938+00:00",
-      "last_seen_at": "2026-12-18T23:09:16.692275+00:00",
-      "last_published_at": "2026-12-17T23:21:00+00:00",
+      "last_seen_at": "2026-12-19T10:27:44.807039+00:00",
+      "last_published_at": "2026-12-18T23:08:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
         "skysports.com"
@@ -302445,7 +302427,7 @@
         "title": "Fran Kirby: Brighton Women midfielder on Chelsea Women career and Seagulls progress ahead of WSL clash",
         "story_type": "match_preview",
         "team_scope": "chelsea_women",
-        "published": "2026-12-17T23:21:00+00:00",
+        "published": "2026-12-18T23:08:00+00:00",
         "best_summary": "Fran Kirby spent nine years at Chelsea and is now at Brighton with the two facing off this weekend; watch Brighton vs Chelsea in the WSL live on Sky Sports on Saturday; kick-off 12.45pm; watch in-game ...",
         "representative_title": "Fran Kirby: Brighton Women midfielder on Chelsea Women career and Seagulls progress ahead of WSL clash",
         "representative_url": "https://www.skysports.com/football/news/13624532/fran-kirby-brighton-women-midfielder-on-chelsea-women-career-and-seagulls-progress-ahead-of-wsl-clash",
@@ -302459,7 +302441,7 @@
             "publisher_domain": "skysports.com",
             "publisher_name_hint": "skysports.com",
             "source_feed": "Bing News discovery: Chelsea Women WSL",
-            "published": "2026-12-17T23:21:00+00:00",
+            "published": "2026-12-18T23:08:00+00:00",
             "publisher_type": "established_domain",
             "team_scope": "chelsea_women",
             "story_type": "match_preview",
@@ -311892,7 +311874,7 @@
       "event_id": "ca34ddfedf4e8aa4c8c55edf",
       "title": "Veerle Buurman wins prestigious award | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-18T11:08:38.340112+00:00",
-      "last_seen_at": "2026-12-19T10:02:28.401916+00:00",
+      "last_seen_at": "2026-12-19T10:27:44.807039+00:00",
       "last_published_at": "2026-12-18T10:40:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -311958,7 +311940,7 @@
       "event_id": "b86ddddf8ab75cc45111cb40",
       "title": "Alonso: When Rogers and Palmer connect 'good things happen' | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-18T11:08:38.340112+00:00",
-      "last_seen_at": "2026-12-19T10:02:28.401916+00:00",
+      "last_seen_at": "2026-12-19T10:27:44.807039+00:00",
       "last_published_at": "2026-12-18T11:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -312024,7 +312006,7 @@
       "event_id": "4a7bb6964e6c6bcc03c83d99",
       "title": "Who is Mohamed Simakan? Former Arsenal and Chelsea target now ‘in talks with Manchester United’",
       "first_seen_at": "2026-12-18T11:31:15.605680+00:00",
-      "last_seen_at": "2026-12-19T10:02:28.401916+00:00",
+      "last_seen_at": "2026-12-19T10:27:44.807039+00:00",
       "last_published_at": "2026-12-18T11:09:07+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -312084,7 +312066,7 @@
       "event_id": "d66845912c491858cd568406",
       "title": "Nine players could miss Chelsea vs Aston Villa but Xabi Alonso handed crucial injury boost",
       "first_seen_at": "2026-12-18T11:31:15.605680+00:00",
-      "last_seen_at": "2026-12-19T10:02:28.401916+00:00",
+      "last_seen_at": "2026-12-19T10:27:44.807039+00:00",
       "last_published_at": "2026-12-18T11:13:49+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -312209,7 +312191,7 @@
       "event_id": "613b9f75f03c30af4cd3d244",
       "title": "Chelsea Under-18s vs Tottenham Hotspur: How to watch it live | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-18T12:04:15.562959+00:00",
-      "last_seen_at": "2026-12-19T10:02:28.401916+00:00",
+      "last_seen_at": "2026-12-19T10:27:44.807039+00:00",
       "last_published_at": "2026-12-18T11:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -312275,7 +312257,7 @@
       "event_id": "fd44246ae9784d6a5ccf3f80",
       "title": "Emmanuel Ayinde signs professional contract | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-18T12:04:15.562959+00:00",
-      "last_seen_at": "2026-12-19T10:02:28.401916+00:00",
+      "last_seen_at": "2026-12-19T10:27:44.807039+00:00",
       "last_published_at": "2026-12-18T12:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -312715,7 +312697,7 @@
       "event_id": "cd9e8c25bb0dba06442a7af1",
       "title": "Alonso says Chelsea have no regrets over big summer transfer which weakened them",
       "first_seen_at": "2026-12-18T13:21:17.713787+00:00",
-      "last_seen_at": "2026-12-19T10:01:05.529496+00:00",
+      "last_seen_at": "2026-12-19T10:26:07.410687+00:00",
       "last_published_at": "2026-12-18T13:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -312955,7 +312937,7 @@
       "event_id": "275c2901a2e6884821bcf73a",
       "title": "Alonso shuts down major Chelsea January transfer rumours with one word",
       "first_seen_at": "2026-12-18T13:46:33.946556+00:00",
-      "last_seen_at": "2026-12-19T10:01:05.529496+00:00",
+      "last_seen_at": "2026-12-19T10:26:07.410687+00:00",
       "last_published_at": "2026-12-18T13:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -313566,7 +313548,7 @@
       "event_id": "684426194629e205a464dcca",
       "title": "Freddy Bernal on growing up at Cobham and lessons learned this season | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-18T14:13:20.238851+00:00",
-      "last_seen_at": "2026-12-19T10:02:28.401916+00:00",
+      "last_seen_at": "2026-12-19T10:27:44.807039+00:00",
       "last_published_at": "2026-12-18T14:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -313692,7 +313674,7 @@
       "event_id": "660740d7fdacf4fda930a923",
       "title": "Chelsea handed triple injury boost as three stars ruled out for Aston Villa",
       "first_seen_at": "2026-12-18T14:36:14.907957+00:00",
-      "last_seen_at": "2026-12-19T10:02:28.401916+00:00",
+      "last_seen_at": "2026-12-19T10:27:44.807039+00:00",
       "last_published_at": "2026-12-18T14:33:59+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -314597,7 +314579,7 @@
       "event_id": "011b3cb53e170c58bcc0e2d3",
       "title": "Fitness troubles, a 'bitter' Belgium farewell and facing the axe at Fenerbahce after four months: Romelu Lukaku's goal-laden career faces fizzling out five years after the interview that ended his Chelsea spell",
       "first_seen_at": "2026-12-18T16:16:02.832551+00:00",
-      "last_seen_at": "2026-12-19T10:02:28.401916+00:00",
+      "last_seen_at": "2026-12-19T10:27:44.807039+00:00",
       "last_published_at": "2026-12-18T16:21:13+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -314913,7 +314895,7 @@
       "event_id": "bd7578dd1a06d496927d9051",
       "title": "Key talking points from Bompastor's pre-Brighton press conference | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-18T16:43:26.733983+00:00",
-      "last_seen_at": "2026-12-19T10:02:28.401916+00:00",
+      "last_seen_at": "2026-12-19T10:27:44.807039+00:00",
       "last_published_at": "2026-12-18T16:10:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -314976,7 +314958,7 @@
       "event_id": "9e04f3ecda3067bac06c897d",
       "title": "FPL 2026/27: Chelsea Gameweek 16 | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-18T17:08:07.460443+00:00",
-      "last_seen_at": "2026-12-19T10:02:28.401916+00:00",
+      "last_seen_at": "2026-12-19T10:27:44.807039+00:00",
       "last_published_at": "2026-12-18T17:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -315039,7 +315021,7 @@
       "event_id": "daa847dbb38b095e8a6ce7e5",
       "title": "Man Utd subsidise tickets for FA Cup clash with Chelsea after Stamford Bridge chiefs ramped up prices",
       "first_seen_at": "2026-12-18T17:31:14.035801+00:00",
-      "last_seen_at": "2026-12-19T10:02:28.401916+00:00",
+      "last_seen_at": "2026-12-19T10:27:44.807039+00:00",
       "last_published_at": "2026-12-18T17:13:09+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -315572,7 +315554,7 @@
       "event_id": "534756da3693dc9ab7679773",
       "title": "Andoni Iraola addresses Liverpool midfield signing as Chelsea make Alex Scott transfer decision",
       "first_seen_at": "2026-12-18T18:21:03.365830+00:00",
-      "last_seen_at": "2026-12-19T10:02:28.401916+00:00",
+      "last_seen_at": "2026-12-19T10:27:44.807039+00:00",
       "last_published_at": "2026-12-18T17:54:56+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -315823,7 +315805,7 @@
       "event_id": "cc274333413c6ff6aa888c56",
       "title": "Bjorn feeling 'confident and clear' ahead of tough Brighton clash | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-18T18:22:29.058959+00:00",
-      "last_seen_at": "2026-12-19T10:02:28.401916+00:00",
+      "last_seen_at": "2026-12-19T10:27:44.807039+00:00",
       "last_published_at": "2026-12-18T18:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -316191,7 +316173,7 @@
       "event_id": "4a5612123827ee2876816548",
       "title": "Reece James returns to training as Chelsea release new Joao Pedro footage after injury update",
       "first_seen_at": "2026-12-18T20:52:47.254058+00:00",
-      "last_seen_at": "2026-12-19T10:02:28.401916+00:00",
+      "last_seen_at": "2026-12-19T10:27:44.807039+00:00",
       "last_published_at": "2026-12-18T12:25:01+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -316217,7 +316199,7 @@
             "url": "https://www.msn.com/en-us/news/other/chelsea-confirm-triple-boost-after-releasing-new-training-footage/ar-AA2jT5lL",
             "publisher_domain": "msn.com",
             "publisher_name_hint": "msn.com",
-            "source_feed": "Bing News discovery: Reece James Chelsea",
+            "source_feed": "Bing News discovery: Chelsea training press conference",
             "published": "2026-12-18T12:25:01+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
@@ -316251,7 +316233,7 @@
           "standard.co.uk"
         ],
         "source_feeds": [
-          "Bing News discovery: Reece James Chelsea",
+          "Bing News discovery: Chelsea training press conference",
           "Evening Standard Sport"
         ],
         "publisher_count": 2,
@@ -316359,7 +316341,7 @@
       "event_id": "fe94393ff911ca42c4051cef",
       "title": "'Two Different Sports': Man City Boss Enzo Maresca Might Have Upset Chelsea Fans With Latest Dig",
       "first_seen_at": "2026-12-18T21:43:21.610934+00:00",
-      "last_seen_at": "2026-12-19T10:02:28.401916+00:00",
+      "last_seen_at": "2026-12-19T10:27:44.807039+00:00",
       "last_published_at": "2026-12-18T13:01:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -316635,7 +316617,7 @@
       "event_id": "aa104b90a02ccb0d0693bb16",
       "title": "Chelsea Women to face AS Roma or Real Madrid in UEFA Women’s Champions League quarter-finals",
       "first_seen_at": "2026-12-18T22:58:01.827070+00:00",
-      "last_seen_at": "2026-12-19T10:02:28.401916+00:00",
+      "last_seen_at": "2026-12-19T10:27:44.807039+00:00",
       "last_published_at": "2026-12-18T14:19:24+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -316660,7 +316642,7 @@
             "url": "https://www.msn.com/en-us/sports/soccer/chelsea-women-to-face-as-roma-or-real-madrid-in-uefa-women-s-champions-league-quarter-finals/ar-AA2jTI2L",
             "publisher_domain": "msn.com",
             "publisher_name_hint": "msn.com",
-            "source_feed": "Bing News discovery: Chelsea Champions League",
+            "source_feed": "Bing News discovery: \"Chelsea FC\" latest",
             "published": "2026-12-18T14:19:24+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "chelsea_women",
@@ -316677,7 +316659,7 @@
           "msn.com"
         ],
         "source_feeds": [
-          "Bing News discovery: Chelsea Champions League"
+          "Bing News discovery: \"Chelsea FC\" latest"
         ],
         "publisher_count": 1,
         "observation_count": 1,
@@ -316695,7 +316677,7 @@
       "event_id": "b4da1be90f00c76c0a4a9fd3",
       "title": "Chelsea Women to face AS Roma or Real Madrid in UEFA Women’s Champions League quarter-finals",
       "first_seen_at": "2026-12-18T22:58:01.827070+00:00",
-      "last_seen_at": "2026-12-19T10:02:28.401916+00:00",
+      "last_seen_at": "2026-12-19T10:27:44.807039+00:00",
       "last_published_at": "2026-12-18T22:19:24+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -316875,7 +316857,7 @@
       "event_id": "fc83a1bb640dcca420cd623b",
       "title": "Brighton & Hove Albion WFC vs. Chelsea FCW, Women’s Super League: Preview, team news, how to watch",
       "first_seen_at": "2026-12-19T00:02:39.179273+00:00",
-      "last_seen_at": "2026-12-19T10:02:28.401916+00:00",
+      "last_seen_at": "2026-12-19T10:27:44.807039+00:00",
       "last_published_at": "2026-12-18T23:45:12+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -317131,7 +317113,7 @@
       "event_id": "07b0fe06a7c59b699521cc8c",
       "title": "Manchester United monitors Malo Gusto but demands reduction on Chelsea's £70m valuation",
       "first_seen_at": "2026-12-19T02:07:48.966239+00:00",
-      "last_seen_at": "2026-12-19T10:02:28.401916+00:00",
+      "last_seen_at": "2026-12-19T10:27:44.807039+00:00",
       "last_published_at": "2026-12-18T17:57:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -317395,7 +317377,7 @@
       "event_id": "d98c3c5672ec9d1d3d3796d9",
       "title": "Lola Brown living the dream after first ever Chelsea Women goal",
       "first_seen_at": "2026-12-19T05:07:33.207064+00:00",
-      "last_seen_at": "2026-12-19T10:02:28.401916+00:00",
+      "last_seen_at": "2026-12-19T10:27:44.807039+00:00",
       "last_published_at": "2026-12-19T04:54:59+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -317515,7 +317497,7 @@
       "event_id": "7eb478503a4e883e262619d6",
       "title": "Lola Brown living the dream after first ever Chelsea Women goal",
       "first_seen_at": "2026-12-19T05:32:31.314850+00:00",
-      "last_seen_at": "2026-12-19T10:02:28.401916+00:00",
+      "last_seen_at": "2026-12-19T10:27:44.807039+00:00",
       "last_published_at": "2026-12-18T20:54:59+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -317575,7 +317557,7 @@
       "event_id": "a0e6e2928f228840687433ed",
       "title": "Everton weigh January move for Chelsea striker Emanuel Emegha",
       "first_seen_at": "2026-12-19T06:21:33.512120+00:00",
-      "last_seen_at": "2026-12-19T10:01:05.529496+00:00",
+      "last_seen_at": "2026-12-19T10:26:07.410687+00:00",
       "last_published_at": "2026-12-19T06:16:50+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -317701,7 +317683,7 @@
       "event_id": "62f9dbb45b62a5e2251a2689",
       "title": "Win a Cole Palmer signed shirt! | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-19T07:12:45.018872+00:00",
-      "last_seen_at": "2026-12-19T10:02:28.401916+00:00",
+      "last_seen_at": "2026-12-19T10:27:44.807039+00:00",
       "last_published_at": "2026-12-19T07:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -318067,7 +318049,7 @@
       "event_id": "53d6e08e5409b860268dba2b",
       "title": "Joao Pedro agreement reached and Estevao decision made - Chelsea line-ups for Aston Villa",
       "first_seen_at": "2026-12-19T07:38:17.253573+00:00",
-      "last_seen_at": "2026-12-19T10:01:05.529496+00:00",
+      "last_seen_at": "2026-12-19T10:26:07.410687+00:00",
       "last_published_at": "2026-12-19T07:00:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -318082,27 +318064,12 @@
         "story_type": "match_report",
         "team_scope": "mens_first_team_or_club",
         "published": "2026-12-19T07:00:00+00:00",
-        "best_summary": "John Brooks will take charge of Chelsea v Aston Villa at Stamford Bridge on Monday night. Villa's record with him in the middle is strong, and only one point separates the sides in the top-four race. The post John Brooks to referee Chelsea v Aston Villa, who have won seven of nine games under him appeared first on Chelsea News .",
+        "best_summary": "Our Chelsea reporters discuss what they would do if they were in Xabi Alonso's shoes with a crucial Premier League clash with Aston Villa on the horizon",
         "representative_title": "Joao Pedro agreement reached and Estevao decision made - Chelsea line-ups for Aston Villa",
         "representative_url": "https://www.football.london/chelsea-fc/news/joao-pedro-agreement-reached-estevao-35075895",
         "representative_publisher": "football.london",
         "representative_publisher_type": "established_domain",
         "source_observations": [
-          {
-            "title": "John Brooks to referee Chelsea v Aston Villa, who have won seven of nine games under him",
-            "summary": "John Brooks will take charge of Chelsea v Aston Villa at Stamford Bridge on Monday night. Villa's record with him in the middle is strong, and only one point separates the sides in the top-four race. The post John Brooks to referee Chelsea v Aston Villa, who have won seven of nine games under him appeared first on Chelsea News .",
-            "url": "https://chelsea.news/2026/12/john-brooks-to-referee-chelsea-v-aston-villa-who-have-won-seven-of-nine-games-under-him",
-            "publisher_domain": "chelsea.news",
-            "publisher_name_hint": null,
-            "source_feed": "Chelsea.news",
-            "published": "2026-12-19T07:18:37+00:00",
-            "publisher_type": "other_direct_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "match_report",
-            "opponent_key": "aston_villa",
-            "fixture_key": "",
-            "subject_key": ""
-          },
           {
             "title": "Joao Pedro agreement reached and Estevao decision made - Chelsea line-ups for Aston Villa",
             "summary": "Our Chelsea reporters discuss what they would do if they were in Xabi Alonso's shoes with a crucial Premier League clash with Aston Villa on the horizon",
@@ -318120,20 +318087,17 @@
           }
         ],
         "source_urls": [
-          "https://chelsea.news/2026/12/john-brooks-to-referee-chelsea-v-aston-villa-who-have-won-seven-of-nine-games-under-him",
           "https://www.football.london/chelsea-fc/news/joao-pedro-agreement-reached-estevao-35075895"
         ],
         "publisher_domains": [
-          "chelsea.news",
           "football.london"
         ],
         "source_feeds": [
-          "Chelsea.news",
           "Football London Chelsea"
         ],
-        "publisher_count": 2,
-        "observation_count": 2,
-        "corroboration_status": "multiple_publishers_observed_independence_not_proven"
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
       },
       "last_processed_at": "2026-12-19T07:53:29.215064+00:00",
       "last_editorial_outcome": "draft_created_unpublished",
@@ -318212,7 +318176,7 @@
       "event_id": "f3105f8721534c90fbec95c1",
       "title": "Joao Pedro agreement reached and Estevao decision made - Chelsea line-ups for Aston Villa",
       "first_seen_at": "2026-12-19T07:52:54.486438+00:00",
-      "last_seen_at": "2026-12-19T10:02:28.401916+00:00",
+      "last_seen_at": "2026-12-19T10:27:44.807039+00:00",
       "last_published_at": "2026-12-19T07:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -318272,7 +318236,7 @@
       "event_id": "90d566c5c1059a347b70a707",
       "title": "Matt Law on what could trigger a Chelsea bid for Everton midfielder in January",
       "first_seen_at": "2026-12-19T08:21:33.053688+00:00",
-      "last_seen_at": "2026-12-19T10:01:05.529496+00:00",
+      "last_seen_at": "2026-12-19T10:26:07.410687+00:00",
       "last_published_at": "2026-12-19T08:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -318392,7 +318356,7 @@
       "event_id": "371c0827c13cf4d143e3743b",
       "title": "Alonso on why Romeo Lavia makes his team better and will keep improving | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-19T08:23:36.368297+00:00",
-      "last_seen_at": "2026-12-19T10:02:28.401916+00:00",
+      "last_seen_at": "2026-12-19T10:27:44.807039+00:00",
       "last_published_at": "2026-12-19T08:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -318455,8 +318419,8 @@
       "event_id": "4433c9bad26e69038b4d7e57",
       "title": "Transfer news LIVE: Arsenal plot £67m bid; Alvarez wants Chelsea; new Man Utd target; Liverpool latest",
       "first_seen_at": "2026-12-19T08:46:13.043262+00:00",
-      "last_seen_at": "2026-12-19T10:02:28.401916+00:00",
-      "last_published_at": "2026-12-19T08:52:39+00:00",
+      "last_seen_at": "2026-12-19T10:27:44.807039+00:00",
+      "last_published_at": "2026-12-19T10:09:34+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
         "standard.co.uk"
@@ -318467,7 +318431,7 @@
         "title": "Transfer news LIVE: Arsenal plot £67m bid; Alvarez wants Chelsea; new Man Utd target; Liverpool latest",
         "story_type": "transfer_rumour",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-19T08:52:39+00:00",
+        "published": "2026-12-19T10:09:34+00:00",
         "best_summary": "Keep up to date with all the latest news, rumours and gossip for January window",
         "representative_title": "Transfer news LIVE: Arsenal plot £67m bid; Alvarez wants Chelsea; new Man Utd target; Liverpool latest",
         "representative_url": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-alvarez-baena-tillman-b1303142.html",
@@ -318481,7 +318445,7 @@
             "publisher_domain": "standard.co.uk",
             "publisher_name_hint": "Evening Standard Sport",
             "source_feed": "Evening Standard Sport",
-            "published": "2026-12-19T08:52:39+00:00",
+            "published": "2026-12-19T10:09:34+00:00",
             "publisher_type": "established_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "transfer_rumour",
@@ -319019,7 +318983,7 @@
       "event_id": "bc5c8e37f4280acac31fd56a",
       "title": "Fabrizio Romano: “Arsenal don’t want another Morgan Rogers” as Chelsea eye another transfer hijack",
       "first_seen_at": "2026-12-19T10:01:05.529496+00:00",
-      "last_seen_at": "2026-12-19T10:02:28.401916+00:00",
+      "last_seen_at": "2026-12-19T10:27:44.807039+00:00",
       "last_published_at": "2026-12-19T09:46:34+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -319079,7 +319043,7 @@
       "event_id": "cd08932cc9621d72f2eb5870",
       "title": "Aston Villa confirm two injuries in major boost to Chelsea",
       "first_seen_at": "2026-12-19T10:01:05.529496+00:00",
-      "last_seen_at": "2026-12-19T10:01:05.529496+00:00",
+      "last_seen_at": "2026-12-19T10:26:07.410687+00:00",
       "last_published_at": "2026-12-19T10:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -319139,8 +319103,8 @@
       "event_id": "9733cc67fb8ae29c7b3e9f24",
       "title": "Transfer news live: Arsenal plot £67m bid; Alvarez wants Chelsea",
       "first_seen_at": "2026-12-19T10:02:28.401916+00:00",
-      "last_seen_at": "2026-12-19T10:02:28.401916+00:00",
-      "last_published_at": "2026-12-19T00:52:39+00:00",
+      "last_seen_at": "2026-12-19T10:27:44.807039+00:00",
+      "last_published_at": "2026-12-19T02:09:34+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
         "msn.com"
@@ -319151,7 +319115,7 @@
         "title": "Transfer news live: Arsenal plot £67m bid; Alvarez wants Chelsea",
         "story_type": "transfer_rumour",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-19T00:52:39+00:00",
+        "published": "2026-12-19T02:09:34+00:00",
         "best_summary": "Transfer news LIVE: Arsenal plot £67m bid; Alvarez wants Chelsea; new Man Utd target; Liverpool latest - Keep up to date with all the latest news, rumours and gossip for January window ...",
         "representative_title": "Transfer news live: Arsenal plot £67m bid; Alvarez wants Chelsea",
         "representative_url": "https://www.msn.com/en-us/news/other/transfer-news-live-arsenal-plot-67m-bid-alvarez-wants-chelsea/ar-AA2gz75f",
@@ -319164,8 +319128,8 @@
             "url": "https://www.msn.com/en-us/news/other/transfer-news-live-arsenal-plot-67m-bid-alvarez-wants-chelsea/ar-AA2gz75f",
             "publisher_domain": "msn.com",
             "publisher_name_hint": "msn.com",
-            "source_feed": "Bing News discovery: Chelsea contract news",
-            "published": "2026-12-19T00:52:39+00:00",
+            "source_feed": "Bing News discovery: Chelsea transfer news",
+            "published": "2026-12-19T02:09:34+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "transfer_rumour",
@@ -319181,7 +319145,7 @@
           "msn.com"
         ],
         "source_feeds": [
-          "Bing News discovery: Chelsea contract news"
+          "Bing News discovery: Chelsea transfer news"
         ],
         "publisher_count": 1,
         "observation_count": 1,
@@ -319242,6 +319206,126 @@
         ],
         "source_feeds": [
           "Bing News discovery: Malo Gusto Chelsea"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "461c44d69907f9ea70e76010": {
+      "event_id": "461c44d69907f9ea70e76010",
+      "title": "Xabi Alonso hails lethal Morgan Rogers and Cole Palmer partnership as Chelsea unleash new attacking blueprint ahead of Aston Villa clash",
+      "first_seen_at": "2026-12-19T10:26:07.410687+00:00",
+      "last_seen_at": "2026-12-19T10:27:44.807039+00:00",
+      "last_published_at": "2026-12-19T10:13:16+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "sports.yahoo.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "461c44d69907f9ea70e76010",
+        "title": "Xabi Alonso hails lethal Morgan Rogers and Cole Palmer partnership as Chelsea unleash new attacking blueprint ahead of Aston Villa clash",
+        "story_type": "opinion_analysis",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-19T10:13:16+00:00",
+        "best_summary": "Chelsea head coach Xabi Alonso has voiced his excitement over the burgeoning partnership between Morgan Rogers and Cole Palmer as the Blues prepare for a crucial Premier League meeting with Aston Villa. The Spaniard believes the technical fluidity between the two England internationals has become a cornerstone of his side's offensive threat.",
+        "representative_title": "Xabi Alonso hails lethal Morgan Rogers and Cole Palmer partnership as Chelsea unleash new attacking blueprint ahead of Aston Villa clash",
+        "representative_url": "https://sports.yahoo.com/soccer/articles/xabi-alonso-hails-lethal-morgan-101316258.html",
+        "representative_publisher": "sports.yahoo.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Xabi Alonso hails lethal Morgan Rogers and Cole Palmer partnership as Chelsea unleash new attacking blueprint ahead of Aston Villa clash",
+            "summary": "Chelsea head coach Xabi Alonso has voiced his excitement over the burgeoning partnership between Morgan Rogers and Cole Palmer as the Blues prepare for a crucial Premier League meeting with Aston Villa. The Spaniard believes the technical fluidity between the two England internationals has become a cornerstone of his side's offensive threat.",
+            "url": "https://sports.yahoo.com/soccer/articles/xabi-alonso-hails-lethal-morgan-101316258.html",
+            "publisher_domain": "sports.yahoo.com",
+            "publisher_name_hint": "Yahoo Sports",
+            "source_feed": "Yahoo Sports",
+            "published": "2026-12-19T10:13:16+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "opinion_analysis",
+            "opponent_key": "aston_villa",
+            "fixture_key": "",
+            "subject_key": "cole_palmer"
+          }
+        ],
+        "source_urls": [
+          "https://sports.yahoo.com/soccer/articles/xabi-alonso-hails-lethal-morgan-101316258.html"
+        ],
+        "publisher_domains": [
+          "sports.yahoo.com"
+        ],
+        "source_feeds": [
+          "Yahoo Sports"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "6393676b4b936d3e8629fd72": {
+      "event_id": "6393676b4b936d3e8629fd72",
+      "title": "Xabi Alonso hails lethal Morgan Rogers and Cole Palmer partnership as Chelsea unleash new attacking blueprint ahead of Aston Villa clash",
+      "first_seen_at": "2026-12-19T10:27:44.807039+00:00",
+      "last_seen_at": "2026-12-19T10:27:44.807039+00:00",
+      "last_published_at": "2026-12-19T02:13:16+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "msn.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "6393676b4b936d3e8629fd72",
+        "title": "Xabi Alonso hails lethal Morgan Rogers and Cole Palmer partnership as Chelsea unleash new attacking blueprint ahead of Aston Villa clash",
+        "story_type": "match_preview",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-19T02:13:16+00:00",
+        "best_summary": "Chelsea head coach Xabi Alonso has voiced his excitement over the burgeoning partnership between Morgan Rogers and Cole Palmer as the Blues prepare for a crucial Premier League meeting with Aston ...",
+        "representative_title": "Xabi Alonso hails lethal Morgan Rogers and Cole Palmer partnership as Chelsea unleash new attacking blueprint ahead of Aston Villa clash",
+        "representative_url": "https://www.msn.com/en-gb/sport/football/xabi-alonso-hails-lethal-morgan-rogers-and-cole-palmer-partnership-as-chelsea-unleash-new-attacking-blueprint-ahead-of-aston-villa-clash/ar-AA2jVxQD",
+        "representative_publisher": "msn.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Xabi Alonso hails lethal Morgan Rogers and Cole Palmer partnership as Chelsea unleash new attacking blueprint ahead of Aston Villa clash",
+            "summary": "Chelsea head coach Xabi Alonso has voiced his excitement over the burgeoning partnership between Morgan Rogers and Cole Palmer as the Blues prepare for a crucial Premier League meeting with Aston ...",
+            "url": "https://www.msn.com/en-gb/sport/football/xabi-alonso-hails-lethal-morgan-rogers-and-cole-palmer-partnership-as-chelsea-unleash-new-attacking-blueprint-ahead-of-aston-villa-clash/ar-AA2jVxQD",
+            "publisher_domain": "msn.com",
+            "publisher_name_hint": "msn.com",
+            "source_feed": "Bing News discovery: Cole Palmer Chelsea",
+            "published": "2026-12-19T02:13:16+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_preview",
+            "opponent_key": "aston_villa",
+            "fixture_key": "",
+            "subject_key": "cole_palmer"
+          }
+        ],
+        "source_urls": [
+          "https://www.msn.com/en-gb/sport/football/xabi-alonso-hails-lethal-morgan-rogers-and-cole-palmer-partnership-as-chelsea-unleash-new-attacking-blueprint-ahead-of-aston-villa-clash/ar-AA2jVxQD"
+        ],
+        "publisher_domains": [
+          "msn.com"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Cole Palmer Chelsea"
         ],
         "publisher_count": 1,
         "observation_count": 1,
