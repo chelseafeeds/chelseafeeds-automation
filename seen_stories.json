@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-19T21:59:13.207040+00:00",
+  "updated_at": "2026-12-19T21:59:43.101843+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -322469,7 +322469,7 @@
       "publisher_domains": [
         "reuters.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "ed1c3e461184e075b662988d",
         "title": "Chelsea beat Brighton to maintain unbeaten WSL run",
@@ -322517,7 +322517,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7442441147781530585",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/kapteins-double-powers-chelsea-women-to.html",
+      "scheduled_for_utc": "2026-12-19T22:03:35Z",
+      "last_blogger_status_updated_at": "2026-12-19T21:59:43.101821+00:00"
     },
     "c4c2a88960bb49d4dbcef658": {
       "event_id": "c4c2a88960bb49d4dbcef658",
@@ -323035,7 +323040,7 @@
       "publisher_domains": [
         "bbc.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "7790abad3173f475814baf0b",
         "title": "WSL leaders Chelsea beat gutsy Brighton to extend unbeaten run",
@@ -323083,7 +323088,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "819482797410297836",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-women-extend-unbeaten-run-to-21.html",
+      "scheduled_for_utc": "2026-12-19T22:01:35Z",
+      "last_blogger_status_updated_at": "2026-12-19T21:59:39.272282+00:00"
     },
     "6b5e812d6c23cd2cb2f0004f": {
       "event_id": "6b5e812d6c23cd2cb2f0004f",
