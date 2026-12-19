@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-19T03:53:16.043768+00:00",
+  "updated_at": "2026-12-19T03:53:41.949259+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -317275,7 +317275,7 @@
         "msn.com",
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "ee0d2516e71798b80a9785b5",
         "title": "Chelsea XI vs Aston Villa: Confirmed team news, predicted lineup and injury latest for Premier League",
@@ -317341,7 +317341,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "834494731539569455",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/joaopedros-injury-outlook-brightens.html",
+      "scheduled_for_utc": "2026-12-19T03:55:37Z",
+      "last_blogger_status_updated_at": "2026-12-19T03:53:41.949234+00:00"
     },
     "de7b9cd919b6ec54ff39371c": {
       "event_id": "de7b9cd919b6ec54ff39371c",
