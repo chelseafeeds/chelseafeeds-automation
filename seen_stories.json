@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-19T12:08:20.810521+00:00",
+  "updated_at": "2026-12-19T12:08:46.060731+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -316407,7 +316407,7 @@
         "football365.com",
         "sports.yahoo.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "fe94393ff911ca42c4051cef",
         "title": "'Two Different Sports': Man City Boss Enzo Maresca Might Have Upset Chelsea Fans With Latest Dig",
@@ -316455,7 +316455,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1596094548534188300",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-and-manchester-city-account-for.html",
+      "scheduled_for_utc": "2026-12-19T12:10:41Z",
+      "last_blogger_status_updated_at": "2026-12-19T12:08:46.060706+00:00"
     },
     "365492438dbabd58d6636c2d": {
       "event_id": "365492438dbabd58d6636c2d",
