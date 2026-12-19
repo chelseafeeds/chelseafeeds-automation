@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-19T21:32:23.825127+00:00",
+  "updated_at": "2026-12-19T21:32:51.692350+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -322987,7 +322987,7 @@
       "publisher_domains": [
         "bbc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "dd658aeeef65343d756f1755",
         "title": "WSL leaders Chelsea beat gutsy Brighton to extend unbeaten run",
@@ -323035,7 +323035,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7400644131568030374",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-women-extend-unbeaten-streak-to.html",
+      "scheduled_for_utc": "2026-12-19T21:34:47Z",
+      "last_blogger_status_updated_at": "2026-12-19T21:32:51.692326+00:00"
     },
     "7790abad3173f475814baf0b": {
       "event_id": "7790abad3173f475814baf0b",
