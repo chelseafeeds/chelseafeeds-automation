@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-19T01:18:16.572567+00:00",
+  "updated_at": "2026-12-19T01:18:52.892405+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -315119,7 +315119,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "daa847dbb38b095e8a6ce7e5",
         "title": "Man Utd subsidise tickets for FA Cup clash with Chelsea after Stamford Bridge chiefs ramped up prices",
@@ -315161,9 +315161,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-19T01:18:52.892405+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Man Utd subsidise tickets for FA Cup clash with Chelsea after Stamford Bridge chiefs ramped up prices",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
