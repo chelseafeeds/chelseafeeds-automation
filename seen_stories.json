@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-19T06:48:26.784972+00:00",
+  "updated_at": "2026-12-19T06:49:04.151911+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -310533,7 +310533,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "7e627187641dfe8ba5f1b0fe",
         "title": "Transfer news LIVE: Arsenal agree Nusa deal, Chelsea rival bid; Man Utd £45m talks; Liverpool latest",
@@ -310575,9 +310575,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-19T06:49:04.151911+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Transfer news LIVE: Arsenal agree Nusa deal, Chelsea rival bid; Man Utd £45m talks; Liverpool latest",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
