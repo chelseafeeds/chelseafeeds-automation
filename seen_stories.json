@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-19T05:58:28.938247+00:00",
+  "updated_at": "2026-12-19T05:59:09.614259+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -315867,7 +315867,7 @@
       "publisher_domains": [
         "nytimes.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "d97dfa80106b2f2ab220c497",
         "title": "Timothee Chalamet and Levi Colwill, the interview crossover you never saw coming",
@@ -315915,7 +315915,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7045487424897078161",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/timothee-chalamet-and-levi-colwill.html",
+      "scheduled_for_utc": "2026-12-19T06:01:03Z",
+      "last_blogger_status_updated_at": "2026-12-19T05:59:09.614229+00:00"
     },
     "cc274333413c6ff6aa888c56": {
       "event_id": "cc274333413c6ff6aa888c56",
