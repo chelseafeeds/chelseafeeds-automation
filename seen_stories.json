@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-19T06:23:38.623558+00:00",
+  "updated_at": "2026-12-19T06:24:08.586647+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -315364,7 +315364,7 @@
         "msn.com",
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "6d73310355e8b73200693ff2",
         "title": "Joao Pedro expected to return from injury when Chelsea host Aston Villa on Monday",
@@ -315412,7 +315412,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2910020923145040615",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/joao-pedro-eyed-for-return-as-chelsea.html",
+      "scheduled_for_utc": "2026-12-19T06:26:02Z",
+      "last_blogger_status_updated_at": "2026-12-19T06:24:08.586611+00:00"
     },
     "94f33409e6c3c5aceac216fe": {
       "event_id": "94f33409e6c3c5aceac216fe",
