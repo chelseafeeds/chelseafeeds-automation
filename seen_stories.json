@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-19T09:38:13.820224+00:00",
+  "updated_at": "2026-12-19T09:38:55.798946+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -318681,7 +318681,7 @@
         "msn.com",
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "59a9204d81651857a22bebc9",
         "title": "Chelsea XI vs Aston Villa: Predicted lineup, confirmed team news, injury latest for Premier League",
@@ -318747,7 +318747,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6130772026124591026",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-weighs-joao-pedro-decision-as.html",
+      "scheduled_for_utc": "2026-12-19T09:40:49Z",
+      "last_blogger_status_updated_at": "2026-12-19T09:38:55.798933+00:00"
     },
     "46fd4766b59f0ce9dff20548": {
       "event_id": "46fd4766b59f0ce9dff20548",
