@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-19T00:28:24.497319+00:00",
+  "updated_at": "2026-12-19T00:28:52.159839+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -313737,7 +313737,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "660740d7fdacf4fda930a923",
         "title": "Chelsea handed triple injury boost as three stars ruled out for Aston Villa",
@@ -313785,7 +313785,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7700229367580257534",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-gain-injury-boost-as-three.html",
+      "scheduled_for_utc": "2026-12-19T00:30:47Z",
+      "last_blogger_status_updated_at": "2026-12-19T00:28:52.159795+00:00"
     },
     "ce14f6adcc8f736e6c5df8fa": {
       "event_id": "ce14f6adcc8f736e6c5df8fa",
