@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-19T13:47:45.865871+00:00",
+  "updated_at": "2026-12-19T13:48:23.786021+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -313729,7 +313729,7 @@
         "sports.yahoo.com",
         "standard.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "ce14f6adcc8f736e6c5df8fa",
         "title": "Chelsea XI vs Aston Villa: Confirmed team news, predicted lineup and injury latest for Premier League",
@@ -313771,9 +313771,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-19T13:48:23.786021+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Chelsea XI vs Aston Villa: Confirmed team news, predicted lineup and injury latest for Premier League",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
