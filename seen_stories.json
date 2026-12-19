@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-19T14:43:33.452597+00:00",
+  "updated_at": "2026-12-19T14:44:20.063645+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -320615,7 +320615,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "412546a6013e719079e69e6a",
         "title": "Under-18 Premier League report: Tottenham Hotspur 2-1 Chelsea | News | Official Site - Chelsea Football Club",
@@ -320664,7 +320664,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3233906636672985733",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/tottenham-u18-edge-chelsea-2-1-in.html",
+      "scheduled_for_utc": "2026-12-19T14:46:14Z",
+      "last_blogger_status_updated_at": "2026-12-19T14:44:20.063621+00:00"
     }
   }
 }
