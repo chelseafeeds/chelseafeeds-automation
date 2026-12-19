@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-19T03:28:40.910088+00:00",
+  "updated_at": "2026-12-19T03:29:06.939266+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -312461,7 +312461,7 @@
         "news.sky.com",
         "skysports.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "67f1db7e900bd93517bdf470",
         "title": "Arsenal, Chelsea and Man City discover WCL knockout opponents",
@@ -312509,7 +312509,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4047774478211726277",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-women-learn-womens-champions.html",
+      "scheduled_for_utc": "2026-12-19T03:31:02Z",
+      "last_blogger_status_updated_at": "2026-12-19T03:29:06.939244+00:00"
     },
     "b8e6fae9bd150e18fb4bfbd8": {
       "event_id": "b8e6fae9bd150e18fb4bfbd8",
