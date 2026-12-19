@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-19T12:07:48.764559+00:00",
+  "updated_at": "2026-12-19T12:08:20.810521+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -316407,7 +316407,7 @@
         "football365.com",
         "sports.yahoo.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "fe94393ff911ca42c4051cef",
         "title": "'Two Different Sports': Man City Boss Enzo Maresca Might Have Upset Chelsea Fans With Latest Dig",
@@ -316449,9 +316449,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-19T12:08:20.810521+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "The 20 most expensive January signings ever, dominated by Chelsea and Manchester City",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
