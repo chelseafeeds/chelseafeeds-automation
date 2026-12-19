@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-19T16:48:57.595174+00:00",
+  "updated_at": "2026-12-19T16:49:40.346924+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -320815,7 +320815,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "cf73f2211e740c48fabf1bc0",
         "title": "Chelsea injury crisis forces Xabi Alonso to rely on struggling star for Aston Villa",
@@ -320863,7 +320863,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5456443483620711388",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-injury-crisis-forces-xabi.html",
+      "scheduled_for_utc": "2026-12-19T16:51:34Z",
+      "last_blogger_status_updated_at": "2026-12-19T16:49:40.346901+00:00"
     },
     "51d478f9f73dfcf4d489e8b3": {
       "event_id": "51d478f9f73dfcf4d489e8b3",
