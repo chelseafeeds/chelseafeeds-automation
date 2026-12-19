@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-19T06:49:04.151911+00:00",
+  "updated_at": "2026-12-19T06:49:28.984133+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -310533,7 +310533,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "7e627187641dfe8ba5f1b0fe",
         "title": "Transfer news LIVE: Arsenal agree Nusa deal, Chelsea rival bid; Man Utd £45m talks; Liverpool latest",
@@ -310581,7 +310581,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "241301076868108523",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/transfer-news-live-arsenal-agree-nusa.html",
+      "scheduled_for_utc": "2026-12-19T06:51:24Z",
+      "last_blogger_status_updated_at": "2026-12-19T06:49:28.984093+00:00"
     },
     "dbcee0c58277e729f7a4d1c9": {
       "event_id": "dbcee0c58277e729f7a4d1c9",
