@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-19T15:33:22.980832+00:00",
+  "updated_at": "2026-12-19T15:34:09.627507+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -320425,7 +320425,7 @@
         "football.london",
         "goal.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "0f16f971e5efbf41751db442",
         "title": "Chelsea vs Aston Villa",
@@ -320507,7 +320507,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8635053684927110057",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-head-into-aston-villa-clash.html",
+      "scheduled_for_utc": "2026-12-19T15:36:03Z",
+      "last_blogger_status_updated_at": "2026-12-19T15:34:09.627492+00:00"
     },
     "890d8e652d3585e2b96d9187": {
       "event_id": "890d8e652d3585e2b96d9187",
