@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-19T02:39:16.210700+00:00",
+  "updated_at": "2026-12-19T02:39:18.396446+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -312702,7 +312702,7 @@
         "news.sky.com",
         "skysports.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "dd1abd173c8f518956ff6859",
         "title": "Arsenal, Chelsea and Man City discover Women's Champions League knockout round opponents",
@@ -312750,7 +312750,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5362497767626100398",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-women-learn-knockout-opponent.html",
+      "scheduled_for_utc": "2026-12-19T02:41:11Z",
+      "last_blogger_status_updated_at": "2026-12-19T02:39:18.396419+00:00"
     },
     "cd9e8c25bb0dba06442a7af1": {
       "event_id": "cd9e8c25bb0dba06442a7af1",
