@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-20T04:00:19.935144+00:00",
+  "updated_at": "2026-12-20T04:01:02.453833+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -314714,7 +314714,7 @@
         "football365.com",
         "msn.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "27b81c5e4648ded65012d9fe",
         "title": "Chelsea reach decision on selling Estevao to Arsenal for £90m in January",
@@ -314762,7 +314762,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5859506567628823235",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-poised-to-sell-brazil-winger_053811259.html",
+      "scheduled_for_utc": "2026-12-20T04:02:58Z",
+      "last_blogger_status_updated_at": "2026-12-20T04:01:02.453812+00:00"
     },
     "9a5421a7b7851b3829b5a58c": {
       "event_id": "9a5421a7b7851b3829b5a58c",
