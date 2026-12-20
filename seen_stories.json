@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-20T07:42:22.351919+00:00",
+  "updated_at": "2026-12-20T07:42:57.528778+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -324178,7 +324178,7 @@
       "publisher_domains": [
         "mirror.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "2128c157002803cd69f92c00",
         "title": "'Arsenal and Chelsea wanted to sign me - I regret snubbing Mikel Arteta'",
@@ -324220,9 +324220,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-20T07:42:57.528778+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "'Arsenal and Chelsea wanted to sign me - I regret snubbing Mikel Arteta'",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
