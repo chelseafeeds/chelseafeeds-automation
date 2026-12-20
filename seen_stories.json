@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-20T05:38:01.332849+00:00",
+  "updated_at": "2026-12-20T05:38:25.736664+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -323942,7 +323942,7 @@
       "publisher_domains": [
         "nytimes.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "287aba10ade9581674fd582f",
         "title": "Is Emiliano Martinez a ‘tainted’ Aston Villa legend as he prepares to face them with Chelsea?",
@@ -323990,7 +323990,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3017957122049800732",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/is-emiliano-martinez-tainted-aston.html",
+      "scheduled_for_utc": "2026-12-20T05:40:21Z",
+      "last_blogger_status_updated_at": "2026-12-20T05:38:25.736643+00:00"
     }
   }
 }
