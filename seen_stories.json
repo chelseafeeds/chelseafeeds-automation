@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-20T18:23:04.443708+00:00",
+  "updated_at": "2026-12-20T18:23:38.859448+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -325100,7 +325100,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "4c73b234f81190cc4f3f741f",
         "title": "Chelsea agree deal before January transfer window as move confirmed",
@@ -325148,7 +325148,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4420613008134458717",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-seal-goalkeeper-signing-ahead.html",
+      "scheduled_for_utc": "2026-12-20T18:25:27Z",
+      "last_blogger_status_updated_at": "2026-12-20T18:23:33.426624+00:00"
     },
     "213dcc0a51cd4d5ab1c462d9": {
       "event_id": "213dcc0a51cd4d5ab1c462d9",
@@ -325160,7 +325165,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "213dcc0a51cd4d5ab1c462d9",
         "title": "Make or break time for Chelsea: Success of Blues' season hinges on righting the wrongs of the summer during January transfer window",
@@ -325208,7 +325213,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7349625377977314624",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/january-will-decide-if-chelsea-can-halt.html",
+      "scheduled_for_utc": "2026-12-20T18:27:27Z",
+      "last_blogger_status_updated_at": "2026-12-20T18:23:38.859425+00:00"
     },
     "1b4a68b8ddde2d17ae4fbae3": {
       "event_id": "1b4a68b8ddde2d17ae4fbae3",
