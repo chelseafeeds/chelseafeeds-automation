@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-20T21:23:35.301756+00:00",
+  "updated_at": "2026-12-20T21:24:19.958688+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -326816,7 +326816,7 @@
         "bbc.co.uk",
         "skysports.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "3966555b972205a4601cdb61",
         "title": "Man City put five past Everton to keep pressure on leaders Chelsea",
@@ -326881,7 +326881,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4825127321922111606",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/citys-5-1-win-over-everton-trims.html",
+      "scheduled_for_utc": "2026-12-20T21:26:15Z",
+      "last_blogger_status_updated_at": "2026-12-20T21:24:19.958674+00:00"
     },
     "55f8073552882a63dcfd4221": {
       "event_id": "55f8073552882a63dcfd4221",
