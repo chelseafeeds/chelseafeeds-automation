@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-20T02:28:47.852370+00:00",
+  "updated_at": "2026-12-20T02:29:14.844413+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -318513,7 +318513,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "1643a1c0c7b3330b094bc784",
         "title": "Transfer news LIVE: Arsenal plot Bayern raid; new Man Utd target; Alvarez to Chelsea; Liverpool latest",
@@ -318561,7 +318561,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7271527427457204057",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-linked-with-alvarez-amid.html",
+      "scheduled_for_utc": "2026-12-20T02:31:10Z",
+      "last_blogger_status_updated_at": "2026-12-20T02:29:14.844386+00:00"
     },
     "3ad4983e27c4fc45ba1fc1f4": {
       "event_id": "3ad4983e27c4fc45ba1fc1f4",
