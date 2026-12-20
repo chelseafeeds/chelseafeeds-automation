@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-20T16:43:42.061426+00:00",
+  "updated_at": "2026-12-20T16:44:21.960792+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -326524,7 +326524,7 @@
         "sports.yahoo.com",
         "thefalse9.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "c62ae50a2c2616d859e65125",
         "title": "Chelsea duo at risk of suspension vs Aston Villa with Xabi Alonso stance revealed",
@@ -326677,7 +326677,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2698389558327957657",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-face-aston-villa-with-two.html",
+      "scheduled_for_utc": "2026-12-20T16:46:16Z",
+      "last_blogger_status_updated_at": "2026-12-20T16:44:21.960777+00:00"
     },
     "6210d4c675feaea684f91dd6": {
       "event_id": "6210d4c675feaea684f91dd6",
