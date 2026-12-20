@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-20T11:48:23.894163+00:00",
+  "updated_at": "2026-12-20T12:13:35.640035+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -314706,7 +314706,7 @@
       "event_id": "27b81c5e4648ded65012d9fe",
       "title": "Chelsea reach decision on selling Estevao to Arsenal for £90m in January",
       "first_seen_at": "2026-12-18T16:17:38.976975+00:00",
-      "last_seen_at": "2026-12-20T11:46:25.291610+00:00",
+      "last_seen_at": "2026-12-20T12:11:34.561288+00:00",
       "last_published_at": "2026-12-19T21:16:09+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -320334,7 +320334,7 @@
       "event_id": "5775403c7b6d44cfbeaea163",
       "title": "Barcelona chase Chelsea winger who can’t crack Alonso’s first team",
       "first_seen_at": "2026-12-19T14:16:06.593140+00:00",
-      "last_seen_at": "2026-12-20T11:46:25.291610+00:00",
+      "last_seen_at": "2026-12-20T12:11:34.561288+00:00",
       "last_published_at": "2026-12-19T13:55:37+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -320461,11 +320461,12 @@
       "event_id": "0f16f971e5efbf41751db442",
       "title": "Chelsea duo at risk of suspension vs Aston Villa with Xabi Alonso stance revealed",
       "first_seen_at": "2026-12-19T14:42:48.306080+00:00",
-      "last_seen_at": "2026-12-20T11:46:25.291610+00:00",
+      "last_seen_at": "2026-12-20T12:11:34.561288+00:00",
       "last_published_at": "2026-12-20T07:00:00+00:00",
       "last_observation_count": 3,
       "publisher_domains": [
         "chelsea.news",
+        "dailymail.com",
         "football.london",
         "goal.com"
       ],
@@ -320476,12 +320477,27 @@
         "story_type": "match_report",
         "team_scope": "mens_first_team_or_club",
         "published": "2026-12-20T07:00:00+00:00",
-        "best_summary": "Chelsea face Aston Villa on Monday evening with two of Xabi Alonso's star players dangerously close to a one-match suspension",
+        "best_summary": "When Emi Martinez is in the goal by the Stamford Bridge away end, the Villa fans will likely give him hell for what he said about their city. But then they will know as well as anyone the risk of riling him up.",
         "representative_title": "Chelsea duo at risk of suspension vs Aston Villa with Xabi Alonso stance revealed",
         "representative_url": "https://www.football.london/chelsea-fc/news/chelsea-duo-risk-suspension-vs-35074848",
         "representative_publisher": "football.london",
         "representative_publisher_type": "established_domain",
         "source_observations": [
+          {
+            "title": "The Emi Martinez Enigma: A pain, a wind-up, an uncomfortable team-mate... and why his Chelsea and Aston Villa managers have been happy to turn a blind eye to it all",
+            "summary": "When Emi Martinez is in the goal by the Stamford Bridge away end, the Villa fans will likely give him hell for what he said about their city. But then they will know as well as anyone the risk of riling him up.",
+            "url": "https://www.dailymail.com/sport/football/article-16374409/Emi-Martinez-Chelsea-Villa-team-mates.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+            "publisher_domain": "dailymail.com",
+            "publisher_name_hint": null,
+            "source_feed": "Daily Mail Football",
+            "published": "2026-12-20T12:04:11+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "aston_villa",
+            "fixture_key": "",
+            "subject_key": ""
+          },
           {
             "title": "Chelsea duo at risk of suspension vs Aston Villa with Xabi Alonso stance revealed",
             "summary": "Chelsea face Aston Villa on Monday evening with two of Xabi Alonso's star players dangerously close to a one-match suspension",
@@ -320499,17 +320515,20 @@
           }
         ],
         "source_urls": [
+          "https://www.dailymail.com/sport/football/article-16374409/Emi-Martinez-Chelsea-Villa-team-mates.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
           "https://www.football.london/chelsea-fc/news/chelsea-duo-risk-suspension-vs-35074848"
         ],
         "publisher_domains": [
+          "dailymail.com",
           "football.london"
         ],
         "source_feeds": [
+          "Daily Mail Football",
           "Football London Chelsea"
         ],
-        "publisher_count": 1,
-        "observation_count": 1,
-        "corroboration_status": "single_publisher_observation"
+        "publisher_count": 2,
+        "observation_count": 2,
+        "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
       "last_processed_at": "2026-12-19T15:33:22.980832+00:00",
       "last_editorial_outcome": "draft_created_unpublished",
@@ -320588,7 +320607,7 @@
       "event_id": "412546a6013e719079e69e6a",
       "title": "Under-18 Premier League report: Tottenham Hotspur 2-1 Chelsea | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-19T14:42:48.306080+00:00",
-      "last_seen_at": "2026-12-20T11:47:47.679603+00:00",
+      "last_seen_at": "2026-12-20T12:13:35.640035+00:00",
       "last_published_at": "2026-12-19T14:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -320839,7 +320858,7 @@
       "event_id": "cf73f2211e740c48fabf1bc0",
       "title": "Chelsea injury crisis forces Xabi Alonso to rely on struggling star for Aston Villa",
       "first_seen_at": "2026-12-19T15:06:11.531512+00:00",
-      "last_seen_at": "2026-12-20T11:47:47.679603+00:00",
+      "last_seen_at": "2026-12-20T12:13:35.640035+00:00",
       "last_published_at": "2026-12-19T14:47:14+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -320964,7 +320983,7 @@
       "event_id": "ba63e8bc9189c3b9ead3b828",
       "title": "Circumstances clear in which Chelsea could move Valentin Barco to Serie A side next month",
       "first_seen_at": "2026-12-19T15:06:11.531512+00:00",
-      "last_seen_at": "2026-12-20T11:46:25.291610+00:00",
+      "last_seen_at": "2026-12-20T12:11:34.561288+00:00",
       "last_published_at": "2026-12-19T14:52:09+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -321024,7 +321043,7 @@
       "event_id": "2482eb6aff0d95367f64cb05",
       "title": "Chelsea, Tottenham and Liverpool stars face suspension risk ahead of key fixtures",
       "first_seen_at": "2026-12-19T15:06:11.531512+00:00",
-      "last_seen_at": "2026-12-20T11:47:47.679603+00:00",
+      "last_seen_at": "2026-12-20T12:13:35.640035+00:00",
       "last_published_at": "2026-12-19T14:53:53+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -321334,7 +321353,7 @@
       "event_id": "d225a9f3a57e2ce2ee58d619",
       "title": "Brighton & Hove Albion WFC 1-2 Chelsea FCW, Women’s Super League: Post-match reaction",
       "first_seen_at": "2026-12-19T15:08:17.090028+00:00",
-      "last_seen_at": "2026-12-20T11:47:47.679603+00:00",
+      "last_seen_at": "2026-12-20T12:13:35.640035+00:00",
       "last_published_at": "2026-12-19T14:40:40+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -321394,7 +321413,7 @@
       "event_id": "8f02b2460471ae0969f23cda",
       "title": "Marco Palestra: Team spirit key to Chelsea success | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-19T15:08:17.090028+00:00",
-      "last_seen_at": "2026-12-20T11:47:47.679603+00:00",
+      "last_seen_at": "2026-12-20T12:13:35.640035+00:00",
       "last_published_at": "2026-12-19T15:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -321757,7 +321776,7 @@
       "event_id": "efdc6d285d77fdb6d4471e73",
       "title": "Soccer-Chelsea beat Brighton to maintain unbeaten WSL run",
       "first_seen_at": "2026-12-19T15:58:07.387621+00:00",
-      "last_seen_at": "2026-12-20T11:47:47.679603+00:00",
+      "last_seen_at": "2026-12-20T12:13:35.640035+00:00",
       "last_published_at": "2026-12-19T15:42:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -321782,7 +321801,7 @@
             "url": "https://www.msn.com/en-gb/news/other/soccer-chelsea-beat-brighton-to-maintain-unbeaten-wsl-run/ar-AA2jV7Aj",
             "publisher_domain": "msn.com",
             "publisher_name_hint": "msn.com",
-            "source_feed": "Bing News discovery: Chelsea Women WSL",
+            "source_feed": "Bing News discovery: Wieke Kaptein Chelsea",
             "published": "2026-12-19T15:42:00+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "chelsea_women",
@@ -321799,7 +321818,7 @@
           "msn.com"
         ],
         "source_feeds": [
-          "Bing News discovery: Chelsea Women WSL"
+          "Bing News discovery: Wieke Kaptein Chelsea"
         ],
         "publisher_count": 1,
         "observation_count": 1,
@@ -321877,7 +321896,7 @@
       "event_id": "1616f4e488d883269885baca",
       "title": "Chelsea extend lead at top of WSL table with win over Brighton",
       "first_seen_at": "2026-12-19T16:21:08.271747+00:00",
-      "last_seen_at": "2026-12-20T11:47:47.679603+00:00",
+      "last_seen_at": "2026-12-20T12:13:35.640035+00:00",
       "last_published_at": "2026-12-19T15:48:41+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -321942,7 +321961,7 @@
       "event_id": "8425dfd12fbf20b674ec25f2",
       "title": "“He will give it” – Alonso backs struggling star to succeed for Chelsea",
       "first_seen_at": "2026-12-19T16:21:08.271747+00:00",
-      "last_seen_at": "2026-12-20T11:46:25.291610+00:00",
+      "last_seen_at": "2026-12-20T12:11:34.561288+00:00",
       "last_published_at": "2026-12-19T16:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -322122,7 +322141,7 @@
       "event_id": "eacc7aa20e95b71daabd0b58",
       "title": "Sonia Bompastor: We had to fight for Brighton win | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-19T16:22:54.175975+00:00",
-      "last_seen_at": "2026-12-20T11:47:47.679603+00:00",
+      "last_seen_at": "2026-12-20T12:13:35.640035+00:00",
       "last_published_at": "2026-12-19T16:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -322368,7 +322387,7 @@
       "event_id": "714c220a7350656563a91e9e",
       "title": "Blues looking to continue fine Monday night record | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-19T17:13:07.025520+00:00",
-      "last_seen_at": "2026-12-20T11:47:47.679603+00:00",
+      "last_seen_at": "2026-12-20T12:13:35.640035+00:00",
       "last_published_at": "2026-12-19T17:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -322431,7 +322450,7 @@
       "event_id": "7adb987569c8ad90c01488a7",
       "title": "Lexi Potter: 'We're in a good place!' | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-19T17:13:07.025520+00:00",
-      "last_seen_at": "2026-12-20T11:47:47.679603+00:00",
+      "last_seen_at": "2026-12-20T12:13:35.640035+00:00",
       "last_published_at": "2026-12-19T17:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -322739,7 +322758,7 @@
       "event_id": "f9ddbaa527d79710f65d67a9",
       "title": "WSL leaders Chelsea beat gutsy Brighton to extend unbeaten run",
       "first_seen_at": "2026-12-19T18:41:06.236277+00:00",
-      "last_seen_at": "2026-12-20T11:46:25.291610+00:00",
+      "last_seen_at": "2026-12-20T12:11:34.561288+00:00",
       "last_published_at": "2026-12-19T18:37:44+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -323871,7 +323890,7 @@
       "event_id": "6fd62b6765753fdc7778dfaf",
       "title": "Chelsea vs Aston Villa prediction: Strike duo can net in high-scoring Stamford Bridge draw",
       "first_seen_at": "2026-12-20T04:28:05.023834+00:00",
-      "last_seen_at": "2026-12-20T11:46:25.291610+00:00",
+      "last_seen_at": "2026-12-20T12:11:34.561288+00:00",
       "last_published_at": "2026-12-20T07:36:27+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -324002,7 +324021,7 @@
       "event_id": "4b83ec0bd5cda8dc8fdf2a88",
       "title": "Erin Cuthbert: Brighton win will be important at the end of the season | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-20T06:02:44.571444+00:00",
-      "last_seen_at": "2026-12-20T11:47:47.679603+00:00",
+      "last_seen_at": "2026-12-20T12:13:35.640035+00:00",
       "last_published_at": "2026-12-20T06:01:44+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -324128,7 +324147,7 @@
       "event_id": "2128c157002803cd69f92c00",
       "title": "'Arsenal and Chelsea wanted to sign me - I regret snubbing Mikel Arteta'",
       "first_seen_at": "2026-12-20T07:16:14.423762+00:00",
-      "last_seen_at": "2026-12-20T11:47:47.679603+00:00",
+      "last_seen_at": "2026-12-20T12:13:35.640035+00:00",
       "last_published_at": "2026-12-20T07:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -324193,7 +324212,7 @@
       "event_id": "78f34aa0096dabb4a235f82e",
       "title": "Alonso on adapting to face unique Villa challenge | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-20T08:07:46.900949+00:00",
-      "last_seen_at": "2026-12-20T11:47:47.679603+00:00",
+      "last_seen_at": "2026-12-20T12:13:35.640035+00:00",
       "last_published_at": "2026-12-20T08:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -324256,7 +324275,7 @@
       "event_id": "fa8ec3f023e047def024b994",
       "title": "Chelsea Women win 2-1 at Brighton to go seven clear before the winter break",
       "first_seen_at": "2026-12-20T08:31:10.370975+00:00",
-      "last_seen_at": "2026-12-20T11:46:25.291610+00:00",
+      "last_seen_at": "2026-12-20T12:11:34.561288+00:00",
       "last_published_at": "2026-12-20T07:18:38+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -324316,7 +324335,7 @@
       "event_id": "aeaea2b71c8333f0d7f20b73",
       "title": "How should Chelsea line up against Aston Villa?",
       "first_seen_at": "2026-12-20T08:56:15.456066+00:00",
-      "last_seen_at": "2026-12-20T08:57:59.780463+00:00",
+      "last_seen_at": "2026-12-20T12:13:35.640035+00:00",
       "last_published_at": "2026-12-20T08:33:54+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -324328,8 +324347,8 @@
         "title": "How should Chelsea line up against Aston Villa?",
         "story_type": "opinion_analysis",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-20T08:33:54+00:00",
-        "best_summary": "Chelsea vs. Aston Villa, Premier League: You choose the starting lineup",
+        "published": "2026-12-20T00:33:00+00:00",
+        "best_summary": "Roundtable Sports Unai Emery backs Nicolas Jackson to improve further ahead of ‘special’ Chelsea return Unai Emery believes Nicolas Jackson can get even better ahead of the Aston Villa forward's ...",
         "representative_title": "How should Chelsea line up against Aston Villa?",
         "representative_url": "https://sports.yahoo.com/soccer/articles/chelsea-line-against-aston-villa-083354336.html",
         "representative_publisher": "sports.yahoo.com",
@@ -324337,12 +324356,12 @@
         "source_observations": [
           {
             "title": "How should Chelsea line up against Aston Villa?",
-            "summary": "Chelsea vs. Aston Villa, Premier League: You choose the starting lineup",
+            "summary": "Roundtable Sports Unai Emery backs Nicolas Jackson to improve further ahead of ‘special’ Chelsea return Unai Emery believes Nicolas Jackson can get even better ahead of the Aston Villa forward's ...",
             "url": "https://sports.yahoo.com/soccer/articles/chelsea-line-against-aston-villa-083354336.html",
             "publisher_domain": "sports.yahoo.com",
-            "publisher_name_hint": "Yahoo Sports",
-            "source_feed": "Yahoo Sports",
-            "published": "2026-12-20T08:33:54+00:00",
+            "publisher_name_hint": "sports.yahoo.com",
+            "source_feed": "Bing News discovery: Chelsea training press conference",
+            "published": "2026-12-20T00:33:00+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "opinion_analysis",
@@ -324358,7 +324377,7 @@
           "sports.yahoo.com"
         ],
         "source_feeds": [
-          "Yahoo Sports"
+          "Bing News discovery: Chelsea training press conference"
         ],
         "publisher_count": 1,
         "observation_count": 1,
@@ -324376,7 +324395,7 @@
       "event_id": "b3a05824747ff29c7bfb7b53",
       "title": "Transfer news LIVE: Arsenal in new striker talks, Nusa twist; Man Utd boost; Chelsea, Liverpool latest",
       "first_seen_at": "2026-12-20T08:56:15.456066+00:00",
-      "last_seen_at": "2026-12-20T11:47:47.679603+00:00",
+      "last_seen_at": "2026-12-20T12:13:35.640035+00:00",
       "last_published_at": "2026-12-20T10:41:06+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -324436,7 +324455,7 @@
       "event_id": "dd5724f36b503a65d5935f36",
       "title": "Transfer news LIVE: Arsenal plot Bayern raid; new Man Utd target; Alvarez to Chelsea; Liverpool latest",
       "first_seen_at": "2026-12-20T08:57:59.780463+00:00",
-      "last_seen_at": "2026-12-20T11:47:47.679603+00:00",
+      "last_seen_at": "2026-12-20T12:13:35.640035+00:00",
       "last_published_at": "2026-12-19T14:59:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -324496,7 +324515,7 @@
       "event_id": "8c764f5bef090e2afdc5596b",
       "title": "Cole Palmer and Morgan Rogers handed crucial Chelsea boost as Xabi Alonso finally granted wish",
       "first_seen_at": "2026-12-20T09:21:16.904951+00:00",
-      "last_seen_at": "2026-12-20T11:47:47.679603+00:00",
+      "last_seen_at": "2026-12-20T12:13:35.640035+00:00",
       "last_published_at": "2026-12-20T09:00:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -324676,7 +324695,7 @@
       "event_id": "298d7c47f3b32e631fdf0c57",
       "title": "Cole Palmer and Morgan Rogers handed crucial Chelsea boost as Xabi Alonso finally granted wish",
       "first_seen_at": "2026-12-20T09:22:39.761156+00:00",
-      "last_seen_at": "2026-12-20T11:47:47.679603+00:00",
+      "last_seen_at": "2026-12-20T12:13:35.640035+00:00",
       "last_published_at": "2026-12-20T01:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -324736,7 +324755,7 @@
       "event_id": "9d1b75bf9ca7a2075f521f67",
       "title": "How should Chelsea line up against Aston Villa?",
       "first_seen_at": "2026-12-20T09:22:39.761156+00:00",
-      "last_seen_at": "2026-12-20T11:47:47.679603+00:00",
+      "last_seen_at": "2026-12-20T12:13:35.640035+00:00",
       "last_published_at": "2026-12-20T08:33:54+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -324916,7 +324935,7 @@
       "event_id": "759eedabe8edf33009a256f2",
       "title": "Isaac Badu signs professional contract | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-20T09:47:54.336213+00:00",
-      "last_seen_at": "2026-12-20T11:47:47.679603+00:00",
+      "last_seen_at": "2026-12-20T12:13:35.640035+00:00",
       "last_published_at": "2026-12-20T09:20:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -325040,7 +325059,7 @@
       "event_id": "4c73b234f81190cc4f3f741f",
       "title": "Chelsea agree deal before January transfer window as move confirmed",
       "first_seen_at": "2026-12-20T10:28:33.163388+00:00",
-      "last_seen_at": "2026-12-20T11:47:47.679603+00:00",
+      "last_seen_at": "2026-12-20T12:13:35.640035+00:00",
       "last_published_at": "2026-12-20T10:01:49+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -325100,7 +325119,7 @@
       "event_id": "213dcc0a51cd4d5ab1c462d9",
       "title": "Make or break time for Chelsea: Success of Blues' season hinges on righting the wrongs of the summer during January transfer window",
       "first_seen_at": "2026-12-20T10:30:06.866163+00:00",
-      "last_seen_at": "2026-12-20T11:47:47.679603+00:00",
+      "last_seen_at": "2026-12-20T12:13:35.640035+00:00",
       "last_published_at": "2026-12-19T23:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -325160,7 +325179,7 @@
       "event_id": "1b4a68b8ddde2d17ae4fbae3",
       "title": "Chelsea and Newcastle in five-way race to sign John Stones",
       "first_seen_at": "2026-12-20T10:30:06.866163+00:00",
-      "last_seen_at": "2026-12-20T11:46:25.291610+00:00",
+      "last_seen_at": "2026-12-20T12:13:35.640035+00:00",
       "last_published_at": "2026-12-20T09:53:12+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -325170,10 +325189,10 @@
       "candidate_snapshot": {
         "event_id": "1b4a68b8ddde2d17ae4fbae3",
         "title": "Chelsea and Newcastle in five-way race to sign John Stones",
-        "story_type": "general_news",
+        "story_type": "transfer_rumour",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-20T09:53:12+00:00",
-        "best_summary": "",
+        "published": "2026-12-20T01:52:00+00:00",
+        "best_summary": "Chelsea are the latest club keen on signing John Stones ahead of the January transfer window, sources have told Football Insider. The 32-year-old was a target f ...",
         "representative_title": "Chelsea and Newcastle in five-way race to sign John Stones",
         "representative_url": "https://www.footballinsider247.com/chelsea/chelsea-and-newcastle-in-five-way-race-to-sign-john-stones",
         "representative_publisher": "footballinsider247.com",
@@ -325181,15 +325200,15 @@
         "source_observations": [
           {
             "title": "Chelsea and Newcastle in five-way race to sign John Stones",
-            "summary": "",
+            "summary": "Chelsea are the latest club keen on signing John Stones ahead of the January transfer window, sources have told Football Insider. The 32-year-old was a target f ...",
             "url": "https://www.footballinsider247.com/chelsea/chelsea-and-newcastle-in-five-way-race-to-sign-john-stones",
             "publisher_domain": "footballinsider247.com",
-            "publisher_name_hint": null,
-            "source_feed": "Football Insider",
-            "published": "2026-12-20T09:53:12+00:00",
+            "publisher_name_hint": "footballinsider247.com",
+            "source_feed": "Bing News discovery: \"Chelsea FC\" latest",
+            "published": "2026-12-20T01:52:00+00:00",
             "publisher_type": "established_domain",
             "team_scope": "mens_first_team_or_club",
-            "story_type": "general_news",
+            "story_type": "transfer_rumour",
             "opponent_key": "",
             "fixture_key": "",
             "subject_key": ""
@@ -325202,7 +325221,7 @@
           "footballinsider247.com"
         ],
         "source_feeds": [
-          "Football Insider"
+          "Bing News discovery: \"Chelsea FC\" latest"
         ],
         "publisher_count": 1,
         "observation_count": 1,
@@ -325220,7 +325239,7 @@
       "event_id": "3377be4d051d26024c48a0fa",
       "title": "Chelsea agree deal before January transfer window as move confirmed",
       "first_seen_at": "2026-12-20T10:30:06.866163+00:00",
-      "last_seen_at": "2026-12-20T11:47:47.679603+00:00",
+      "last_seen_at": "2026-12-20T12:13:35.640035+00:00",
       "last_published_at": "2026-12-20T02:01:49+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -325280,7 +325299,7 @@
       "event_id": "db3bc79c64a16ca0673e5fc9",
       "title": "Sonia Bompastor explains key second-half change in Chelsea win | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-20T10:30:06.866163+00:00",
-      "last_seen_at": "2026-12-20T11:47:47.679603+00:00",
+      "last_seen_at": "2026-12-20T12:13:35.640035+00:00",
       "last_published_at": "2026-12-20T10:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -325466,7 +325485,7 @@
       "event_id": "d6d032d083e21092955c7b9d",
       "title": "Chelsea Star of the Match against Brighton revealed! | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-20T10:57:42.448347+00:00",
-      "last_seen_at": "2026-12-20T11:47:47.679603+00:00",
+      "last_seen_at": "2026-12-20T12:13:35.640035+00:00",
       "last_published_at": "2026-12-20T10:40:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -325611,7 +325630,7 @@
       "event_id": "ff712137e26217f059b5fc88",
       "title": "Chelsea Cobham Next Gen vs Leicester City U21: How to watch it live | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-20T11:22:43.420314+00:00",
-      "last_seen_at": "2026-12-20T11:47:47.679603+00:00",
+      "last_seen_at": "2026-12-20T12:13:35.640035+00:00",
       "last_published_at": "2026-12-20T11:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -325672,7 +325691,7 @@
       "event_id": "c2c0f4fa2c719a3f07220d76",
       "title": "Xabi Alonso ‘informs Chelsea sporting directors of top two targets ahead of January transfer window’",
       "first_seen_at": "2026-12-20T11:46:25.291610+00:00",
-      "last_seen_at": "2026-12-20T11:47:47.679603+00:00",
+      "last_seen_at": "2026-12-20T12:13:35.640035+00:00",
       "last_published_at": "2026-12-20T03:30:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -325685,7 +325704,7 @@
         "story_type": "transfer_rumour",
         "team_scope": "mens_first_team_or_club",
         "published": "2026-12-20T03:30:00+00:00",
-        "best_summary": "CHELSEA manager Xabi Alonso has informed club chiefs of his preferred two targets ahead of the January transfer window. The Blues have suffered an inconsistent start to the Premier League with a mere seven wins and a staggering six losses in 15 matches. And the West Londoners now have only one fit striker in Danny...",
+        "best_summary": "CHELSEA manager Xabi Alonso has reportedly informed club chiefs of his preferred two targets ahead of the January transfer window. The Blues have suffered an inconsistent start to the Premier League with a mere seven wins and a staggering six losses in 15 matches. And the West Londoners now have only one fit striker in...",
         "representative_title": "Xabi Alonso ‘informs Chelsea sporting directors of top two targets ahead of January transfer window’",
         "representative_url": "https://www.thesun.co.uk/sport/41459703/xabi-alonso-chelsea-transfer-news-alex-scott-bournemouth",
         "representative_publisher": "thesun.co.uk",
@@ -325708,7 +325727,7 @@
           },
           {
             "title": "Xabi Alonso ‘informs Chelsea sporting directors of top two targets ahead of January transfer window’",
-            "summary": "CHELSEA manager Xabi Alonso has informed club chiefs of his preferred two targets ahead of the January transfer window. The Blues have suffered an inconsistent start to the Premier League with a mere seven wins and a staggering six losses in 15 matches. And the West Londoners now have only one fit striker in Danny...",
+            "summary": "CHELSEA manager Xabi Alonso has reportedly informed club chiefs of his preferred two targets ahead of the January transfer window. The Blues have suffered an inconsistent start to the Premier League with a mere seven wins and a staggering six losses in 15 matches. And the West Londoners now have only one fit striker in...",
             "url": "https://www.thesun.co.uk/sport/41459703/xabi-alonso-chelsea-transfer-news-alex-scott-bournemouth",
             "publisher_domain": "thesun.co.uk",
             "publisher_name_hint": "The Sun Football",
@@ -325851,6 +325870,422 @@
         ],
         "source_feeds": [
           "Football London Chelsea"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "1b69418c46c4bd1bd31d681c": {
+      "event_id": "1b69418c46c4bd1bd31d681c",
+      "title": "Alan Shearer gives exciting Chelsea vs Aston Villa prediction as Nicolas Jackson point made",
+      "first_seen_at": "2026-12-20T12:11:34.561288+00:00",
+      "last_seen_at": "2026-12-20T12:13:35.640035+00:00",
+      "last_published_at": "2026-12-20T12:00:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "football.london"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "1b69418c46c4bd1bd31d681c",
+        "title": "Alan Shearer gives exciting Chelsea vs Aston Villa prediction as Nicolas Jackson point made",
+        "story_type": "opinion_analysis",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-20T12:00:00+00:00",
+        "best_summary": "Chelsea welcome Aston Villa to Stamford Bridge and pundits have had their say on the Premier League clash",
+        "representative_title": "Alan Shearer gives exciting Chelsea vs Aston Villa prediction as Nicolas Jackson point made",
+        "representative_url": "https://www.football.london/chelsea-fc/news/alan-shearer-gives-exciting-chelsea-35075529",
+        "representative_publisher": "football.london",
+        "representative_publisher_type": "established_domain",
+        "source_observations": [
+          {
+            "title": "Alan Shearer gives exciting Chelsea vs Aston Villa prediction as Nicolas Jackson point made",
+            "summary": "Chelsea welcome Aston Villa to Stamford Bridge and pundits have had their say on the Premier League clash",
+            "url": "https://www.football.london/chelsea-fc/news/alan-shearer-gives-exciting-chelsea-35075529",
+            "publisher_domain": "football.london",
+            "publisher_name_hint": "Football London Chelsea",
+            "source_feed": "Football London Chelsea",
+            "published": "2026-12-20T12:00:00+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "opinion_analysis",
+            "opponent_key": "aston_villa",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.football.london/chelsea-fc/news/alan-shearer-gives-exciting-chelsea-35075529"
+        ],
+        "publisher_domains": [
+          "football.london"
+        ],
+        "source_feeds": [
+          "Football London Chelsea"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "b5cf6b2bed3bcf1640335904": {
+      "event_id": "b5cf6b2bed3bcf1640335904",
+      "title": "Transfer news LIVE: Arsenal in new striker talks, Nusa twist; Man Utd boost; Chelsea, Liverpool latest",
+      "first_seen_at": "2026-12-20T12:13:35.640035+00:00",
+      "last_seen_at": "2026-12-20T12:13:35.640035+00:00",
+      "last_published_at": "2026-12-20T03:44:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "standard.co.uk"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "b5cf6b2bed3bcf1640335904",
+        "title": "Transfer news LIVE: Arsenal in new striker talks, Nusa twist; Man Utd boost; Chelsea, Liverpool latest",
+        "story_type": "transfer_rumour",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-20T03:44:00+00:00",
+        "best_summary": "Arsenal, Manchester United, Chelsea, Liverpool and Tottenham are all working to secure new signings ahead of the January transfer window. Arsenal are expected to launch a high-pro ...",
+        "representative_title": "Transfer news LIVE: Arsenal in new striker talks, Nusa twist; Man Utd boost; Chelsea, Liverpool latest",
+        "representative_url": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-nusa-watkins-balde-b1303142.html?page=9",
+        "representative_publisher": "standard.co.uk",
+        "representative_publisher_type": "established_domain",
+        "source_observations": [
+          {
+            "title": "Transfer news LIVE: Arsenal in new striker talks, Nusa twist; Man Utd boost; Chelsea, Liverpool latest",
+            "summary": "Arsenal, Manchester United, Chelsea, Liverpool and Tottenham are all working to secure new signings ahead of the January transfer window. Arsenal are expected to launch a high-pro ...",
+            "url": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-nusa-watkins-balde-b1303142.html?page=9",
+            "publisher_domain": "standard.co.uk",
+            "publisher_name_hint": "standard.co.uk",
+            "source_feed": "Bing News discovery: Chelsea transfer news",
+            "published": "2026-12-20T03:44:00+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "transfer_rumour",
+            "opponent_key": "arsenal",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-nusa-watkins-balde-b1303142.html?page=9"
+        ],
+        "publisher_domains": [
+          "standard.co.uk"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Chelsea transfer news"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "71912fd37823748e33f08234": {
+      "event_id": "71912fd37823748e33f08234",
+      "title": "Transfer news LIVE: Arsenal in new striker talks, Nusa twist; Man Utd boost; Chelsea, Liverpool latest",
+      "first_seen_at": "2026-12-20T12:13:35.640035+00:00",
+      "last_seen_at": "2026-12-20T12:13:35.640035+00:00",
+      "last_published_at": "2026-12-20T03:44:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "standard.co.uk"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "71912fd37823748e33f08234",
+        "title": "Transfer news LIVE: Arsenal in new striker talks, Nusa twist; Man Utd boost; Chelsea, Liverpool latest",
+        "story_type": "transfer_rumour",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-20T03:44:00+00:00",
+        "best_summary": "Arsenal, Manchester United, Chelsea, Liverpool and Tottenham are all working to secure new signings ahead of the January transfer window. Arsenal are expected to launch a high-pro ...",
+        "representative_title": "Transfer news LIVE: Arsenal in new striker talks, Nusa twist; Man Utd boost; Chelsea, Liverpool latest",
+        "representative_url": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-nusa-watkins-balde-b1303142.html?page=24",
+        "representative_publisher": "standard.co.uk",
+        "representative_publisher_type": "established_domain",
+        "source_observations": [
+          {
+            "title": "Transfer news LIVE: Arsenal in new striker talks, Nusa twist; Man Utd boost; Chelsea, Liverpool latest",
+            "summary": "Arsenal, Manchester United, Chelsea, Liverpool and Tottenham are all working to secure new signings ahead of the January transfer window. Arsenal are expected to launch a high-pro ...",
+            "url": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-nusa-watkins-balde-b1303142.html?page=24",
+            "publisher_domain": "standard.co.uk",
+            "publisher_name_hint": "standard.co.uk",
+            "source_feed": "Bing News discovery: Malo Gusto Chelsea",
+            "published": "2026-12-20T03:44:00+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "transfer_rumour",
+            "opponent_key": "arsenal",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-nusa-watkins-balde-b1303142.html?page=24"
+        ],
+        "publisher_domains": [
+          "standard.co.uk"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Malo Gusto Chelsea"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "8bf4dd71a627b593244d60a2": {
+      "event_id": "8bf4dd71a627b593244d60a2",
+      "title": "Chelsea duo at risk of suspension vs Aston Villa with Xabi Alonso stance revealed",
+      "first_seen_at": "2026-12-20T12:13:35.640035+00:00",
+      "last_seen_at": "2026-12-20T12:13:35.640035+00:00",
+      "last_published_at": "2026-12-20T03:59:00+00:00",
+      "last_observation_count": 4,
+      "publisher_domains": [
+        "dailymail.com",
+        "football.london",
+        "thefalse9.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "8bf4dd71a627b593244d60a2",
+        "title": "Chelsea duo at risk of suspension vs Aston Villa with Xabi Alonso stance revealed",
+        "story_type": "match_report",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-20T03:59:00+00:00",
+        "best_summary": "When Emi Martinez is in the goal by the Stamford Bridge away end, the Villa fans will likely give him hell for what he said about their city. But then they will know as well as anyone the risk of riling him up.",
+        "representative_title": "Chelsea duo at risk of suspension vs Aston Villa with Xabi Alonso stance revealed",
+        "representative_url": "https://www.football.london/chelsea-fc/news/chelsea-duo-risk-suspension-vs-35074848",
+        "representative_publisher": "football.london",
+        "representative_publisher_type": "established_domain",
+        "source_observations": [
+          {
+            "title": "The Emi Martinez Enigma: A pain, a wind-up, an uncomfortable team-mate... and why his Chelsea and Aston Villa managers have been happy to turn a blind eye to it all",
+            "summary": "When Emi Martinez is in the goal by the Stamford Bridge away end, the Villa fans will likely give him hell for what he said about their city. But then they will know as well as anyone the risk of ...",
+            "url": "https://www.dailymail.com/sport/football/article-16374409/Emi-Martinez-Chelsea-Villa-team-mates.html",
+            "publisher_domain": "dailymail.com",
+            "publisher_name_hint": "dailymail.com",
+            "source_feed": "Bing News discovery: Chelsea players interview",
+            "published": "2026-12-20T03:59:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "aston_villa",
+            "fixture_key": "",
+            "subject_key": ""
+          },
+          {
+            "title": "The Emi Martinez Enigma: A pain, a wind-up, an uncomfortable team-mate... and why his Chelsea and Aston Villa managers have been happy to turn a blind eye to it all",
+            "summary": "When Emi Martinez is in the goal by the Stamford Bridge away end, the Villa fans will likely give him hell for what he said about their city. But then they will know as well as anyone the risk of riling him up.",
+            "url": "https://www.dailymail.com/sport/football/article-16374409/Emi-Martinez-Chelsea-Villa-team-mates.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+            "publisher_domain": "dailymail.com",
+            "publisher_name_hint": "Daily Mail Football",
+            "source_feed": "Daily Mail Football",
+            "published": "2026-12-20T12:04:11+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "aston_villa",
+            "fixture_key": "",
+            "subject_key": ""
+          },
+          {
+            "title": "Chelsea duo at risk of suspension vs Aston Villa with Xabi Alonso stance revealed",
+            "summary": "Chelsea face Aston Villa on Monday evening with two of Xabi Alonso's star players dangerously close to a one-match suspension",
+            "url": "https://www.football.london/chelsea-fc/news/chelsea-duo-risk-suspension-vs-35074848",
+            "publisher_domain": "football.london",
+            "publisher_name_hint": "Football London Chelsea",
+            "source_feed": "Football London Chelsea",
+            "published": "2026-12-20T07:00:00+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "aston_villa",
+            "fixture_key": "",
+            "subject_key": ""
+          },
+          {
+            "title": "Chelsea vs Aston Villa Lineups and Team News: João Pedro Doubt, Goretzka Out",
+            "summary": "João Pedro is back in Chelsea training but Welbeck should start against Aston Villa on Monday. Villa are without Goretzka, Lindelöf and the ineligible Garnacho.",
+            "url": "https://thefalse9.com/2026/12/chelsea-vs-aston-villa-lineups-team-news-joao-pedro-goretzka-21-december.html",
+            "publisher_domain": "thefalse9.com",
+            "publisher_name_hint": "The False 9",
+            "source_feed": "The False 9",
+            "published": "2026-12-20T05:51:18+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "aston_villa",
+            "fixture_key": "",
+            "subject_key": "joão_pedro"
+          }
+        ],
+        "source_urls": [
+          "https://thefalse9.com/2026/12/chelsea-vs-aston-villa-lineups-team-news-joao-pedro-goretzka-21-december.html",
+          "https://www.dailymail.com/sport/football/article-16374409/Emi-Martinez-Chelsea-Villa-team-mates.html",
+          "https://www.dailymail.com/sport/football/article-16374409/Emi-Martinez-Chelsea-Villa-team-mates.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+          "https://www.football.london/chelsea-fc/news/chelsea-duo-risk-suspension-vs-35074848"
+        ],
+        "publisher_domains": [
+          "dailymail.com",
+          "football.london",
+          "thefalse9.com"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Chelsea players interview",
+          "Daily Mail Football",
+          "Football London Chelsea",
+          "The False 9"
+        ],
+        "publisher_count": 3,
+        "observation_count": 4,
+        "corroboration_status": "multiple_publishers_observed_independence_not_proven"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "b3e478f24edb8927cb4dcb36": {
+      "event_id": "b3e478f24edb8927cb4dcb36",
+      "title": "Chelsea scout €40m-rated Ligue 1 teenager alongside Barcelona and Real Madrid",
+      "first_seen_at": "2026-12-20T12:13:35.640035+00:00",
+      "last_seen_at": "2026-12-20T12:13:35.640035+00:00",
+      "last_published_at": "2026-12-20T11:47:01+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "caughtoffside.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "b3e478f24edb8927cb4dcb36",
+        "title": "Chelsea scout €40m-rated Ligue 1 teenager alongside Barcelona and Real Madrid",
+        "story_type": "match_report",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-20T11:47:01+00:00",
+        "best_summary": "Chelsea reportedly sent scouts to watch Paris FC midfielder Rudy Matondo against Paris Saint-Germain, with Barcelona and Real Madrid also keeping tabs on the 18-year-old. Fussball News reports that all three clubs watched the France Under-19 international at the Parc des Princes. Matondo came on at half-time with Paris FC already trailing 2-0, giving the […] The post Chelsea scout €40m-rated Ligue 1 teenager alongside Barcelona and Real Madrid appeared first on CaughtOffside .",
+        "representative_title": "Chelsea scout €40m-rated Ligue 1 teenager alongside Barcelona and Real Madrid",
+        "representative_url": "https://www.caughtoffside.com/2026/12/20/chelsea-scout-ligue-1-teenager-alongside-barcelona-real-madrid",
+        "representative_publisher": "caughtoffside.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Chelsea scout €40m-rated Ligue 1 teenager alongside Barcelona and Real Madrid",
+            "summary": "Chelsea reportedly sent scouts to watch Paris FC midfielder Rudy Matondo against Paris Saint-Germain, with Barcelona and Real Madrid also keeping tabs on the 18-year-old. Fussball News reports that all three clubs watched the France Under-19 international at the Parc des Princes. Matondo came on at half-time with Paris FC already trailing 2-0, giving the […] The post Chelsea scout €40m-rated Ligue 1 teenager alongside Barcelona and Real Madrid appeared first on CaughtOffside .",
+            "url": "https://www.caughtoffside.com/2026/12/20/chelsea-scout-ligue-1-teenager-alongside-barcelona-real-madrid",
+            "publisher_domain": "caughtoffside.com",
+            "publisher_name_hint": "CaughtOffside",
+            "source_feed": "CaughtOffside",
+            "published": "2026-12-20T11:47:01+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "barcelona",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.caughtoffside.com/2026/12/20/chelsea-scout-ligue-1-teenager-alongside-barcelona-real-madrid"
+        ],
+        "publisher_domains": [
+          "caughtoffside.com"
+        ],
+        "source_feeds": [
+          "CaughtOffside"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "8ed9593d5a329ec00c25eeea": {
+      "event_id": "8ed9593d5a329ec00c25eeea",
+      "title": "Lampard's best Chelsea goal - as voted for by you! | News | Official Site - Chelsea Football Club",
+      "first_seen_at": "2026-12-20T12:13:35.640035+00:00",
+      "last_seen_at": "2026-12-20T12:13:35.640035+00:00",
+      "last_published_at": "2026-12-20T12:00:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "chelseafc.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "8ed9593d5a329ec00c25eeea",
+        "title": "Lampard's best Chelsea goal - as voted for by you! | News | Official Site - Chelsea Football Club",
+        "story_type": "general_news",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-20T12:00:00+00:00",
+        "best_summary": "Lampard's best Chelsea goal - as voted for by you! | News | Official Site Chelsea Football Club",
+        "representative_title": "Lampard's best Chelsea goal - as voted for by you! | News | Official Site - Chelsea Football Club",
+        "representative_url": "https://www.chelseafc.com/en/news/article/lampards-best-chelsea-goal-as-voted-for-by-you",
+        "representative_publisher": "chelseafc.com",
+        "representative_publisher_type": "official_domain",
+        "source_observations": [
+          {
+            "title": "Lampard's best Chelsea goal - as voted for by you! | News | Official Site - Chelsea Football Club",
+            "summary": "Lampard's best Chelsea goal - as voted for by you! | News | Official Site Chelsea Football Club",
+            "url": "https://www.chelseafc.com/en/news/article/lampards-best-chelsea-goal-as-voted-for-by-you",
+            "publisher_domain": "chelseafc.com",
+            "publisher_name_hint": "Chelsea Football Club",
+            "source_feed": "Google News official-source discovery",
+            "published": "2026-12-20T12:00:00+00:00",
+            "publisher_type": "official_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "general_news",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "",
+            "discovery_timestamp_source": "Google News RSS; discovery only"
+          }
+        ],
+        "source_urls": [
+          "https://www.chelseafc.com/en/news/article/lampards-best-chelsea-goal-as-voted-for-by-you"
+        ],
+        "publisher_domains": [
+          "chelseafc.com"
+        ],
+        "source_feeds": [
+          "Google News official-source discovery"
         ],
         "publisher_count": 1,
         "observation_count": 1,
