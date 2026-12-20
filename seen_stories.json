@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-20T13:27:59.228627+00:00",
+  "updated_at": "2026-12-20T13:28:41.338778+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -326333,7 +326333,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "observed_not_processed",
+      "status": "rejected_quality_gate",
       "candidate_snapshot": {
         "event_id": "8ed9593d5a329ec00c25eeea",
         "title": "Lampard's best Chelsea goal - as voted for by you! | News | Official Site - Chelsea Football Club",
@@ -326376,12 +326376,14 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-20T13:28:41.338778+00:00",
+      "last_editorial_outcome": "rejected_quality_gate",
+      "last_processed_headline": "Lampard's best Chelsea goal - as voted for by you! | News | Official Site - Chelsea Football Club",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
-      "last_quality_failures": [],
+      "last_quality_failures": [
+        "substantive_article_body_minimum_400_words"
+      ],
       "force_evidence_refresh": false
     },
     "f5f5d65bc92f8ed342459340": {
