@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-20T06:28:58.977406+00:00",
+  "updated_at": "2026-12-20T06:29:29.681506+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -324008,7 +324008,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "4b83ec0bd5cda8dc8fdf2a88",
         "title": "Erin Cuthbert: Brighton win will be important at the end of the season | News | Official Site - Chelsea Football Club",
@@ -324057,7 +324057,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5992755849322121202",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/erin-cuthbert-says-brighton-victory.html",
+      "scheduled_for_utc": "2026-12-20T06:31:22Z",
+      "last_blogger_status_updated_at": "2026-12-20T06:29:29.681481+00:00"
     }
   }
 }
