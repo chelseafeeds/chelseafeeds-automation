@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-20T00:24:16.983805+00:00",
+  "updated_at": "2026-12-20T00:24:45.418165+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -321032,7 +321032,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "2482eb6aff0d95367f64cb05",
         "title": "Chelsea, Tottenham and Liverpool stars face suspension risk ahead of key fixtures",
@@ -321080,7 +321080,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5552981260405540936",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-face-suspension-risk-ahead-of.html",
+      "scheduled_for_utc": "2026-12-20T00:26:40Z",
+      "last_blogger_status_updated_at": "2026-12-20T00:24:45.418142+00:00"
     },
     "9606362f8d788d3b176cd853": {
       "event_id": "9606362f8d788d3b176cd853",
