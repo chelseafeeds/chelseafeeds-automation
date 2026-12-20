@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-20T15:33:16.969824+00:00",
+  "updated_at": "2026-12-20T15:33:43.143387+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -326670,7 +326670,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "6210d4c675feaea684f91dd6",
         "title": "Moises Caicedo's message to Chelsea fans ahead of final home game of 2026 | News | Official Site - Chelsea Football Club",
@@ -326719,7 +326719,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4134415773458618196",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/caicedo-reaches-out-to-fans-ahead-of.html",
+      "scheduled_for_utc": "2026-12-20T15:35:38Z",
+      "last_blogger_status_updated_at": "2026-12-20T15:33:43.143362+00:00"
     },
     "9b2ca05458b7230013e09383": {
       "event_id": "9b2ca05458b7230013e09383",
