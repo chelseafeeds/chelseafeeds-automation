@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-20T17:33:06.405975+00:00",
+  "updated_at": "2026-12-20T17:55:49.173804+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -327024,7 +327024,7 @@
         "football.london",
         "racingpost.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "571395da5f9ea6a3d62b8adc",
         "title": "Chelsea duo at risk of suspension vs Aston Villa with Xabi Alonso stance revealed",
@@ -327141,7 +327141,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1045663315853633033",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-face-suspension-headache-ahead.html",
+      "scheduled_for_utc": "2026-12-20T17:57:42Z",
+      "last_blogger_status_updated_at": "2026-12-20T17:55:49.173781+00:00"
     },
     "61255e16bcbb4cb05da1b0e7": {
       "event_id": "61255e16bcbb4cb05da1b0e7",
