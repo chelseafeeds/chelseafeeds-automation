@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-20T11:23:16.549118+00:00",
+  "updated_at": "2026-12-20T11:23:55.401911+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -325286,7 +325286,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "db3bc79c64a16ca0673e5fc9",
         "title": "Sonia Bompastor explains key second-half change in Chelsea win | News | Official Site - Chelsea Football Club",
@@ -325335,7 +325335,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6348887465026087752",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/bompastor-credits-halftime-tweak-for.html",
+      "scheduled_for_utc": "2026-12-20T11:25:49Z",
+      "last_blogger_status_updated_at": "2026-12-20T11:23:55.401891+00:00"
     },
     "d5f81ee74c1a3d61204e59fc": {
       "event_id": "d5f81ee74c1a3d61204e59fc",
