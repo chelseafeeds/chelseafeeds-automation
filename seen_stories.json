@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-20T01:12:57.068033+00:00",
+  "updated_at": "2026-12-20T01:13:37.515613+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -319838,7 +319838,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "317a4523aadd46bd6da68f0e",
         "title": "RB Leipzig ‘aware of Arsenal talks with Antonio Nusa’ amid Chelsea hijack fears",
@@ -319880,9 +319880,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-20T01:13:37.515613+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "RB Leipzig ‘aware of Arsenal talks with Antonio Nusa’ amid Chelsea hijack fears",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
