@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-20T22:13:36.450514+00:00",
+  "updated_at": "2026-12-20T22:14:07.598207+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -323871,7 +323871,7 @@
         "msn.com",
         "sports.yahoo.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "ecbcf5024c792e1dbbebfcc7",
         "title": "Chelsea vs Aston Villa prediction: Strike duo can net in high-scoring Stamford Bridge draw",
@@ -323919,7 +323919,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "772856214976272856",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-vs-aston-villa-prediction.html",
+      "scheduled_for_utc": "2026-12-20T22:16:00Z",
+      "last_blogger_status_updated_at": "2026-12-20T22:14:07.598187+00:00"
     },
     "6fd62b6765753fdc7778dfaf": {
       "event_id": "6fd62b6765753fdc7778dfaf",
