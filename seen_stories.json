@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-21T22:04:03.021427+00:00",
+  "updated_at": "2026-12-21T22:04:31.897265+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -330493,7 +330493,7 @@
       "publisher_domains": [
         "skysports.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "44dd3894d8865b4055c80eff",
         "title": "Chelsea could become Arsenal's closest Premier League title challengers, says Paul Merson",
@@ -330541,7 +330541,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3742287789345874026",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/merson-urges-chelsea-to-turn-upcoming.html",
+      "scheduled_for_utc": "2026-12-21T22:06:27Z",
+      "last_blogger_status_updated_at": "2026-12-21T22:04:31.897244+00:00"
     },
     "2215d1bdd274c1a7b5f39703": {
       "event_id": "2215d1bdd274c1a7b5f39703",
