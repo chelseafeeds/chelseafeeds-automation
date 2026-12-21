@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-21T18:44:25.113374+00:00",
+  "updated_at": "2026-12-21T18:44:57.501937+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -332875,7 +332875,7 @@
         "goal.com",
         "msn.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "393f756a4d491b042f592885",
         "title": "Never miss a moment with Chelsea",
@@ -332940,7 +332940,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "936053935300722285",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-details-james-hato-and-gittens.html",
+      "scheduled_for_utc": "2026-12-21T18:46:51Z",
+      "last_blogger_status_updated_at": "2026-12-21T18:44:57.501912+00:00"
     },
     "1532e1c6f772729196c89b87": {
       "event_id": "1532e1c6f772729196c89b87",
