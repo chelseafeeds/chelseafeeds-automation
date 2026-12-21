@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-21T14:08:37.621149+00:00",
+  "updated_at": "2026-12-21T14:09:04.426619+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -333335,7 +333335,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "b0440050ff6ec81ed5f05703",
         "title": "Veerle Buurman signs new Chelsea contract! | News | Official Site - Chelsea Football Club",
@@ -333384,7 +333384,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6261531812738722407",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-confirms-new-contract-for.html",
+      "scheduled_for_utc": "2026-12-21T14:10:59Z",
+      "last_blogger_status_updated_at": "2026-12-21T14:09:04.426598+00:00"
     },
     "bbe3afaa6dc3c39f49912706": {
       "event_id": "bbe3afaa6dc3c39f49912706",
