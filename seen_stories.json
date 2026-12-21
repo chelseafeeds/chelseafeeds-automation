@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-21T09:33:21.368088+00:00",
+  "updated_at": "2026-12-21T09:33:53.053888+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -329612,7 +329612,7 @@
         "telegraph.co.uk",
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "8df6426b734d8d6b9c527ac9",
         "title": "Alejandro Garnacho’s career in limbo as Chelsea boss Xabi Alonso makes January transfer decision over ex-Man Utd flop",
@@ -329868,7 +329868,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4521503162096748602",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-stalls-on-garnachos-loan-fate-as.html",
+      "scheduled_for_utc": "2026-12-21T09:35:45Z",
+      "last_blogger_status_updated_at": "2026-12-21T09:33:53.053869+00:00"
     },
     "98ab53975dff5f990440681a": {
       "event_id": "98ab53975dff5f990440681a",
