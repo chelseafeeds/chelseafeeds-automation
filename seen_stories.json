@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-21T21:13:28.484438+00:00",
+  "updated_at": "2026-12-21T21:14:13.513141+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -337361,7 +337361,7 @@
         "msn.com",
         "standard.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "rejected_quality_gate",
       "candidate_snapshot": {
         "event_id": "b80808300895e9687c5dbd91",
         "title": "Chelsea XI vs Aston Villa: Starting lineup, confirmed team news, injury latest for Premier League today",
@@ -337421,12 +337421,14 @@
         "observation_count": 2,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-21T21:14:13.513141+00:00",
+      "last_editorial_outcome": "rejected_quality_gate",
+      "last_processed_headline": "Chelsea XI vs Aston Villa: Starting lineup, confirmed team news, injury latest for Premier League today",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
-      "last_quality_failures": [],
+      "last_quality_failures": [
+        "title_present_and_reasonable"
+      ],
       "force_evidence_refresh": false
     },
     "09a16bc8fb71c88a2d8a4a0e": {
