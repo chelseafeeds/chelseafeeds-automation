@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-21T15:23:24.157976+00:00",
+  "updated_at": "2026-12-21T15:23:52.517628+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -333215,7 +333215,7 @@
       "publisher_domains": [
         "msn.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "de099f9fed63d92c26d6e794",
         "title": "Huge Chelsea injury boost! Xabi Alonso reveals when Reece James and Jorrel Hato will return to action as Blues skipper steps up recovery at Cobham",
@@ -333263,7 +333263,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8333028379002542606",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-says-james-and-hato-close-to.html",
+      "scheduled_for_utc": "2026-12-21T15:25:47Z",
+      "last_blogger_status_updated_at": "2026-12-21T15:23:52.517598+00:00"
     },
     "85aeed8299d15373fb28cdf3": {
       "event_id": "85aeed8299d15373fb28cdf3",
