@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-21T20:47:56.212681+00:00",
+  "updated_at": "2026-12-21T20:48:35.632689+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -338055,7 +338055,7 @@
         "thesun.co.uk",
         "tribuna.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "414cd38f058058789118f6fc",
         "title": "Xabi Alonso confirms Alejandro Garnacho stance as truth about Chelsea transfer agreement revealed",
@@ -338391,9 +338391,9 @@
         "observation_count": 18,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-21T20:48:35.632689+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Xabi Alonso confirms Alejandro Garnacho stance as truth about Chelsea transfer agreement revealed",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
