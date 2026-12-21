@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-21T09:08:37.985497+00:00",
+  "updated_at": "2026-12-21T09:32:45.323747+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -320488,7 +320488,7 @@
       "event_id": "8ceb095d8c4fd8ea17278c4d",
       "title": "Chelsea XI vs Aston Villa: Predicted lineup, confirmed team news, injury latest for Premier League today",
       "first_seen_at": "2026-12-19T14:18:18.600361+00:00",
-      "last_seen_at": "2026-12-21T09:07:58.586303+00:00",
+      "last_seen_at": "2026-12-21T09:32:45.323747+00:00",
       "last_published_at": "2026-12-21T00:42:11+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -323971,29 +323971,30 @@
     },
     "ecbcf5024c792e1dbbebfcc7": {
       "event_id": "ecbcf5024c792e1dbbebfcc7",
-      "title": "Chelsea v Aston Villa: Preview, expected line-ups, stats and where to watch",
+      "title": "Chelsea vs Aston Villa | Premier League predictions, preview and free bets",
       "first_seen_at": "2026-12-20T02:28:10.051772+00:00",
-      "last_seen_at": "2026-12-21T09:06:30.523780+00:00",
+      "last_seen_at": "2026-12-21T09:31:12.623511+00:00",
       "last_published_at": "2026-12-20T19:39:17+00:00",
-      "last_observation_count": 3,
+      "last_observation_count": 4,
       "publisher_domains": [
         "101greatgoals.com",
         "football365.com",
         "msn.com",
-        "sports.yahoo.com"
+        "sports.yahoo.com",
+        "thesun.co.uk"
       ],
       "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "ecbcf5024c792e1dbbebfcc7",
-        "title": "Chelsea v Aston Villa: Preview, expected line-ups, stats and where to watch",
+        "title": "Chelsea vs Aston Villa | Premier League predictions, preview and free bets",
         "story_type": "match_preview",
         "team_scope": "mens_first_team_or_club",
         "published": "2026-12-20T19:39:17+00:00",
-        "best_summary": "Villa head to Stamford Bridge on a long unbeaten run.",
-        "representative_title": "Chelsea v Aston Villa: Preview, expected line-ups, stats and where to watch",
-        "representative_url": "https://www.101greatgoals.com/match-previews/premier-league-matches/chelsea-v-aston-villa-preview-expected-line-ups-stats-and-where-to-watch",
-        "representative_publisher": "101greatgoals.com",
-        "representative_publisher_type": "other_direct_domain",
+        "best_summary": "CHELSEA host Aston Villa meet at Stamford Bridge on Monday, both looking for three points to take them closer to the top four. SunSport’s betting experts have previewed the game and selected the best betting tips, odds and exclusive sign-up bonuses from our leading bookmaker partners. New customers can claim some of the best football...",
+        "representative_title": "Chelsea vs Aston Villa | Premier League predictions, preview and free bets",
+        "representative_url": "https://www.thesun.co.uk/sport/41432324/chelsea-aston-villa-predictions-bets",
+        "representative_publisher": "thesun.co.uk",
+        "representative_publisher_type": "established_domain",
         "source_observations": [
           {
             "title": "Chelsea v Aston Villa: Preview, expected line-ups, stats and where to watch",
@@ -324009,20 +324010,72 @@
             "opponent_key": "aston_villa",
             "fixture_key": "",
             "subject_key": ""
+          },
+          {
+            "title": "Aston Villa predicted XI: Taylor Harwood-Bellis has a huge opportunity at Stamford Bridge",
+            "summary": "Dan Bardell assesses Unai Emery's selection decisions ahead of Aston Villa's trip to Chelsea, with Taylor Harwood-Bellis presented with a significant opportunity in central defence and Alysson pushing for a return to the starting XI.",
+            "url": "https://sports.yahoo.com/soccer/articles/aston-villa-predicted-xi-taylor-090345123.html",
+            "publisher_domain": "sports.yahoo.com",
+            "publisher_name_hint": "Roundtable Sports",
+            "source_feed": "Yahoo Sports",
+            "published": "2026-12-21T09:03:45+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_preview",
+            "opponent_key": "aston_villa",
+            "fixture_key": "",
+            "subject_key": ""
+          },
+          {
+            "title": "Chelsea vs. Aston Villa, Premier League: Preview, team news, how to watch",
+            "summary": "A bit of Monday Night Football at Stamford Bridge, for the final home game of 2026",
+            "url": "https://sports.yahoo.com/soccer/articles/chelsea-vs-aston-villa-premier-091114566.html",
+            "publisher_domain": "sports.yahoo.com",
+            "publisher_name_hint": "SB Nation",
+            "source_feed": "Yahoo Sports",
+            "published": "2026-12-21T09:11:14+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_preview",
+            "opponent_key": "aston_villa",
+            "fixture_key": "",
+            "subject_key": ""
+          },
+          {
+            "title": "Chelsea vs Aston Villa | Premier League predictions, preview and free bets",
+            "summary": "CHELSEA host Aston Villa meet at Stamford Bridge on Monday, both looking for three points to take them closer to the top four. SunSport’s betting experts have previewed the game and selected the best betting tips, odds and exclusive sign-up bonuses from our leading bookmaker partners. New customers can claim some of the best football...",
+            "url": "https://www.thesun.co.uk/sport/41432324/chelsea-aston-villa-predictions-bets",
+            "publisher_domain": "thesun.co.uk",
+            "publisher_name_hint": null,
+            "source_feed": "The Sun Football",
+            "published": "2026-12-21T09:27:56+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_preview",
+            "opponent_key": "aston_villa",
+            "fixture_key": "",
+            "subject_key": ""
           }
         ],
         "source_urls": [
-          "https://www.101greatgoals.com/match-previews/premier-league-matches/chelsea-v-aston-villa-preview-expected-line-ups-stats-and-where-to-watch"
+          "https://sports.yahoo.com/soccer/articles/aston-villa-predicted-xi-taylor-090345123.html",
+          "https://sports.yahoo.com/soccer/articles/chelsea-vs-aston-villa-premier-091114566.html",
+          "https://www.101greatgoals.com/match-previews/premier-league-matches/chelsea-v-aston-villa-preview-expected-line-ups-stats-and-where-to-watch",
+          "https://www.thesun.co.uk/sport/41432324/chelsea-aston-villa-predictions-bets"
         ],
         "publisher_domains": [
-          "101greatgoals.com"
+          "101greatgoals.com",
+          "sports.yahoo.com",
+          "thesun.co.uk"
         ],
         "source_feeds": [
-          "101 Great Goals"
+          "101 Great Goals",
+          "The Sun Football",
+          "Yahoo Sports"
         ],
-        "publisher_count": 1,
-        "observation_count": 1,
-        "corroboration_status": "single_publisher_observation"
+        "publisher_count": 3,
+        "observation_count": 4,
+        "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
       "last_processed_at": "2026-12-20T22:13:36.450514+00:00",
       "last_editorial_outcome": "draft_created_unpublished",
@@ -325237,7 +325290,7 @@
       "event_id": "4c73b234f81190cc4f3f741f",
       "title": "Chelsea agree deal before January transfer window as move confirmed",
       "first_seen_at": "2026-12-20T10:28:33.163388+00:00",
-      "last_seen_at": "2026-12-21T09:07:58.586303+00:00",
+      "last_seen_at": "2026-12-21T09:32:45.323747+00:00",
       "last_published_at": "2026-12-20T10:01:49+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -325487,7 +325540,7 @@
       "event_id": "db3bc79c64a16ca0673e5fc9",
       "title": "Sonia Bompastor explains key second-half change in Chelsea win | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-20T10:30:06.866163+00:00",
-      "last_seen_at": "2026-12-21T09:07:58.586303+00:00",
+      "last_seen_at": "2026-12-21T09:32:45.323747+00:00",
       "last_published_at": "2026-12-20T10:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -325673,7 +325726,7 @@
       "event_id": "d6d032d083e21092955c7b9d",
       "title": "Chelsea Star of the Match against Brighton revealed! | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-20T10:57:42.448347+00:00",
-      "last_seen_at": "2026-12-21T09:07:58.586303+00:00",
+      "last_seen_at": "2026-12-21T09:32:45.323747+00:00",
       "last_published_at": "2026-12-20T10:40:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -325860,7 +325913,7 @@
       "event_id": "ff712137e26217f059b5fc88",
       "title": "Chelsea Cobham Next Gen vs Leicester City U21: How to watch it live | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-20T11:22:43.420314+00:00",
-      "last_seen_at": "2026-12-21T09:07:58.586303+00:00",
+      "last_seen_at": "2026-12-21T09:32:45.323747+00:00",
       "last_published_at": "2026-12-20T11:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -326232,7 +326285,7 @@
       "event_id": "1b69418c46c4bd1bd31d681c",
       "title": "Alan Shearer gives exciting Chelsea vs Aston Villa prediction as Nicolas Jackson point made",
       "first_seen_at": "2026-12-20T12:11:34.561288+00:00",
-      "last_seen_at": "2026-12-21T09:07:58.586303+00:00",
+      "last_seen_at": "2026-12-21T09:32:45.323747+00:00",
       "last_published_at": "2026-12-20T12:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -326591,7 +326644,7 @@
       "event_id": "8ed9593d5a329ec00c25eeea",
       "title": "Lampard's best Chelsea goal - as voted for by you! | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-20T12:13:35.640035+00:00",
-      "last_seen_at": "2026-12-21T09:07:58.586303+00:00",
+      "last_seen_at": "2026-12-21T09:32:45.323747+00:00",
       "last_published_at": "2026-12-20T12:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -326837,7 +326890,7 @@
       "event_id": "6210d4c675feaea684f91dd6",
       "title": "Moises Caicedo's message to Chelsea fans ahead of final home game of 2026 | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-20T14:17:30.548714+00:00",
-      "last_seen_at": "2026-12-21T09:07:58.586303+00:00",
+      "last_seen_at": "2026-12-21T09:32:45.323747+00:00",
       "last_published_at": "2026-12-20T14:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -326903,7 +326956,7 @@
       "event_id": "9b2ca05458b7230013e09383",
       "title": "Manchester City thrash Everton to keep pressure on WSL leaders Chelsea",
       "first_seen_at": "2026-12-20T15:06:17.819028+00:00",
-      "last_seen_at": "2026-12-21T09:07:58.586303+00:00",
+      "last_seen_at": "2026-12-21T09:32:45.323747+00:00",
       "last_published_at": "2026-12-20T20:20:33+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -327025,7 +327078,7 @@
       "event_id": "3966555b972205a4601cdb61",
       "title": "Man City put five past Everton to keep pressure on leaders Chelsea",
       "first_seen_at": "2026-12-20T15:08:01.371723+00:00",
-      "last_seen_at": "2026-12-21T09:06:30.523780+00:00",
+      "last_seen_at": "2026-12-21T09:31:12.623511+00:00",
       "last_published_at": "2026-12-20T18:05:58+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -327646,7 +327699,7 @@
       "event_id": "2178678a137048e618cc2e39",
       "title": "Juventus response to Chelsea €100m Kenan Yildiz transfer plans revealed",
       "first_seen_at": "2026-12-20T17:56:10.888096+00:00",
-      "last_seen_at": "2026-12-21T09:06:30.523780+00:00",
+      "last_seen_at": "2026-12-21T09:31:12.623511+00:00",
       "last_published_at": "2026-12-20T17:47:12+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -327711,7 +327764,7 @@
       "event_id": "56286ab79ac2ad24f0ce6cb0",
       "title": "Cole Palmer’s ex stuns on night out in tiny mini dress with drink in hand while Chelsea ace in doghouse with current Wag",
       "first_seen_at": "2026-12-20T17:56:10.888096+00:00",
-      "last_seen_at": "2026-12-21T09:07:58.586303+00:00",
+      "last_seen_at": "2026-12-21T09:32:45.323747+00:00",
       "last_published_at": "2026-12-20T17:50:12+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -327852,7 +327905,7 @@
       "event_id": "8b714dab7a07d9018169e6ec",
       "title": "Chelsea boss Xabi Alonso’s daring Wag Nagore stuns in lingerie-inspired mini dress as fans say ‘magnifique’",
       "first_seen_at": "2026-12-20T18:46:36.230217+00:00",
-      "last_seen_at": "2026-12-21T09:07:58.586303+00:00",
+      "last_seen_at": "2026-12-21T09:32:45.323747+00:00",
       "last_published_at": "2026-12-20T18:28:02+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -328032,29 +328085,31 @@
     },
     "72a1cce53b7b88fca47d9473": {
       "event_id": "72a1cce53b7b88fca47d9473",
-      "title": "Chelsea vs Aston Villa: Premier League Preview, Gameweek 16, 2026",
+      "title": "Chelsea vs Aston Villa | Premier League predictions, preview and free bets",
       "first_seen_at": "2026-12-20T19:12:36.784172+00:00",
-      "last_seen_at": "2026-12-21T08:22:24.416724+00:00",
+      "last_seen_at": "2026-12-21T09:32:45.323747+00:00",
       "last_published_at": "2026-12-20T11:05:00+00:00",
-      "last_observation_count": 3,
+      "last_observation_count": 6,
       "publisher_domains": [
         "101greatgoals.com",
+        "msn.com",
         "sports.yahoo.com",
         "telecomasia.net",
+        "thesun.co.uk",
         "vavel.com"
       ],
       "status": "observed_not_processed",
       "candidate_snapshot": {
         "event_id": "72a1cce53b7b88fca47d9473",
-        "title": "Chelsea vs Aston Villa: Premier League Preview, Gameweek 16, 2026",
+        "title": "Chelsea vs Aston Villa | Premier League predictions, preview and free bets",
         "story_type": "match_preview",
         "team_scope": "mens_first_team_or_club",
         "published": "2026-12-20T11:05:00+00:00",
-        "best_summary": "Chelsea host Aston Villa at Stamford Bridge on Monday night, with one point separating the sides in the Premier League. Chelsea are eighth on 23 points after taking seven from nine in their last ...",
-        "representative_title": "Chelsea vs Aston Villa: Premier League Preview, Gameweek 16, 2026",
-        "representative_url": "https://www.vavel.com/en/football/2026/12/20/premier-league/1284687-chelsea-vs-aston-villa-premier-league-preview-gameweek-15-2026.html",
-        "representative_publisher": "vavel.com",
-        "representative_publisher_type": "other_direct_domain",
+        "best_summary": "CHELSEA host Aston Villa meet at Stamford Bridge on Monday, both looking for three points to take them closer to the top four. SunSport’s betting experts have previewed the game and selected the best betting tips, odds and exclusive sign-up bonuses from our leading bookmaker partners. New customers can claim some of the best football...",
+        "representative_title": "Chelsea vs Aston Villa | Premier League predictions, preview and free bets",
+        "representative_url": "https://www.thesun.co.uk/sport/41432324/chelsea-aston-villa-predictions-bets",
+        "representative_publisher": "thesun.co.uk",
+        "representative_publisher_type": "established_domain",
         "source_observations": [
           {
             "title": "Chelsea v Aston Villa: Preview, expected line-ups, stats and where to watch",
@@ -328072,14 +328127,59 @@
             "subject_key": ""
           },
           {
-            "title": "Chelsea vs Aston Villa – Match preview and team news",
-            "summary": "Chelsea host Aston Villa at Stamford Bridge on Monday night, with one point separating the sides in the Premier League. Chelsea are eighth on 23 points after taking seven from nine in their last ...",
-            "url": "https://sports.yahoo.com/soccer/articles/chelsea-vs-aston-villa-match-050000160.html",
-            "publisher_domain": "sports.yahoo.com",
-            "publisher_name_hint": "sports.yahoo.com",
+            "title": "Chelsea vs. Aston Villa, Premier League: Preview, team news, how to watch",
+            "summary": "A bit of Monday Night Football at Stamford Bridge, for the final home game of 2026 ...",
+            "url": "https://www.msn.com/en-us/news/other/chelsea-vs-aston-villa-premier-league-preview-team-news-how-to-watch/ar-AA2k2vEY",
+            "publisher_domain": "msn.com",
+            "publisher_name_hint": "msn.com",
             "source_feed": "Bing News discovery: \"Chelsea FC\" latest",
-            "published": "2026-12-20T22:00:00+00:00",
+            "published": "2026-12-21T01:11:14+00:00",
             "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_preview",
+            "opponent_key": "aston_villa",
+            "fixture_key": "",
+            "subject_key": ""
+          },
+          {
+            "title": "Aston Villa predicted XI: Taylor Harwood-Bellis has a huge opportunity at Stamford Bridge",
+            "summary": "Dan Bardell assesses Unai Emery's selection decisions ahead of Aston Villa's trip to Chelsea, with Taylor Harwood-Bellis presented with a significant opportunity in central defence and Alysson pushing for a return to the starting XI.",
+            "url": "https://sports.yahoo.com/soccer/articles/aston-villa-predicted-xi-taylor-090345123.html",
+            "publisher_domain": "sports.yahoo.com",
+            "publisher_name_hint": "Yahoo Sports",
+            "source_feed": "Yahoo Sports",
+            "published": "2026-12-21T09:03:45+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_preview",
+            "opponent_key": "aston_villa",
+            "fixture_key": "",
+            "subject_key": ""
+          },
+          {
+            "title": "Chelsea vs. Aston Villa, Premier League: Preview, team news, how to watch",
+            "summary": "A bit of Monday Night Football at Stamford Bridge, for the final home game of 2026",
+            "url": "https://sports.yahoo.com/soccer/articles/chelsea-vs-aston-villa-premier-091114566.html",
+            "publisher_domain": "sports.yahoo.com",
+            "publisher_name_hint": "Yahoo Sports",
+            "source_feed": "Yahoo Sports",
+            "published": "2026-12-21T09:11:14+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_preview",
+            "opponent_key": "aston_villa",
+            "fixture_key": "",
+            "subject_key": ""
+          },
+          {
+            "title": "Chelsea vs Aston Villa | Premier League predictions, preview and free bets",
+            "summary": "CHELSEA host Aston Villa meet at Stamford Bridge on Monday, both looking for three points to take them closer to the top four. SunSport’s betting experts have previewed the game and selected the best betting tips, odds and exclusive sign-up bonuses from our leading bookmaker partners. New customers can claim some of the best football...",
+            "url": "https://www.thesun.co.uk/sport/41432324/chelsea-aston-villa-predictions-bets",
+            "publisher_domain": "thesun.co.uk",
+            "publisher_name_hint": "The Sun Football",
+            "source_feed": "The Sun Football",
+            "published": "2026-12-21T09:27:56+00:00",
+            "publisher_type": "established_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "match_preview",
             "opponent_key": "aston_villa",
@@ -328103,22 +328203,29 @@
           }
         ],
         "source_urls": [
-          "https://sports.yahoo.com/soccer/articles/chelsea-vs-aston-villa-match-050000160.html",
+          "https://sports.yahoo.com/soccer/articles/aston-villa-predicted-xi-taylor-090345123.html",
+          "https://sports.yahoo.com/soccer/articles/chelsea-vs-aston-villa-premier-091114566.html",
           "https://www.101greatgoals.com/match-previews/premier-league-matches/chelsea-v-aston-villa-preview-expected-line-ups-stats-and-where-to-watch",
+          "https://www.msn.com/en-us/news/other/chelsea-vs-aston-villa-premier-league-preview-team-news-how-to-watch/ar-AA2k2vEY",
+          "https://www.thesun.co.uk/sport/41432324/chelsea-aston-villa-predictions-bets",
           "https://www.vavel.com/en/football/2026/12/20/premier-league/1284687-chelsea-vs-aston-villa-premier-league-preview-gameweek-15-2026.html"
         ],
         "publisher_domains": [
           "101greatgoals.com",
+          "msn.com",
           "sports.yahoo.com",
+          "thesun.co.uk",
           "vavel.com"
         ],
         "source_feeds": [
           "101 Great Goals",
           "Bing News discovery: \"Chelsea FC\" latest",
-          "Bing News discovery: Chelsea Premier League"
+          "Bing News discovery: Chelsea Premier League",
+          "The Sun Football",
+          "Yahoo Sports"
         ],
-        "publisher_count": 3,
-        "observation_count": 3,
+        "publisher_count": 5,
+        "observation_count": 6,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
       "last_processed_at": null,
@@ -328133,7 +328240,7 @@
       "event_id": "cb2b8de91eae6e7314aeb93a",
       "title": "Why Chelsea’s chances of January signings are dropping despite Blues wanting to strengthen two positions",
       "first_seen_at": "2026-12-20T20:06:06.518051+00:00",
-      "last_seen_at": "2026-12-21T09:06:30.523780+00:00",
+      "last_seen_at": "2026-12-21T09:31:12.623511+00:00",
       "last_published_at": "2026-12-20T20:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -328193,7 +328300,7 @@
       "event_id": "f0a83b1d88d9ac32f755b711",
       "title": "Alejandro Garnacho’s career in limbo as Chelsea boss Xabi Alonso makes January transfer decision over ex-Man Utd flop",
       "first_seen_at": "2026-12-20T20:07:29.833647+00:00",
-      "last_seen_at": "2026-12-21T09:06:30.523780+00:00",
+      "last_seen_at": "2026-12-21T09:31:12.623511+00:00",
       "last_published_at": "2026-12-20T12:04:11+00:00",
       "last_observation_count": 9,
       "publisher_domains": [
@@ -328389,7 +328496,7 @@
       "event_id": "9994d786604b19fa45197449",
       "title": "Team News: Chelsea vs. Aston Villa injury, suspension list, predicted XIs",
       "first_seen_at": "2026-12-20T20:33:03.036122+00:00",
-      "last_seen_at": "2026-12-21T09:07:58.586303+00:00",
+      "last_seen_at": "2026-12-21T09:32:45.323747+00:00",
       "last_published_at": "2026-12-20T12:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -328569,7 +328676,7 @@
       "event_id": "5e3046a3d4f45f67a7d795f7",
       "title": "Xabi Alonso issues Alejandro Garnacho transfer verdict amid Chelsea star’s loan struggles",
       "first_seen_at": "2026-12-20T22:36:27.340574+00:00",
-      "last_seen_at": "2026-12-21T09:07:58.586303+00:00",
+      "last_seen_at": "2026-12-21T09:32:45.323747+00:00",
       "last_published_at": "2026-12-20T22:30:28+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -328629,7 +328736,7 @@
       "event_id": "6cdf1c4fdefb6c30b9e1bbe0",
       "title": "Alonso issues Garnacho verdict amid Chelsea star’s loan struggles",
       "first_seen_at": "2026-12-20T22:37:47.819732+00:00",
-      "last_seen_at": "2026-12-21T09:07:58.586303+00:00",
+      "last_seen_at": "2026-12-21T09:32:45.323747+00:00",
       "last_published_at": "2026-12-20T14:31:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -328689,7 +328796,7 @@
       "event_id": "9ccd3a108609f48aa1e93a63",
       "title": "Alonso provides update on Reece James, Jamie Gittens and Jorrel Hato | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-20T22:37:47.819732+00:00",
-      "last_seen_at": "2026-12-21T09:07:58.586303+00:00",
+      "last_seen_at": "2026-12-21T09:32:45.323747+00:00",
       "last_published_at": "2026-12-20T22:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -329233,7 +329340,7 @@
       "event_id": "7822abeae1cde1c799e8142e",
       "title": "Chelsea, Villa and the sad case of Alejandro Garnacho",
       "first_seen_at": "2026-12-21T05:16:15.002343+00:00",
-      "last_seen_at": "2026-12-21T09:07:58.586303+00:00",
+      "last_seen_at": "2026-12-21T09:32:45.323747+00:00",
       "last_published_at": "2026-12-20T16:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -329298,7 +329405,7 @@
       "event_id": "8a00ffbced62cec62f1b6164",
       "title": "Romeo Lavia interview: Alonso’s demands, faith in Chelsea project, and focus on fitness",
       "first_seen_at": "2026-12-21T05:41:10.612068+00:00",
-      "last_seen_at": "2026-12-21T09:07:58.586303+00:00",
+      "last_seen_at": "2026-12-21T09:32:45.323747+00:00",
       "last_published_at": "2026-12-20T16:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -329423,7 +329530,7 @@
       "event_id": "b028ff3a669989db7e33bcd5",
       "title": "Acheampong on making his mark at Chelsea in programme exclusive | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-21T06:57:54.494775+00:00",
-      "last_seen_at": "2026-12-21T09:07:58.586303+00:00",
+      "last_seen_at": "2026-12-21T09:32:45.323747+00:00",
       "last_published_at": "2026-12-21T06:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -329489,9 +329596,9 @@
       "event_id": "8df6426b734d8d6b9c527ac9",
       "title": "Alejandro Garnacho’s career in limbo as Chelsea boss Xabi Alonso makes January transfer decision over ex-Man Utd flop",
       "first_seen_at": "2026-12-21T07:22:24.109187+00:00",
-      "last_seen_at": "2026-12-21T09:07:58.586303+00:00",
+      "last_seen_at": "2026-12-21T09:32:45.323747+00:00",
       "last_published_at": "2026-12-20T12:04:11+00:00",
-      "last_observation_count": 10,
+      "last_observation_count": 13,
       "publisher_domains": [
         "aol.co.uk",
         "bleachernation.com",
@@ -329502,6 +329609,7 @@
         "sports.yahoo.com",
         "standard.co.uk",
         "telecomasia.net",
+        "telegraph.co.uk",
         "thesun.co.uk"
       ],
       "status": "observed_not_processed",
@@ -329608,6 +329716,51 @@
             "subject_key": ""
           },
           {
+            "title": "Chelsea vs. Aston Villa Predictions: Blues Look to End Villains Unbeaten Streak",
+            "summary": "The last Premier League game before Christmas has all the ingredients to be a very entertaining affair.",
+            "url": "https://www.msn.com/en-us/news/other/chelsea-vs-aston-villa-predictions-blues-look-to-end-villains-unbeaten-streak/ar-AA2k0FNF",
+            "publisher_domain": "msn.com",
+            "publisher_name_hint": "msn.com",
+            "source_feed": "Bing News discovery: Chelsea Champions League",
+            "published": "2026-12-20T17:00:02+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "aston_villa",
+            "fixture_key": "",
+            "subject_key": ""
+          },
+          {
+            "title": "Xabi Alonso confirms Alejandro Garnacho stance as truth about Chelsea transfer agreement revealed",
+            "summary": "Alejandro Garnacho's future at Aston Villa is in doubt and Chelsea manager Xabi Alonso has spoken about what is next for the out-of-favour winger ...",
+            "url": "https://www.msn.com/en-gb/news/other/xabi-alonso-confirms-alejandro-garnacho-stance-as-truth-about-chelsea-transfer-agreement-revealed/ar-AA2k0Z5c",
+            "publisher_domain": "msn.com",
+            "publisher_name_hint": "msn.com",
+            "source_feed": "Bing News discovery: Chelsea transfer news",
+            "published": "2026-12-20T22:00:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "aston_villa",
+            "fixture_key": "",
+            "subject_key": "alejandro_garnacho"
+          },
+          {
+            "title": "Chelsea vs Aston Villa: Prediction and betting tips",
+            "summary": "Chelsea welcome Aston Villa to Stamford Bridge in the final Premier League game before Christmas, with the home side looking to extend their unbeaten streak to four, which would be their best run of ...",
+            "url": "https://sports.yahoo.com/betting/articles/chelsea-vs-aston-villa-prediction-080043728.html",
+            "publisher_domain": "sports.yahoo.com",
+            "publisher_name_hint": "sports.yahoo.com",
+            "source_feed": "Bing News discovery: Chelsea Premier League",
+            "published": "2026-12-20T23:59:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "aston_villa",
+            "fixture_key": "",
+            "subject_key": ""
+          },
+          {
             "title": "How to watch Chelsea vs Aston Villa: TV channel and live stream for Premier League today",
             "summary": "Resurgent Blues hoping to spread some festive cheer at Stamford Bridge",
             "url": "https://www.standard.co.uk/sport/football/chelsea-fc-vs-aston-villa-tv-channel-live-stream-premier-league-today-b1309692.html",
@@ -329638,6 +329791,21 @@
             "subject_key": ""
           },
           {
+            "title": "Chelsea vs Aston Villa predictions: Premier League bet builder, tips and odds",
+            "summary": "Dan Fitch’s Chelsea vs Aston Villa tips for the Premier League match at Stamford Bridge on Monday include for there to be plenty of goals Dan Fitch Senior Telegraph Media Group Betting Writer Show ...",
+            "url": "https://www.telegraph.co.uk/football/2026/12/21/chelsea-vs-aston-villa-prediction-tips",
+            "publisher_domain": "telegraph.co.uk",
+            "publisher_name_hint": "telegraph.co.uk",
+            "source_feed": "Bing News discovery: Chelsea Premier League",
+            "published": "2026-12-21T01:18:00+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "aston_villa",
+            "fixture_key": "",
+            "subject_key": ""
+          },
+          {
             "title": "Alejandro Garnacho’s career in limbo as Chelsea boss Xabi Alonso makes January transfer decision over ex-Man Utd flop",
             "summary": "ALEJANDRO GARNACHO’S career is in limbo again. The winger has made just seven appearances — and no starts — since joining Aston Villa on loan from Chelsea this summer. But Blues boss Xabi Alonso is in no hurry to cut short the deal or offer Garnacho a lifeline. Alonso said: “I haven’t spoken about that...",
             "url": "https://www.thesun.co.uk/sport/41464998/alejandro-garnachos-career-in-limbo",
@@ -329654,13 +329822,17 @@
           }
         ],
         "source_urls": [
+          "https://sports.yahoo.com/betting/articles/chelsea-vs-aston-villa-prediction-080043728.html",
           "https://www.bleachernation.com/how-to-watch/2026/12/20/where-to-watch-chelsea-fc-vs-aston-villa-tv-channel-start-time-and-live-stream-2",
           "https://www.dailymail.com/sport/football/article-16374409/Emi-Martinez-Chelsea-Villa-team-mates.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
           "https://www.football.london/chelsea-fc/news/joao-pedro-returns-maxence-lacroix-35076230",
           "https://www.football.london/chelsea-fc/transfer-news/xabi-alonso-confirms-alejandro-garnacho-35075206",
           "https://www.independent.co.uk/sport/football/chelsea-aston-villa-prediction-betting-tips-premier-league-odds-preview-team-news-lineups-b3104057.html",
+          "https://www.msn.com/en-gb/news/other/xabi-alonso-confirms-alejandro-garnacho-stance-as-truth-about-chelsea-transfer-agreement-revealed/ar-AA2k0Z5c",
+          "https://www.msn.com/en-us/news/other/chelsea-vs-aston-villa-predictions-blues-look-to-end-villains-unbeaten-streak/ar-AA2k0FNF",
           "https://www.standard.co.uk/sport/football/chelsea-fc-vs-aston-villa-tv-channel-live-stream-premier-league-today-b1309692.html",
           "https://www.telecomasia.net/blog/how-to-watch-chelsea-vs-aston-villa-match-premier-league-tv-channels-livestream-and-odds",
+          "https://www.telegraph.co.uk/football/2026/12/21/chelsea-vs-aston-villa-prediction-tips",
           "https://www.thesun.co.uk/sport/41464998/alejandro-garnachos-career-in-limbo"
         ],
         "publisher_domains": [
@@ -329668,21 +329840,26 @@
           "dailymail.com",
           "football.london",
           "independent.co.uk",
+          "msn.com",
+          "sports.yahoo.com",
           "standard.co.uk",
           "telecomasia.net",
+          "telegraph.co.uk",
           "thesun.co.uk"
         ],
         "source_feeds": [
           "Bing News discovery: \"Chelsea FC\" latest",
+          "Bing News discovery: Chelsea Champions League",
           "Bing News discovery: Chelsea Premier League",
+          "Bing News discovery: Chelsea transfer news",
           "Daily Mail Football",
           "Evening Standard Sport",
           "Football London Chelsea",
           "The Independent Football",
           "The Sun Football"
         ],
-        "publisher_count": 7,
-        "observation_count": 9,
+        "publisher_count": 10,
+        "observation_count": 13,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
       "last_processed_at": null,
@@ -329697,7 +329874,7 @@
       "event_id": "98ab53975dff5f990440681a",
       "title": "Chelsea Diary: Christmas at Chelsea! | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-21T07:22:24.109187+00:00",
-      "last_seen_at": "2026-12-21T09:07:58.586303+00:00",
+      "last_seen_at": "2026-12-21T09:32:45.323747+00:00",
       "last_published_at": "2026-12-21T08:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -329760,7 +329937,7 @@
       "event_id": "e76e12f7f16f4888d880b7e1",
       "title": "Report: Chelsea return to familiar target in search for centre-back experience",
       "first_seen_at": "2026-12-21T07:46:17.620420+00:00",
-      "last_seen_at": "2026-12-21T09:07:58.586303+00:00",
+      "last_seen_at": "2026-12-21T09:32:45.323747+00:00",
       "last_published_at": "2026-12-21T07:39:20+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -329820,8 +329997,8 @@
       "event_id": "930d42d0d4bd06c0c5d343a1",
       "title": "Transfer news LIVE: Arsenal make Nusa breakthrough; Man Utd eye huge deals; Yildiz to Chelsea; Liverpool latest",
       "first_seen_at": "2026-12-21T07:46:17.620420+00:00",
-      "last_seen_at": "2026-12-21T09:07:58.586303+00:00",
-      "last_published_at": "2026-12-21T08:25:01+00:00",
+      "last_seen_at": "2026-12-21T09:32:45.323747+00:00",
+      "last_published_at": "2026-12-21T09:08:45+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
         "standard.co.uk"
@@ -329832,7 +330009,7 @@
         "title": "Transfer news LIVE: Arsenal make Nusa breakthrough; Man Utd eye huge deals; Yildiz to Chelsea; Liverpool latest",
         "story_type": "transfer_rumour",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-21T08:25:01+00:00",
+        "published": "2026-12-21T09:08:45+00:00",
         "best_summary": "See the latest news, rumours and gossip before January window",
         "representative_title": "Transfer news LIVE: Arsenal make Nusa breakthrough; Man Utd eye huge deals; Yildiz to Chelsea; Liverpool latest",
         "representative_url": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-chelsea-man-utd-liverpool-nusa-yildiz-balde-b1303142.html",
@@ -329846,7 +330023,7 @@
             "publisher_domain": "standard.co.uk",
             "publisher_name_hint": "Evening Standard Sport",
             "source_feed": "Evening Standard Sport",
-            "published": "2026-12-21T08:25:01+00:00",
+            "published": "2026-12-21T09:08:45+00:00",
             "publisher_type": "established_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "transfer_rumour",
@@ -330180,7 +330357,7 @@
       "event_id": "205d90b3b406b467df7d1605",
       "title": "Merson: The next six games will decide Chelsea's season",
       "first_seen_at": "2026-12-21T08:21:03.643927+00:00",
-      "last_seen_at": "2026-12-21T09:06:30.523780+00:00",
+      "last_seen_at": "2026-12-21T09:31:12.623511+00:00",
       "last_published_at": "2026-12-21T08:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -330240,7 +330417,7 @@
       "event_id": "104e1bbe5ef2411bdbe54dca",
       "title": "Chelsea send scouts to watch midfielder making Ligue 1 breakthrough",
       "first_seen_at": "2026-12-21T08:21:03.643927+00:00",
-      "last_seen_at": "2026-12-21T09:06:30.523780+00:00",
+      "last_seen_at": "2026-12-21T09:31:12.623511+00:00",
       "last_published_at": "2026-12-21T08:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -330300,7 +330477,7 @@
       "event_id": "0164fc37d4454c3e6e006864",
       "title": "Merson: The next six games will decide Chelsea's season",
       "first_seen_at": "2026-12-21T08:21:03.643927+00:00",
-      "last_seen_at": "2026-12-21T09:06:30.523780+00:00",
+      "last_seen_at": "2026-12-21T09:31:12.623511+00:00",
       "last_published_at": "2026-12-21T08:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -330360,7 +330537,7 @@
       "event_id": "222a766bd6288f1c4f5d776c",
       "title": "Merson: The next six games will decide Chelsea's season",
       "first_seen_at": "2026-12-21T08:21:03.643927+00:00",
-      "last_seen_at": "2026-12-21T09:07:58.586303+00:00",
+      "last_seen_at": "2026-12-21T09:32:45.323747+00:00",
       "last_published_at": "2026-12-21T08:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -330676,7 +330853,7 @@
       "event_id": "44dd3894d8865b4055c80eff",
       "title": "Chelsea could become Arsenal's closest Premier League title challengers, says Paul Merson",
       "first_seen_at": "2026-12-21T08:22:24.416724+00:00",
-      "last_seen_at": "2026-12-21T09:07:58.586303+00:00",
+      "last_seen_at": "2026-12-21T09:32:45.323747+00:00",
       "last_published_at": "2026-12-20T22:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -330701,7 +330878,7 @@
             "url": "https://www.skysports.com/football/news/13623817/chelseas-could-become-arsenals-closest-premier-league-title-challengers-says-paul-merson",
             "publisher_domain": "skysports.com",
             "publisher_name_hint": "skysports.com",
-            "source_feed": "Bing News discovery: Chelsea Premier League",
+            "source_feed": "Bing News discovery: Chelsea fixtures results",
             "published": "2026-12-20T22:00:00+00:00",
             "publisher_type": "established_domain",
             "team_scope": "mens_first_team_or_club",
@@ -330718,7 +330895,7 @@
           "skysports.com"
         ],
         "source_feeds": [
-          "Bing News discovery: Chelsea Premier League"
+          "Bing News discovery: Chelsea fixtures results"
         ],
         "publisher_count": 1,
         "observation_count": 1,
@@ -330736,7 +330913,7 @@
       "event_id": "2215d1bdd274c1a7b5f39703",
       "title": "Gossip: Chelsea join race for Stones",
       "first_seen_at": "2026-12-21T08:22:24.416724+00:00",
-      "last_seen_at": "2026-12-21T09:07:58.586303+00:00",
+      "last_seen_at": "2026-12-21T09:32:45.323747+00:00",
       "last_published_at": "2026-12-20T23:59:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -330750,7 +330927,7 @@
         "story_type": "match_report",
         "team_scope": "mens_first_team_or_club",
         "published": "2026-12-20T23:59:00+00:00",
-        "best_summary": "[BBC] Roma want to sign Chelsea's English winger Jamie Gittens, 22, and Manchester City's Algeria full-back Rayan Ait-Nouri, 25, in January. (Tuttomercatoweb - in Italian) Want more transfer stories.",
+        "best_summary": "Roma want to sign Chelsea's English winger Jamie Gittens, 22, and Manchester City's Algeria full-back Rayan Ait-Nouri, 25, in January. (Tuttomercatoweb - in Italian) ...",
         "representative_title": "Gossip: Chelsea join race for Stones",
         "representative_url": "https://www.bbc.com/sport/football/articles/ckgeed89nxv9o",
         "representative_publisher": "bbc.com",
@@ -330770,38 +330947,20 @@
             "opponent_key": "manchester_city",
             "fixture_key": "",
             "subject_key": ""
-          },
-          {
-            "title": "Gossip: Roma want to sign Ait-Nouri",
-            "summary": "[BBC] Roma want to sign Chelsea's English winger Jamie Gittens, 22, and Manchester City's Algeria full-back Rayan Ait-Nouri, 25, in January. (Tuttomercatoweb - in Italian) Want more transfer stories.",
-            "url": "https://sports.yahoo.com/soccer/articles/gossip-roma-want-sign-ait-081152426.html",
-            "publisher_domain": "sports.yahoo.com",
-            "publisher_name_hint": "Yahoo Sports",
-            "source_feed": "Yahoo Sports",
-            "published": "2026-12-21T08:11:52+00:00",
-            "publisher_type": "other_direct_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "match_report",
-            "opponent_key": "manchester_city",
-            "fixture_key": "",
-            "subject_key": ""
           }
         ],
         "source_urls": [
-          "https://sports.yahoo.com/soccer/articles/gossip-roma-want-sign-ait-081152426.html",
           "https://www.bbc.com/sport/football/articles/ckgeed89nxv9o"
         ],
         "publisher_domains": [
-          "bbc.com",
-          "sports.yahoo.com"
+          "bbc.com"
         ],
         "source_feeds": [
-          "Bing News discovery: Chelsea transfer news",
-          "Yahoo Sports"
+          "Bing News discovery: Chelsea transfer news"
         ],
-        "publisher_count": 2,
-        "observation_count": 2,
-        "corroboration_status": "multiple_publishers_observed_independence_not_proven"
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
       },
       "last_processed_at": null,
       "last_editorial_outcome": null,
@@ -330815,7 +330974,7 @@
       "event_id": "202e9f0a7b7d9cc30d76ef9d",
       "title": "Sonia Bompastor explains half-time changes in Chelsea Women’s hard-fought Brighton win",
       "first_seen_at": "2026-12-21T08:22:24.416724+00:00",
-      "last_seen_at": "2026-12-21T09:07:58.586303+00:00",
+      "last_seen_at": "2026-12-21T09:32:45.323747+00:00",
       "last_published_at": "2026-12-21T08:09:52+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -330828,7 +330987,7 @@
         "story_type": "match_report",
         "team_scope": "chelsea_women",
         "published": "2026-12-21T00:09:00+00:00",
-        "best_summary": "It was hardly the most comfortable of afternoons for Chelsea Women as we wrapped up our 2026 calendar with a hard-fought 2-1 win over Brighton at Broadfield Stadium this past weekend. The hosts gave us plenty of trouble in the first half, with Olivia Garcia’s equaliser cancelling out Wieke Kaptein’s early opener. With Chelsea struggling […]",
+        "best_summary": "With Chelsea struggling to assert themselves against an adventurous Brighton side, Sonia Bompastor opted to replace Katie McCabe with Lola Brown at half-time. Fresh off scoring her first senior goal ...",
         "representative_title": "Sonia Bompastor explains half-time changes in Chelsea Women’s hard-fought Brighton win",
         "representative_url": "https://weaintgotnohistory.sbnation.com/chelsea-fc-women/174999/sonia-bompastor-explains-half-time-changes-in-chelsea-womens-hard-fought-brighton-win",
         "representative_publisher": "weaintgotnohistory.sbnation.com",
@@ -330848,21 +331007,6 @@
             "opponent_key": "",
             "fixture_key": "",
             "subject_key": ""
-          },
-          {
-            "title": "Sonia Bompastor explains half-time changes in Chelsea Women’s hard-fought Brighton win",
-            "summary": "It was hardly the most comfortable of afternoons for Chelsea Women as we wrapped up our 2026 calendar with a hard-fought 2-1 win over Brighton at Broadfield Stadium this past weekend. The hosts gave us plenty of trouble in the first half, with Olivia Garcia’s equaliser cancelling out Wieke Kaptein’s early opener. With Chelsea struggling […]",
-            "url": "https://weaintgotnohistory.sbnation.com/chelsea-fc-women/174999/sonia-bompastor-explains-half-time-changes-in-chelsea-womens-hard-fought-brighton-win",
-            "publisher_domain": "weaintgotnohistory.sbnation.com",
-            "publisher_name_hint": "We Ain't Got No History",
-            "source_feed": "We Ain't Got No History",
-            "published": "2026-12-21T08:09:52+00:00",
-            "publisher_type": "other_direct_domain",
-            "team_scope": "chelsea_women",
-            "story_type": "match_report",
-            "opponent_key": "",
-            "fixture_key": "",
-            "subject_key": "wieke_kaptein"
           }
         ],
         "source_urls": [
@@ -330872,11 +331016,10 @@
           "weaintgotnohistory.sbnation.com"
         ],
         "source_feeds": [
-          "Bing News discovery: \"Chelsea FC\" latest",
-          "We Ain't Got No History"
+          "Bing News discovery: \"Chelsea FC\" latest"
         ],
         "publisher_count": 1,
-        "observation_count": 2,
+        "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
       "last_processed_at": null,
@@ -330951,7 +331094,7 @@
       "event_id": "aefc10dba051c60a9585f7c2",
       "title": "Merson: The next six games will decide Chelsea's season",
       "first_seen_at": "2026-12-21T08:38:20.421195+00:00",
-      "last_seen_at": "2026-12-21T09:07:58.586303+00:00",
+      "last_seen_at": "2026-12-21T09:32:45.323747+00:00",
       "last_published_at": "2026-12-21T08:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -331150,8 +331293,8 @@
       "event_id": "7a5bbb378afd14d5f2c2dfd6",
       "title": "Transfer news LIVE: Arsenal make Nusa breakthrough; Man Utd eye huge deals; Yildiz to Chelsea; Liverpool latest",
       "first_seen_at": "2026-12-21T08:39:47.435239+00:00",
-      "last_seen_at": "2026-12-21T08:39:47.435239+00:00",
-      "last_published_at": "2026-12-21T00:25:00+00:00",
+      "last_seen_at": "2026-12-21T09:32:45.323747+00:00",
+      "last_published_at": "2026-12-21T01:08:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
         "standard.co.uk"
@@ -331162,7 +331305,7 @@
         "title": "Transfer news LIVE: Arsenal make Nusa breakthrough; Man Utd eye huge deals; Yildiz to Chelsea; Liverpool latest",
         "story_type": "transfer_rumour",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-21T00:25:00+00:00",
+        "published": "2026-12-21T01:08:00+00:00",
         "best_summary": "Follow the latest transfer news, rumours and gossip live below! Arsenal will look to “future-proof” their squad by signing a right-sided defender in January. That is according to The Athletic, who add ...",
         "representative_title": "Transfer news LIVE: Arsenal make Nusa breakthrough; Man Utd eye huge deals; Yildiz to Chelsea; Liverpool latest",
         "representative_url": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-chelsea-man-utd-liverpool-nusa-yildiz-balde-b1303142.html?page=24",
@@ -331176,7 +331319,7 @@
             "publisher_domain": "standard.co.uk",
             "publisher_name_hint": "standard.co.uk",
             "source_feed": "Bing News discovery: Chelsea transfer news",
-            "published": "2026-12-21T00:25:00+00:00",
+            "published": "2026-12-21T01:08:00+00:00",
             "publisher_type": "established_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "transfer_rumour",
@@ -331270,7 +331413,7 @@
       "event_id": "40667855fc64216f2a7ce8a8",
       "title": "Chelsea could become Arsenal's closest Premier League title challengers, says Paul Merson",
       "first_seen_at": "2026-12-21T09:07:58.586303+00:00",
-      "last_seen_at": "2026-12-21T09:07:58.586303+00:00",
+      "last_seen_at": "2026-12-21T09:32:45.323747+00:00",
       "last_published_at": "2026-12-20T22:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -331295,7 +331438,7 @@
             "url": "https://www.skysports.com/football/news/13623817/chelsea-could-become-arsenals-closest-premier-league-title-challengers-says-paul-merson",
             "publisher_domain": "skysports.com",
             "publisher_name_hint": "skysports.com",
-            "source_feed": "Bing News discovery: Chelsea fixtures results",
+            "source_feed": "Bing News discovery: Chelsea Premier League",
             "published": "2026-12-20T22:00:00+00:00",
             "publisher_type": "established_domain",
             "team_scope": "mens_first_team_or_club",
@@ -331312,7 +331455,7 @@
           "skysports.com"
         ],
         "source_feeds": [
-          "Bing News discovery: Chelsea fixtures results"
+          "Bing News discovery: Chelsea Premier League"
         ],
         "publisher_count": 1,
         "observation_count": 1,
@@ -331330,7 +331473,7 @@
       "event_id": "c47322df3fdab56727184f4d",
       "title": "Sonia Bompastor explains half-time changes in Chelsea Women’s hard-fought Brighton win",
       "first_seen_at": "2026-12-21T09:07:58.586303+00:00",
-      "last_seen_at": "2026-12-21T09:07:58.586303+00:00",
+      "last_seen_at": "2026-12-21T09:32:45.323747+00:00",
       "last_published_at": "2026-12-21T00:09:52+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
