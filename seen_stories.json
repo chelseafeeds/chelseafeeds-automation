@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-21T21:38:29.272394+00:00",
+  "updated_at": "2026-12-21T21:38:52.108804+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -337233,7 +337233,7 @@
         "weaintgotnohistory.sbnation.com",
         "yen.com.gh"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "e8ccbce03c281fd340ab5b79",
         "title": "Chelsea vs. Aston Villa, Premier League: Preview, team news, how to watch",
@@ -337369,7 +337369,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "623769810630495634",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-vs-aston-villa-palmer-omission.html",
+      "scheduled_for_utc": "2026-12-21T21:40:47Z",
+      "last_blogger_status_updated_at": "2026-12-21T21:38:52.108781+00:00"
     },
     "b80808300895e9687c5dbd91": {
       "event_id": "b80808300895e9687c5dbd91",
