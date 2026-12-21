@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-21T03:13:39.866953+00:00",
+  "updated_at": "2026-12-21T03:14:07.209129+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -324693,7 +324693,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "8c764f5bef090e2afdc5596b",
         "title": "Cole Palmer and Morgan Rogers handed crucial Chelsea boost as Xabi Alonso finally granted wish",
@@ -324741,7 +324741,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1821769286521490949",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/cole-palmer-and-morgan-rogers-handed.html",
+      "scheduled_for_utc": "2026-12-21T03:16:02Z",
+      "last_blogger_status_updated_at": "2026-12-21T03:14:07.209100+00:00"
     },
     "48bd4f31114fc6ae7c664373": {
       "event_id": "48bd4f31114fc6ae7c664373",
