@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-21T20:48:35.632689+00:00",
+  "updated_at": "2026-12-21T20:49:03.502477+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -338055,7 +338055,7 @@
         "thesun.co.uk",
         "tribuna.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "414cd38f058058789118f6fc",
         "title": "Xabi Alonso confirms Alejandro Garnacho stance as truth about Chelsea transfer agreement revealed",
@@ -338397,7 +338397,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7610162456510142365",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/palmer-dropped-and-garnachos-fate.html",
+      "scheduled_for_utc": "2026-12-21T20:50:58Z",
+      "last_blogger_status_updated_at": "2026-12-21T20:49:03.502451+00:00"
     },
     "a87062a9bc3a9ec718bf70b6": {
       "event_id": "a87062a9bc3a9ec718bf70b6",
