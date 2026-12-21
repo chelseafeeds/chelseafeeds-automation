@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-21T14:58:43.149486+00:00",
+  "updated_at": "2026-12-21T14:59:11.436955+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -333215,7 +333215,7 @@
         "msn.com",
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "0fbfd2de7f8f2276bad9b3ab",
         "title": "Chelsea XI vs Aston Villa: Predicted lineup, confirmed team news, injury latest for Premier League today",
@@ -333299,7 +333299,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8166882149250309681",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/joao-pedro-back-in-training-and-moises.html",
+      "scheduled_for_utc": "2026-12-21T15:01:06Z",
+      "last_blogger_status_updated_at": "2026-12-21T14:59:11.436933+00:00"
     },
     "de099f9fed63d92c26d6e794": {
       "event_id": "de099f9fed63d92c26d6e794",
