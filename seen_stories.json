@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-21T18:17:19.258709+00:00",
+  "updated_at": "2026-12-21T18:17:46.430725+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -336201,7 +336201,7 @@
         "thesun.co.uk",
         "weaintgotnohistory.sbnation.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "0c509a45b0888b5584fbe935",
         "title": "Chelsea vs Aston Villa | Premier League predictions, preview and free bets",
@@ -336369,7 +336369,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4548029965724387202",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-vs-aston-villa-preview-topfour.html",
+      "scheduled_for_utc": "2026-12-21T18:19:41Z",
+      "last_blogger_status_updated_at": "2026-12-21T18:17:46.430698+00:00"
     },
     "867062370c06c06dfe8db909": {
       "event_id": "867062370c06c06dfe8db909",
