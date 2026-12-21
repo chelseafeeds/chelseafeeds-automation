@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-21T10:48:44.105881+00:00",
+  "updated_at": "2026-12-21T10:49:08.403077+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -331325,7 +331325,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "e8b1668ed21375ac3c0dc847",
         "title": "Chelsea XI vs Aston Villa: Predicted lineup, confirmed team news, injury latest for Premier League today",
@@ -331373,7 +331373,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7113319884007027948",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/caicedo-fit-and-joao-pedro-update.html",
+      "scheduled_for_utc": "2026-12-21T10:51:03Z",
+      "last_blogger_status_updated_at": "2026-12-21T10:49:08.403050+00:00"
     },
     "40667855fc64216f2a7ce8a8": {
       "event_id": "40667855fc64216f2a7ce8a8",
