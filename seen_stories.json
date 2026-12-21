@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-21T22:28:29.571410+00:00",
+  "updated_at": "2026-12-21T22:52:54.790286+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -22882,7 +22882,7 @@
       "event_id": "64a0e9499a79e18d610953f0",
       "title": "Chelsea tickets and VIP hospitality for Premier League games at Stamford Bridge from just £155pp",
       "first_seen_at": "2026-11-18T15:06:01.202164+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T19:28:15+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -289988,7 +289988,7 @@
       "event_id": "eabc87670df3072f35af4af7",
       "title": "WSL latest: Buurman signs new deal at Chelsea",
       "first_seen_at": "2026-12-15T20:31:09.757736+00:00",
-      "last_seen_at": "2026-12-21T22:26:09.592150+00:00",
+      "last_seen_at": "2026-12-21T22:51:14.739391+00:00",
       "last_published_at": "2026-12-21T13:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -320505,12 +320505,13 @@
     },
     "8ceb095d8c4fd8ea17278c4d": {
       "event_id": "8ceb095d8c4fd8ea17278c4d",
-      "title": "Chelsea XI vs Aston Villa: Starting lineup and confirmed team news",
+      "title": "Chelsea XI vs Aston Villa: Starting lineup, confirmed team news, injury latest for Premier League today",
       "first_seen_at": "2026-12-19T14:18:18.600361+00:00",
-      "last_seen_at": "2026-12-21T22:03:19.780248+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T18:47:32+00:00",
       "last_observation_count": 3,
       "publisher_domains": [
+        "football.london",
         "msn.com",
         "sports.yahoo.com",
         "standard.co.uk"
@@ -320518,25 +320519,55 @@
       "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "8ceb095d8c4fd8ea17278c4d",
-        "title": "Chelsea XI vs Aston Villa: Starting lineup and confirmed team news",
+        "title": "Chelsea XI vs Aston Villa: Starting lineup, confirmed team news, injury latest for Premier League today",
         "story_type": "injury_update",
         "team_scope": "mens_first_team_or_club",
         "published": "2026-12-21T10:47:32+00:00",
         "best_summary": "Chelsea XI vs Aston Villa: Starting lineup, confirmed team news, injury latest for Premier League today - Joao Pedro update as Moises Caicedo declared fit for festive clash ...",
-        "representative_title": "Chelsea XI vs Aston Villa: Starting lineup and confirmed team news",
-        "representative_url": "https://www.msn.com/en-us/news/other/chelsea-xi-vs-aston-villa-predicted-lineup-and-confirmed-team-news/ar-AA2jLXpx",
-        "representative_publisher": "msn.com",
-        "representative_publisher_type": "other_direct_domain",
+        "representative_title": "Chelsea XI vs Aston Villa: Starting lineup, confirmed team news, injury latest for Premier League today",
+        "representative_url": "https://www.standard.co.uk/sport/football/chelsea-fc-xi-vs-aston-villa-starting-lineup-confirmed-team-news-injury-latest-premier-league-2026-today-b1309363.html",
+        "representative_publisher": "standard.co.uk",
+        "representative_publisher_type": "established_domain",
         "source_observations": [
+          {
+            "title": "Chelsea vs Aston Villa RECAP - Alysson double sinks Blues as Joao Pedro goal ruled out",
+            "summary": "Chelsea welcome Aston Villa to Stamford Bridge this evening with the Blues playing their final match at their home in 2026",
+            "url": "https://www.football.london/chelsea-fc/fixtures-results/chelsea-vs-aston-villa-live-35073168",
+            "publisher_domain": "football.london",
+            "publisher_name_hint": "Football London Chelsea",
+            "source_feed": "Football London Chelsea",
+            "published": "2026-12-21T22:23:50+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "injury_update",
+            "opponent_key": "aston_villa",
+            "fixture_key": "",
+            "subject_key": "joao_pedro"
+          },
           {
             "title": "Chelsea XI vs Aston Villa: Starting lineup and confirmed team news",
             "summary": "Chelsea XI vs Aston Villa: Starting lineup, confirmed team news, injury latest for Premier League today - Joao Pedro update as Moises Caicedo declared fit for festive clash ...",
             "url": "https://www.msn.com/en-us/news/other/chelsea-xi-vs-aston-villa-predicted-lineup-and-confirmed-team-news/ar-AA2jLXpx",
             "publisher_domain": "msn.com",
             "publisher_name_hint": "msn.com",
-            "source_feed": "Bing News discovery: Chelsea training press conference",
+            "source_feed": "Bing News discovery: Chelsea injury team news",
             "published": "2026-12-21T10:47:32+00:00",
             "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "injury_update",
+            "opponent_key": "aston_villa",
+            "fixture_key": "",
+            "subject_key": "joao_pedro"
+          },
+          {
+            "title": "Chelsea XI vs Aston Villa: Starting lineup, confirmed team news, injury latest for Premier League today",
+            "summary": "Joao Pedro update as Moises Caicedo declared fit for festive clash",
+            "url": "https://www.standard.co.uk/sport/football/chelsea-fc-xi-vs-aston-villa-starting-lineup-confirmed-team-news-injury-latest-premier-league-2026-today-b1309363.html",
+            "publisher_domain": "standard.co.uk",
+            "publisher_name_hint": "Evening Standard Sport",
+            "source_feed": "Evening Standard Sport",
+            "published": "2026-12-21T18:47:32+00:00",
+            "publisher_type": "established_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "injury_update",
             "opponent_key": "aston_villa",
@@ -320545,17 +320576,23 @@
           }
         ],
         "source_urls": [
-          "https://www.msn.com/en-us/news/other/chelsea-xi-vs-aston-villa-predicted-lineup-and-confirmed-team-news/ar-AA2jLXpx"
+          "https://www.football.london/chelsea-fc/fixtures-results/chelsea-vs-aston-villa-live-35073168",
+          "https://www.msn.com/en-us/news/other/chelsea-xi-vs-aston-villa-predicted-lineup-and-confirmed-team-news/ar-AA2jLXpx",
+          "https://www.standard.co.uk/sport/football/chelsea-fc-xi-vs-aston-villa-starting-lineup-confirmed-team-news-injury-latest-premier-league-2026-today-b1309363.html"
         ],
         "publisher_domains": [
-          "msn.com"
+          "football.london",
+          "msn.com",
+          "standard.co.uk"
         ],
         "source_feeds": [
-          "Bing News discovery: Chelsea training press conference"
+          "Bing News discovery: Chelsea injury team news",
+          "Evening Standard Sport",
+          "Football London Chelsea"
         ],
-        "publisher_count": 1,
-        "observation_count": 1,
-        "corroboration_status": "single_publisher_observation"
+        "publisher_count": 3,
+        "observation_count": 3,
+        "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
       "last_processed_at": "2026-12-19T20:23:44.012699+00:00",
       "last_editorial_outcome": "draft_created_unpublished",
@@ -325258,7 +325295,7 @@
       "event_id": "4c73b234f81190cc4f3f741f",
       "title": "Chelsea agree deal before January transfer window as move confirmed",
       "first_seen_at": "2026-12-20T10:28:33.163388+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T10:47:35+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -325448,7 +325485,7 @@
       "event_id": "3377be4d051d26024c48a0fa",
       "title": "Chelsea agree deal before January transfer window as move confirmed",
       "first_seen_at": "2026-12-20T10:30:06.866163+00:00",
-      "last_seen_at": "2026-12-21T22:03:19.780248+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T02:47:35+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -329170,7 +329207,7 @@
       "event_id": "7822abeae1cde1c799e8142e",
       "title": "Chelsea, Villa and the sad case of Alejandro Garnacho",
       "first_seen_at": "2026-12-21T05:16:15.002343+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T08:20:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -329195,7 +329232,7 @@
             "url": "https://www.nytimes.com/athletic/7870150/2026/12/21/alejandro-garnacho-villa-chelsea-transfer",
             "publisher_domain": "nytimes.com",
             "publisher_name_hint": "nytimes.com",
-            "source_feed": "Bing News discovery: Chelsea loanees",
+            "source_feed": "Bing News discovery: Chelsea transfer news",
             "published": "2026-12-21T08:20:00+00:00",
             "publisher_type": "established_domain",
             "team_scope": "mens_first_team_or_club",
@@ -329212,7 +329249,7 @@
           "nytimes.com"
         ],
         "source_feeds": [
-          "Bing News discovery: Chelsea loanees"
+          "Bing News discovery: Chelsea transfer news"
         ],
         "publisher_count": 1,
         "observation_count": 1,
@@ -329360,7 +329397,7 @@
       "event_id": "b028ff3a669989db7e33bcd5",
       "title": "Acheampong on making his mark at Chelsea in programme exclusive | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-21T06:57:54.494775+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T06:39:21+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -329426,7 +329463,7 @@
       "event_id": "8df6426b734d8d6b9c527ac9",
       "title": "The Emi Martinez Enigma: Football's ultimate wind-up merchant wears down team-mates with his silly antics - but here's why Chelsea are happy to turn a blind eye ahead of reunion with Aston Villa",
       "first_seen_at": "2026-12-21T07:22:24.109187+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T17:19:06+00:00",
       "last_observation_count": 15,
       "publisher_domains": [
@@ -329519,7 +329556,7 @@
       "event_id": "98ab53975dff5f990440681a",
       "title": "Chelsea Diary: Christmas at Chelsea! | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-21T07:22:24.109187+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T08:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -329642,7 +329679,7 @@
       "event_id": "930d42d0d4bd06c0c5d343a1",
       "title": "Transfer news LIVE: Arsenal make Nusa breakthrough; Man Utd eye huge deals; Yildiz to Chelsea; Richarlison latest",
       "first_seen_at": "2026-12-21T07:46:17.620420+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T21:54:47+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -330067,7 +330104,7 @@
       "event_id": "104e1bbe5ef2411bdbe54dca",
       "title": "Chelsea send scouts to watch midfielder making Ligue 1 breakthrough",
       "first_seen_at": "2026-12-21T08:21:03.643927+00:00",
-      "last_seen_at": "2026-12-21T22:26:09.592150+00:00",
+      "last_seen_at": "2026-12-21T22:51:14.739391+00:00",
       "last_published_at": "2026-12-21T08:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -330127,7 +330164,7 @@
       "event_id": "0164fc37d4454c3e6e006864",
       "title": "Merson: Chelsea could become Arsenal's closest challengers",
       "first_seen_at": "2026-12-21T08:21:03.643927+00:00",
-      "last_seen_at": "2026-12-21T22:26:09.592150+00:00",
+      "last_seen_at": "2026-12-21T22:51:14.739391+00:00",
       "last_published_at": "2026-12-21T08:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -330487,7 +330524,7 @@
       "event_id": "44dd3894d8865b4055c80eff",
       "title": "Chelsea could become Arsenal's closest Premier League title challengers, says Paul Merson",
       "first_seen_at": "2026-12-21T08:22:24.416724+00:00",
-      "last_seen_at": "2026-12-21T22:03:19.780248+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T10:32:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -330512,7 +330549,7 @@
             "url": "https://www.skysports.com/football/news/13623817/chelseas-could-become-arsenals-closest-premier-league-title-challengers-says-paul-merson",
             "publisher_domain": "skysports.com",
             "publisher_name_hint": "skysports.com",
-            "source_feed": "Bing News discovery: Chelsea Premier League",
+            "source_feed": "Bing News discovery: Chelsea fixtures results",
             "published": "2026-12-21T10:32:00+00:00",
             "publisher_type": "established_domain",
             "team_scope": "mens_first_team_or_club",
@@ -330529,7 +330566,7 @@
           "skysports.com"
         ],
         "source_feeds": [
-          "Bing News discovery: Chelsea Premier League"
+          "Bing News discovery: Chelsea fixtures results"
         ],
         "publisher_count": 1,
         "observation_count": 1,
@@ -330613,7 +330650,7 @@
       "event_id": "202e9f0a7b7d9cc30d76ef9d",
       "title": "Sonia Bompastor explains half-time changes in Chelsea Women’s hard-fought Brighton win",
       "first_seen_at": "2026-12-21T08:22:24.416724+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T08:09:52+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -330638,7 +330675,7 @@
             "url": "https://weaintgotnohistory.sbnation.com/chelsea-fc-women/174999/sonia-bompastor-explains-half-time-changes-in-chelsea-womens-hard-fought-brighton-win",
             "publisher_domain": "weaintgotnohistory.sbnation.com",
             "publisher_name_hint": "weaintgotnohistory.sbnation.com",
-            "source_feed": "Bing News discovery: Chelsea Women Champions League",
+            "source_feed": "Bing News discovery: \"Chelsea FC\" latest",
             "published": "2026-12-21T00:09:00+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "chelsea_women",
@@ -330670,7 +330707,7 @@
           "weaintgotnohistory.sbnation.com"
         ],
         "source_feeds": [
-          "Bing News discovery: Chelsea Women Champions League",
+          "Bing News discovery: \"Chelsea FC\" latest",
           "We Ain't Got No History"
         ],
         "publisher_count": 1,
@@ -330689,7 +330726,7 @@
       "event_id": "2b4b9dc1939ccccf4c641885",
       "title": "Moisés Caicedo wants one last big night at Stamford Bridge in 2026",
       "first_seen_at": "2026-12-21T08:22:24.416724+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T08:10:11+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -331133,7 +331170,7 @@
       "event_id": "c47322df3fdab56727184f4d",
       "title": "Sonia Bompastor explains half-time changes in Chelsea Women’s hard-fought Brighton win",
       "first_seen_at": "2026-12-21T09:07:58.586303+00:00",
-      "last_seen_at": "2026-12-21T22:03:19.780248+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T00:09:52+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -331373,7 +331410,7 @@
       "event_id": "f60731e8439630aed0838e24",
       "title": "Chelsea stance on terminating Alejandro Garnacho's Aston Villa loan revealed",
       "first_seen_at": "2026-12-21T10:46:11.962495+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T10:32:18+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -331385,28 +331422,13 @@
         "title": "Chelsea stance on terminating Alejandro Garnacho's Aston Villa loan revealed",
         "story_type": "transfer_rumour",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-21T02:32:00+00:00",
+        "published": "2026-12-21T10:32:18+00:00",
         "best_summary": "Xabi Alonso has confirmed there have been no talks between Chelsea and Aston Villa about terminating Alejandro Garnacho's loan deal, with the Argentine winger's £42.5million permanent transfer now in doubt after playing just 34 Premier League minutes under Unai Emery",
         "representative_title": "Chelsea stance on terminating Alejandro Garnacho's Aston Villa loan revealed",
         "representative_url": "https://www.mirror.co.uk/sport/football/news/chelsea-stance-terminating-alejandro-garnachos-37998875",
         "representative_publisher": "mirror.co.uk",
         "representative_publisher_type": "established_domain",
         "source_observations": [
-          {
-            "title": "Chelsea stance on terminating Alejandro Garnacho's Aston Villa loan revealed",
-            "summary": "Xabi Alonso has confirmed there have been no talks between Chelsea and Aston Villa about terminating Alejandro Garnacho's loan deal, with the Argentine winger's £42.5million permanent transfer now in ...",
-            "url": "https://www.mirror.co.uk/sport/football/news/chelsea-stance-terminating-alejandro-garnachos-37998875",
-            "publisher_domain": "mirror.co.uk",
-            "publisher_name_hint": "mirror.co.uk",
-            "source_feed": "Bing News discovery: Chelsea contract news",
-            "published": "2026-12-21T02:32:00+00:00",
-            "publisher_type": "established_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "transfer_rumour",
-            "opponent_key": "aston_villa",
-            "fixture_key": "",
-            "subject_key": "alejandro_garnacho"
-          },
           {
             "title": "Chelsea stance on terminating Alejandro Garnacho's Aston Villa loan revealed",
             "summary": "Xabi Alonso has confirmed there have been no talks between Chelsea and Aston Villa about terminating Alejandro Garnacho's loan deal, with the Argentine winger's £42.5million permanent transfer now in doubt after playing just 34 Premier League minutes under Unai Emery",
@@ -331430,11 +331452,10 @@
           "mirror.co.uk"
         ],
         "source_feeds": [
-          "Bing News discovery: Chelsea contract news",
           "The Mirror Football"
         ],
         "publisher_count": 1,
-        "observation_count": 2,
+        "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
       "last_processed_at": null,
@@ -331449,7 +331470,7 @@
       "event_id": "ab80eb60a2f65e6d6c2c3eb9",
       "title": "Chelsea vs. Aston Villa Predicted Lineups: Alonso Faces Pedro Dilemma",
       "first_seen_at": "2026-12-21T10:48:05.709819+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T02:05:30+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -331569,7 +331590,7 @@
       "event_id": "62551f56159dd41ad0ebcff6",
       "title": "Transfer news LIVE: Arsenal make Nusa breakthrough; Man Utd eye huge deals; Yildiz to Chelsea; Richarlison latest",
       "first_seen_at": "2026-12-21T11:12:43.657938+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T13:54:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -331629,7 +331650,7 @@
       "event_id": "f8c8b72fee963faf80b06543",
       "title": "Xabi Alonso on Chelsea's set-piece progress | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-21T11:12:43.657938+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T11:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -331875,7 +331896,7 @@
       "event_id": "30cb9bd2bcf017c1af504750",
       "title": "Chelsea exploring possible re-signing of Sam Kerr from Gotham FC in January",
       "first_seen_at": "2026-12-21T12:02:49.587701+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T13:21:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -332376,7 +332397,7 @@
       "event_id": "85ae5482660cb2458fc3ac09",
       "title": "Chelsea plot sensational January return for club legend Sam Kerr to boost Champions League bid",
       "first_seen_at": "2026-12-21T12:28:13.479324+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T04:00:53+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -332972,7 +332993,7 @@
       "event_id": "1532e1c6f772729196c89b87",
       "title": "Chelsea considering re-signing Sam Kerr from Gotham FC in January",
       "first_seen_at": "2026-12-21T13:41:17.762670+00:00",
-      "last_seen_at": "2026-12-21T22:26:09.592150+00:00",
+      "last_seen_at": "2026-12-21T22:51:14.739391+00:00",
       "last_published_at": "2026-12-21T13:27:17+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -333107,7 +333128,7 @@
       "event_id": "0fbfd2de7f8f2276bad9b3ab",
       "title": "Chelsea XI vs Aston Villa: Starting lineup, confirmed team news, injury latest for Premier League today",
       "first_seen_at": "2026-12-21T13:43:28.243109+00:00",
-      "last_seen_at": "2026-12-21T22:26:09.592150+00:00",
+      "last_seen_at": "2026-12-21T22:51:14.739391+00:00",
       "last_published_at": "2026-12-21T18:47:32+00:00",
       "last_observation_count": 3,
       "publisher_domains": [
@@ -333132,13 +333153,13 @@
         "representative_publisher_type": "established_domain",
         "source_observations": [
           {
-            "title": "Chelsea vs Aston Villa LIVE - Alysson nets double, Gomes sent off, Joao Pedro goal ruled out",
+            "title": "Chelsea vs Aston Villa RECAP - Alysson double sinks Blues as Joao Pedro goal ruled out",
             "summary": "Chelsea welcome Aston Villa to Stamford Bridge this evening with the Blues playing their final match at their home in 2026",
             "url": "https://www.football.london/chelsea-fc/fixtures-results/chelsea-vs-aston-villa-live-35073168",
             "publisher_domain": "football.london",
             "publisher_name_hint": null,
             "source_feed": "Football London Chelsea",
-            "published": "2026-12-21T21:34:22+00:00",
+            "published": "2026-12-21T22:23:50+00:00",
             "publisher_type": "established_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "injury_update",
@@ -333260,7 +333281,7 @@
       "event_id": "85aeed8299d15373fb28cdf3",
       "title": "Aston Villa starting lineup vs. Chelsea: Confirmed XI, team news",
       "first_seen_at": "2026-12-21T13:43:28.243109+00:00",
-      "last_seen_at": "2026-12-21T22:03:19.780248+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T10:58:21+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -333320,7 +333341,7 @@
       "event_id": "b0440050ff6ec81ed5f05703",
       "title": "Veerle Buurman signs new Chelsea contract! | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-21T13:43:28.243109+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T13:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -333446,7 +333467,7 @@
       "event_id": "32ddcaf1f3b9f1c08c188ec9",
       "title": "Chelsea target dominates aerial duels in another impressive performance",
       "first_seen_at": "2026-12-21T14:06:11.546872+00:00",
-      "last_seen_at": "2026-12-21T22:26:09.592150+00:00",
+      "last_seen_at": "2026-12-21T22:51:14.739391+00:00",
       "last_published_at": "2026-12-21T14:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -333506,7 +333527,7 @@
       "event_id": "5790fe68c73c76daeee2b64a",
       "title": "Huge Chelsea injury boost! Xabi Alonso reveals when Reece James and Jorrel Hato will return to action as Blues skipper steps up recovery at Cobham",
       "first_seen_at": "2026-12-21T14:07:56.928371+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T04:55:28+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -334046,7 +334067,7 @@
       "event_id": "076b3595e07656cf56cc99b0",
       "title": "Chelsea vs Aston Villa: Get £20 in free bets, plus 7/4 Palmer, Rogers and Jackson odds boost with Tote",
       "first_seen_at": "2026-12-21T14:56:27.307289+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T14:34:37+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -334346,7 +334367,7 @@
       "event_id": "a8d3d70e9fdd0228952d5bba",
       "title": "Chelsea’s £65m summer transfer proving Cole Palmer right ahead of reunion",
       "first_seen_at": "2026-12-21T14:58:02.969373+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T14:23:33+00:00",
       "last_observation_count": 4,
       "publisher_domains": [
@@ -334426,7 +334447,7 @@
       "event_id": "576ce9329199c1a467f331df",
       "title": "Matt Law makes huge prediction about Chelsea team to face Aston Villa",
       "first_seen_at": "2026-12-21T15:21:15.739137+00:00",
-      "last_seen_at": "2026-12-21T22:26:09.592150+00:00",
+      "last_seen_at": "2026-12-21T22:51:14.739391+00:00",
       "last_published_at": "2026-12-21T15:18:14+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -334750,7 +334771,7 @@
       "event_id": "9287a849dfcb9f2a21b19c50",
       "title": "Romeo Lavia responds to Liverpool fans over Chelsea transfer decision",
       "first_seen_at": "2026-12-21T15:46:11.380123+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T15:25:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -334930,7 +334951,7 @@
       "event_id": "4e5c387c7c6e718bcc0a57a3",
       "title": "Pundit claims Chelsea miss attacker’s movement – and one star in particular has suffered",
       "first_seen_at": "2026-12-21T16:11:37.955366+00:00",
-      "last_seen_at": "2026-12-21T22:26:09.592150+00:00",
+      "last_seen_at": "2026-12-21T22:51:14.739391+00:00",
       "last_published_at": "2026-12-21T16:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -335065,7 +335086,7 @@
       "event_id": "e4f3ea0ea863910fcac00179",
       "title": "Aston Villa reach final decision on signing Alejandro Garnacho from Chelsea",
       "first_seen_at": "2026-12-21T16:36:09.502240+00:00",
-      "last_seen_at": "2026-12-21T22:26:09.592150+00:00",
+      "last_seen_at": "2026-12-21T22:51:14.739391+00:00",
       "last_published_at": "2026-12-21T16:13:45+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -335793,7 +335814,7 @@
       "event_id": "9b60017391e9558088d245eb",
       "title": "WNL Cup report: Bridgwater United Women 0-4 Chelsea Women's Under-18s | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-21T16:37:36.752159+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T17:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -335859,7 +335880,7 @@
       "event_id": "744cbbf676d23b3377b2224c",
       "title": "Alejandro Garnacho: From the next Cristiano Ronaldo to Aston Villa and Chelsea reject",
       "first_seen_at": "2026-12-21T17:01:14.467629+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T16:45:16+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -335979,7 +336000,7 @@
       "event_id": "1278b8b8f29acf8ef04a903c",
       "title": "Joao Pedro returns, Maxence Lacroix decision made - Predicted Chelsea XI vs Aston Villa",
       "first_seen_at": "2026-12-21T17:27:52.311795+00:00",
-      "last_seen_at": "2026-12-21T22:26:09.592150+00:00",
+      "last_seen_at": "2026-12-21T22:51:14.739391+00:00",
       "last_published_at": "2026-12-21T07:00:00+00:00",
       "last_observation_count": 23,
       "publisher_domains": [
@@ -336205,7 +336226,7 @@
       "event_id": "867062370c06c06dfe8db909",
       "title": "Arsenal, Chelsea and Tottenham join €40m-plus battle for one of Europe’s emerging strikers",
       "first_seen_at": "2026-12-21T18:14:13.369788+00:00",
-      "last_seen_at": "2026-12-21T22:01:36.593960+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T18:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -336229,7 +336250,7 @@
             "summary": "Arsenal, Chelsea and Tottenham Hotspur have been alerted to Bayern Munich’s growing interest in Club Brugge striker Nicolo Tresoldi, as the German giants step up efforts to secure the highly-rated youngster ahead of the January transfer window. The 22-year-old has attracted considerable attention following his impressive development in Belgium, and Bayern are now considering him […] The post Arsenal, Chelsea and Tottenham join €40m-plus battle for one of Europe’s emerging strikers appeared first",
             "url": "https://www.caughtoffside.com/2026/12/21/arsenal-chelsea-and-tottenham-join-e40m-plus-battle-for-one-of-europes-emerging-strikers",
             "publisher_domain": "caughtoffside.com",
-            "publisher_name_hint": null,
+            "publisher_name_hint": "CaughtOffside",
             "source_feed": "CaughtOffside",
             "published": "2026-12-21T18:00:00+00:00",
             "publisher_type": "other_direct_domain",
@@ -336265,7 +336286,7 @@
       "event_id": "6d3de98afaa7fc5e2b9da953",
       "title": "How Pedro Neto became Chelsea’s most important player under Xabi Alonso",
       "first_seen_at": "2026-12-21T18:14:13.369788+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T18:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -336325,7 +336346,7 @@
       "event_id": "7c82d21c15f3e57da7f436fb",
       "title": "Man Utd transfer news: Mauricio Pochettino told to hijack £100m Chelsea deal for perfect star",
       "first_seen_at": "2026-12-21T18:16:38.290843+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T07:42:56+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -336350,7 +336371,7 @@
             "url": "https://www.msn.com/en-us/news/other/man-utd-transfer-news-mauricio-pochettino-told-to-hijack-100m-chelsea-deal-for-perfect-star/ar-AA2k3S3m",
             "publisher_domain": "msn.com",
             "publisher_name_hint": "msn.com",
-            "source_feed": "Bing News discovery: \"Chelsea FC\" latest",
+            "source_feed": "Bing News discovery: Chelsea transfer news",
             "published": "2026-12-21T07:42:56+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
@@ -336367,7 +336388,7 @@
           "msn.com"
         ],
         "source_feeds": [
-          "Bing News discovery: \"Chelsea FC\" latest"
+          "Bing News discovery: Chelsea transfer news"
         ],
         "publisher_count": 1,
         "observation_count": 1,
@@ -336445,7 +336466,7 @@
       "event_id": "df4c8bbf09fdba51d3190d49",
       "title": "How to watch Chelsea vs. Aston Villa: Premier League live stream, TV channel, start time",
       "first_seen_at": "2026-12-21T19:08:21.837462+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T10:55:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -336505,7 +336526,7 @@
       "event_id": "12cff8dbfdd2aea35c9fbc19",
       "title": "Reaction as Chelsea beaten at home by 10-man Aston Villa LIVE!",
       "first_seen_at": "2026-12-21T19:31:14.279507+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T18:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -336565,7 +336586,7 @@
       "event_id": "926534d6c5f2ef581b471f75",
       "title": "Chelsea star aims dig at Liverpool fans who are ‘first to say bad things’ after 2023 ‘regret’",
       "first_seen_at": "2026-12-21T19:31:14.279507+00:00",
-      "last_seen_at": "2026-12-21T22:26:09.592150+00:00",
+      "last_seen_at": "2026-12-21T22:51:14.739391+00:00",
       "last_published_at": "2026-12-21T19:16:02+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -336625,7 +336646,7 @@
       "event_id": "1f51228042a79e4d08dc2a74",
       "title": "Why Chelsea dropped Cole Palmer as Xabi Alonso explains squad decision for Aston Villa clash",
       "first_seen_at": "2026-12-21T19:31:14.279507+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T19:48:48+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -337299,7 +337320,7 @@
       "event_id": "e8ccbce03c281fd340ab5b79",
       "title": "Chelsea vs. Aston Villa, Premier League: Preview, team news, how to watch",
       "first_seen_at": "2026-12-21T19:33:28.961355+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T09:11:14+00:00",
       "last_observation_count": 9,
       "publisher_domains": [
@@ -337319,7 +337340,7 @@
         "title": "Chelsea vs. Aston Villa, Premier League: Preview, team news, how to watch",
         "story_type": "match_preview",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-21T01:11:00+00:00",
+        "published": "2026-12-21T09:11:14+00:00",
         "best_summary": "As we close out 2026 at Stamford Bridge, Chelsea take on Aston Villa in the final home game of the calendar year, looking to build on recent good results to keep ourselves firmly in the top-four conversation for the second half of the season. We are the last team to play this round and enter […]",
         "representative_title": "Chelsea vs. Aston Villa, Premier League: Preview, team news, how to watch",
         "representative_url": "https://weaintgotnohistory.sbnation.com/premier-league/175015/chelsea-vs-aston-villa-premier-league-preview-team-news-how-to-watch",
@@ -337357,6 +337378,21 @@
             "subject_key": ""
           },
           {
+            "title": "Chelsea 0-2 Aston Villa live updates: Alysson brace, VAR lead win over 10-man hosts",
+            "summary": "It's the first time Chelsea will face Nicolas Jackson and Villa will face Morgan Rogers since summer transfers, and a winner will move to the precipice of the Premier League's top four.",
+            "url": "https://www.nbcsports.com/soccer/live/chelsea-vs-aston%20villa-live-updates-score-goals-highlights-stats-2026-december-21",
+            "publisher_domain": "nbcsports.com",
+            "publisher_name_hint": "nbcsports.com",
+            "source_feed": "Bing News discovery: \"Chelsea FC\" latest",
+            "published": "2026-12-21T14:26:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_preview",
+            "opponent_key": "aston_villa",
+            "fixture_key": "",
+            "subject_key": "morgan_rogers"
+          },
+          {
             "title": "Chelsea vs. Aston Villa, Premier League: Confirmed lineups; how to watch",
             "summary": "General view outside the stadium before the Premier League 2026/27 match between Chelsea FC and Aston Villa FC at Stamford Bridge on December 21, 2026 in London, England. (Photo by Richard ...",
             "url": "https://sports.yahoo.com/soccer/articles/chelsea-vs-aston-villa-premier-185145694.html",
@@ -337372,13 +337408,13 @@
             "subject_key": ""
           },
           {
-            "title": "Chelsea vs. Aston Villa, Premier League: Preview, team news, how to watch",
-            "summary": "As we close out 2026 at Stamford Bridge, Chelsea take on Aston Villa in the final home game of the calendar year, looking to build on recent good results to keep ourselves firmly in the top-four ...",
-            "url": "https://weaintgotnohistory.sbnation.com/premier-league/175015/chelsea-vs-aston-villa-premier-league-preview-team-news-how-to-watch",
-            "publisher_domain": "weaintgotnohistory.sbnation.com",
-            "publisher_name_hint": "weaintgotnohistory.sbnation.com",
+            "title": "Chelsea vs Aston Villa – Match preview and team news",
+            "summary": "Chelsea host Aston Villa at Stamford Bridge on Monday night, with one point separating the sides in the Premier League.",
+            "url": "https://thefootballfaithful.com/chelsea-vs-aston-villa",
+            "publisher_domain": "thefootballfaithful.com",
+            "publisher_name_hint": "thefootballfaithful.com",
             "source_feed": "Bing News discovery: Chelsea injury team news",
-            "published": "2026-12-21T01:11:00+00:00",
+            "published": "2026-12-21T12:00:00+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "match_preview",
@@ -337420,25 +337456,30 @@
         "source_urls": [
           "https://bolavip.com/en/premier-league/why-isnt-cole-palmer-starting-today-for-chelsea-vs-aston-villa-in-2026-27-premier-league-matchday-16",
           "https://sports.yahoo.com/soccer/articles/chelsea-vs-aston-villa-premier-185145694.html",
+          "https://thefootballfaithful.com/chelsea-vs-aston-villa",
           "https://weaintgotnohistory.sbnation.com/premier-league/175015/chelsea-vs-aston-villa-premier-league-preview-team-news-how-to-watch",
           "https://www.msn.com/en-us/news/other/chelsea-predicted-lineup-vs-aston-villa-projected-xi-team-news/ar-AA2k36UZ",
+          "https://www.nbcsports.com/soccer/live/chelsea-vs-aston%20villa-live-updates-score-goals-highlights-stats-2026-december-21",
           "https://yen.com.gh/sports/football/317847-chelsea-aston-villa-cole-palmer-dropped-starting-xi"
         ],
         "publisher_domains": [
           "bolavip.com",
           "msn.com",
+          "nbcsports.com",
           "sports.yahoo.com",
+          "thefootballfaithful.com",
           "weaintgotnohistory.sbnation.com",
           "yen.com.gh"
         ],
         "source_feeds": [
+          "Bing News discovery: \"Chelsea FC\" latest",
           "Bing News discovery: Chelsea Premier League",
           "Bing News discovery: Chelsea injury team news",
           "Bing News discovery: Cole Palmer Chelsea",
           "We Ain't Got No History"
         ],
-        "publisher_count": 5,
-        "observation_count": 6,
+        "publisher_count": 7,
+        "observation_count": 7,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
       "last_processed_at": "2026-12-21T21:38:29.272394+00:00",
@@ -337618,7 +337659,7 @@
       "event_id": "0f16154d9873a79d7efc7f20",
       "title": "Chelsea fans’ preferred lineup against Aston Villa: Let’s try it without a striker?",
       "first_seen_at": "2026-12-21T19:33:28.961355+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T18:27:50+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -337678,7 +337719,7 @@
       "event_id": "35879c0758c7aca24a22e39d",
       "title": "Chelsea vs. Aston Villa, Premier League: Confirmed lineups; how to watch",
       "first_seen_at": "2026-12-21T19:33:28.961355+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T18:51:45+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -337738,7 +337779,7 @@
       "event_id": "7a9fc84590bad03bbd257ff1",
       "title": "Xabi Alonso on Joao Pedro's return and why Cole Palmer doesn't start | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-21T19:33:28.961355+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T19:15:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -337864,7 +337905,7 @@
       "event_id": "01a2d1cf69aca36ba62b6705",
       "title": "Xabi Alonso explains why Cole Palmer starts on the bench as Chelsea face Aston Villa",
       "first_seen_at": "2026-12-21T19:56:08.761486+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T19:46:34+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -337984,7 +338025,7 @@
       "event_id": "0ceae413d3d14d6515242507",
       "title": "Insiders at Stamford Bridge give slightly fishy reason for Cole Palmer’s absence",
       "first_seen_at": "2026-12-21T19:56:08.761486+00:00",
-      "last_seen_at": "2026-12-21T22:26:09.592150+00:00",
+      "last_seen_at": "2026-12-21T22:51:14.739391+00:00",
       "last_published_at": "2026-12-21T19:50:35+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -338650,7 +338691,7 @@
       "event_id": "757f1131c553b7431814a465",
       "title": "Chelsea look to re-sign Sam Kerr six months after exit",
       "first_seen_at": "2026-12-21T19:57:42.583564+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T11:28:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -338708,9 +338749,9 @@
     },
     "8110eb60a07524b81454bace": {
       "event_id": "8110eb60a07524b81454bace",
-      "title": "Why Cole Palmer Isn’t Playing for Chelsea vs. Aston Villa—Premier League",
+      "title": "Why Cole Palmer isn’t playing for Chelsea vs. Aston Villa—Premier League",
       "first_seen_at": "2026-12-21T19:57:42.583564+00:00",
-      "last_seen_at": "2026-12-21T20:46:06.803786+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T19:36:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -338720,24 +338761,24 @@
       "status": "observed_not_processed",
       "candidate_snapshot": {
         "event_id": "8110eb60a07524b81454bace",
-        "title": "Why Cole Palmer Isn’t Playing for Chelsea vs. Aston Villa—Premier League",
+        "title": "Why Cole Palmer isn’t playing for Chelsea vs. Aston Villa—Premier League",
         "story_type": "injury_update",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-21T19:36:00+00:00",
+        "published": "2026-12-21T11:36:01+00:00",
         "best_summary": "Xabi Alonso provided a fitness update on Palmer before Chelsea’s last game ahead of Christmas.",
-        "representative_title": "Why Cole Palmer Isn’t Playing for Chelsea vs. Aston Villa—Premier League",
-        "representative_url": "https://www.si.com/soccer/cole-palmer-isnt-playing-chelsea-vs-aston-villa-premier-league-12-21-26",
-        "representative_publisher": "si.com",
+        "representative_title": "Why Cole Palmer isn’t playing for Chelsea vs. Aston Villa—Premier League",
+        "representative_url": "https://www.msn.com/en-us/sports/soccer/why-cole-palmer-isn-t-playing-for-chelsea-vs-aston-villa-premier-league/ar-AA2k4RyV",
+        "representative_publisher": "msn.com",
         "representative_publisher_type": "other_direct_domain",
         "source_observations": [
           {
-            "title": "Why Cole Palmer Isn’t Playing for Chelsea vs. Aston Villa—Premier League",
+            "title": "Why Cole Palmer isn’t playing for Chelsea vs. Aston Villa—Premier League",
             "summary": "Xabi Alonso provided a fitness update on Palmer before Chelsea’s last game ahead of Christmas.",
-            "url": "https://www.si.com/soccer/cole-palmer-isnt-playing-chelsea-vs-aston-villa-premier-league-12-21-26",
-            "publisher_domain": "si.com",
-            "publisher_name_hint": null,
-            "source_feed": "Sports Illustrated",
-            "published": "2026-12-21T19:36:00+00:00",
+            "url": "https://www.msn.com/en-us/sports/soccer/why-cole-palmer-isn-t-playing-for-chelsea-vs-aston-villa-premier-league/ar-AA2k4RyV",
+            "publisher_domain": "msn.com",
+            "publisher_name_hint": "msn.com",
+            "source_feed": "Bing News discovery: Cole Palmer Chelsea",
+            "published": "2026-12-21T11:36:01+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "injury_update",
@@ -338747,13 +338788,13 @@
           }
         ],
         "source_urls": [
-          "https://www.si.com/soccer/cole-palmer-isnt-playing-chelsea-vs-aston-villa-premier-league-12-21-26"
+          "https://www.msn.com/en-us/sports/soccer/why-cole-palmer-isn-t-playing-for-chelsea-vs-aston-villa-premier-league/ar-AA2k4RyV"
         ],
         "publisher_domains": [
-          "si.com"
+          "msn.com"
         ],
         "source_feeds": [
-          "Sports Illustrated"
+          "Bing News discovery: Cole Palmer Chelsea"
         ],
         "publisher_count": 1,
         "observation_count": 1,
@@ -338771,7 +338812,7 @@
       "event_id": "168c7881dca61a467a5cb0ed",
       "title": "Why Cole Palmer isn’t playing for Chelsea vs. Aston Villa—Premier League",
       "first_seen_at": "2026-12-21T19:57:42.583564+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T11:36:01+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -338892,7 +338933,7 @@
       "event_id": "436e61e3e11130cd4e495e5b",
       "title": "How Pedro Neto became Chelsea’s most important player under Xabi Alonso",
       "first_seen_at": "2026-12-21T20:22:51.941250+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T10:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -338952,7 +338993,7 @@
       "event_id": "16ec7e431a388e26ba6b1e7d",
       "title": "Chelsea star Cole Palmer DROPPED from XI to face Aston Villa as ace named on bench by Xabi Alonso with Estevao starting",
       "first_seen_at": "2026-12-21T20:22:51.941250+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T11:07:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -339012,7 +339053,7 @@
       "event_id": "7e111e453caf68eac034373a",
       "title": "Why Chelsea dropped Palmer as Alonso explains squad decision",
       "first_seen_at": "2026-12-21T20:22:51.941250+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T11:47:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -339312,7 +339353,7 @@
       "event_id": "9dbaab5091100eab633afc9c",
       "title": "Buurman targeting trophies after signing new Chelsea contract",
       "first_seen_at": "2026-12-21T20:47:56.212681+00:00",
-      "last_seen_at": "2026-12-21T21:37:52.958206+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T12:33:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -339432,7 +339473,7 @@
       "event_id": "0b61c819972ba7ce61faa3ee",
       "title": "Chelsea look to re-sign Sam Kerr six months after exit",
       "first_seen_at": "2026-12-21T21:13:28.484438+00:00",
-      "last_seen_at": "2026-12-21T21:37:52.958206+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T11:28:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -339492,7 +339533,7 @@
       "event_id": "defc8a3c4b9973f630e7f836",
       "title": "Veerle Buurman Signs a New Contract with Chelsea Women | OneFootball",
       "first_seen_at": "2026-12-21T21:37:52.958206+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T11:38:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -339672,7 +339713,7 @@
       "event_id": "6a323eb49306b703c0d072f6",
       "title": "Gary Neville blasts VAR during Chelsea vs Aston Villa as Alysson red controversially overturned after moment of madness",
       "first_seen_at": "2026-12-21T22:01:36.593960+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T21:38:25+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -339732,7 +339773,7 @@
       "event_id": "64130a6a27ef5bddff2f2010",
       "title": "Chelsea 0 Aston Villa 2: Christmas thriller sees Blues crash and burn with two goals rules out alongside red card fiasco",
       "first_seen_at": "2026-12-21T22:01:36.593960+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T21:59:20+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -339792,7 +339833,7 @@
       "event_id": "36fc7a07cdacb6a09bcd6dd2",
       "title": "Emi Martinez succumbs to Aston Villa boo boys during reunion as Estevao provides glimpse of excitement",
       "first_seen_at": "2026-12-21T22:01:36.593960+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T21:59:23+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -339850,10 +339891,10 @@
     },
     "9fd73494d2351e4a9989f9bf": {
       "event_id": "9fd73494d2351e4a9989f9bf",
-      "title": "Alysson goals see 10-man Aston Villa beat Chelsea in Premier League to go seventh: Live updates and reaction",
+      "title": "Alysson goals see 10-man Aston Villa beat Chelsea in Premier League to go seventh: Live updates, reaction",
       "first_seen_at": "2026-12-21T22:01:36.593960+00:00",
-      "last_seen_at": "2026-12-21T22:26:09.592150+00:00",
-      "last_published_at": "2026-12-21T22:23:59+00:00",
+      "last_seen_at": "2026-12-21T22:51:14.739391+00:00",
+      "last_published_at": "2026-12-21T22:47:46+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
         "nytimes.com"
@@ -339861,24 +339902,24 @@
       "status": "observed_not_processed",
       "candidate_snapshot": {
         "event_id": "9fd73494d2351e4a9989f9bf",
-        "title": "Alysson goals see 10-man Aston Villa beat Chelsea in Premier League to go seventh: Live updates and reaction",
+        "title": "Alysson goals see 10-man Aston Villa beat Chelsea in Premier League to go seventh: Live updates, reaction",
         "story_type": "match_reaction",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-21T22:23:59+00:00",
-        "best_summary": "Follow reaction as Villa won the last Premier League game before Christmas.",
-        "representative_title": "Alysson goals see 10-man Aston Villa beat Chelsea in Premier League to go seventh: Live updates and reaction",
+        "published": "2026-12-21T22:47:46+00:00",
+        "best_summary": "Recap as Villa triumphed in the last Premier League fixture before Christmas.",
+        "representative_title": "Alysson goals see 10-man Aston Villa beat Chelsea in Premier League to go seventh: Live updates, reaction",
         "representative_url": "https://www.nytimes.com/athletic/live-blogs/chelsea-vs-aston-villa-live-updates-premier-league-score-result/2zFQzkRgrsli",
         "representative_publisher": "nytimes.com",
         "representative_publisher_type": "established_domain",
         "source_observations": [
           {
-            "title": "Alysson goals see 10-man Aston Villa beat Chelsea in Premier League to go seventh: Live updates and reaction",
-            "summary": "Follow reaction as Villa won the last Premier League game before Christmas.",
+            "title": "Alysson goals see 10-man Aston Villa beat Chelsea in Premier League to go seventh: Live updates, reaction",
+            "summary": "Recap as Villa triumphed in the last Premier League fixture before Christmas.",
             "url": "https://www.nytimes.com/athletic/live-blogs/chelsea-vs-aston-villa-live-updates-premier-league-score-result/2zFQzkRgrsli",
             "publisher_domain": "nytimes.com",
             "publisher_name_hint": null,
             "source_feed": "The Athletic",
-            "published": "2026-12-21T22:23:59+00:00",
+            "published": "2026-12-21T22:47:46+00:00",
             "publisher_type": "established_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "match_reaction",
@@ -339912,7 +339953,7 @@
       "event_id": "51f33e076e3df898d03dfd00",
       "title": "Chelsea and Liverpool target €50m Real Madrid ace ahead of summer window",
       "first_seen_at": "2026-12-21T22:01:36.593960+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T22:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -339972,7 +340013,7 @@
       "event_id": "d77c38d289d91ce92c437a3a",
       "title": "Aston Villa survive red card drama to pile misery on Chelsea in Premier League - reaction",
       "first_seen_at": "2026-12-21T22:01:36.593960+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T22:20:45+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -340032,7 +340073,7 @@
       "event_id": "39495c077c2170d98f9dd89d",
       "title": "‘All I want for Christmas’: Chelsea fans brutally slam Malo Gusto and demand his exit after Aston Villa display",
       "first_seen_at": "2026-12-21T22:03:19.780248+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T13:47:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -340153,7 +340194,7 @@
       "event_id": "25fe7b627a6cb4fc6ff5a486",
       "title": "Chelsea facing suspension blow as star slapped with ban after Aston Villa defeat",
       "first_seen_at": "2026-12-21T22:26:09.592150+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T21:59:59+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -340409,7 +340450,7 @@
       "event_id": "a09d266a85daecd1bd6af870",
       "title": "Welbeck toils in attack once again as Chelsea fail to create against 10 men",
       "first_seen_at": "2026-12-21T22:26:09.592150+00:00",
-      "last_seen_at": "2026-12-21T22:26:09.592150+00:00",
+      "last_seen_at": "2026-12-21T22:51:14.739391+00:00",
       "last_published_at": "2026-12-21T22:09:37+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -340469,7 +340510,7 @@
       "event_id": "3688f78bc0c7b551b6950653",
       "title": "Chelsea 0-2 Aston Villa: Ten-man Villans outclass Blues on night of VAR frustration",
       "first_seen_at": "2026-12-21T22:26:09.592150+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T22:14:09+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -340529,7 +340570,7 @@
       "event_id": "6cf4f21b56584800060ae0cc",
       "title": "Match report: Chelsea 0-2 Aston Villa | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-21T22:27:42.024632+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T01:47:00+00:00",
       "last_observation_count": 41,
       "publisher_domains": [
@@ -340554,6 +340595,7 @@
         "sports.yahoo.com",
         "sportsmole.co.uk",
         "standard.co.uk",
+        "thechelseachronicle.com",
         "thefalse9.com",
         "thesun.co.uk",
         "tribuna.com"
@@ -340608,7 +340650,7 @@
             "publisher_domain": "101greatgoals.com",
             "publisher_name_hint": "101 Great Goals",
             "source_feed": "101 Great Goals",
-            "published": "2026-12-21T22:00:47+00:00",
+            "published": "2026-12-21T22:37:19+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "match_report",
@@ -340625,21 +340667,6 @@
             "source_feed": "Bing News discovery: Chelsea Premier League",
             "published": "2026-12-21T14:19:00+00:00",
             "publisher_type": "established_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "match_report",
-            "opponent_key": "aston_villa",
-            "fixture_key": "",
-            "subject_key": ""
-          },
-          {
-            "title": "Confirmed lineups for Chelsea vs Aston Villa today in 2026-27 Premier League on December 21",
-            "summary": "Chelsea face Aston Villa today at Stamford Bridge in the 2026-27 Premier League. Find out here the predicted lineups for this match.",
-            "url": "https://bolavip.com/en/premier-league/lineups-for-chelsea-vs-aston-villa-today-in-2026-27-premier-league-on-december-21",
-            "publisher_domain": "bolavip.com",
-            "publisher_name_hint": "bolavip.com",
-            "source_feed": "Bing News discovery: Chelsea Premier League",
-            "published": "2026-12-21T10:12:00+00:00",
-            "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "match_report",
             "opponent_key": "aston_villa",
@@ -340668,7 +340695,7 @@
             "url": "https://www.cnet.com/tech/premier-league-soccer-stream-chelsea-vs-aston-villa-from-anywhere",
             "publisher_domain": "cnet.com",
             "publisher_name_hint": "cnet.com",
-            "source_feed": "Bing News discovery: \"Chelsea FC\" latest",
+            "source_feed": "Bing News discovery: Chelsea Premier League",
             "published": "2026-12-21T09:47:00+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
@@ -340684,7 +340711,7 @@
             "publisher_domain": "dailymail.com",
             "publisher_name_hint": "Daily Mail Football",
             "source_feed": "Daily Mail Football",
-            "published": "2026-12-21T22:13:14+00:00",
+            "published": "2026-12-21T22:36:37+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "match_report",
@@ -340699,7 +340726,7 @@
             "publisher_domain": "dailymail.com",
             "publisher_name_hint": "Daily Mail Football",
             "source_feed": "Daily Mail Football",
-            "published": "2026-12-21T22:18:25+00:00",
+            "published": "2026-12-21T22:46:44+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "match_report",
@@ -340798,21 +340825,6 @@
             "subject_key": ""
           },
           {
-            "title": "Alysson sinks Chelsea and has straight red overturned",
-            "summary": "Chelsea have lost their final home Premier League match of 2026. The mid-table side fell to a 2-0 defeat against Aston Villa in a game full of strange incidents. Villa move up to seventh with the ...",
-            "url": "https://www.goal.com/en/news/alysson-sinks-chelsea-and-has-straight-red-overturned/blt696e6a020900b6ee",
-            "publisher_domain": "goal.com",
-            "publisher_name_hint": "goal.com",
-            "source_feed": "Bing News discovery: Chelsea injury team news",
-            "published": "2026-12-21T14:07:00+00:00",
-            "publisher_type": "established_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "match_report",
-            "opponent_key": "aston_villa",
-            "fixture_key": "",
-            "subject_key": ""
-          },
-          {
             "title": "Chelsea vs Aston Villa: Prediction and betting tips",
             "summary": "Follow our football betting tips as Chelsea and Aston Villa meet on Monday night",
             "url": "https://www.independent.co.uk/sport/football/chelsea-aston-villa-prediction-betting-tips-premier-league-odds-preview-team-news-lineups-b3104057.html",
@@ -340843,24 +340855,9 @@
             "subject_key": "cole_palmer"
           },
           {
-            "title": "Why is Cole Palmer not playing for Chelsea vs. Aston Villa?",
-            "summary": "Cole Palmer is not included in the Chelsea starting lineup for their Premier League match against Aston Villa.",
-            "url": "https://www.msn.com/en-us/sports/soccer/why-is-cole-palmer-not-playing-for-chelsea-vs-aston-villa/ar-AA2k4hUj",
-            "publisher_domain": "msn.com",
-            "publisher_name_hint": "msn.com",
-            "source_feed": "Bing News discovery: Cole Palmer Chelsea",
-            "published": "2026-12-21T11:12:44+00:00",
-            "publisher_type": "other_direct_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "match_report",
-            "opponent_key": "aston_villa",
-            "fixture_key": "",
-            "subject_key": "cole_palmer"
-          },
-          {
             "title": "Why Cole Palmer is on the bench for Chelsea against Aston Villa tonight",
             "summary": "Cole Palmer has been left on the bench for Chelsea tonight for the Premier League clash against Aston Villa. The Blues host Unai Emery’s side at Stamford Bridge tonight looking to continue their ...",
-            "url": "https://www.msn.com/en-us/news/other/why-cole-palmer-is-on-the-bench-for-chelsea-against-aston-villa-tonight/ar-AA2k4Cbk",
+            "url": "https://www.msn.com/en-au/news/other/why-cole-palmer-is-on-the-bench-for-chelsea-against-aston-villa-tonight/ar-AA2k43AM",
             "publisher_domain": "msn.com",
             "publisher_name_hint": "msn.com",
             "source_feed": "Bing News discovery: Cole Palmer Chelsea",
@@ -340888,34 +340885,19 @@
             "subject_key": ""
           },
           {
-            "title": "10-man Aston Villa survives Chelsea onslaught to extend unbeaten run to 12 games",
-            "summary": "Villa’s 10 men hung on to extend their unbeaten league run to 12 games. The goals took their away total this season to 18, a league high. Chelsea saw its three-game unbeaten run come to an end and ...",
-            "url": "https://www.newsday.com/sports/soccer/chelsea-aston-villa-premier-league-alysson-v20333",
-            "publisher_domain": "newsday.com",
-            "publisher_name_hint": "newsday.com",
-            "source_feed": "Bing News discovery: \"Chelsea FC\" latest",
-            "published": "2026-12-21T09:18:00+00:00",
+            "title": "Chelsea player ratings vs Aston Villa: Alysson double stuns Blues as Malo Gusto struggles and Chelsea draw blank against 10 men",
+            "summary": "Alysson struck twice in the first half as Aston Villa won 2-0 at Stamford Bridge, and Chelsea could not hit back despite playing against 10 men for around 45 minutes.",
+            "url": "https://www.msn.com/en-gb/sport/football/chelsea-player-ratings-vs-aston-villa-alysson-double-stuns-blues-as-malo-gusto-struggles-and-chelsea-draw-blank-against-10-men/ar-AA2k4Azq",
+            "publisher_domain": "msn.com",
+            "publisher_name_hint": "msn.com",
+            "source_feed": "Bing News discovery: Malo Gusto Chelsea",
+            "published": "2026-12-21T14:29:13+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "match_report",
             "opponent_key": "aston_villa",
             "fixture_key": "",
-            "subject_key": ""
-          },
-          {
-            "title": "Alysson inspires Aston Villa win at Chelsea. But were the many VAR interventions right?",
-            "summary": "The Brazilian has worked this season on understanding his manager’s methods, especially from a structural viewpoint and at Stamford Bridge he performed his role perfectly. Emery picked a team with two ...",
-            "url": "https://www.nytimes.com/athletic/7872703/2026/12/21/chelsea-aston-villa-result-analysis",
-            "publisher_domain": "nytimes.com",
-            "publisher_name_hint": "nytimes.com",
-            "source_feed": "Bing News discovery: Chelsea players interview",
-            "published": "2026-12-21T14:02:00+00:00",
-            "publisher_type": "established_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "match_report",
-            "opponent_key": "aston_villa",
-            "fixture_key": "",
-            "subject_key": ""
+            "subject_key": "malo_gusto"
           },
           {
             "title": "Confirmed XIs: Chelsea and Villa chase a European spot | OneFootball",
@@ -340978,21 +340960,6 @@
             "subject_key": "cole_palmer"
           },
           {
-            "title": "Chelsea vs Aston Villa: How to watch, TV channel, live stream, NOW TV and score prediction",
-            "summary": "Sky customers can watch Chelsea vs Aston Villa on Sky Sports from 6.30pm or via the Sky Sports app; non-Sky customers can stream the game with a NOW Day or Month pass; kick-off at Stamford Bridge is 8 ...",
-            "url": "https://www.skysports.com/football/news/13626553/chelsea-vs-aston-villa-how-to-watch-tv-channel-live-stream-now-tv-and-score-prediction",
-            "publisher_domain": "skysports.com",
-            "publisher_name_hint": "skysports.com",
-            "source_feed": "Bing News discovery: Chelsea fixtures results",
-            "published": "2026-12-21T08:59:00+00:00",
-            "publisher_type": "established_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "match_report",
-            "opponent_key": "aston_villa",
-            "fixture_key": "",
-            "subject_key": ""
-          },
-          {
             "title": "Ten-man Villa earn win at Chelsea as two-goal hero Alysson escapes red",
             "summary": "Alysson scored twice before having his red card controversially overturned as 10-man Aston Villa won 2-0 at Chelsea after Joao Gomes was contentiously sent off.",
             "url": "https://www.skysports.com/football/chelsea-vs-aston-villa/report/559598",
@@ -341008,27 +340975,12 @@
             "subject_key": ""
           },
           {
-            "title": "Chelsea drop major Instagram hint over Joao Pedro return vs Aston Villa in huge boost",
-            "summary": "Chelsea may have dropped the clearest hint yet that Joao Pedro will be involved in some capacity against Aston Villa on Monday night. The Brazilian has not featured at all for Che ...",
-            "url": "https://sports.yahoo.com/articles/chelsea-drop-major-instagram-hint-163102377.html",
-            "publisher_domain": "sports.yahoo.com",
-            "publisher_name_hint": "sports.yahoo.com",
-            "source_feed": "Bing News discovery: Chelsea training press conference",
-            "published": "2026-12-21T08:31:00+00:00",
-            "publisher_type": "other_direct_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "match_report",
-            "opponent_key": "aston_villa",
-            "fixture_key": "",
-            "subject_key": "joao_pedro"
-          },
-          {
             "title": "Why Cole Palmer Isn’t Starting for Chelsea vs Aston Villa",
             "summary": "When the starting eleven was announced for the Premier League tie between Chelsea and Aston Villa, many fans were surprised to see not only Estevao and Danny Welbeck starting, but even more shocking ...",
             "url": "https://sports.yahoo.com/soccer/articles/why-cole-palmer-isn-t-191808469.html",
             "publisher_domain": "sports.yahoo.com",
             "publisher_name_hint": "sports.yahoo.com",
-            "source_feed": "Bing News discovery: Cole Palmer Chelsea",
+            "source_feed": "Bing News discovery: \"Chelsea FC\" latest",
             "published": "2026-12-21T11:18:00+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
@@ -341051,36 +341003,6 @@
             "opponent_key": "aston_villa",
             "fixture_key": "",
             "subject_key": ""
-          },
-          {
-            "title": "Ten-man Villa hold firm as Alysson double sinks Chelsea",
-            "summary": "Brazilian winger Alysson scored twice and had a red card overturned as 10-man Aston Villa beat Chelsea 2-0 in a chaotic clash on Monday to extend their unbeaten Premier League run to 12 games.Victory lifts Villa, unbeaten away in the Premier League since their first game of season, up to seventh in the table.",
-            "url": "https://sports.yahoo.com/soccer/articles/ten-man-villa-hold-firm-220820254.html",
-            "publisher_domain": "sports.yahoo.com",
-            "publisher_name_hint": "Yahoo Sports",
-            "source_feed": "Yahoo Sports",
-            "published": "2026-12-21T22:08:20+00:00",
-            "publisher_type": "other_direct_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "match_report",
-            "opponent_key": "aston_villa",
-            "fixture_key": "",
-            "subject_key": ""
-          },
-          {
-            "title": "Chelsea vs. Aston Villa team news: Joao Pedro decision made by Xabi Alonso for Stamford Bridge game",
-            "summary": "Chelsea and Aston Villa announce their starting lineups for Monday's Premier League fixture at Stamford Bridge.",
-            "url": "https://www.sportsmole.co.uk/football/chelsea/news/chelsea-aston-villa-starting-lineups-confirmed-does-alonso-take-pedro-risk_611610.html",
-            "publisher_domain": "sportsmole.co.uk",
-            "publisher_name_hint": "sportsmole.co.uk",
-            "source_feed": "Bing News discovery: Chelsea injury team news",
-            "published": "2026-12-21T12:00:00+00:00",
-            "publisher_type": "other_direct_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "match_report",
-            "opponent_key": "aston_villa",
-            "fixture_key": "",
-            "subject_key": "joao_pedro"
           },
           {
             "title": "How to watch Chelsea vs Aston Villa: TV channel and live stream for Premier League today",
@@ -341126,6 +341048,21 @@
             "opponent_key": "aston_villa",
             "fixture_key": "",
             "subject_key": ""
+          },
+          {
+            "title": "What Xabi Alonso got wrong in Chelsea’s defeat to Aston Villa as Malo Gusto inclusion backfires",
+            "summary": "It is a loss that is fully on Alonso and Chelsea’s defenders after some more bad defending. Chelsea face Coventry City and Ipswich Town next, two newly-promoted sides. If the Blues do not get maximum ...",
+            "url": "https://www.thechelseachronicle.com/match-coverage/what-xabi-alonso-got-wrong-in-chelseas-defeat-to-aston-villa-as-malo-gusto-inclusion-backfires",
+            "publisher_domain": "thechelseachronicle.com",
+            "publisher_name_hint": "thechelseachronicle.com",
+            "source_feed": "Bing News discovery: Malo Gusto Chelsea",
+            "published": "2026-12-21T14:33:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "aston_villa",
+            "fixture_key": "",
+            "subject_key": "malo_gusto"
           },
           {
             "title": "Chelsea vs Aston Villa Confirmed Lineups: Palmer on the Bench, Estêvão Starts",
@@ -341190,11 +341127,8 @@
         ],
         "source_urls": [
           "https://apnews.com/article/chelsea-aston-villa-premier-league-alysson-3bf59718018fd9c37051c2ff42bad6c8",
-          "https://bolavip.com/en/premier-league/lineups-for-chelsea-vs-aston-villa-today-in-2026-27-premier-league-on-december-21",
           "https://onefootball.com/en/news/confirmed-xis-chelsea-and-villa-chase-a-european-spot-44004204",
-          "https://sports.yahoo.com/articles/chelsea-drop-major-instagram-hint-163102377.html",
           "https://sports.yahoo.com/soccer/articles/premier-league-chelsea-face-aston-190130109.html",
-          "https://sports.yahoo.com/soccer/articles/ten-man-villa-hold-firm-220820254.html",
           "https://sports.yahoo.com/soccer/articles/why-cole-palmer-isn-t-191808469.html",
           "https://thefalse9.com/2026/12/aston-villa-player-ratings-vs-chelsea-21-december.html",
           "https://thefalse9.com/2026/12/chelsea-vs-aston-villa-confirmed-lineups-21-december.html",
@@ -341212,47 +341146,39 @@
           "https://www.football.london/chelsea-fc/transfer-news/xabi-alonso-confirms-alejandro-garnacho-35075206",
           "https://www.fourfourtwo.com/competition/watch-chelsea-vs-aston-villa-premier-league-2026-27-free",
           "https://www.givemesport.com/chelsea-aston-villa-premier-league-statement-var-alysson-red-card",
-          "https://www.goal.com/en/news/alysson-sinks-chelsea-and-has-straight-red-overturned/blt696e6a020900b6ee",
           "https://www.independent.co.uk/sport/football/chelsea-aston-villa-prediction-betting-tips-premier-league-odds-preview-team-news-lineups-b3104057.html",
+          "https://www.msn.com/en-au/news/other/why-cole-palmer-is-on-the-bench-for-chelsea-against-aston-villa-tonight/ar-AA2k43AM",
           "https://www.msn.com/en-gb/news/other/why-cole-palmer-has-been-dropped-to-chelsea-bench-for-aston-villa-showdown/ar-AA2k485N",
+          "https://www.msn.com/en-gb/sport/football/chelsea-player-ratings-vs-aston-villa-alysson-double-stuns-blues-as-malo-gusto-struggles-and-chelsea-draw-blank-against-10-men/ar-AA2k4Azq",
           "https://www.msn.com/en-us/news/other/chelsea-vs-aston-villa-live-premier-league-score-updates-and-commentary/ar-AA2k483V",
-          "https://www.msn.com/en-us/news/other/why-cole-palmer-is-on-the-bench-for-chelsea-against-aston-villa-tonight/ar-AA2k4Cbk",
-          "https://www.msn.com/en-us/sports/soccer/why-is-cole-palmer-not-playing-for-chelsea-vs-aston-villa/ar-AA2k4hUj",
-          "https://www.newsday.com/sports/soccer/chelsea-aston-villa-premier-league-alysson-v20333",
-          "https://www.nytimes.com/athletic/7872703/2026/12/21/chelsea-aston-villa-result-analysis",
           "https://www.planetfootball.com/quizzes/chelsea-aston-villa-played-both-clubs-premier-league",
           "https://www.planetfootball.com/quizzes/chelsea-starting-xi-aston-villa-december-2012",
           "https://www.si.com/soccer/cole-palmer-isnt-playing-chelsea-vs-aston-villa-premier-league-12-21-26",
           "https://www.skysports.com/football/chelsea-vs-aston-villa/report/559598",
-          "https://www.skysports.com/football/news/13626553/chelsea-vs-aston-villa-how-to-watch-tv-channel-live-stream-now-tv-and-score-prediction",
-          "https://www.sportsmole.co.uk/football/chelsea/news/chelsea-aston-villa-starting-lineups-confirmed-does-alonso-take-pedro-risk_611610.html",
           "https://www.standard.co.uk/sport/football/chelsea-fc-vs-aston-villa-tv-channel-live-stream-premier-league-today-b1309692.html",
           "https://www.standard.co.uk/sport/football/chelsea-ratings-vs-aston-villa-b1309862.html",
           "https://www.standard.co.uk/sport/football/joao-pedro-chelsea-fc-squad-aston-villa-b1309841.html",
+          "https://www.thechelseachronicle.com/match-coverage/what-xabi-alonso-got-wrong-in-chelseas-defeat-to-aston-villa-as-malo-gusto-inclusion-backfires",
           "https://www.thesun.co.uk/sport/41474168/cole-palmer-dropped-from-xi-to-face-aston-villa"
         ],
         "publisher_domains": [
           "101greatgoals.com",
           "apnews.com",
-          "bolavip.com",
           "chelseafc.com",
           "cnet.com",
           "dailymail.com",
           "football.london",
           "fourfourtwo.com",
           "givemesport.com",
-          "goal.com",
           "independent.co.uk",
           "msn.com",
-          "newsday.com",
-          "nytimes.com",
           "onefootball.com",
           "planetfootball.com",
           "si.com",
           "skysports.com",
           "sports.yahoo.com",
-          "sportsmole.co.uk",
           "standard.co.uk",
+          "thechelseachronicle.com",
           "thefalse9.com",
           "thesun.co.uk",
           "tribuna.com"
@@ -341262,10 +341188,6 @@
           "Bing News discovery: \"Chelsea FC\" latest",
           "Bing News discovery: Chelsea Champions League",
           "Bing News discovery: Chelsea Premier League",
-          "Bing News discovery: Chelsea fixtures results",
-          "Bing News discovery: Chelsea injury team news",
-          "Bing News discovery: Chelsea players interview",
-          "Bing News discovery: Chelsea training press conference",
           "Bing News discovery: Cole Palmer Chelsea",
           "Bing News discovery: Malo Gusto Chelsea",
           "Daily Mail Football",
@@ -341277,11 +341199,10 @@
           "Sky Sports Premier League",
           "The False 9",
           "The Independent Football",
-          "The Sun Football",
-          "Yahoo Sports"
+          "The Sun Football"
         ],
-        "publisher_count": 24,
-        "observation_count": 41,
+        "publisher_count": 20,
+        "observation_count": 34,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
       "last_processed_at": null,
@@ -341296,8 +341217,8 @@
       "event_id": "cddbe85e48914651a138c8ec",
       "title": "Chelsea 0-2 Aston Villa (Dec 21, 2026) Game Analysis - ESPN",
       "first_seen_at": "2026-12-21T22:27:42.024632+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
-      "last_published_at": "2026-12-21T06:06:00+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
+      "last_published_at": "2026-12-21T06:18:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
         "espn.com"
@@ -341308,7 +341229,7 @@
         "title": "Chelsea 0-2 Aston Villa (Dec 21, 2026) Game Analysis - ESPN",
         "story_type": "opinion_analysis",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-21T06:06:00+00:00",
+        "published": "2026-12-21T06:18:00+00:00",
         "best_summary": "Aston Villa hung on with 10 men to beat Chelsea 2-0 in a pulsating game at Stamford Bridge to extend their unbeaten Premier League run to 12 games.",
         "representative_title": "Chelsea 0-2 Aston Villa (Dec 21, 2026) Game Analysis - ESPN",
         "representative_url": "https://www.espn.com/soccer/report/_/gameId/401879202",
@@ -341322,7 +341243,7 @@
             "publisher_domain": "espn.com",
             "publisher_name_hint": "espn.com",
             "source_feed": "Bing News discovery: Chelsea Premier League",
-            "published": "2026-12-21T06:06:00+00:00",
+            "published": "2026-12-21T06:18:00+00:00",
             "publisher_type": "established_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "opinion_analysis",
@@ -341476,8 +341397,8 @@
       "event_id": "12c2ab97189c8768ae302be6",
       "title": "Arsenal, Chelsea and Tottenham join €40m-plus battle for one of Europe’s emerging strikers",
       "first_seen_at": "2026-12-21T22:27:42.024632+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
-      "last_published_at": "2026-12-21T13:47:37+00:00",
+      "last_seen_at": "2026-12-21T22:51:14.739391+00:00",
+      "last_published_at": "2026-12-21T18:00:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
         "caughtoffside.com",
@@ -341489,11 +341410,11 @@
         "title": "Arsenal, Chelsea and Tottenham join €40m-plus battle for one of Europe’s emerging strikers",
         "story_type": "transfer_rumour",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-21T13:47:37+00:00",
+        "published": "2026-12-21T18:00:00+00:00",
         "best_summary": "Arsenal, Chelsea and Tottenham Hotspur have been alerted to Bayern Munich’s growing interest in Club Brugge striker Nicolo Tresoldi, as the German giants step up efforts to secure the highly-rated youngster ahead of the January transfer window. The 22-year-old has attracted considerable attention following his impressive development in Belgium, and Bayern are now considering him […] The post Arsenal, Chelsea and Tottenham join €40m-plus battle for one of Europe’s emerging strikers appeared first",
         "representative_title": "Arsenal, Chelsea and Tottenham join €40m-plus battle for one of Europe’s emerging strikers",
-        "representative_url": "https://www.msn.com/en-gb/news/other/arsenal-chelsea-and-tottenham-join-40m-plus-battle-for-one-of-europe-s-emerging-strikers/ar-AA2k4CAo",
-        "representative_publisher": "msn.com",
+        "representative_url": "https://www.caughtoffside.com/2026/12/21/arsenal-chelsea-and-tottenham-join-e40m-plus-battle-for-one-of-europes-emerging-strikers",
+        "representative_publisher": "caughtoffside.com",
         "representative_publisher_type": "other_direct_domain",
         "source_observations": [
           {
@@ -341501,24 +341422,9 @@
             "summary": "Arsenal, Chelsea and Tottenham Hotspur have been alerted to Bayern Munich’s growing interest in Club Brugge striker Nicolo Tresoldi, as the German giants step up efforts to secure the highly-rated youngster ahead of the January transfer window. The 22-year-old has attracted considerable attention following his impressive development in Belgium, and Bayern are now considering him […] The post Arsenal, Chelsea and Tottenham join €40m-plus battle for one of Europe’s emerging strikers appeared first",
             "url": "https://www.caughtoffside.com/2026/12/21/arsenal-chelsea-and-tottenham-join-e40m-plus-battle-for-one-of-europes-emerging-strikers",
             "publisher_domain": "caughtoffside.com",
-            "publisher_name_hint": "CaughtOffside",
+            "publisher_name_hint": null,
             "source_feed": "CaughtOffside",
             "published": "2026-12-21T18:00:00+00:00",
-            "publisher_type": "other_direct_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "transfer_rumour",
-            "opponent_key": "arsenal",
-            "fixture_key": "",
-            "subject_key": "nicolo_tresoldi"
-          },
-          {
-            "title": "Arsenal, Chelsea and Tottenham join €40m-plus battle for one of Europe’s emerging strikers",
-            "summary": "Arsenal, Chelsea and Tottenham Hotspur have been alerted to Bayern Munich’s growing interest in Club Brugge striker Nicolo Tresoldi, as the German giants step up efforts to secure the highly-rated ...",
-            "url": "https://www.msn.com/en-gb/news/other/arsenal-chelsea-and-tottenham-join-40m-plus-battle-for-one-of-europe-s-emerging-strikers/ar-AA2k4CAo",
-            "publisher_domain": "msn.com",
-            "publisher_name_hint": "msn.com",
-            "source_feed": "Bing News discovery: Chelsea transfer news",
-            "published": "2026-12-21T13:47:37+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "transfer_rumour",
@@ -341528,20 +341434,17 @@
           }
         ],
         "source_urls": [
-          "https://www.caughtoffside.com/2026/12/21/arsenal-chelsea-and-tottenham-join-e40m-plus-battle-for-one-of-europes-emerging-strikers",
-          "https://www.msn.com/en-gb/news/other/arsenal-chelsea-and-tottenham-join-40m-plus-battle-for-one-of-europe-s-emerging-strikers/ar-AA2k4CAo"
+          "https://www.caughtoffside.com/2026/12/21/arsenal-chelsea-and-tottenham-join-e40m-plus-battle-for-one-of-europes-emerging-strikers"
         ],
         "publisher_domains": [
-          "caughtoffside.com",
-          "msn.com"
+          "caughtoffside.com"
         ],
         "source_feeds": [
-          "Bing News discovery: Chelsea transfer news",
           "CaughtOffside"
         ],
-        "publisher_count": 2,
-        "observation_count": 2,
-        "corroboration_status": "multiple_publishers_observed_independence_not_proven"
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
       },
       "last_processed_at": null,
       "last_editorial_outcome": null,
@@ -341555,7 +341458,7 @@
       "event_id": "5ef80e29b00180ef44e1c2c7",
       "title": "Premier League: Ten-man Aston Villa beat Chelsea after red card chaos - reaction",
       "first_seen_at": "2026-12-21T22:27:42.024632+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T13:58:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -341675,7 +341578,7 @@
       "event_id": "a7c1700c7f1fa2fc30fb02cb",
       "title": "Chelsea 0-2 Aston Villa, Premier League: Post-match reaction, ratings",
       "first_seen_at": "2026-12-21T22:27:42.024632+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T21:59:23+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -341735,7 +341638,7 @@
       "event_id": "ce8959b6940e6474c3d23315",
       "title": "João Gomes Red Card: Villa Lose Him for Leeds and Liverpool (21 December)",
       "first_seen_at": "2026-12-21T22:27:42.024632+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T22:01:27+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -341795,7 +341698,7 @@
       "event_id": "6818360bd610e30fc797a05a",
       "title": "Chelsea Player Ratings vs Aston Villa: 0-2, Neto Best in a Night of Offsides",
       "first_seen_at": "2026-12-21T22:27:42.024632+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T22:20:33+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -341855,7 +341758,7 @@
       "event_id": "db8d165c0fff4773272db908",
       "title": "Chelsea Player Ratings vs Aston Villa: 0-2, Neto Best in a Night of Offsides",
       "first_seen_at": "2026-12-21T22:27:42.024632+00:00",
-      "last_seen_at": "2026-12-21T22:27:42.024632+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
       "last_published_at": "2026-12-21T22:20:48+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -341898,6 +341801,486 @@
         ],
         "source_feeds": [
           "The False 9"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "c4e773bcc1a1a83ce7b03976": {
+      "event_id": "c4e773bcc1a1a83ce7b03976",
+      "title": "Chelsea Player Ratings vs. Aston Villa: Blues Burned in Fiery Festive Sendoff",
+      "first_seen_at": "2026-12-21T22:51:14.739391+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
+      "last_published_at": "2026-12-21T22:29:11+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "si.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "c4e773bcc1a1a83ce7b03976",
+        "title": "Chelsea Player Ratings vs. Aston Villa: Blues Burned in Fiery Festive Sendoff",
+        "story_type": "general_news",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-21T22:29:11+00:00",
+        "best_summary": "The last game before Christmas was no present to savor for Chelsea.",
+        "representative_title": "Chelsea Player Ratings vs. Aston Villa: Blues Burned in Fiery Festive Sendoff",
+        "representative_url": "https://www.si.com/soccer/chelsea-player-ratings-vs-aston-villa-blues-burned-fiery-festive-sendoff-12-21-26",
+        "representative_publisher": "si.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Chelsea Player Ratings vs. Aston Villa: Blues Burned in Fiery Festive Sendoff",
+            "summary": "The last game before Christmas was no present to savor for Chelsea.",
+            "url": "https://www.si.com/soccer/chelsea-player-ratings-vs-aston-villa-blues-burned-fiery-festive-sendoff-12-21-26",
+            "publisher_domain": "si.com",
+            "publisher_name_hint": "Sports Illustrated",
+            "source_feed": "Sports Illustrated",
+            "published": "2026-12-21T22:29:11+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "general_news",
+            "opponent_key": "aston_villa",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.si.com/soccer/chelsea-player-ratings-vs-aston-villa-blues-burned-fiery-festive-sendoff-12-21-26"
+        ],
+        "publisher_domains": [
+          "si.com"
+        ],
+        "source_feeds": [
+          "Sports Illustrated"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "46bc5d8e272b25890c116628": {
+      "event_id": "46bc5d8e272b25890c116628",
+      "title": "USWNT Abroad: Alyssa Thompson helps Chelsea end 2026 on top as Lily Yohannes caps the year with a two-goal week",
+      "first_seen_at": "2026-12-21T22:51:14.739391+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
+      "last_published_at": "2026-12-21T22:29:35+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "sports.yahoo.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "46bc5d8e272b25890c116628",
+        "title": "USWNT Abroad: Alyssa Thompson helps Chelsea end 2026 on top as Lily Yohannes caps the year with a two-goal week",
+        "story_type": "general_news",
+        "team_scope": "chelsea_women",
+        "published": "2026-12-21T22:29:35+00:00",
+        "best_summary": "Alyssa Thompson and Chelsea lead the way in England, while Lily Yohannes continues to impress in France as the race for USWNT World Cup spots intensifies.",
+        "representative_title": "USWNT Abroad: Alyssa Thompson helps Chelsea end 2026 on top as Lily Yohannes caps the year with a two-goal week",
+        "representative_url": "https://sports.yahoo.com/womens-college-basketball/articles/uswnt-abroad-alyssa-thompson-helps-222935269.html",
+        "representative_publisher": "sports.yahoo.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "USWNT Abroad: Alyssa Thompson helps Chelsea end 2026 on top as Lily Yohannes caps the year with a two-goal week",
+            "summary": "Alyssa Thompson and Chelsea lead the way in England, while Lily Yohannes continues to impress in France as the race for USWNT World Cup spots intensifies.",
+            "url": "https://sports.yahoo.com/womens-college-basketball/articles/uswnt-abroad-alyssa-thompson-helps-222935269.html",
+            "publisher_domain": "sports.yahoo.com",
+            "publisher_name_hint": "Yahoo Sports",
+            "source_feed": "Yahoo Sports",
+            "published": "2026-12-21T22:29:35+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "chelsea_women",
+            "story_type": "general_news",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://sports.yahoo.com/womens-college-basketball/articles/uswnt-abroad-alyssa-thompson-helps-222935269.html"
+        ],
+        "publisher_domains": [
+          "sports.yahoo.com"
+        ],
+        "source_feeds": [
+          "Yahoo Sports"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "410290d5bc787c1091282c63": {
+      "event_id": "410290d5bc787c1091282c63",
+      "title": "The worrying Chelsea trend Xabi Alonso must address after Aston Villa run riot to spoil Christmas",
+      "first_seen_at": "2026-12-21T22:51:14.739391+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
+      "last_published_at": "2026-12-21T22:43:01+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "standard.co.uk"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "410290d5bc787c1091282c63",
+        "title": "The worrying Chelsea trend Xabi Alonso must address after Aston Villa run riot to spoil Christmas",
+        "story_type": "general_news",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-21T22:43:01+00:00",
+        "best_summary": "Blues seemed bereft of ideas as they struggled to make the most of their man advantage",
+        "representative_title": "The worrying Chelsea trend Xabi Alonso must address after Aston Villa run riot to spoil Christmas",
+        "representative_url": "https://www.standard.co.uk/sport/football/chelsea-fc-aston-villa-analysis-b1309863.html",
+        "representative_publisher": "standard.co.uk",
+        "representative_publisher_type": "established_domain",
+        "source_observations": [
+          {
+            "title": "The worrying Chelsea trend Xabi Alonso must address after Aston Villa run riot to spoil Christmas",
+            "summary": "Blues seemed bereft of ideas as they struggled to make the most of their man advantage",
+            "url": "https://www.standard.co.uk/sport/football/chelsea-fc-aston-villa-analysis-b1309863.html",
+            "publisher_domain": "standard.co.uk",
+            "publisher_name_hint": "Evening Standard Sport",
+            "source_feed": "Evening Standard Sport",
+            "published": "2026-12-21T22:43:01+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "general_news",
+            "opponent_key": "aston_villa",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.standard.co.uk/sport/football/chelsea-fc-aston-villa-analysis-b1309863.html"
+        ],
+        "publisher_domains": [
+          "standard.co.uk"
+        ],
+        "source_feeds": [
+          "Evening Standard Sport"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "98d40b7eb9f80697fc5d5360": {
+      "event_id": "98d40b7eb9f80697fc5d5360",
+      "title": "Chelsea face £42.5m transfer blow after harsh Alejandro Garnacho decision made",
+      "first_seen_at": "2026-12-21T22:51:14.739391+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
+      "last_published_at": "2026-12-21T22:43:14+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "mirror.co.uk"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "98d40b7eb9f80697fc5d5360",
+        "title": "Chelsea face £42.5m transfer blow after harsh Alejandro Garnacho decision made",
+        "story_type": "transfer_rumour",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-21T22:43:14+00:00",
+        "best_summary": "Alejandro Garnacho faces a bleak future after falling out of favour at another club",
+        "representative_title": "Chelsea face £42.5m transfer blow after harsh Alejandro Garnacho decision made",
+        "representative_url": "https://www.mirror.co.uk/sport/football/news/aston-villa-garnacho-emery-chelsea-38001641",
+        "representative_publisher": "mirror.co.uk",
+        "representative_publisher_type": "established_domain",
+        "source_observations": [
+          {
+            "title": "Chelsea face £42.5m transfer blow after harsh Alejandro Garnacho decision made",
+            "summary": "Alejandro Garnacho faces a bleak future after falling out of favour at another club",
+            "url": "https://www.mirror.co.uk/sport/football/news/aston-villa-garnacho-emery-chelsea-38001641",
+            "publisher_domain": "mirror.co.uk",
+            "publisher_name_hint": "The Mirror Football",
+            "source_feed": "The Mirror Football",
+            "published": "2026-12-21T22:43:14+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "transfer_rumour",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "alejandro_garnacho"
+          }
+        ],
+        "source_urls": [
+          "https://www.mirror.co.uk/sport/football/news/aston-villa-garnacho-emery-chelsea-38001641"
+        ],
+        "publisher_domains": [
+          "mirror.co.uk"
+        ],
+        "source_feeds": [
+          "The Mirror Football"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "6e78aba7cd63d0ede3b85086": {
+      "event_id": "6e78aba7cd63d0ede3b85086",
+      "title": "Chelsea's weakness ruthlessly exposed as Aston Villa survive red card drama thanks to Alysson",
+      "first_seen_at": "2026-12-21T22:51:14.739391+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
+      "last_published_at": "2026-12-21T22:43:26+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "mirror.co.uk"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "6e78aba7cd63d0ede3b85086",
+        "title": "Chelsea's weakness ruthlessly exposed as Aston Villa survive red card drama thanks to Alysson",
+        "story_type": "general_news",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-21T22:43:26+00:00",
+        "best_summary": "CHELSEA 0-2 ASTON VILLA: Alysson nets both goals for the away side before surviving a red card as 10-man Villa leave Stamford Bridge with all three points in drama-packed game",
+        "representative_title": "Chelsea's weakness ruthlessly exposed as Aston Villa survive red card drama thanks to Alysson",
+        "representative_url": "https://www.mirror.co.uk/sport/football/match-reports/chelsea-aston-villa-win-alysson-38001659",
+        "representative_publisher": "mirror.co.uk",
+        "representative_publisher_type": "established_domain",
+        "source_observations": [
+          {
+            "title": "Chelsea's weakness ruthlessly exposed as Aston Villa survive red card drama thanks to Alysson",
+            "summary": "CHELSEA 0-2 ASTON VILLA: Alysson nets both goals for the away side before surviving a red card as 10-man Villa leave Stamford Bridge with all three points in drama-packed game",
+            "url": "https://www.mirror.co.uk/sport/football/match-reports/chelsea-aston-villa-win-alysson-38001659",
+            "publisher_domain": "mirror.co.uk",
+            "publisher_name_hint": "The Mirror Football",
+            "source_feed": "The Mirror Football",
+            "published": "2026-12-21T22:43:26+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "general_news",
+            "opponent_key": "aston_villa",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.mirror.co.uk/sport/football/match-reports/chelsea-aston-villa-win-alysson-38001659"
+        ],
+        "publisher_domains": [
+          "mirror.co.uk"
+        ],
+        "source_feeds": [
+          "The Mirror Football"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "ef7fb8aa1cfbce0e0a027b02": {
+      "event_id": "ef7fb8aa1cfbce0e0a027b02",
+      "title": "Why did Alysson escape red card against Chelsea but Joao Gomes was sent off?",
+      "first_seen_at": "2026-12-21T22:51:14.739391+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
+      "last_published_at": "2026-12-21T22:46:02+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "independent.co.uk"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "ef7fb8aa1cfbce0e0a027b02",
+        "title": "Why did Alysson escape red card against Chelsea but Joao Gomes was sent off?",
+        "story_type": "opinion_analysis",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-21T22:46:02+00:00",
+        "best_summary": "Aston Villa could have been reduced to nine player at Chelsea but came through the chaos to secure a 2-0 win",
+        "representative_title": "Why did Alysson escape red card against Chelsea but Joao Gomes was sent off?",
+        "representative_url": "https://www.independent.co.uk/sport/football/alysson-joao-gomes-red-card-aston-villa-chelsea-premier-league-b3106725.html",
+        "representative_publisher": "independent.co.uk",
+        "representative_publisher_type": "established_domain",
+        "source_observations": [
+          {
+            "title": "Why did Alysson escape red card against Chelsea but Joao Gomes was sent off?",
+            "summary": "Aston Villa could have been reduced to nine player at Chelsea but came through the chaos to secure a 2-0 win",
+            "url": "https://www.independent.co.uk/sport/football/alysson-joao-gomes-red-card-aston-villa-chelsea-premier-league-b3106725.html",
+            "publisher_domain": "independent.co.uk",
+            "publisher_name_hint": "The Independent Football",
+            "source_feed": "The Independent Football",
+            "published": "2026-12-21T22:46:02+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "opinion_analysis",
+            "opponent_key": "aston_villa",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.independent.co.uk/sport/football/alysson-joao-gomes-red-card-aston-villa-chelsea-premier-league-b3106725.html"
+        ],
+        "publisher_domains": [
+          "independent.co.uk"
+        ],
+        "source_feeds": [
+          "The Independent Football"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "756b42f1feb9f9edcba367e0": {
+      "event_id": "756b42f1feb9f9edcba367e0",
+      "title": "Sources: Chelsea eye Sam Kerr return six months after exit",
+      "first_seen_at": "2026-12-21T22:52:54.790286+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
+      "last_published_at": "2026-12-21T14:17:19+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "msn.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "756b42f1feb9f9edcba367e0",
+        "title": "Sources: Chelsea eye Sam Kerr return six months after exit",
+        "story_type": "transfer_rumour",
+        "team_scope": "chelsea_women",
+        "published": "2026-12-21T14:17:19+00:00",
+        "best_summary": "Chelsea are in talks with Gotham FC over a potential January return for forward Sam Kerr, just six months after she signed with the NWSL club, sources told ESPN.",
+        "representative_title": "Sources: Chelsea eye Sam Kerr return six months after exit",
+        "representative_url": "https://www.msn.com/en-us/sports/soccer/sources-chelsea-eye-sam-kerr-return-six-months-after-exit/ar-AA2k57sM",
+        "representative_publisher": "msn.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Sources: Chelsea eye Sam Kerr return six months after exit",
+            "summary": "Chelsea are in talks with Gotham FC over a potential January return for forward Sam Kerr, just six months after she signed with the NWSL club, sources told ESPN.",
+            "url": "https://www.msn.com/en-us/sports/soccer/sources-chelsea-eye-sam-kerr-return-six-months-after-exit/ar-AA2k57sM",
+            "publisher_domain": "msn.com",
+            "publisher_name_hint": "msn.com",
+            "source_feed": "Bing News discovery: \"Chelsea FC\" latest",
+            "published": "2026-12-21T14:17:19+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "chelsea_women",
+            "story_type": "transfer_rumour",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.msn.com/en-us/sports/soccer/sources-chelsea-eye-sam-kerr-return-six-months-after-exit/ar-AA2k57sM"
+        ],
+        "publisher_domains": [
+          "msn.com"
+        ],
+        "source_feeds": [
+          "Bing News discovery: \"Chelsea FC\" latest"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "bc7223b7ff8d31977f8533e4": {
+      "event_id": "bc7223b7ff8d31977f8533e4",
+      "title": "Chelsea Player Ratings vs. Aston Villa: Blues Burned in Fiery Festive Sendoff",
+      "first_seen_at": "2026-12-21T22:52:54.790286+00:00",
+      "last_seen_at": "2026-12-21T22:52:54.790286+00:00",
+      "last_published_at": "2026-12-21T14:29:12+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "msn.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "bc7223b7ff8d31977f8533e4",
+        "title": "Chelsea Player Ratings vs. Aston Villa: Blues Burned in Fiery Festive Sendoff",
+        "story_type": "general_news",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-21T14:29:12+00:00",
+        "best_summary": "The last game before Christmas was no present to savor for Chelsea.",
+        "representative_title": "Chelsea Player Ratings vs. Aston Villa: Blues Burned in Fiery Festive Sendoff",
+        "representative_url": "https://www.msn.com/en-us/news/other/chelsea-player-ratings-vs-aston-villa-blues-burned-in-fiery-festive-sendoff/ar-AA2k4qKd",
+        "representative_publisher": "msn.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Chelsea Player Ratings vs. Aston Villa: Blues Burned in Fiery Festive Sendoff",
+            "summary": "The last game before Christmas was no present to savor for Chelsea.",
+            "url": "https://www.msn.com/en-us/news/other/chelsea-player-ratings-vs-aston-villa-blues-burned-in-fiery-festive-sendoff/ar-AA2k4qKd",
+            "publisher_domain": "msn.com",
+            "publisher_name_hint": "msn.com",
+            "source_feed": "Bing News discovery: Chelsea Premier League",
+            "published": "2026-12-21T14:29:12+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "general_news",
+            "opponent_key": "aston_villa",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.msn.com/en-us/news/other/chelsea-player-ratings-vs-aston-villa-blues-burned-in-fiery-festive-sendoff/ar-AA2k4qKd"
+        ],
+        "publisher_domains": [
+          "msn.com"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Chelsea Premier League"
         ],
         "publisher_count": 1,
         "observation_count": 1,
