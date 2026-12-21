@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-21T09:58:48.970610+00:00",
+  "updated_at": "2026-12-21T09:59:21.223300+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -328048,7 +328048,7 @@
         "thesun.co.uk",
         "vavel.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "72a1cce53b7b88fca47d9473",
         "title": "Chelsea vs Aston Villa | Premier League predictions, preview and free bets",
@@ -328184,7 +328184,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6711472252717930665",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-vs-aston-villa-preview-alonsos.html",
+      "scheduled_for_utc": "2026-12-21T10:01:13Z",
+      "last_blogger_status_updated_at": "2026-12-21T09:59:21.223277+00:00"
     },
     "cb2b8de91eae6e7314aeb93a": {
       "event_id": "cb2b8de91eae6e7314aeb93a",
