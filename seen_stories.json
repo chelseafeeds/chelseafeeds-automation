@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-21T06:08:24.561983+00:00",
+  "updated_at": "2026-12-21T06:08:49.749441+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -329112,7 +329112,7 @@
       "publisher_domains": [
         "nytimes.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "7822abeae1cde1c799e8142e",
         "title": "Chelsea, Villa and the sad case of Alejandro Garnacho",
@@ -329160,7 +329160,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4409580248265820658",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-villa-and-sad-case-of-alejandro.html",
+      "scheduled_for_utc": "2026-12-21T06:10:45Z",
+      "last_blogger_status_updated_at": "2026-12-21T06:08:49.749418+00:00"
     },
     "8a00ffbced62cec62f1b6164": {
       "event_id": "8a00ffbced62cec62f1b6164",
