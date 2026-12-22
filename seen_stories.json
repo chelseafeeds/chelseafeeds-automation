@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-22T04:07:43.549047+00:00",
+  "updated_at": "2026-12-22T04:08:19.829378+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -338963,7 +338963,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "a87062a9bc3a9ec718bf70b6",
         "title": "Joao Pedro returns, Maxence Lacroix decision made - Predicted Chelsea XI vs Aston Villa",
@@ -339005,9 +339005,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-22T04:08:19.829378+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Joao Pedro returns, Maxence Lacroix decision made - Predicted Chelsea XI vs Aston Villa",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
