@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-22T05:23:38.994654+00:00",
+  "updated_at": "2026-12-22T05:24:07.474058+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -339325,7 +339325,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "16ec7e431a388e26ba6b1e7d",
         "title": "Chelsea star Cole Palmer DROPPED from XI to face Aston Villa as ace named on bench by Xabi Alonso with Estevao starting",
@@ -339373,7 +339373,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6339332934506110613",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/cole-palmer-omitted-from-chelsea.html",
+      "scheduled_for_utc": "2026-12-22T05:26:02Z",
+      "last_blogger_status_updated_at": "2026-12-22T05:24:07.474032+00:00"
     },
     "7e111e453caf68eac034373a": {
       "event_id": "7e111e453caf68eac034373a",
