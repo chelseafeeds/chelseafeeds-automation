@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-22T03:42:44.669200+00:00",
+  "updated_at": "2026-12-22T03:43:18.215373+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -340037,7 +340037,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "64130a6a27ef5bddff2f2010",
         "title": "Chelsea 0 Aston Villa 2: Christmas thriller sees Blues crash and burn with two goals ruled out alongside red card fiasco",
@@ -340079,9 +340079,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-22T03:43:18.215373+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Chelsea 0 Aston Villa 2: Christmas thriller sees Blues crash and burn with two goals ruled out alongside red card fiasco",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
