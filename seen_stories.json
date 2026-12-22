@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-22T04:08:19.829378+00:00",
+  "updated_at": "2026-12-22T04:08:47.500625+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -338963,7 +338963,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "a87062a9bc3a9ec718bf70b6",
         "title": "Joao Pedro returns, Maxence Lacroix decision made - Predicted Chelsea XI vs Aston Villa",
@@ -339011,7 +339011,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8027353613488821975",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/joao-pedro-set-to-reenter-chelsea.html",
+      "scheduled_for_utc": "2026-12-22T04:10:42Z",
+      "last_blogger_status_updated_at": "2026-12-22T04:08:47.500594+00:00"
     },
     "757f1131c553b7431814a465": {
       "event_id": "757f1131c553b7431814a465",
