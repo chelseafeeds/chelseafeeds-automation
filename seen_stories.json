@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-22T09:43:37.764555+00:00",
+  "updated_at": "2026-12-22T09:44:06.529001+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -348843,7 +348843,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "c5e6a8935f84924af04ff248",
         "title": "Veerle Buurman on the pivotal role family has played in her Chelsea success | News | Official Site - Chelsea Football Club",
@@ -348892,7 +348892,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3245827586911473527",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/veerle-buurman-credits-family-for-her.html",
+      "scheduled_for_utc": "2026-12-22T09:46:01Z",
+      "last_blogger_status_updated_at": "2026-12-22T09:44:06.528976+00:00"
     },
     "0a8425cdea1de3f5776b4327": {
       "event_id": "0a8425cdea1de3f5776b4327",
