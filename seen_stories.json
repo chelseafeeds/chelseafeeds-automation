@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-22T15:28:46.816988+00:00",
+  "updated_at": "2026-12-22T15:29:15.145419+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -355261,7 +355261,7 @@
         "standard.co.uk",
         "thechelseachronicle.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "a207de731586a81d50a423fc",
         "title": "Match report: Chelsea 0-2 Aston Villa | News | Official Site - Chelsea Football Club",
@@ -355634,7 +355634,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7935302589703254286",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-0-2-aston-villa-early-goal.html",
+      "scheduled_for_utc": "2026-12-22T15:31:10Z",
+      "last_blogger_status_updated_at": "2026-12-22T15:29:15.145398+00:00"
     },
     "fd5a1fd3d609bd5f1f47b11d": {
       "event_id": "fd5a1fd3d609bd5f1f47b11d",
