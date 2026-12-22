@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-22T17:34:30.403113+00:00",
+  "updated_at": "2026-12-22T17:34:58.218602+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -358826,7 +358826,7 @@
         "standard.co.uk",
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "aba872558eb005be5ea86994",
         "title": "Match report: Chelsea 0-2 Aston Villa | News | Official Site - Chelsea Football Club",
@@ -359163,7 +359163,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1281424218522972038",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/villa-stun-chelsea-2-0-as-alysson.html",
+      "scheduled_for_utc": "2026-12-22T17:36:53Z",
+      "last_blogger_status_updated_at": "2026-12-22T17:34:58.218574+00:00"
     },
     "ad986dbb8662104cec5323c8": {
       "event_id": "ad986dbb8662104cec5323c8",
