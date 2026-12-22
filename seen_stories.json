@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-22T21:44:12.560213+00:00",
+  "updated_at": "2026-12-22T21:44:39.555798+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -362245,7 +362245,7 @@
         "standard.co.uk",
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "9d7e18ab890baa24be6cf77b",
         "title": "Match report: Chelsea 0-2 Aston Villa | News | Official Site - Chelsea Football Club",
@@ -362516,7 +362516,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5183010061402465481",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/villa-extend-unbeaten-run-as-chelsea.html",
+      "scheduled_for_utc": "2026-12-22T21:46:34Z",
+      "last_blogger_status_updated_at": "2026-12-22T21:44:39.555778+00:00"
     },
     "f845e0bdb16f295c9aa83c4e": {
       "event_id": "f845e0bdb16f295c9aa83c4e",
