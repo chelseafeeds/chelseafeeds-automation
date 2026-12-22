@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-22T19:38:18.073261+00:00",
+  "updated_at": "2026-12-22T19:39:10.239778+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -360623,7 +360623,7 @@
         "standard.co.uk",
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "d03438e5b8f8997f4785b928",
         "title": "Match report: Chelsea 0-2 Aston Villa | News | Official Site - Chelsea Football Club",
@@ -360928,7 +360928,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3812848155289096152",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-0-2-loss-to-aston-villa.html",
+      "scheduled_for_utc": "2026-12-22T19:41:03Z",
+      "last_blogger_status_updated_at": "2026-12-22T19:39:10.239757+00:00"
     },
     "7166db6af9b2c801d377c579": {
       "event_id": "7166db6af9b2c801d377c579",
