@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-22T03:18:29.614130+00:00",
+  "updated_at": "2026-12-22T03:19:13.094149+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -331852,7 +331852,7 @@
       "publisher_domains": [
         "theguardian.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "30cb9bd2bcf017c1af504750",
         "title": "Chelsea exploring possible re-signing of Sam Kerr from Gotham FC in January",
@@ -331900,7 +331900,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3393730519197371124",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-reportedly-weighing-sam-kerrs.html",
+      "scheduled_for_utc": "2026-12-22T03:21:07Z",
+      "last_blogger_status_updated_at": "2026-12-22T03:19:13.094123+00:00"
     },
     "d75eca29b7717697e236d563": {
       "event_id": "d75eca29b7717697e236d563",
