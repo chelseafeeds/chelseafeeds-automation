@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-22T03:17:52.289137+00:00",
+  "updated_at": "2026-12-22T03:18:29.614130+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -331852,7 +331852,7 @@
       "publisher_domains": [
         "theguardian.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "30cb9bd2bcf017c1af504750",
         "title": "Chelsea exploring possible re-signing of Sam Kerr from Gotham FC in January",
@@ -331894,9 +331894,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-22T03:18:29.614130+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Chelsea exploring possible re-signing of Sam Kerr from Gotham FC in January",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
