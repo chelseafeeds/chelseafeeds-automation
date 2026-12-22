@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-22T08:53:35.502381+00:00",
+  "updated_at": "2026-12-22T08:54:10.644817+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -348018,7 +348018,7 @@
         "thesun.co.uk",
         "tribuna.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "b2014b96be081a3793ed5eb0",
         "title": "Match report: Chelsea 0-2 Aston Villa | News | Official Site - Chelsea Football Club",
@@ -348545,7 +348545,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1686204172085069144",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-0-2-aston-villa-alyssons-brace.html",
+      "scheduled_for_utc": "2026-12-22T08:56:03Z",
+      "last_blogger_status_updated_at": "2026-12-22T08:54:10.644793+00:00"
     },
     "1ee90c094c7991332462ab3d": {
       "event_id": "1ee90c094c7991332462ab3d",
