@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-22T20:51:02.084911+00:00",
+  "updated_at": "2026-12-22T20:51:50.739011+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -357153,7 +357153,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "f7e5267785f157ccca61b630",
         "title": "Three February away games selected for live TV coverage | News | Official Site - Chelsea Football Club",
@@ -357202,7 +357202,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3996844310565345211",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-february-away-fixtures-secured.html",
+      "scheduled_for_utc": "2026-12-22T20:53:44Z",
+      "last_blogger_status_updated_at": "2026-12-22T20:51:50.738987+00:00"
     },
     "e7f7c607668794891e4cc9bf": {
       "event_id": "e7f7c607668794891e4cc9bf",
