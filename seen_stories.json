@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-22T10:58:44.185782+00:00",
+  "updated_at": "2026-12-22T10:59:18.827002+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -350433,7 +350433,7 @@
         "thechelseachronicle.com",
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "21e3c1b316a14ba5025185b2",
         "title": "Match report: Chelsea 0-2 Aston Villa | News | Official Site - Chelsea Football Club",
@@ -350926,7 +350926,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1140436836597871263",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/villas-alysson-brace-caps-0-2-defeat-as.html",
+      "scheduled_for_utc": "2026-12-22T11:01:11Z",
+      "last_blogger_status_updated_at": "2026-12-22T10:59:18.826980+00:00"
     },
     "2bcf0e562e8d56378e8ac8a7": {
       "event_id": "2bcf0e562e8d56378e8ac8a7",
