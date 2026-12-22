@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-22T04:58:12.978130+00:00",
+  "updated_at": "2026-12-22T04:58:40.036170+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -337914,7 +337914,7 @@
       "publisher_domains": [
         "independent.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "01a2d1cf69aca36ba62b6705",
         "title": "Xabi Alonso explains why Cole Palmer starts on the bench as Chelsea face Aston Villa",
@@ -337962,7 +337962,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5901256825399151600",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/xabi-alonso-explains-why-cole-palmer.html",
+      "scheduled_for_utc": "2026-12-22T05:00:35Z",
+      "last_blogger_status_updated_at": "2026-12-22T04:58:40.036144+00:00"
     },
     "7fe9c8ed590c492be8a154f6": {
       "event_id": "7fe9c8ed590c492be8a154f6",
