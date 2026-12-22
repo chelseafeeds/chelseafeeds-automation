@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-22T02:27:40.479218+00:00",
+  "updated_at": "2026-12-22T02:28:37.969153+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -344934,7 +344934,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "bfccf1b04b1898ad20248628",
         "title": "Premier League 2 report: Leicester City U21 2-1 Cobham Next Gen | News | Official Site - Chelsea Football Club",
@@ -344977,9 +344977,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-22T02:28:37.969153+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Premier League 2 report: Leicester City U21 2-1 Cobham Next Gen | News | Official Site - Chelsea Football Club",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
