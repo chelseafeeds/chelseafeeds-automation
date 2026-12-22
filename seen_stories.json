@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-22T05:55:12.116343+00:00",
+  "updated_at": "2026-12-22T05:55:45.832182+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -340514,7 +340514,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "25fe7b627a6cb4fc6ff5a486",
         "title": "Chelsea facing suspension blow as star slapped with ban after Aston Villa defeat",
@@ -340562,7 +340562,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1047407625522693944",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/levi-colwill-faces-suspension-after.html",
+      "scheduled_for_utc": "2026-12-22T05:57:38Z",
+      "last_blogger_status_updated_at": "2026-12-22T05:55:45.832141+00:00"
     },
     "1ea99c857d50054640c555bb": {
       "event_id": "1ea99c857d50054640c555bb",
