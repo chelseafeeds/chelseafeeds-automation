@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-22T14:49:21.257495+00:00",
+  "updated_at": "2026-12-22T14:49:51.600378+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -353808,7 +353808,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "03881e08f6031d64d05e8af5",
         "title": "Date and kick-off confirmed for Chelsea Women's FA Cup tie against West Ham | News | Official Site - Chelsea Football Club",
@@ -353857,7 +353857,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8614290215723476644",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-womens-fa-cup-date-and-kickoff.html",
+      "scheduled_for_utc": "2026-12-22T14:51:46Z",
+      "last_blogger_status_updated_at": "2026-12-22T14:49:51.600345+00:00"
     },
     "d0dea1aa7d9ccdf216e58238": {
       "event_id": "d0dea1aa7d9ccdf216e58238",
