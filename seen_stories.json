@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-22T01:14:05.015940+00:00",
+  "updated_at": "2026-12-22T01:14:28.497949+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -344075,7 +344075,7 @@
         "thefalse9.com",
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "f99278f6036d2c410a92f59c",
         "title": "Match report: Chelsea 0-2 Aston Villa | News | Official Site - Chelsea Football Club",
@@ -344732,7 +344732,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3128487656479791981",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alyssons-brace-hands-aston-villa-20.html",
+      "scheduled_for_utc": "2026-12-22T01:16:24Z",
+      "last_blogger_status_updated_at": "2026-12-22T01:14:28.497922+00:00"
     },
     "0b3ae2e210e5653a7407ae45": {
       "event_id": "0b3ae2e210e5653a7407ae45",
