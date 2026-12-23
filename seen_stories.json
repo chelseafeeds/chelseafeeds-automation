@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-23T05:54:22.890879+00:00",
+  "updated_at": "2026-12-23T05:54:55.225408+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -365530,7 +365530,7 @@
         "msn.com",
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "b253ff4b3f6ab374ee44bc90",
         "title": "Unai Emery’s rampant Aston Villa show meek Chelsea what a real team looks like",
@@ -365729,7 +365729,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4469352742999098842",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alyssons-double-forces-chelsea-into.html",
+      "scheduled_for_utc": "2026-12-23T05:56:49Z",
+      "last_blogger_status_updated_at": "2026-12-23T05:54:55.225386+00:00"
     },
     "e8b86fa3f606c68495778e46": {
       "event_id": "e8b86fa3f606c68495778e46",
