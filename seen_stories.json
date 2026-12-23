@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-23T05:03:56.020240+00:00",
+  "updated_at": "2026-12-23T05:04:25.362415+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -363953,7 +363953,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "50763c8c40294bb9bd1d5f59",
         "title": "Xabi Alonso issues VAR decision verdict after Chelsea denied two goals: ‘Not meant to be’",
@@ -364001,7 +364001,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1021317659106560400",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-slams-var-decisions-that-wiped.html",
+      "scheduled_for_utc": "2026-12-23T05:06:20Z",
+      "last_blogger_status_updated_at": "2026-12-23T05:04:25.362388+00:00"
     },
     "a91fe22e53d4858278898ef5": {
       "event_id": "a91fe22e53d4858278898ef5",
