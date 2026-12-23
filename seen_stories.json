@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-23T22:48:11.922638+00:00",
+  "updated_at": "2026-12-23T22:48:44.970881+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -370250,7 +370250,7 @@
       "publisher_domains": [
         "fourfourtwo.com"
       ],
-      "status": "observed_not_processed",
+      "status": "rejected_quality_gate",
       "candidate_snapshot": {
         "event_id": "6d9ff3850f82d76f59571fed",
         "title": "“They said 'If you want to play, we will organise a passport'. I still have a Slovakian one!” Former Chelsea and Manchester United star Nemanja Matic reveals how UEFA stopped him switching countries",
@@ -370292,12 +370292,15 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-23T22:48:44.970881+00:00",
+      "last_editorial_outcome": "rejected_quality_gate",
+      "last_processed_headline": "“They said 'If you want to play, we will organise a passport'. I still have a Slovakian one!” Former Chelsea and Manchester United star Nemanja Matic reveals how UEFA stopped him switching countries",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
-      "last_quality_failures": [],
+      "last_quality_failures": [
+        "title_present_and_reasonable",
+        "substantive_article_body_minimum_400_words"
+      ],
       "force_evidence_refresh": false
     },
     "95f8ad690d32f4d8bd22bb74": {
