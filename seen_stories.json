@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-23T23:38:58.217612+00:00",
+  "updated_at": "2026-12-23T23:39:26.325362+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -374173,7 +374173,7 @@
         "sports.yahoo.com",
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "b88126656e9d7368c0f8fd87",
         "title": "Chelsea files: Questions over scouting network, new stadium update and Cobham gets a subtle makeover",
@@ -374306,7 +374306,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1999577170718737454",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/cole-palmers-home-burglary-villa-defeat.html",
+      "scheduled_for_utc": "2026-12-23T23:41:21Z",
+      "last_blogger_status_updated_at": "2026-12-23T23:39:26.325339+00:00"
     },
     "57cfa57df7a4de6403bd2710": {
       "event_id": "57cfa57df7a4de6403bd2710",
