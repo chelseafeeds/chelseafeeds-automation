@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-23T00:13:39.371492+00:00",
+  "updated_at": "2026-12-23T00:14:15.082851+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -363643,7 +363643,7 @@
         "mirror.co.uk",
         "thesun.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "9b0b047b36a7f019c4d43da3",
         "title": "Unai Emery loses it with Joao Pedro and Chelsea's undeniable January transfer priority",
@@ -363871,9 +363871,9 @@
         "observation_count": 12,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-23T00:14:15.082851+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Unai Emery loses it with Joao Pedro and Chelsea's undeniable January transfer priority",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
