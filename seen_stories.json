@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-23T04:38:54.108579+00:00",
+  "updated_at": "2026-12-23T04:39:24.843944+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -352965,7 +352965,7 @@
         "sports.yahoo.com",
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "bc464ab9450fbb1f5643b92b",
         "title": "Man Utd fall to damning stat and Chelsea could sneak into Europe as supercomputer predicts final Premier League table",
@@ -353013,7 +353013,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3175159883006029639",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/supercomputer-forecasts-man-united.html",
+      "scheduled_for_utc": "2026-12-23T04:41:18Z",
+      "last_blogger_status_updated_at": "2026-12-23T04:39:24.843919+00:00"
     },
     "18d05119d98e5566dee83e77": {
       "event_id": "18d05119d98e5566dee83e77",
