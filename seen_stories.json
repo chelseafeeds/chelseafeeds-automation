@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-23T02:33:43.393006+00:00",
+  "updated_at": "2026-12-23T02:34:15.000768+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -363194,7 +363194,7 @@
         "dazn.com",
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "259dfdbee9f5f2a1f353e09f",
         "title": "Xabi Alonso issues VAR decision verdict after Chelsea denied two goals: ‘Not meant to be’",
@@ -363260,7 +363260,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4180198893769709980",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/joaopedro-returns-briefly-as-var-scraps.html",
+      "scheduled_for_utc": "2026-12-23T02:36:08Z",
+      "last_blogger_status_updated_at": "2026-12-23T02:34:15.000745+00:00"
     },
     "df15d76df06b60f1f5c12084": {
       "event_id": "df15d76df06b60f1f5c12084",
