@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-23T00:50:23.161299+00:00",
+  "updated_at": "2026-12-23T00:51:10.724910+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -361567,7 +361567,7 @@
         "standard.co.uk",
         "thechelseachronicle.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "d3b200c1bebc2acc3c6ec077",
         "title": "Chelsea injury update: Reece James, Emmanuel Emegha, Jamie Gittens latest news and return dates",
@@ -361633,7 +361633,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "654340535596121868",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-eye-comeback-against-coventry.html",
+      "scheduled_for_utc": "2026-12-23T00:53:04Z",
+      "last_blogger_status_updated_at": "2026-12-23T00:51:10.724887+00:00"
     },
     "8af36c7907827b24c0c06782": {
       "event_id": "8af36c7907827b24c0c06782",
