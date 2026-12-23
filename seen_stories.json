@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-23T08:53:40.615177+00:00",
+  "updated_at": "2026-12-23T08:54:13.250983+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -367444,7 +367444,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "observed_not_processed",
+      "status": "rejected_quality_gate",
       "candidate_snapshot": {
         "event_id": "aad660d4184533fd5d894f63",
         "title": "Made in Cobham: Isaac Badu | News | Official Site - Chelsea Football Club",
@@ -367487,12 +367487,16 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-23T08:54:13.250983+00:00",
+      "last_editorial_outcome": "rejected_quality_gate",
+      "last_processed_headline": "Made in Cobham: Isaac Badu | News | Official Site - Chelsea Football Club",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
-      "last_quality_failures": [],
+      "last_quality_failures": [
+        "search_description_length",
+        "search_description_is_complete",
+        "substantive_article_body_minimum_400_words"
+      ],
       "force_evidence_refresh": false
     },
     "7dd3df0e4a7ec294f0bc19a2": {
