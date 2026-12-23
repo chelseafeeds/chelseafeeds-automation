@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-23T10:08:48.396687+00:00",
+  "updated_at": "2026-12-23T10:09:17.380374+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -367840,7 +367840,7 @@
         "sports.yahoo.com",
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "da65403e5bab8a76a3269ee6",
         "title": "Xabi Alonso faces Levi Colwill replacement decision as Chelsea star hit with one-match ban",
@@ -368040,7 +368040,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "757082348098282118",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-weighs-levi-colwill-replacement.html",
+      "scheduled_for_utc": "2026-12-23T10:11:11Z",
+      "last_blogger_status_updated_at": "2026-12-23T10:09:17.380350+00:00"
     },
     "a0f9f417eb5d20bfd505fd90": {
       "event_id": "a0f9f417eb5d20bfd505fd90",
