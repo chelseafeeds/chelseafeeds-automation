@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-23T02:58:41.718804+00:00",
+  "updated_at": "2026-12-23T02:59:09.979007+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -359193,7 +359193,7 @@
       "publisher_domains": [
         "theguardian.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "063cec79ede6dcd8aa51170b",
         "title": "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
@@ -359241,7 +359241,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6357649548080176131",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/sam-kerr-returns-to-chelsea-women-on.html",
+      "scheduled_for_utc": "2026-12-23T03:01:05Z",
+      "last_blogger_status_updated_at": "2026-12-23T02:59:09.978985+00:00"
     },
     "0ef0e9b1b7941cc6896b0f87": {
       "event_id": "0ef0e9b1b7941cc6896b0f87",
