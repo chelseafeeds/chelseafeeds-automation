@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-23T07:38:51.479137+00:00",
+  "updated_at": "2026-12-23T07:39:27.796343+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -356990,7 +356990,7 @@
         "msn.com",
         "thesun.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "e7f7c607668794891e4cc9bf",
         "title": "Chelsea are Cole Palmer FC, data shows they can't live without him",
@@ -357219,9 +357219,9 @@
         "observation_count": 12,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-23T07:39:27.796343+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Chelsea are Cole Palmer FC, data shows they can't live without him",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
