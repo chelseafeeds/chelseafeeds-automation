@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-23T08:03:11.710310+00:00",
+  "updated_at": "2026-12-23T08:03:50.883457+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -366542,7 +366542,7 @@
         "sports.yahoo.com",
         "thesun.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "a15ef960dd3add85781a3e53",
         "title": "The most alarming part of Chelsea’s disastrous first-half collapse against Aston Villa",
@@ -366703,9 +366703,9 @@
         "observation_count": 8,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-23T08:03:50.883457+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "The most alarming part of Chelsea’s disastrous first-half collapse against Aston Villa",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
