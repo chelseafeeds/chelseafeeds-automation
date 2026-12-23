@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-23T21:09:25.457665+00:00",
+  "updated_at": "2026-12-23T21:09:54.053088+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -373369,7 +373369,7 @@
         "newsday.com",
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "7bb404bcbcb1abae88b406c7",
         "title": "Cole Palmer's £4.5m Surrey mansion burgled during Chelsea match while his girlfriend was home",
@@ -373502,7 +373502,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1527809264842368769",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/cole-palmers-surrey-mansion-robbed.html",
+      "scheduled_for_utc": "2026-12-23T21:11:48Z",
+      "last_blogger_status_updated_at": "2026-12-23T21:09:54.053069+00:00"
     },
     "90533be5f4ffd30d57d57403": {
       "event_id": "90533be5f4ffd30d57d57403",
