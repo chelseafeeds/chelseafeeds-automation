@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-23T14:59:37.712603+00:00",
+  "updated_at": "2026-12-23T15:00:07.708924+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -370735,7 +370735,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "677eba75868daa66b9e9b103",
         "title": "Hannah Hampton nominated for December Save of the Month | News | Official Site - Chelsea Football Club",
@@ -370784,7 +370784,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7824619493145736540",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-womens-goalkeeper-hannah.html",
+      "scheduled_for_utc": "2026-12-23T15:02:01Z",
+      "last_blogger_status_updated_at": "2026-12-23T15:00:07.708899+00:00"
     },
     "7eab34b06e1121df8394ce36": {
       "event_id": "7eab34b06e1121df8394ce36",
