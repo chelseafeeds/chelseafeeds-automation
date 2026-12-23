@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-23T23:14:12.231033+00:00",
+  "updated_at": "2026-12-23T23:14:36.951727+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -373888,7 +373888,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "21278e919646c1e3c5c2b798",
         "title": "Transfer news LIVE: Arsenal hijack Chelsea move, Schade boost; Man Utd striker twist; Camara to Liverpool latest",
@@ -373936,7 +373936,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3181210585894604776",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/arsenal-hijack-chelsea-transfer-target.html",
+      "scheduled_for_utc": "2026-12-23T23:16:32Z",
+      "last_blogger_status_updated_at": "2026-12-23T23:14:36.951704+00:00"
     },
     "4cf4ccaf2a5a4bf6783adbc4": {
       "event_id": "4cf4ccaf2a5a4bf6783adbc4",
