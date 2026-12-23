@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-23T01:44:11.292046+00:00",
+  "updated_at": "2026-12-23T01:44:39.886165+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -357459,7 +357459,7 @@
       "publisher_domains": [
         "nytimes.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "9771f60237a48cbb49d7c8aa",
         "title": "Sam Kerr re-joins Chelsea from Gotham FC just six months after leaving",
@@ -357507,7 +357507,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2606422135023661959",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/sam-kerr-returns-to-chelsea-in-surprise.html",
+      "scheduled_for_utc": "2026-12-23T01:46:35Z",
+      "last_blogger_status_updated_at": "2026-12-23T01:44:39.886139+00:00"
     },
     "c336bedebf79163474a4bc9d": {
       "event_id": "c336bedebf79163474a4bc9d",
