@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-23T22:24:17.939463+00:00",
+  "updated_at": "2026-12-23T22:24:48.793081+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -369792,7 +369792,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "92eca432b5ae26c0ae2d8e95",
         "title": "Xabi Alonso press conference LIVE - Chelsea boss on injury news, January transfers, Frank Lampard",
@@ -369840,7 +369840,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1134907183957240566",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-set-to-outline-injury-outlook.html",
+      "scheduled_for_utc": "2026-12-23T22:26:42Z",
+      "last_blogger_status_updated_at": "2026-12-23T22:24:48.793058+00:00"
     },
     "6b5d4997ce8891149d640678": {
       "event_id": "6b5d4997ce8891149d640678",
