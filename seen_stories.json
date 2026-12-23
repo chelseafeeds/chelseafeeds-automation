@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-23T23:14:36.951727+00:00",
+  "updated_at": "2026-12-23T23:38:20.429307+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -632,7 +632,7 @@
       "event_id": "5f596cb901f438b5057f6780",
       "title": "Chelsea latest: James and Hato expected to return 'after festive period'",
       "first_seen_at": "2026-11-11T12:51:34.962528+00:00",
-      "last_seen_at": "2026-12-23T23:11:09.167610+00:00",
+      "last_seen_at": "2026-12-23T23:36:21.428526+00:00",
       "last_published_at": "2026-12-23T14:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -13421,7 +13421,7 @@
       "event_id": "f624ce674540d0601d2c171a",
       "title": "Chelsea latest: James and Hato expected to return 'after festive period'",
       "first_seen_at": "2026-11-17T12:26:08.616179+00:00",
-      "last_seen_at": "2026-12-23T23:13:22.169430+00:00",
+      "last_seen_at": "2026-12-23T23:38:20.429307+00:00",
       "last_published_at": "2026-12-23T14:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -335981,7 +335981,7 @@
       "event_id": "1278b8b8f29acf8ef04a903c",
       "title": "Cole Palmer's house burgled during Chelsea's defeat to Aston Villa",
       "first_seen_at": "2026-12-21T17:27:52.311795+00:00",
-      "last_seen_at": "2026-12-23T23:11:09.167610+00:00",
+      "last_seen_at": "2026-12-23T23:36:21.428526+00:00",
       "last_published_at": "2026-12-23T02:05:58+00:00",
       "last_observation_count": 32,
       "publisher_domains": [
@@ -336048,6 +336048,21 @@
             "subject_key": "cole_palmer"
           },
           {
+            "title": "Sources: Palmer's home burgled during Chelsea defeat to Aston Villa",
+            "summary": "Cole Palmer's home was burgled while the midfielder was playing for Chelsea against Aston Villa on Monday night, sources have told ESPN.",
+            "url": "https://www.espn.com/soccer/story/_/id/50866307/cole-palmer-burglary-chelsea-aston-villa",
+            "publisher_domain": "espn.com",
+            "publisher_name_hint": null,
+            "source_feed": "ESPN Soccer",
+            "published": "2026-12-23T20:19:57+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "aston_villa",
+            "fixture_key": "",
+            "subject_key": "cole_palmer"
+          },
+          {
             "title": "Cole Palmer's house burgled during Chelsea's defeat to Aston Villa",
             "summary": "The incident took place at around 8:30pm on Monday and an item of jewellery and a watch were reported as stolen.",
             "url": "https://www.nytimes.com/athletic/7885434/2026/12/23/cole-palmer-chelsea-burglary-police",
@@ -336095,22 +336110,25 @@
         ],
         "source_urls": [
           "https://www.dailymail.com/sport/football/article-16389639/Chelsea-Cole-Palmer-robbed-girlfriend-Olivia-Holder-inside.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+          "https://www.espn.com/soccer/story/_/id/50866307/cole-palmer-burglary-chelsea-aston-villa",
           "https://www.nytimes.com/athletic/7885434/2026/12/23/cole-palmer-chelsea-burglary-police",
           "https://www.thesun.co.uk/sport/41492068/estevao-alysson-caicedo-alonso-chelsea-santos-andrey",
           "https://www.thesun.co.uk/sport/41493289/xabi-alonso-updates-cole-palmer-mansion-robbery"
         ],
         "publisher_domains": [
           "dailymail.com",
+          "espn.com",
           "nytimes.com",
           "thesun.co.uk"
         ],
         "source_feeds": [
           "Daily Mail Football",
+          "ESPN Soccer",
           "The Athletic",
           "The Sun Football"
         ],
-        "publisher_count": 3,
-        "observation_count": 5,
+        "publisher_count": 4,
+        "observation_count": 6,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
       "last_processed_at": "2026-12-21T17:52:30.566557+00:00",
@@ -353848,7 +353866,7 @@
       "event_id": "85d37e40bbb307c11078b0bc",
       "title": "Xabi Alonso gives update on Cole Palmer after Chelsea star’s house burglary",
       "first_seen_at": "2026-12-22T13:01:18.550960+00:00",
-      "last_seen_at": "2026-12-23T23:11:09.167610+00:00",
+      "last_seen_at": "2026-12-23T23:36:21.428526+00:00",
       "last_published_at": "2026-12-23T14:12:14+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -362761,7 +362779,7 @@
       "event_id": "461d82d0cbb3a75fb4937ad7",
       "title": "Sam Kerr returns to Chelsea FC on a three-and-a-half-year contract",
       "first_seen_at": "2026-12-22T22:08:50.920047+00:00",
-      "last_seen_at": "2026-12-23T20:10:59.982925+00:00",
+      "last_seen_at": "2026-12-23T23:38:20.429307+00:00",
       "last_published_at": "2026-12-22T23:48:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -362786,7 +362804,7 @@
             "url": "https://matildas.com.au/news/sam-kerr-returns-chelsea-fc-a-three-and-a-half-year-contract",
             "publisher_domain": "matildas.com.au",
             "publisher_name_hint": "matildas.com.au",
-            "source_feed": "Bing News discovery: \"Chelsea FC\" latest",
+            "source_feed": "Bing News discovery: Chelsea contract news",
             "published": "2026-12-22T23:48:00+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "chelsea_women",
@@ -362803,7 +362821,7 @@
           "matildas.com.au"
         ],
         "source_feeds": [
-          "Bing News discovery: \"Chelsea FC\" latest"
+          "Bing News discovery: Chelsea contract news"
         ],
         "publisher_count": 1,
         "observation_count": 1,
@@ -364798,7 +364816,7 @@
       "event_id": "7d36284046aa64f7474b979c",
       "title": "Sam Kerr's extraordinary career backflip just six months after signing four-year deal in America - as mystery surrounds shock Chelsea return",
       "first_seen_at": "2026-12-23T00:11:09.184556+00:00",
-      "last_seen_at": "2026-12-23T23:13:22.169430+00:00",
+      "last_seen_at": "2026-12-23T23:38:20.429307+00:00",
       "last_published_at": "2026-12-22T23:49:09+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -366198,7 +366216,7 @@
       "event_id": "a95ac51c0aeefcb914701e22",
       "title": "25 years on: Frank Lampard opens his Chelsea league account | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-23T06:18:09.831259+00:00",
-      "last_seen_at": "2026-12-23T23:13:22.169430+00:00",
+      "last_seen_at": "2026-12-23T23:38:20.429307+00:00",
       "last_published_at": "2026-12-23T06:20:58+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -366264,7 +366282,7 @@
       "event_id": "1f9aec74ed39c643a4bfb090",
       "title": "Chelsea have been given five transfer green lights worth £230m",
       "first_seen_at": "2026-12-23T06:45:14.329937+00:00",
-      "last_seen_at": "2026-12-23T23:13:22.169430+00:00",
+      "last_seen_at": "2026-12-23T23:38:20.429307+00:00",
       "last_published_at": "2026-12-23T06:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -366633,8 +366651,8 @@
       "event_id": "cb973e9f4959947f394651a7",
       "title": "Transfer news LIVE: Arsenal hijack Chelsea move, Schade boost; Man Utd striker enquiry; Camara to Liverpool",
       "first_seen_at": "2026-12-23T08:01:09.725299+00:00",
-      "last_seen_at": "2026-12-23T23:13:22.169430+00:00",
-      "last_published_at": "2026-12-23T22:02:30+00:00",
+      "last_seen_at": "2026-12-23T23:38:20.429307+00:00",
+      "last_published_at": "2026-12-23T23:06:39+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
         "standard.co.uk"
@@ -366645,7 +366663,7 @@
         "title": "Transfer news LIVE: Arsenal hijack Chelsea move, Schade boost; Man Utd striker enquiry; Camara to Liverpool",
         "story_type": "transfer_rumour",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-23T22:02:30+00:00",
+        "published": "2026-12-23T23:06:39+00:00",
         "best_summary": "Follow the latest news, rumours and gossip before January window",
         "representative_title": "Transfer news LIVE: Arsenal hijack Chelsea move, Schade boost; Man Utd striker enquiry; Camara to Liverpool",
         "representative_url": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-chelsea-man-utd-liverpool-scott-toney-camara-b1310010.html",
@@ -366659,7 +366677,7 @@
             "publisher_domain": "standard.co.uk",
             "publisher_name_hint": "Evening Standard Sport",
             "source_feed": "Evening Standard Sport",
-            "published": "2026-12-23T22:02:30+00:00",
+            "published": "2026-12-23T23:06:39+00:00",
             "publisher_type": "established_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "transfer_rumour",
@@ -366818,7 +366836,7 @@
       "event_id": "e85094946ef405710f142c9f",
       "title": "Colwill suspended for Coventry trip as Alonso reshuffles a defence that has conceded 29",
       "first_seen_at": "2026-12-23T08:26:14.145405+00:00",
-      "last_seen_at": "2026-12-23T23:11:09.167610+00:00",
+      "last_seen_at": "2026-12-23T23:36:21.428526+00:00",
       "last_published_at": "2026-12-23T07:18:33+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -367058,7 +367076,7 @@
       "event_id": "6e272c29b14d3a5310feba03",
       "title": "Sam Kerr’s shock return to Chelsea and what it says about world-class strikers in the women’s game",
       "first_seen_at": "2026-12-23T08:26:14.145405+00:00",
-      "last_seen_at": "2026-12-23T23:13:22.169430+00:00",
+      "last_seen_at": "2026-12-23T23:38:20.429307+00:00",
       "last_published_at": "2026-12-23T04:40:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -367118,7 +367136,7 @@
       "event_id": "98ac15a551d4818bb554e01d",
       "title": "Sam Kerr's shock return to Chelsea and what it says about world-class strikers in the women's game",
       "first_seen_at": "2026-12-23T08:26:14.145405+00:00",
-      "last_seen_at": "2026-12-23T23:13:22.169430+00:00",
+      "last_seen_at": "2026-12-23T23:38:20.429307+00:00",
       "last_published_at": "2026-12-23T00:16:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -367358,7 +367376,7 @@
       "event_id": "aad660d4184533fd5d894f63",
       "title": "Made in Cobham: Isaac Badu | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-23T08:28:50.199430+00:00",
-      "last_seen_at": "2026-12-23T23:13:22.169430+00:00",
+      "last_seen_at": "2026-12-23T23:38:20.429307+00:00",
       "last_published_at": "2026-12-23T08:15:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -367663,7 +367681,7 @@
       "event_id": "2f6a864df6ea76184d328ed4",
       "title": "Chelsea ‘open to January transfer exit for Jamie Gittens with forgotten £52million winger lined up by European giant’",
       "first_seen_at": "2026-12-23T09:16:15.544754+00:00",
-      "last_seen_at": "2026-12-23T23:13:22.169430+00:00",
+      "last_seen_at": "2026-12-23T23:38:20.429307+00:00",
       "last_published_at": "2026-12-23T09:00:07+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -367739,7 +367757,7 @@
       "event_id": "639fafed8373b15355da2f41",
       "title": "Cole Palmer’s £4.5 million mansion robbed while Chelsea star’s girlfriend inside",
       "first_seen_at": "2026-12-23T09:16:15.544754+00:00",
-      "last_seen_at": "2026-12-23T23:13:22.169430+00:00",
+      "last_seen_at": "2026-12-23T23:38:20.429307+00:00",
       "last_published_at": "2026-12-23T09:15:48+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -368551,7 +368569,7 @@
       "event_id": "fd207626c679fe38b24a3bb8",
       "title": "Arsenal now willing to make huge sacrifice to sign £100m star ahead of Liverpool, Chelsea in January",
       "first_seen_at": "2026-12-23T10:31:20.174388+00:00",
-      "last_seen_at": "2026-12-23T23:11:09.167610+00:00",
+      "last_seen_at": "2026-12-23T23:36:21.428526+00:00",
       "last_published_at": "2026-12-23T10:10:04+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -368611,7 +368629,7 @@
       "event_id": "749d3d1a8015d1bf1b2ec1d6",
       "title": "Palmer's mansion burgled as Chelsea played Villa",
       "first_seen_at": "2026-12-23T10:31:20.174388+00:00",
-      "last_seen_at": "2026-12-23T23:11:09.167610+00:00",
+      "last_seen_at": "2026-12-23T23:36:21.428526+00:00",
       "last_published_at": "2026-12-23T15:58:56+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -368671,7 +368689,7 @@
       "event_id": "2ddc79af42cf7dd8ec30433f",
       "title": "Chelsea decide the best option to replace Sam Kerr … is to sign Sam Kerr",
       "first_seen_at": "2026-12-23T10:33:41.248884+00:00",
-      "last_seen_at": "2026-12-23T22:48:11.922638+00:00",
+      "last_seen_at": "2026-12-23T23:38:20.429307+00:00",
       "last_published_at": "2026-12-23T11:01:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -369277,7 +369295,7 @@
       "event_id": "58a91ab69dd7fa548e1f9050",
       "title": "Chelsea get review into Man City goal controversy with new report",
       "first_seen_at": "2026-12-23T11:46:10.628137+00:00",
-      "last_seen_at": "2026-12-23T23:13:22.169430+00:00",
+      "last_seen_at": "2026-12-23T23:38:20.429307+00:00",
       "last_published_at": "2026-12-23T11:38:36+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -369708,7 +369726,7 @@
       "event_id": "728bc4c76bf142db78b3671e",
       "title": "Arsenal devise major sacrifice to beat Chelsea to £90m Alex Scott transfer",
       "first_seen_at": "2026-12-23T12:38:12.062788+00:00",
-      "last_seen_at": "2026-12-23T13:03:28.124768+00:00",
+      "last_seen_at": "2026-12-23T23:38:20.429307+00:00",
       "last_published_at": "2026-12-23T04:10:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -369768,7 +369786,7 @@
       "event_id": "92eca432b5ae26c0ae2d8e95",
       "title": "Xabi Alonso press conference LIVE - Chelsea boss on injury news, January transfers, Frank Lampard",
       "first_seen_at": "2026-12-23T13:01:12.539886+00:00",
-      "last_seen_at": "2026-12-23T23:13:22.169430+00:00",
+      "last_seen_at": "2026-12-23T23:38:20.429307+00:00",
       "last_published_at": "2026-12-23T12:30:48+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -370226,7 +370244,7 @@
       "event_id": "6d9ff3850f82d76f59571fed",
       "title": "“They said 'If you want to play, we will organise a passport'. I still have a Slovakian one!” Former Chelsea and Manchester United star Nemanja Matic reveals how UEFA stopped him switching countries",
       "first_seen_at": "2026-12-23T13:26:19.174739+00:00",
-      "last_seen_at": "2026-12-23T23:13:22.169430+00:00",
+      "last_seen_at": "2026-12-23T23:38:20.429307+00:00",
       "last_published_at": "2026-12-23T13:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -370289,7 +370307,7 @@
       "event_id": "95f8ad690d32f4d8bd22bb74",
       "title": "Cole Palmer’s mansion burgled during Chelsea match against Aston Villa",
       "first_seen_at": "2026-12-23T13:26:19.174739+00:00",
-      "last_seen_at": "2026-12-23T23:13:22.169430+00:00",
+      "last_seen_at": "2026-12-23T23:38:20.429307+00:00",
       "last_published_at": "2026-12-23T14:49:08+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -370589,7 +370607,7 @@
       "event_id": "c5e5606c6a482b0359b4ae2d",
       "title": "Thompson nominated for December WSL Goal of the Month | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-23T13:28:51.041844+00:00",
-      "last_seen_at": "2026-12-23T23:13:22.169430+00:00",
+      "last_seen_at": "2026-12-23T23:38:20.429307+00:00",
       "last_published_at": "2026-12-23T13:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -370652,7 +370670,7 @@
       "event_id": "718c7b46b7b65268dd08b467",
       "title": "Xabi Alonso confirms double Chelsea injury blow in three-player update ahead of Coventry",
       "first_seen_at": "2026-12-23T13:51:19.819131+00:00",
-      "last_seen_at": "2026-12-23T23:13:22.169430+00:00",
+      "last_seen_at": "2026-12-23T23:38:20.429307+00:00",
       "last_published_at": "2026-12-23T13:44:26+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -370832,7 +370850,7 @@
       "event_id": "677eba75868daa66b9e9b103",
       "title": "Hannah Hampton nominated for December Save of the Month | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-23T14:15:25.558618+00:00",
-      "last_seen_at": "2026-12-23T23:13:22.169430+00:00",
+      "last_seen_at": "2026-12-23T23:38:20.429307+00:00",
       "last_published_at": "2026-12-23T14:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -370898,7 +370916,7 @@
       "event_id": "7eab34b06e1121df8394ce36",
       "title": "Xabi Alonso confirms Chelsea team news for Coventry | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-23T14:15:25.558618+00:00",
-      "last_seen_at": "2026-12-23T23:13:22.169430+00:00",
+      "last_seen_at": "2026-12-23T23:38:20.429307+00:00",
       "last_published_at": "2026-12-23T14:10:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -370961,7 +370979,7 @@
       "event_id": "a5b849d7f0b9f603ffc98733",
       "title": "Xabi Alonso gives update on Cole Palmer after Chelsea star’s house burglary",
       "first_seen_at": "2026-12-23T14:15:25.558618+00:00",
-      "last_seen_at": "2026-12-23T23:13:22.169430+00:00",
+      "last_seen_at": "2026-12-23T23:38:20.429307+00:00",
       "last_published_at": "2026-12-23T14:12:14+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -371022,7 +371040,7 @@
       "event_id": "ce8d5ca11e8ecbaff1da82ee",
       "title": "Every word Xabi Alonso said on Cole Palmer robbery, Frank Lampard, Chelsea injuries and Estevao",
       "first_seen_at": "2026-12-23T14:56:16.251205+00:00",
-      "last_seen_at": "2026-12-23T23:13:22.169430+00:00",
+      "last_seen_at": "2026-12-23T23:38:20.429307+00:00",
       "last_published_at": "2026-12-23T14:22:02+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -371202,7 +371220,7 @@
       "event_id": "bd07fe8ffe4faa3354306878",
       "title": "Alonso admits to major weakness in his Chelsea team which keeps costing them",
       "first_seen_at": "2026-12-23T14:56:16.251205+00:00",
-      "last_seen_at": "2026-12-23T23:11:09.167610+00:00",
+      "last_seen_at": "2026-12-23T23:36:21.428526+00:00",
       "last_published_at": "2026-12-23T14:38:09+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -371262,7 +371280,7 @@
       "event_id": "d1c76df9a69012b59099669e",
       "title": "Xabi Alonso issues Cole Palmer update after Chelsea star’s £4.5m mansion robbed",
       "first_seen_at": "2026-12-23T14:56:16.251205+00:00",
-      "last_seen_at": "2026-12-23T23:13:22.169430+00:00",
+      "last_seen_at": "2026-12-23T23:38:20.429307+00:00",
       "last_published_at": "2026-12-23T14:41:43+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -371544,7 +371562,7 @@
       "event_id": "cedd411f45f3e9476f119e59",
       "title": "Xabi Alonso gives update on Joao Pedro as Chelsea fans pray striker can start against Coventry",
       "first_seen_at": "2026-12-23T15:21:28.051667+00:00",
-      "last_seen_at": "2026-12-23T23:11:09.167610+00:00",
+      "last_seen_at": "2026-12-23T23:36:21.428526+00:00",
       "last_published_at": "2026-12-23T15:00:55+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -371604,7 +371622,7 @@
       "event_id": "7529ff43d32ae8f906c44b3f",
       "title": "Joao Pedro pushing to start for Chelsea as Xabi Alonso issues Reece James injury update",
       "first_seen_at": "2026-12-23T15:24:44.439567+00:00",
-      "last_seen_at": "2026-12-23T23:11:09.167610+00:00",
+      "last_seen_at": "2026-12-23T23:38:20.429307+00:00",
       "last_published_at": "2026-12-23T14:10:14+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -371617,19 +371635,34 @@
         "title": "Joao Pedro pushing to start for Chelsea as Xabi Alonso issues Reece James injury update",
         "story_type": "injury_update",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-23T14:10:14+00:00",
-        "best_summary": "Brazilian is back from injury amid busy festive schedule",
+        "published": "2026-12-23T06:27:00+00:00",
+        "best_summary": "Chelsea manager Xabi Alonso provides injury updates on Joao Pedro, Reece James and Jorrel Hato ahead of Sunday's Premier League fixture at Coventry City.",
         "representative_title": "Joao Pedro pushing to start for Chelsea as Xabi Alonso issues Reece James injury update",
         "representative_url": "https://www.standard.co.uk/sport/football/chelsea-fc-joao-pedro-alonso-b1310069.html",
         "representative_publisher": "standard.co.uk",
         "representative_publisher_type": "established_domain",
         "source_observations": [
           {
+            "title": "Chelsea injury news: Joao Pedro, Reece James, Jorrel Hato updates provided ahead of Coventry City trip",
+            "summary": "Chelsea manager Xabi Alonso provides injury updates on Joao Pedro, Reece James and Jorrel Hato ahead of Sunday's Premier League fixture at Coventry City.",
+            "url": "https://www.sportsmole.co.uk/football/chelsea/injury-news/news/alonso-provides-pedro-james-hato-injury-updates-ahead-of-coventry-trip_611692.html",
+            "publisher_domain": "sportsmole.co.uk",
+            "publisher_name_hint": "sportsmole.co.uk",
+            "source_feed": "Bing News discovery: Reece James Chelsea",
+            "published": "2026-12-23T06:27:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "injury_update",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "joao_pedro"
+          },
+          {
             "title": "Joao Pedro pushing to start for Chelsea as Xabi Alonso issues Reece James injury update",
             "summary": "Brazilian is back from injury amid busy festive schedule",
             "url": "https://www.standard.co.uk/sport/football/chelsea-fc-joao-pedro-alonso-b1310069.html",
             "publisher_domain": "standard.co.uk",
-            "publisher_name_hint": null,
+            "publisher_name_hint": "Evening Standard Sport",
             "source_feed": "Evening Standard Sport",
             "published": "2026-12-23T14:10:14+00:00",
             "publisher_type": "established_domain",
@@ -371641,17 +371674,20 @@
           }
         ],
         "source_urls": [
+          "https://www.sportsmole.co.uk/football/chelsea/injury-news/news/alonso-provides-pedro-james-hato-injury-updates-ahead-of-coventry-trip_611692.html",
           "https://www.standard.co.uk/sport/football/chelsea-fc-joao-pedro-alonso-b1310069.html"
         ],
         "publisher_domains": [
+          "sportsmole.co.uk",
           "standard.co.uk"
         ],
         "source_feeds": [
+          "Bing News discovery: Reece James Chelsea",
           "Evening Standard Sport"
         ],
-        "publisher_count": 1,
-        "observation_count": 1,
-        "corroboration_status": "single_publisher_observation"
+        "publisher_count": 2,
+        "observation_count": 2,
+        "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
       "last_processed_at": "2026-12-23T21:34:06.487714+00:00",
       "last_editorial_outcome": "draft_created_unpublished",
@@ -371670,7 +371706,7 @@
       "event_id": "549cb76457a8a36561a6da41",
       "title": "Chelsea XI vs Coventry: Confirmed team news, predicted lineup, injury latest for Premier League",
       "first_seen_at": "2026-12-23T15:51:17.668666+00:00",
-      "last_seen_at": "2026-12-23T23:13:22.169430+00:00",
+      "last_seen_at": "2026-12-23T23:38:20.429307+00:00",
       "last_published_at": "2026-12-23T15:19:24+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -372049,7 +372085,7 @@
       "event_id": "1c71fc4b34cae53932ccf720",
       "title": "Xabi Alonso confirms double Chelsea injury blow in three-player update ahead of Coventry",
       "first_seen_at": "2026-12-23T15:54:00.255389+00:00",
-      "last_seen_at": "2026-12-23T23:13:22.169430+00:00",
+      "last_seen_at": "2026-12-23T23:38:20.429307+00:00",
       "last_published_at": "2026-12-23T05:44:26+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -372169,7 +372205,7 @@
       "event_id": "ed58e1464016785a49b1fed3",
       "title": "Chelsea XI vs Coventry: Confirmed team news and predicted lineup",
       "first_seen_at": "2026-12-23T15:54:00.255389+00:00",
-      "last_seen_at": "2026-12-23T23:13:22.169430+00:00",
+      "last_seen_at": "2026-12-23T23:38:20.429307+00:00",
       "last_published_at": "2026-12-23T07:19:24+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -372582,7 +372618,7 @@
       "event_id": "4bfe940fa83fe08517dc74d1",
       "title": "Chelsea: Xabi Alonso drops January transfer hint as defensive targets revealed",
       "first_seen_at": "2026-12-23T17:06:10.300318+00:00",
-      "last_seen_at": "2026-12-23T23:13:22.169430+00:00",
+      "last_seen_at": "2026-12-23T23:38:20.429307+00:00",
       "last_published_at": "2026-12-23T16:34:50+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -372642,7 +372678,7 @@
       "event_id": "3db92d754390b722417353ff",
       "title": "Chelsea urged to sign 26-year-old former star who will make them “so much better”",
       "first_seen_at": "2026-12-23T17:06:10.300318+00:00",
-      "last_seen_at": "2026-12-23T23:13:22.169430+00:00",
+      "last_seen_at": "2026-12-23T23:38:20.429307+00:00",
       "last_published_at": "2026-12-23T17:00:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -372882,7 +372918,7 @@
       "event_id": "7a20f5c8ee10f2171c30cb17",
       "title": "Alonso: Chelsea ready to move forward as Coventry await | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-23T17:08:14.539055+00:00",
-      "last_seen_at": "2026-12-23T23:13:22.169430+00:00",
+      "last_seen_at": "2026-12-23T23:38:20.429307+00:00",
       "last_published_at": "2026-12-23T16:45:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -372945,7 +372981,7 @@
       "event_id": "7831d71e25998f6e88f56c68",
       "title": "New Premier League star requests mask for celebration if he scores against Chelsea",
       "first_seen_at": "2026-12-23T17:31:17.415350+00:00",
-      "last_seen_at": "2026-12-23T23:13:22.169430+00:00",
+      "last_seen_at": "2026-12-23T23:38:20.429307+00:00",
       "last_published_at": "2026-12-23T17:11:39+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -373065,7 +373101,7 @@
       "event_id": "cbeb69ef0d585d5c1898eb39",
       "title": "Last-minute gifting ideas for Chelsea fans | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-23T17:32:52.675206+00:00",
-      "last_seen_at": "2026-12-23T23:13:22.169430+00:00",
+      "last_seen_at": "2026-12-23T23:38:20.429307+00:00",
       "last_published_at": "2026-12-23T17:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -373248,7 +373284,7 @@
       "event_id": "fcc991efa18abd3a6c76a897",
       "title": "Chelsea ownership nearing deal with U.S. firm to refinance £1.5bn debt",
       "first_seen_at": "2026-12-23T19:36:11.099140+00:00",
-      "last_seen_at": "2026-12-23T23:11:09.167610+00:00",
+      "last_seen_at": "2026-12-23T23:36:21.428526+00:00",
       "last_published_at": "2026-12-23T19:18:11+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -373522,7 +373558,7 @@
       "event_id": "1be8a67542db74a6e22f901d",
       "title": "Chelsea on verge of refinancing £1.5BILLION debts in 10-year repayment deal just three months after Todd Boehly exit",
       "first_seen_at": "2026-12-23T20:00:15.254229+00:00",
-      "last_seen_at": "2026-12-23T23:13:22.169430+00:00",
+      "last_seen_at": "2026-12-23T23:38:20.429307+00:00",
       "last_published_at": "2026-12-23T19:56:33+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -373762,7 +373798,7 @@
       "event_id": "ea472229ffed357459137189",
       "title": "Malo Gusto considers future, Ipswich looking at Chelsea goalkeepers — Sky Sports",
       "first_seen_at": "2026-12-23T20:39:10.154231+00:00",
-      "last_seen_at": "2026-12-23T23:13:22.169430+00:00",
+      "last_seen_at": "2026-12-23T23:38:20.429307+00:00",
       "last_published_at": "2026-12-23T11:49:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -373822,7 +373858,7 @@
       "event_id": "8dde195708aa382d9dc8d135",
       "title": "Xabi Alonso Warned Of 'Real Chelsea Worry' As Blues Issued Transfer Advice",
       "first_seen_at": "2026-12-23T21:08:42.372467+00:00",
-      "last_seen_at": "2026-12-23T23:13:22.169430+00:00",
+      "last_seen_at": "2026-12-23T23:38:20.429307+00:00",
       "last_published_at": "2026-12-23T12:13:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -373947,7 +373983,7 @@
       "event_id": "4cf4ccaf2a5a4bf6783adbc4",
       "title": "Cole Palmer update given after Chelsea star's home burgled with girlfriend inside",
       "first_seen_at": "2026-12-23T22:23:40.054745+00:00",
-      "last_seen_at": "2026-12-23T23:11:09.167610+00:00",
+      "last_seen_at": "2026-12-23T23:36:21.428526+00:00",
       "last_published_at": "2026-12-23T15:45:46+00:00",
       "last_observation_count": 3,
       "publisher_domains": [
@@ -374008,7 +374044,7 @@
       "event_id": "351ae712982162932b91216a",
       "title": "Liverpool: Rio Ngumoha contract latest as Chelsea get update on potential transfer profit",
       "first_seen_at": "2026-12-23T22:46:05.604894+00:00",
-      "last_seen_at": "2026-12-23T23:13:22.169430+00:00",
+      "last_seen_at": "2026-12-23T23:38:20.429307+00:00",
       "last_published_at": "2026-12-23T22:24:49+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -374068,7 +374104,7 @@
       "event_id": "c411986710ea45d77258401f",
       "title": "Liverpool line up stunning Lamine Camara transfer nearly four months after dramatic Chelsea deadline day deal collapsed",
       "first_seen_at": "2026-12-23T22:46:05.604894+00:00",
-      "last_seen_at": "2026-12-23T23:13:22.169430+00:00",
+      "last_seen_at": "2026-12-23T23:38:20.429307+00:00",
       "last_published_at": "2026-12-23T22:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -374128,12 +374164,13 @@
       "event_id": "b88126656e9d7368c0f8fd87",
       "title": "Chelsea files: Questions over scouting network, new stadium update and Cobham gets a subtle makeover",
       "first_seen_at": "2026-12-23T23:13:22.169430+00:00",
-      "last_seen_at": "2026-12-23T23:13:22.169430+00:00",
+      "last_seen_at": "2026-12-23T23:38:20.429307+00:00",
       "last_published_at": "2026-12-23T02:05:58+00:00",
-      "last_observation_count": 5,
+      "last_observation_count": 6,
       "publisher_domains": [
         "dailymail.com",
         "newsday.com",
+        "sports.yahoo.com",
         "thesun.co.uk"
       ],
       "status": "observed_not_processed",
@@ -374185,8 +374222,23 @@
             "url": "https://www.newsday.com/sports/soccer/cole-palmer-burglary-breakin-chelsea-i62968",
             "publisher_domain": "newsday.com",
             "publisher_name_hint": "newsday.com",
-            "source_feed": "Bing News discovery: Chelsea Premier League",
+            "source_feed": "Bing News discovery: \"Chelsea FC\" latest",
             "published": "2026-12-23T12:30:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "aston_villa",
+            "fixture_key": "",
+            "subject_key": "cole_palmer"
+          },
+          {
+            "title": "James, Colwill, Palmer, Joao Pedro: Alonso Issues Chelsea Team News Update For Coventry Clash",
+            "summary": "Like Joao Pedro, Cole Palmer came off the bench against Aston Villa following illness. He is ready to start against Coventry. The attacker's home was broken into during the defeat, but Alonso has ...",
+            "url": "https://sports.yahoo.com/general/articles/james-colwill-palmer-joao-pedro-134956720.html",
+            "publisher_domain": "sports.yahoo.com",
+            "publisher_name_hint": "sports.yahoo.com",
+            "source_feed": "Bing News discovery: Reece James Chelsea",
+            "published": "2026-12-23T05:49:00+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "match_report",
@@ -374226,6 +374278,7 @@
           }
         ],
         "source_urls": [
+          "https://sports.yahoo.com/general/articles/james-colwill-palmer-joao-pedro-134956720.html",
           "https://www.dailymail.com/sport/football/article-16389639/Chelsea-Cole-Palmer-robbed-girlfriend-Olivia-Holder-inside.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
           "https://www.newsday.com/sports/soccer/cole-palmer-burglary-breakin-chelsea-i62968",
           "https://www.thesun.co.uk/sport/41492068/estevao-alysson-caicedo-alonso-chelsea-santos-andrey",
@@ -374234,15 +374287,17 @@
         "publisher_domains": [
           "dailymail.com",
           "newsday.com",
+          "sports.yahoo.com",
           "thesun.co.uk"
         ],
         "source_feeds": [
-          "Bing News discovery: Chelsea Premier League",
+          "Bing News discovery: \"Chelsea FC\" latest",
+          "Bing News discovery: Reece James Chelsea",
           "Daily Mail Football",
           "The Sun Football"
         ],
-        "publisher_count": 3,
-        "observation_count": 5,
+        "publisher_count": 4,
+        "observation_count": 6,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
       "last_processed_at": null,
@@ -374257,7 +374312,7 @@
       "event_id": "57cfa57df7a4de6403bd2710",
       "title": "Cole Palmer update given after Chelsea star's home burgled with girlfriend inside",
       "first_seen_at": "2026-12-23T23:13:22.169430+00:00",
-      "last_seen_at": "2026-12-23T23:13:22.169430+00:00",
+      "last_seen_at": "2026-12-23T23:38:20.429307+00:00",
       "last_published_at": "2026-12-23T07:50:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -374376,6 +374431,126 @@
         ],
         "source_feeds": [
           "Bing News discovery: Chelsea Premier League"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "f2674b50807b5fb7c30ec309": {
+      "event_id": "f2674b50807b5fb7c30ec309",
+      "title": "Daily Mail: Milan considering move for out-of-favour Chelsea defender Fofana",
+      "first_seen_at": "2026-12-23T23:38:20.429307+00:00",
+      "last_seen_at": "2026-12-23T23:38:20.429307+00:00",
+      "last_published_at": "2026-12-23T09:25:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "sempremilan.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "f2674b50807b5fb7c30ec309",
+        "title": "Daily Mail: Milan considering move for out-of-favour Chelsea defender Fofana",
+        "story_type": "transfer_rumour",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-23T09:25:00+00:00",
+        "best_summary": "A new name has arisen for AC Milan in their hunt for a central defender, and January could be spent looking at another Chelsea player.",
+        "representative_title": "Daily Mail: Milan considering move for out-of-favour Chelsea defender Fofana",
+        "representative_url": "https://sempremilan.com/milan-considering-move-chelsea-defender-fofana",
+        "representative_publisher": "sempremilan.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Daily Mail: Milan considering move for out-of-favour Chelsea defender Fofana",
+            "summary": "A new name has arisen for AC Milan in their hunt for a central defender, and January could be spent looking at another Chelsea player.",
+            "url": "https://sempremilan.com/milan-considering-move-chelsea-defender-fofana",
+            "publisher_domain": "sempremilan.com",
+            "publisher_name_hint": "sempremilan.com",
+            "source_feed": "Bing News discovery: Chelsea loanees",
+            "published": "2026-12-23T09:25:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "transfer_rumour",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://sempremilan.com/milan-considering-move-chelsea-defender-fofana"
+        ],
+        "publisher_domains": [
+          "sempremilan.com"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Chelsea loanees"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "974327f63720594f520e8282": {
+      "event_id": "974327f63720594f520e8282",
+      "title": "Liverpool reveal Ngumoha latest as Chelsea get update on profit",
+      "first_seen_at": "2026-12-23T23:38:20.429307+00:00",
+      "last_seen_at": "2026-12-23T23:38:20.429307+00:00",
+      "last_published_at": "2026-12-23T14:25:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "msn.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "974327f63720594f520e8282",
+        "title": "Liverpool reveal Ngumoha latest as Chelsea get update on profit",
+        "story_type": "transfer_rumour",
+        "team_scope": "academy_youth",
+        "published": "2026-12-23T14:25:00+00:00",
+        "best_summary": "Liverpool: Rio Ngumoha contract latest as Chelsea get update on potential transfer profit - Bayern Munich have been strongly linked with a move for the talented Liverpool youngster ...",
+        "representative_title": "Liverpool reveal Ngumoha latest as Chelsea get update on profit",
+        "representative_url": "https://www.msn.com/en-us/news/other/liverpool-reveal-ngumoha-latest-as-chelsea-get-update-on-profit/ar-AA2kdMQu",
+        "representative_publisher": "msn.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Liverpool reveal Ngumoha latest as Chelsea get update on profit",
+            "summary": "Liverpool: Rio Ngumoha contract latest as Chelsea get update on potential transfer profit - Bayern Munich have been strongly linked with a move for the talented Liverpool youngster ...",
+            "url": "https://www.msn.com/en-us/news/other/liverpool-reveal-ngumoha-latest-as-chelsea-get-update-on-profit/ar-AA2kdMQu",
+            "publisher_domain": "msn.com",
+            "publisher_name_hint": "msn.com",
+            "source_feed": "Bing News discovery: \"Chelsea FC\" latest",
+            "published": "2026-12-23T14:25:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "academy_youth",
+            "story_type": "transfer_rumour",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.msn.com/en-us/news/other/liverpool-reveal-ngumoha-latest-as-chelsea-get-update-on-profit/ar-AA2kdMQu"
+        ],
+        "publisher_domains": [
+          "msn.com"
+        ],
+        "source_feeds": [
+          "Bing News discovery: \"Chelsea FC\" latest"
         ],
         "publisher_count": 1,
         "observation_count": 1,
