@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-23T19:39:02.008292+00:00",
+  "updated_at": "2026-12-23T19:39:34.253211+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -371429,7 +371429,7 @@
         "sportsmole.co.uk",
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "fad5cce26f6d9f8df03a3520",
         "title": "Joao Pedro pushing to start for Chelsea as Xabi Alonso issues Reece James injury update",
@@ -371512,7 +371512,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2422390152306987301",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-outlines-injury-status-of.html",
+      "scheduled_for_utc": "2026-12-23T19:41:29Z",
+      "last_blogger_status_updated_at": "2026-12-23T19:39:34.253187+00:00"
     },
     "f43dc0df488587b6dc42d03e": {
       "event_id": "f43dc0df488587b6dc42d03e",
