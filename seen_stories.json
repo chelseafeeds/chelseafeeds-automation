@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-23T13:04:08.174150+00:00",
+  "updated_at": "2026-12-23T13:04:55.221225+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -369615,7 +369615,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "68163737cda8cba0188a5970",
         "title": "Sonia Bompastor up for for WSL Manager of the Month Award | News | Official Site - Chelsea Football Club",
@@ -369664,7 +369664,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3844024008750078481",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/sonia-bompastor-nominated-for-wsl.html",
+      "scheduled_for_utc": "2026-12-23T13:06:49Z",
+      "last_blogger_status_updated_at": "2026-12-23T13:04:55.221207+00:00"
     },
     "728bc4c76bf142db78b3671e": {
       "event_id": "728bc4c76bf142db78b3671e",
