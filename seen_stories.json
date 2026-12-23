@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-23T21:34:06.487714+00:00",
+  "updated_at": "2026-12-23T21:34:44.598223+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -369635,7 +369635,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "b5ef830ccd6c4dd8e2c864f7",
         "title": "Transfer news LIVE: Arsenal hijack Chelsea move, Schade boost; Man Utd striker twist; Camara to Liverpool latest",
@@ -369683,7 +369683,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4382160434945490241",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/arsenal-intercept-chelsea-target-as.html",
+      "scheduled_for_utc": "2026-12-23T21:38:32Z",
+      "last_blogger_status_updated_at": "2026-12-23T21:34:44.598198+00:00"
     },
     "68163737cda8cba0188a5970": {
       "event_id": "68163737cda8cba0188a5970",
@@ -371650,7 +371655,7 @@
         "sportsmole.co.uk",
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "7529ff43d32ae8f906c44b3f",
         "title": "Joao Pedro pushing to start for Chelsea as Xabi Alonso issues Reece James injury update",
@@ -371716,7 +371721,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2912003218323612626",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/joao-pedro-eyes-start-as-xabi-alonso.html",
+      "scheduled_for_utc": "2026-12-23T21:36:32Z",
+      "last_blogger_status_updated_at": "2026-12-23T21:34:38.403435+00:00"
     },
     "549cb76457a8a36561a6da41": {
       "event_id": "549cb76457a8a36561a6da41",
