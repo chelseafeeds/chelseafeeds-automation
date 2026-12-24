@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-24T10:24:10.532013+00:00",
+  "updated_at": "2026-12-24T10:24:44.101363+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -375931,7 +375931,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "2a25a8efb6de5a0920857aec",
         "title": "Vote for your Chelsea Women's Constant Contact December Goal of the Month! | News | Official Site - Chelsea Football Club",
@@ -375980,7 +375980,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4953779097209622767",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-womens-december-goal-of-month.html",
+      "scheduled_for_utc": "2026-12-24T10:26:38Z",
+      "last_blogger_status_updated_at": "2026-12-24T10:24:44.101342+00:00"
     },
     "de3f1ee53f841d9f127637b1": {
       "event_id": "de3f1ee53f841d9f127637b1",
