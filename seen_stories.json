@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-24T07:53:36.704528+00:00",
+  "updated_at": "2026-12-24T07:54:13.629077+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -370929,7 +370929,7 @@
         "independent.co.uk",
         "sports.yahoo.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "a5b849d7f0b9f603ffc98733",
         "title": "Xabi Alonso gives update on Cole Palmer after Chelsea star’s house burglary",
@@ -370977,7 +370977,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5955725395332728382",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-updates-on-cole-palmer-after.html",
+      "scheduled_for_utc": "2026-12-24T07:56:06Z",
+      "last_blogger_status_updated_at": "2026-12-24T07:54:13.629056+00:00"
     },
     "ce8d5ca11e8ecbaff1da82ee": {
       "event_id": "ce8d5ca11e8ecbaff1da82ee",
