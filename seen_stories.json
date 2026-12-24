@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-24T04:14:25.642893+00:00",
+  "updated_at": "2026-12-24T04:14:57.708764+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -372912,7 +372912,7 @@
       "publisher_domains": [
         "talksport.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "7831d71e25998f6e88f56c68",
         "title": "New Premier League star requests mask for celebration if he scores against Chelsea",
@@ -372960,7 +372960,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "883209400117911724",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/new-premier-league-star-wants-to-wear.html",
+      "scheduled_for_utc": "2026-12-24T04:16:51Z",
+      "last_blogger_status_updated_at": "2026-12-24T04:14:57.708739+00:00"
     },
     "9c3b14defb9252b38c6edb02": {
       "event_id": "9c3b14defb9252b38c6edb02",
