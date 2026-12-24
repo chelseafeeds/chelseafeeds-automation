@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-24T03:44:51.154416+00:00",
+  "updated_at": "2026-12-24T03:45:18.324882+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -374787,7 +374787,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "6cc96ed5a21cc7dfb65b8f77",
         "title": "Xabi Alonso gives update on Cole Palmer after Chelsea star’s £4.5m mansion robbed while girlfriend was inside",
@@ -374835,7 +374835,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5931305504371458912",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-says-palmer-ok-after-surrey-home.html",
+      "scheduled_for_utc": "2026-12-24T03:47:13Z",
+      "last_blogger_status_updated_at": "2026-12-24T03:45:18.324859+00:00"
     },
     "7355494bc44eadd0a3490af8": {
       "event_id": "7355494bc44eadd0a3490af8",
