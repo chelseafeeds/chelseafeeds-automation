@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-24T12:53:42.976290+00:00",
+  "updated_at": "2026-12-24T12:54:10.563207+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -377115,7 +377115,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "e69d67b9ae5cd7ed53796537",
         "title": "Mike Penders signs new Chelsea contract! | News | Official Site - Chelsea Football Club",
@@ -377164,7 +377164,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "9166636108521626058",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-secures-mike-penders-with-new.html",
+      "scheduled_for_utc": "2026-12-24T12:56:05Z",
+      "last_blogger_status_updated_at": "2026-12-24T12:54:10.563165+00:00"
     },
     "1321ddfef1b8bf6006de3df9": {
       "event_id": "1321ddfef1b8bf6006de3df9",
