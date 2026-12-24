@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-24T05:03:51.800533+00:00",
+  "updated_at": "2026-12-24T05:04:19.274165+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -371655,7 +371655,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "549cb76457a8a36561a6da41",
         "title": "Chelsea XI vs Coventry: Confirmed team news, predicted lineup, injury latest for Premier League",
@@ -371703,7 +371703,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "662425621601412461",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-face-coventry-without-key.html",
+      "scheduled_for_utc": "2026-12-24T05:06:14Z",
+      "last_blogger_status_updated_at": "2026-12-24T05:04:19.274132+00:00"
     },
     "573e2693a4c6d706685f8f3a": {
       "event_id": "573e2693a4c6d706685f8f3a",
