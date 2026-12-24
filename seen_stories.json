@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-24T09:34:10.619824+00:00",
+  "updated_at": "2026-12-24T09:34:49.150604+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -376165,7 +376165,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "25cb353b497dd4d963922748",
         "title": "What kit are Chelsea wearing against Coventry City? | News | Official Site - Chelsea Football Club",
@@ -376214,7 +376214,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2397697284607496939",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-kit-question-ahead-of-coventry.html",
+      "scheduled_for_utc": "2026-12-24T09:36:41Z",
+      "last_blogger_status_updated_at": "2026-12-24T09:34:49.150578+00:00"
     },
     "f23cdad586419da4c3fe62d3": {
       "event_id": "f23cdad586419da4c3fe62d3",
