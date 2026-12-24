@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-24T00:04:25.977556+00:00",
+  "updated_at": "2026-12-24T00:04:56.658795+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -370658,7 +370658,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "718c7b46b7b65268dd08b467",
         "title": "Xabi Alonso confirms double Chelsea injury blow in three-player update ahead of Coventry",
@@ -370706,7 +370706,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "9111347268437649916",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-flags-double-injury-blow-ahead.html",
+      "scheduled_for_utc": "2026-12-24T00:06:51Z",
+      "last_blogger_status_updated_at": "2026-12-24T00:04:56.658770+00:00"
     },
     "7ca96c97f8dd7e9e6fdc29a6": {
       "event_id": "7ca96c97f8dd7e9e6fdc29a6",
