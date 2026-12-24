@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-24T05:54:24.643324+00:00",
+  "updated_at": "2026-12-24T05:54:58.963233+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -374769,7 +374769,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "c764478ab5ddb0b9302f93e5",
         "title": "Chelsea files: Questions over scouting network, new stadium update and Cobham gets a subtle makeover",
@@ -374817,7 +374817,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1731063797721930833",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/villa-defeat-sparks-fresh-scrutiny-of.html",
+      "scheduled_for_utc": "2026-12-24T05:56:52Z",
+      "last_blogger_status_updated_at": "2026-12-24T05:54:58.963205+00:00"
     },
     "6cc96ed5a21cc7dfb65b8f77": {
       "event_id": "6cc96ed5a21cc7dfb65b8f77",
