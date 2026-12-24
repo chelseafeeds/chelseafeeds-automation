@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-24T02:54:01.494132+00:00",
+  "updated_at": "2026-12-24T02:54:32.240391+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -374550,7 +374550,7 @@
         "msn.com",
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "e93874232333a8f61405809d",
         "title": "Chelsea files: Questions over scouting network, new stadium update and Cobham gets a subtle makeover",
@@ -374632,7 +374632,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5031924352154099719",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/villa-loss-fuels-scouting-doubts-as.html",
+      "scheduled_for_utc": "2026-12-24T02:56:27Z",
+      "last_blogger_status_updated_at": "2026-12-24T02:54:32.240367+00:00"
     },
     "86c18b11948f6cda00e2ad90": {
       "event_id": "86c18b11948f6cda00e2ad90",
