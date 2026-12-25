@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-25T19:03:28.052807+00:00",
+  "updated_at": "2026-12-25T19:04:02.566760+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -382130,7 +382130,7 @@
       "publisher_domains": [
         "mirror.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "8a671a165ed4d0b1f160a788",
         "title": "World's richest footballer who played for Chelsea is worth 15x more than Cristiano Ronaldo",
@@ -382172,9 +382172,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-25T19:04:02.566760+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "World's richest footballer who played for Chelsea is worth 15x more than Cristiano Ronaldo",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
