@@ -29,15 +29,25 @@ HEADERS = {"User-Agent": "ChelseaFeedsPhotoBot/1.0 (https://www.chelseafeeds.com
 TIMEOUT = (6, 30)
 CHELSEA = {"Q9616", "Q1071374"}  # refreshed from Wikidata by club_ids()
 FOOTBALL_JOBS = {"Q937857", "Q628099", "Q3246315", "Q21057452"}  # player, manager, coach, women's-football roles
+# Each checked by eye: the ground itself, no tour groups or identifiable members of the public.
+STADIUM_PHOTOS = (
+    "Outside Stamford Bridge (7234155976).jpg", "Outside Stamford Bridge (50302033152).jpg", "Stamford Bridge Clear Skies.JPG",
+    "Stamford Bridge (6804129639).jpg", "Stamford Bridge 5 April 2017.jpg", "Stamford Bridge, London (2) (6884067202).jpg",
+    "Chelsea Football Club, Stamford Bridge 08.jpg", "Chelsea Football Club, Stamford Bridge 13.jpg",
+    "Chelsea Football Club, Stamford Bridge (Ank kumar) 10.jpg", "Chelsea Football Club, Stamford Bridge (Ank kumar) 18.jpg",
+    "Chelsea Football Club, Stamford Bridge (Ank kumar) 22.jpg",
+)
+# Right person, poor picture (for example, facing away). Add file titles here to stop one being used.
+BLOCKED = {"File:Cole Palmer 20042025 (3).jpg"}
 LICENSE = re.compile(r"^(?:cc0|cc[- ]by(?:-sa)?[- ]\d|public domain|pd\b)", re.I)
 UNSUITABLE = re.compile(r"signature|autograph|\blogo\b|crest|statue|est[aá]tua|sculpture|\bbust\b|muse[ou]|\bshirt\b|mural|graffiti|wax|chart|graph\b|\bmap\b|"
                         r"diagram|locker|tattoo|grave|banner|poster|sticker|card\b|boots\b|plaque|\bsign\b|programme|screenshot|"
                         r"\bfans?\b|supporter|\bflag|drawing|painting|cartoon|illustration|crowd|line[- ]?up|\bteams?\b|huddle|celebrat\w+ trophy|training ground|from behind", re.I)
 
 
-def get(session, url, params):
+def get(session, url, params, tries=5):
     params = dict(params, format="json", formatversion=2)
-    for attempt in range(6):
+    for attempt in range(tries):
         response = session.get(url, params=params, headers=HEADERS, timeout=TIMEOUT)
         error = {}
         if response.status_code not in (429, 500, 502, 503, 504):
@@ -47,7 +57,8 @@ def get(session, url, params):
             if not error:
                 return data
         logging.info("Wikimedia busy (HTTP %s %s); retrying", response.status_code, error.get("code", ""))
-        time.sleep(min(30, max(4 * (attempt + 1), int(response.headers.get("retry-after") or 0))))
+        if attempt < tries - 1:
+            time.sleep(min(30, max(4 * (attempt + 1), int(response.headers.get("retry-after") or 0))))
     raise RuntimeError(f"Wikimedia unavailable: HTTP {response.status_code} {error.get('code', '')}")
 
 
@@ -180,23 +191,37 @@ def usable(photo):
                 and LICENSE.search(photo["license"]) and photo["page_url"].startswith("https://commons.wikimedia.org/")
                 and re.match(r"https://(?:upload|thumb)\.wikimedia\.org/", photo["download_url"])
                 and (photo["artist"] or re.search(r"cc0|public|pd", photo["license"], re.I))
-                and not UNSUITABLE.search(photo["title"]))
+                and photo["title"] not in BLOCKED and not UNSUITABLE.search(photo["title"]))
 
 
 IMAGE_INFO = {"action": "query", "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 1280,
               "iiextmetadatafilter": "LicenseShortName|LicenseUrl|Artist|DateTimeOriginal|ImageDescription|ObjectName|Categories"}
 
 
-def search_photos(session, query, limit=150):
-    """Commons search. deepcat: also looks inside nested albums."""
+def collect(session, params, limit, tries):
+    """Gather files page by page, keeping what arrived if Wikimedia gets busy."""
     pages, more = [], {}
     while len(pages) < limit:
-        data = get(session, COMMONS, dict(IMAGE_INFO, generator="search", gsrsearch=query + " filetype:bitmap", gsrnamespace=6, gsrlimit=50, **more))
+        try:
+            data = get(session, COMMONS, dict(IMAGE_INFO, **params, **more), tries)
+        except Exception as exc:
+            logging.info("PHOTO_SOURCE_SKIPPED %s (%s)", params.get("gsrsearch") or params.get("gcmtitle"), str(exc)[:90])
+            break
         pages += (data.get("query") or {}).get("pages") or []
         more = data.get("continue") or {}
         if not more:
             break
     return [photo_record(p) for p in pages if p.get("imageinfo")]
+
+
+def search_photos(session, query, limit=150):
+    """Commons search. deepcat: also looks inside nested albums. Sometimes busy."""
+    return collect(session, {"generator": "search", "gsrsearch": query + " filetype:bitmap", "gsrnamespace": 6, "gsrlimit": 50}, limit, 2)
+
+
+def album_photos(session, category, limit=200):
+    """Files directly in one album. Does not depend on the search service."""
+    return collect(session, {"generator": "categorymembers", "gcmtitle": "Category:" + category, "gcmtype": "file", "gcmlimit": 50}, limit, 4)
 
 
 def person_photos(session, person):
@@ -207,6 +232,7 @@ def person_photos(session, person):
             photo["verified"] = verified or found.get(photo["title"], {}).get("verified", False)
             found[photo["title"]] = photo
     if person["category"]:
+        add(album_photos(session, person["category"]), True)
         album = f'deepcat:"{person["category"]}"'
         add(search_photos(session, album + " Chelsea", 100), True)
         add(search_photos(session, album), True)
@@ -278,14 +304,10 @@ def find_person_photo(session, title, article_text="", seed="", used=()):
 
 def find_stadium_photo(session, seed="", used=()):
     """Stand-in when nobody in the story has a suitable photo. Not scored as a match."""
-    oldest, photos = datetime.now(timezone.utc).year - 16, {}
-    for query in ('intitle:"Stamford Bridge" deepcat:"Stamford Bridge (stadium)"', 'intitle:"Stamford Bridge" Chelsea stadium'):
-        for p in search_photos(session, query, 100):
-            if (usable(p) and p["width"] >= 1200 and 1.2 <= p["width"] / p["height"] <= 2.2 and (p["year"] or 0) >= oldest and "chelsea" in p["text"].lower()
-                    and not re.search(r"station|street|hotel|megastore|memorial|tour\b|toilet|shed wall|construction|hospital|1066|battle|yorkshire|entrance|gate\b|shop|road|bus\b", p["title"], re.I)):
-                photos[p["title"]] = p
+    data = get(session, COMMONS, dict(IMAGE_INFO, titles="|".join("File:" + t for t in STADIUM_PHOTOS)))
+    photos = [p for p in (photo_record(x) for x in (data.get("query") or {}).get("pages") or [] if x.get("imageinfo")) if usable(p)]
     logging.info("STADIUM_POOL files=%d", len(photos))
-    choices = [p for p in photos.values() if p["title"] not in used] or list(photos.values())
+    choices = [p for p in photos if p["title"] not in used] or photos
     return dict(seeded(choices, seed)[0], subject="Stamford Bridge", score=0, points={}, matched_in="fallback") if choices else None
 
 
