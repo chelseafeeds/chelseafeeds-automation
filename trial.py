@@ -21,16 +21,6 @@ for i, r in enumerate(picks):
     rows.append({k: a.get(k) for k in ("subject", "relevance_score", "score_parts", "matched_in", "source_type", "credit_text", "license_name", "license_url", "source_page", "filename")} | {"title": r["title"], "chars": len(text), "secs": round(time.time() - t0, 1)})
     print("ROW", json.dumps(rows[-1], ensure_ascii=False))
 json.dump(rows, open(out / "rows.json", "w"), ensure_ascii=False, indent=1)
-def why(p):
-    return ("licence:"+p["license"] if not cp.LICENSE.search(p["license"]) else "title" if cp.UNSUITABLE.search(p["title"]) else "size/type:%s %sx%s"%(p["mime"],p["width"],p["height"]) if not (p["mime"]=="image/jpeg" and p["width"]>=700 and p["height"]>=450) else "other") if not cp.usable(p) else "ok"
-for nm in ("Cole Palmer","Frank Lampard","Xabi Alonso","Joao Pedro","Reece James","Moises Caicedo","Mike Penders"):
-    pp=cp.identify(s,nm); print("DBG",nm,pp and {k:pp[k] for k in ("id","name","category","spells","image")})
-    if pp:
-        ph=cp.person_photos(s,pp); print("DBG",len(ph),collections.Counter(why(p) for p in ph).most_common(6))
-        for p in [p for p in ph if why(p)=="other"][:4]: print("DBG   other",{k:p[k] for k in ("title","page_url","download_url","width","height","license","artist")})
-        for sc,t in sorted(((cp.score_photo(p,pp,"headline"),p["title"]+" "+str(p["year"])) for p in ph if cp.usable(p)),key=lambda x:-x[0][0])[:4]: print("DBG  ",sc,t)
-for cat in cp.STADIUM_CATEGORIES:
-    ph=cp.search_photos(s,'deepcat:"%s"'%cat,200); print("DBG stadium",cat,len(ph),collections.Counter(why(p) for p in ph).most_common(5),[p["title"] for p in ph[:15]])
 import base64, io
 from PIL import Image, ImageDraw
 sheet=Image.new("RGB",(1500,1200))

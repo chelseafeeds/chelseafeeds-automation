@@ -29,16 +29,15 @@ HEADERS = {"User-Agent": "ChelseaFeedsPhotoBot/1.0 (https://www.chelseafeeds.com
 TIMEOUT = (6, 30)
 CHELSEA = {"Q9616", "Q1071374"}  # refreshed from Wikidata by club_ids()
 FOOTBALL_JOBS = {"Q937857", "Q628099", "Q3246315", "Q21057452"}  # player, manager, coach, women's-football roles
-STADIUM_CATEGORIES = ("Stamford Bridge (stadium)", "Stamford Bridge")
 LICENSE = re.compile(r"^(?:cc0|cc[- ]by(?:-sa)?[- ]\d|public domain|pd\b)", re.I)
-UNSUITABLE = re.compile(r"signature|autograph|\blogo\b|crest|statue|\bshirt\b|mural|graffiti|wax|chart|graph\b|\bmap\b|"
+UNSUITABLE = re.compile(r"signature|autograph|\blogo\b|crest|statue|est[aá]tua|sculpture|\bbust\b|muse[ou]|\bshirt\b|mural|graffiti|wax|chart|graph\b|\bmap\b|"
                         r"diagram|locker|tattoo|grave|banner|poster|sticker|card\b|boots\b|plaque|\bsign\b|programme|screenshot|"
                         r"\bfans?\b|supporter|\bflag|drawing|painting|cartoon|illustration|crowd|line[- ]?up|\bteams?\b|huddle|celebrat\w+ trophy|training ground|from behind", re.I)
 
 
 def get(session, url, params):
     params = dict(params, format="json", formatversion=2)
-    for attempt in range(4):
+    for attempt in range(6):
         response = session.get(url, params=params, headers=HEADERS, timeout=TIMEOUT)
         error = {}
         if response.status_code not in (429, 500, 502, 503, 504):
@@ -48,7 +47,7 @@ def get(session, url, params):
             if not error:
                 return data
         logging.info("Wikimedia busy (HTTP %s %s); retrying", response.status_code, error.get("code", ""))
-        time.sleep(min(30, max(3 * (attempt + 1), int(response.headers.get("retry-after") or 0))))
+        time.sleep(min(30, max(4 * (attempt + 1), int(response.headers.get("retry-after") or 0))))
     raise RuntimeError(f"Wikimedia unavailable: HTTP {response.status_code} {error.get('code', '')}")
 
 
@@ -213,7 +212,9 @@ def person_photos(session, person):
         add(search_photos(session, album), True)
     add(search_photos(session, f"haswbstatement:P180={person['id']}", 100), True)
     if person["image"]:
-        add([dict(p, lead=True) for p in file_photo(session, person["image"])], True)
+        # The main picture is trusted only when its own title names the person.
+        surname = plain(person["name"]).split()[-1].lower()
+        add([dict(p, lead=surname in plain(p["title"]).lower()) for p in file_photo(session, person["image"])], True)
     # A bare name can belong to someone else, so these must also mention Chelsea.
     add([p for p in search_photos(session, f'intitle:"{person["name"]}" Chelsea', 50) if p["title"] not in found and "chelsea" in p["text"].lower()], False)
     logging.info("PHOTO_POOL person=%s files=%d newest=%s", person["name"], len(found), max((p["year"] or 0 for p in found.values() if (p["year"] or 0) <= year), default="-"))
@@ -241,6 +242,8 @@ def score_photo(photo, person, where, now_year=None):
     # Close-ups are cropped by hand on Commons, or picked as the person's main picture.
     close_up = photo.get("lead") or re.search(r"cropped|portrait|headshot", own_text) or ratio < 0.85
     points["quality"] = (6 if photo["width"] >= 1200 else 5 if photo["width"] >= 900 else 3) + (3 if 1.2 <= ratio <= 2.2 else 2) + (6 if close_up else 1)
+    others = [n for n in full_names(re.sub(r"[_,&]| and ", " . ", photo["title"].split(":", 1)[-1])) if n.split()[-1].lower() != surname and surname not in n.lower()]
+    points["other_people"] = -6 if others and not photo.get("lead") else 0
     return sum(points.values()), points
 
 
@@ -260,7 +263,8 @@ def find_person_photo(session, title, article_text="", seed="", used=()):
         logging.info("PHOTO_SEARCH person=%s (%s, %s) usable=%d best=%s", person["name"], person["id"], where, len(ranked), ranked[0][0][0] if ranked else "-")
         if ranked and (closest is None or ranked[0][0][0] > closest[0]):
             closest = (ranked[0][0][0], person["name"])
-        good = [(score, points, p) for (score, points), p in ranked if score >= MIN_RELEVANCE and p["title"] not in used]
+        good = [(score, points, p) for (score, points), p in ranked if score >= MIN_RELEVANCE]
+        good = [g for g in good if g[2]["title"] not in used] or good
         if good:
             # Rotate between equally suitable photos so one player's stories do not all look the same.
             near = {p["title"]: (score, points) for score, points, p in good if score >= good[0][0] - 4}
@@ -274,14 +278,15 @@ def find_person_photo(session, title, article_text="", seed="", used=()):
 
 def find_stadium_photo(session, seed="", used=()):
     """Stand-in when nobody in the story has a suitable photo. Not scored as a match."""
-    for category in STADIUM_CATEGORIES:
-        photos = [p for p in search_photos(session, f'deepcat:"{category}"', 200) if usable(p) and p["width"] >= 1200
-                  and 1.2 <= p["width"] / p["height"] <= 2.2 and (p["year"] or 0) >= datetime.now(timezone.utc).year - 12
-                  and p["title"] not in used and re.search(r"stamford bridge", p["title"], re.I)
-                  and not re.search(r"station|street|hotel|megastore|memorial|museum|tour\b|toilet|shed wall|construction|hospital", p["title"], re.I)]
-        if photos:
-            return dict(seeded(photos, seed)[0], subject="Stamford Bridge", score=0, points={}, matched_in="fallback")
-    return None
+    oldest, photos = datetime.now(timezone.utc).year - 16, {}
+    for query in ('intitle:"Stamford Bridge" deepcat:"Stamford Bridge (stadium)"', 'intitle:"Stamford Bridge" Chelsea stadium'):
+        for p in search_photos(session, query, 100):
+            if (usable(p) and p["width"] >= 1200 and 1.2 <= p["width"] / p["height"] <= 2.2 and (p["year"] or 0) >= oldest and "chelsea" in p["text"].lower()
+                    and not re.search(r"station|street|hotel|megastore|memorial|tour\b|toilet|shed wall|construction|hospital|1066|battle|yorkshire|entrance|gate\b|shop|road|bus\b", p["title"], re.I)):
+                photos[p["title"]] = p
+    logging.info("STADIUM_POOL files=%d", len(photos))
+    choices = [p for p in photos.values() if p["title"] not in used] or list(photos.values())
+    return dict(seeded(choices, seed)[0], subject="Stamford Bridge", score=0, points={}, matched_in="fallback") if choices else None
 
 
 # ---------------------------------------------------------------- finished picture
@@ -331,6 +336,8 @@ def self_test():
     assert score_photo(dict(good, text="File:Cole Palmer Manchester City", title="File:Cole Palmer.jpg", year=2019), person, "headline", 2026)[0] < MIN_RELEVANCE
     # Right album but the title does not say it is him: probably a team or crowd picture.
     assert score_photo(dict(good, title="File:Chelsea v Leeds 32.jpg"), person, "headline", 2026)[0] < MIN_RELEVANCE
+    assert score_photo(dict(good, title="File:Bara Ndiaye France v Senegal.jpg", text="Senegal"), person, "headline", 2026)[0] < MIN_RELEVANCE
+    assert score_photo(dict(good, title="File:Antoine Semenyo 11, Cole Palmer 10.jpg"), person, "headline", 2026)[0] < score_photo(good, person, "headline", 2026)[0]
     for change in ({"license": "CC BY-NC 2.0"}, {"license": "All rights reserved"}, {"license": ""}, {"license": "Fair use"}, {"artist": ""},
                    {"title": "File:Cole Palmer signature.jpg"}, {"download_url": "https://media.gettyimages.com/x.jpg"}):
         assert not usable(dict(good, **change)), change
