@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-25T04:13:47.426296+00:00",
+  "updated_at": "2026-12-25T04:14:13.661029+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -379694,7 +379694,7 @@
         "standard.co.uk",
         "talkchelsea.net"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "9505d8d69c95079e85a32831",
         "title": "Chelsea announce huge new contract for young star",
@@ -379760,7 +379760,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5783927769722834812",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-lock-up-young-star-mike-penders.html",
+      "scheduled_for_utc": "2026-12-25T04:16:09Z",
+      "last_blogger_status_updated_at": "2026-12-25T04:14:13.661014+00:00"
     },
     "6aab513630fb66175a508a45": {
       "event_id": "6aab513630fb66175a508a45",
