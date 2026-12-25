@@ -37,19 +37,19 @@ UNSUITABLE = re.compile(r"signature|autograph|\blogo\b|crest|statue|\bshirt\b|mu
 
 
 def get(session, url, params):
-    params = dict(params, format="json", formatversion=2, maxlag=5)
-    for attempt in range(3):
+    params = dict(params, format="json", formatversion=2)
+    for attempt in range(4):
         response = session.get(url, params=params, headers=HEADERS, timeout=TIMEOUT)
-        if response.status_code in (429, 503) and attempt < 2:
-            time.sleep(min(20, int(response.headers.get("retry-after") or 5)))
-            continue
-        response.raise_for_status()
-        data = response.json()
-        if (data.get("error") or {}).get("code") == "maxlag" and attempt < 2:
-            time.sleep(5)
-            continue
-        return data
-    return {}
+        error = {}
+        if response.status_code not in (429, 500, 502, 503, 504):
+            response.raise_for_status()
+            data = response.json()
+            error = data.get("error") or {}
+            if not error:
+                return data
+        logging.info("Wikimedia busy (HTTP %s %s); retrying", response.status_code, error.get("code", ""))
+        time.sleep(min(30, max(3 * (attempt + 1), int(response.headers.get("retry-after") or 0))))
+    raise RuntimeError(f"Wikimedia unavailable: HTTP {response.status_code} {error.get('code', '')}")
 
 
 # ---------------------------------------------------------------- who is it about?
@@ -121,7 +121,16 @@ def commons_category(entity):
     return link.split(":", 1)[1] if link.startswith("Category:") else None
 
 
+PEOPLE = {}
+
+
 def identify(session, name):
+    if name not in PEOPLE:
+        PEOPLE[name] = look_up(session, name)
+    return PEOPLE[name]
+
+
+def look_up(session, name):
     """The football person with this name, preferring one connected with Chelsea."""
     rows = get(session, WIKIDATA, {"action": "wbsearchentities", "search": name, "language": "en", "type": "item", "limit": 7}).get("search", [])
     if not rows:

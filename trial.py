@@ -27,6 +27,7 @@ for nm in ("Cole Palmer","Frank Lampard","Xabi Alonso","Joao Pedro","Reece James
     pp=cp.identify(s,nm); print("DBG",nm,pp and {k:pp[k] for k in ("id","name","category","spells","image")})
     if pp:
         ph=cp.person_photos(s,pp); print("DBG",len(ph),collections.Counter(why(p) for p in ph).most_common(6))
+        for p in [p for p in ph if why(p)=="other"][:4]: print("DBG   other",{k:p[k] for k in ("title","page_url","download_url","width","height","license","artist")})
         for sc,t in sorted(((cp.score_photo(p,pp,"headline"),p["title"]+" "+str(p["year"])) for p in ph if cp.usable(p)),key=lambda x:-x[0][0])[:4]: print("DBG  ",sc,t)
 for cat in cp.STADIUM_CATEGORIES:
     ph=cp.search_photos(s,'deepcat:"%s"'%cat,200); print("DBG stadium",cat,len(ph),collections.Counter(why(p) for p in ph).most_common(5),[p["title"] for p in ph[:15]])
