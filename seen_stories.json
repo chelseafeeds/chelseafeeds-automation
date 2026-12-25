@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-25T06:49:04.789781+00:00",
+  "updated_at": "2026-12-25T06:49:35.273270+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -379282,7 +379282,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "3cc765fa8f2e4ce432bcaa73",
         "title": "‘It’s an option’: Strasbourg star eyes Chelsea transfer as January window nears",
@@ -379330,7 +379330,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7503160112073977573",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/strasbourg-star-jacobo-ortega-linked.html",
+      "scheduled_for_utc": "2026-12-25T06:51:28Z",
+      "last_blogger_status_updated_at": "2026-12-25T06:49:35.273241+00:00"
     },
     "cd9c4a0511542ae6c6b3e9b0": {
       "event_id": "cd9c4a0511542ae6c6b3e9b0",
