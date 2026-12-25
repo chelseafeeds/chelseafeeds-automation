@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-25T01:19:16.386969+00:00",
+  "updated_at": "2026-12-25T01:19:45.750261+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -376375,7 +376375,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "f902584290a0202d74596055",
         "title": "Chelsea Women trio tell us their Christmas traditions | News | Official Site - Chelsea Football Club",
@@ -376424,7 +376424,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7431027303473350843",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-women-share-their-christmas.html",
+      "scheduled_for_utc": "2026-12-25T01:21:41Z",
+      "last_blogger_status_updated_at": "2026-12-25T01:19:45.750236+00:00"
     },
     "5fc4cea053c00cb10852defb": {
       "event_id": "5fc4cea053c00cb10852defb",
