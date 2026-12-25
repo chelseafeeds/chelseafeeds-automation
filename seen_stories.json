@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-25T05:03:44.298975+00:00",
+  "updated_at": "2026-12-25T05:04:20.383982+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -377170,7 +377170,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "1321ddfef1b8bf6006de3df9",
         "title": "Chelsea announce huge new contract for young star",
@@ -377218,7 +377218,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6039437854117264123",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-secure-longterm-future-for_02084726947.html",
+      "scheduled_for_utc": "2026-12-25T05:06:07Z",
+      "last_blogger_status_updated_at": "2026-12-25T05:04:20.383955+00:00"
     },
     "167ee0bb841b37b6f26fffd7": {
       "event_id": "167ee0bb841b37b6f26fffd7",
