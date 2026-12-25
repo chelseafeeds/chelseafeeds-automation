@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-25T16:57:30.000237+00:00",
+  "updated_at": "2026-12-25T16:58:04.914327+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -383061,7 +383061,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "61547d4ae7301215962f8125",
         "title": "Chelsea 2026 review from huge rival transfer blunder to panto villain booed by fans and hero you MUST watch next year",
@@ -383103,9 +383103,9 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-25T16:58:04.914327+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Chelsea 2026 review from huge rival transfer blunder to panto villain booed by fans and hero you MUST watch next year",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
