@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-25T08:04:03.760261+00:00",
+  "updated_at": "2026-12-25T08:04:46.231986+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -379792,7 +379792,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "6aab513630fb66175a508a45",
         "title": "Danny Welbeck among three Chelsea players who should be axed vs Coventry",
@@ -379840,7 +379840,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1252711241975835608",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/welbecks-future-in-starting-xi.html",
+      "scheduled_for_utc": "2026-12-25T08:06:40Z",
+      "last_blogger_status_updated_at": "2026-12-25T08:04:46.231963+00:00"
     },
     "03fbad0a6628476bba1e2a5a": {
       "event_id": "03fbad0a6628476bba1e2a5a",
