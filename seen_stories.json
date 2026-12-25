@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-25T02:09:16.426384+00:00",
+  "updated_at": "2026-12-25T02:09:43.391285+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -377705,7 +377705,7 @@
         "talkchelsea.net",
         "vavel.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "a23aea37baa76b62c5c78c9e",
         "title": "Chelsea announce huge new contract for young star",
@@ -377771,7 +377771,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "199047257434014909",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-secure-sevenyear-deal-for.html",
+      "scheduled_for_utc": "2026-12-25T02:11:39Z",
+      "last_blogger_status_updated_at": "2026-12-25T02:09:43.391260+00:00"
     },
     "99bcc2fa2e17d043c482e008": {
       "event_id": "99bcc2fa2e17d043c482e008",
