@@ -33,7 +33,7 @@ STADIUM_CATEGORIES = ("Stamford Bridge (stadium)", "Stamford Bridge")
 LICENSE = re.compile(r"^(?:cc0|cc[- ]by(?:-sa)?[- ]\d|public domain|pd\b)", re.I)
 UNSUITABLE = re.compile(r"signature|autograph|\blogo\b|crest|statue|\bshirt\b|mural|graffiti|wax|chart|graph\b|\bmap\b|"
                         r"diagram|locker|tattoo|grave|banner|poster|sticker|card\b|boots\b|plaque|\bsign\b|programme|screenshot|"
-                        r"\bfans?\b|supporter|\bflag|drawing|painting|cartoon|illustration", re.I)
+                        r"\bfans?\b|supporter|\bflag|drawing|painting|cartoon|illustration|crowd|line[- ]?up|\bteams?\b|huddle|celebrat\w+ trophy|training ground|from behind", re.I)
 
 
 def get(session, url, params):
@@ -179,7 +179,7 @@ def usable(photo):
     return bool(photo["mime"] == "image/jpeg" and photo["width"] >= 700 and photo["height"] >= 450
                 and photo["width"] / max(1, photo["height"]) < 2.6
                 and LICENSE.search(photo["license"]) and photo["page_url"].startswith("https://commons.wikimedia.org/")
-                and photo["download_url"].startswith("https://upload.wikimedia.org/")
+                and re.match(r"https://(?:upload|thumb)\.wikimedia\.org/", photo["download_url"])
                 and (photo["artist"] or re.search(r"cc0|public|pd", photo["license"], re.I))
                 and not UNSUITABLE.search(photo["title"]))
 
@@ -213,7 +213,7 @@ def person_photos(session, person):
         add(search_photos(session, album), True)
     add(search_photos(session, f"haswbstatement:P180={person['id']}", 100), True)
     if person["image"]:
-        add(file_photo(session, person["image"]), True)
+        add([dict(p, lead=True) for p in file_photo(session, person["image"])], True)
     # A bare name can belong to someone else, so these must also mention Chelsea.
     add([p for p in search_photos(session, f'intitle:"{person["name"]}" Chelsea', 50) if p["title"] not in found and "chelsea" in p["text"].lower()], False)
     logging.info("PHOTO_POOL person=%s files=%d newest=%s", person["name"], len(found), max((p["year"] or 0 for p in found.values() if (p["year"] or 0) <= year), default="-"))
@@ -226,11 +226,11 @@ def file_photo(session, filename):
 
 
 def score_photo(photo, person, where, now_year=None):
-    """0-100. 50 right person, 20 Chelsea setting, 15 right period, 15 picture quality."""
+    """0-100. 50 right person, 20 Chelsea setting, 15 right period, 15 clear picture."""
     now_year = now_year or datetime.now(timezone.utc).year
     low, surname = plain(photo["text"]).lower(), plain(person["name"]).split()[-1].lower()
     own_text = plain(photo["title"]).lower()
-    points = {"person": (50 if where == "headline" else 45) if surname in own_text or photo.get("verified") and surname in low else 35 if surname in low else 25,
+    points = {"person": (50 if where == "headline" else 45) if surname in own_text or photo.get("lead") else 30,
               "setting": 20 if "chelsea" in low else 10}
     year, age = photo["year"], None
     if year:
@@ -238,7 +238,9 @@ def score_photo(photo, person, where, now_year=None):
     in_spell = bool(year) and any((start or 1900) <= year <= (end or now_year) for start, end in person.get("spells", []))
     points["period"] = 0 if age is None else 15 if age <= 2 or in_spell else 10 if age <= 4 else 4 if age <= 6 else 0
     ratio = photo["width"] / max(1, photo["height"])
-    points["quality"] = (10 if photo["width"] >= 1200 else 7 if photo["width"] >= 900 else 4) + (5 if 1.2 <= ratio <= 2.2 else 2)
+    # Close-ups are cropped by hand on Commons, or picked as the person's main picture.
+    close_up = photo.get("lead") or re.search(r"cropped|portrait|headshot", own_text) or ratio < 0.85
+    points["quality"] = (6 if photo["width"] >= 1200 else 5 if photo["width"] >= 900 else 3) + (3 if 1.2 <= ratio <= 2.2 else 2) + (6 if close_up else 1)
     return sum(points.values()), points
 
 
@@ -275,7 +277,7 @@ def find_stadium_photo(session, seed="", used=()):
     for category in STADIUM_CATEGORIES:
         photos = [p for p in search_photos(session, f'deepcat:"{category}"', 200) if usable(p) and p["width"] >= 1200
                   and 1.2 <= p["width"] / p["height"] <= 2.2 and (p["year"] or 0) >= datetime.now(timezone.utc).year - 12
-                  and p["title"] not in used and re.search(r"stamford bridge|chelsea", p["title"], re.I)
+                  and p["title"] not in used and re.search(r"stamford bridge", p["title"], re.I)
                   and not re.search(r"station|street|hotel|megastore|memorial|museum|tour\b|toilet|shed wall|construction|hospital", p["title"], re.I)]
         if photos:
             return dict(seeded(photos, seed)[0], subject="Stamford Bridge", score=0, points={}, matched_in="fallback")
@@ -301,7 +303,7 @@ def download(session, photo):
 def frame(image):
     """1200x675. Wide photos fill it; tall ones sit whole on a soft copy of themselves."""
     if image.width / image.height >= 1.2:
-        return ImageOps.fit(image, (WIDTH, HEIGHT), Image.Resampling.LANCZOS, centering=(0.5, 0.22))
+        return ImageOps.fit(image, (WIDTH, HEIGHT), Image.Resampling.LANCZOS, centering=(0.5, 0.08))
     back = ImageOps.fit(image, (WIDTH, HEIGHT), Image.Resampling.BICUBIC, centering=(0.5, 0.3)).filter(ImageFilter.GaussianBlur(28))
     back = ImageEnhance.Brightness(back).enhance(0.6)
     # Trim very tall photos from the bottom, where the legs are, never from the head.
@@ -324,9 +326,11 @@ def self_test():
     good = {"title": "File:Cole Palmer Chelsea 2026.jpg", "text": "Cole Palmer Chelsea 2026", "year": 2026, "width": 3000, "height": 2000, "mime": "image/jpeg",
             "license": "CC BY-SA 4.0", "page_url": "https://commons.wikimedia.org/wiki/File:X.jpg", "download_url": "https://upload.wikimedia.org/x.jpg", "artist": "A. Photographer"}
     person = {"name": "Cole Palmer", "spells": [(2023, None)]}
-    assert usable(good) and score_photo(good, person, "headline", 2026)[0] == 100
+    assert usable(good) and score_photo(dict(good, lead=True), person, "headline", 2026)[0] == 100
     assert score_photo(dict(good, title="File:IMG 1.jpg", text="Manchester City youth", year=2019), person, "headline", 2026)[0] < MIN_RELEVANCE
     assert score_photo(dict(good, text="File:Cole Palmer Manchester City", title="File:Cole Palmer.jpg", year=2019), person, "headline", 2026)[0] < MIN_RELEVANCE
+    # Right album but the title does not say it is him: probably a team or crowd picture.
+    assert score_photo(dict(good, title="File:Chelsea v Leeds 32.jpg"), person, "headline", 2026)[0] < MIN_RELEVANCE
     for change in ({"license": "CC BY-NC 2.0"}, {"license": "All rights reserved"}, {"license": ""}, {"license": "Fair use"}, {"artist": ""},
                    {"title": "File:Cole Palmer signature.jpg"}, {"download_url": "https://media.gettyimages.com/x.jpg"}):
         assert not usable(dict(good, **change)), change
