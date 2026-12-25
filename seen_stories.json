@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-25T18:13:24.054486+00:00",
+  "updated_at": "2026-12-25T18:13:46.793778+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -381539,7 +381539,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "42cf94cd44ee7c8b644e1da2",
         "title": "Arsenal stars joined by Chelsea dependable in our London team of the year 2026",
@@ -381587,7 +381587,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3243271531686689824",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-dependable-pick-lands-spot-in.html",
+      "scheduled_for_utc": "2026-12-25T18:15:42Z",
+      "last_blogger_status_updated_at": "2026-12-25T18:13:46.793754+00:00"
     },
     "58388c5428d9294a12e60224": {
       "event_id": "58388c5428d9294a12e60224",
