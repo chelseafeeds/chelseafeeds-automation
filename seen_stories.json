@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-25T17:48:06.845000+00:00",
+  "updated_at": "2026-12-25T17:48:33.046508+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -381474,7 +381474,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "4b7284e161e8f0e6daa50973",
         "title": "Cole Palmer controversy at Chelsea has boosted Xabi Alonso - Club adviser",
@@ -381522,7 +381522,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5249254493322349135",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/club-adviser-says-cole-palmer.html",
+      "scheduled_for_utc": "2026-12-25T17:50:28Z",
+      "last_blogger_status_updated_at": "2026-12-25T17:48:33.046483+00:00"
     },
     "42cf94cd44ee7c8b644e1da2": {
       "event_id": "42cf94cd44ee7c8b644e1da2",
