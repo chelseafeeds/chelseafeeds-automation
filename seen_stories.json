@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-25T02:59:05.748106+00:00",
+  "updated_at": "2026-12-25T02:59:31.914337+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -377295,7 +377295,7 @@
         "talkchelsea.net",
         "vavel.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "884dce957076cbc03ffe67be",
         "title": "Chelsea announce huge new contract for young star",
@@ -377428,7 +377428,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2219995139555932282",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-lock-down-young-goalkeeper-mike.html",
+      "scheduled_for_utc": "2026-12-25T03:01:27Z",
+      "last_blogger_status_updated_at": "2026-12-25T02:59:31.914311+00:00"
     },
     "2ec04b02b2aaebb38d6667da": {
       "event_id": "2ec04b02b2aaebb38d6667da",
