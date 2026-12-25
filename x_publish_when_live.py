@@ -111,6 +111,15 @@ def main():
         resource_owner_key=required("X_ACCESS_TOKEN"),
         resource_owner_secret=required("X_ACCESS_TOKEN_SECRET")
     )
+    # Reserve a durable quota slot before any billable X write. Blogger is untouched.
+    from x_sharing_guard import Ledger
+    ledger = Ledger()
+    decision, score = ledger.reserve(post_id, title, article_url)
+    if decision != "APPROVED":
+        print(json.dumps({"x_status": decision.lower(), "blogger_post_id": post_id,
+                          "similarity": round(score, 4), "x_api_write_sent": False}))
+        return
+    print(f"X_GUARD_APPROVED post_id={post_id} similarity={score:.4f}", flush=True)
     # Do not attach media separately: X may prioritize uploaded media over the URL card.
     # The Blogger permalink carries the article-specific Open Graph image and X card metadata.
     tweet_response = auth.post(
@@ -121,6 +130,9 @@ def main():
     )
     tweet_response.raise_for_status()
     tweet_id = tweet_response.json().get("data", {}).get("id", "")
+    if not tweet_id:
+        raise RuntimeError("X response has no tweet ID; reservation remains blocked for manual reconciliation.")
+    ledger.finish(post_id, "published", tweet_id)
     print(json.dumps({
         "x_status": "published",
         "tweet_id": tweet_id,
