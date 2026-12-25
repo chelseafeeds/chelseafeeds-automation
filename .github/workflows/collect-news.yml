@@ -8,7 +8,7 @@ on:
       - "direct_source_discovery.py"
       - "publisher_sources.py"
       - "story_dedupe.py"
-      - "thumbnail_art.py"
+      - "commons_photos.py"
       - "persist_history.py"
       - "process_news.py"
       - "seen_stories.json"

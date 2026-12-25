@@ -701,8 +701,8 @@ def quality_gate(draft, fetched, story, allowed_internal_urls=None):
             "note": "Automated editorial screening only; it is not independent fact-checking."}
 
 def make_image_assets(draft, story, images_dir):
-    # generate_featured_images.py draws the illustration in the next step.
-    return [], "awaiting_illustration"
+    # generate_featured_images.py chooses the photo in the next step.
+    return [], "awaiting_photo"
 
 TERMINAL_EVENT_STATUSES = {"draft_created_unpublished", "rejected_quality_gate", "duplicate_story", "scheduled", "published", "archived"}
 
@@ -939,7 +939,7 @@ def process(input_path, output_dir):
         "ai_usage": dict(AI_USAGE),
         "run_token_budget": RUN_TOKEN_BUDGET,
         "max_completion_tokens_per_request": MAX_COMPLETION_TOKENS,
-        "thumbnail_method": "original_code_drawn_illustration", "external_image_api_required": False,
+        "thumbnail_method": "licensed_commons_photo", "external_image_api_required": False,
         "article_publishing_enabled": False, "x_publishing_enabled": False, "claims_marked_verified": 0,
         "safety_controls": [
             "Publisher page text is used as writing material; claims are not independently verified.",
@@ -950,7 +950,7 @@ def process(input_path, output_dir):
         ], "results": results}
     (output_dir / "article_drafts.json").write_text(json.dumps({"processor_version": VERSION, "drafts": drafts}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     (output_dir / "editorial_report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    logging.info("Processor v%s: %d candidates, %d drafts; AI requests=%d tokens=%d (prompt=%d completion=%d); illustrations are drawn in the next step",
+    logging.info("Processor v%s: %d candidates, %d drafts; AI requests=%d tokens=%d (prompt=%d completion=%d); photos are chosen in the next step",
                  VERSION, len(stories), len(drafts), AI_USAGE["requests"], AI_USAGE["total_tokens"],
                  AI_USAGE["prompt_tokens"], AI_USAGE["completion_tokens"])
 
@@ -1104,7 +1104,7 @@ def self_test():
     assert source_material_chars({"title": "x", "best_summary": "short"}, []) < MIN_SOURCE_MATERIAL_CHARS
 
     assets, image_status = make_image_assets(valid, {"title": valid["title"], "story_type":"match_report"}, Path("unused"))
-    assert assets == [] and image_status == "awaiting_illustration"
+    assert assets == [] and image_status == "awaiting_photo"
     with_sources = dict(valid, article_html=valid["article_html"] + "<section><h2>Sources</h2><ul><li><a href='https://www.bbc.co.uk/a'>BBC</a></li></ul></section>")
     assert quality_gate(with_sources, one, story)["word_count"] == MIN_ARTICLE_WORDS
     # Quota failover: switch to OpenAI once, then quarantine Groq for the rest of the run.

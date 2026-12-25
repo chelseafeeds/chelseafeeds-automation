@@ -46,7 +46,7 @@ jobs:
       - name: Run processing history evidence persistence tests
         run: python update_processing_history.py --self-test
 
-      - name: Run thumbnail illustration tests
+      - name: Run photo matching tests
         run: python generate_featured_images.py --self-test
 
       - name: Compile-check publishing integration

@@ -7,10 +7,10 @@ Chelsea FC news collection, repeat checking, article writing, original illustrat
 1. **Collect** (`collect_news.py`, `direct_source_discovery.py`, `publisher_sources.py`): checks 114 distinct publishers. 32 are read directly; 82 more are read through per-publisher search feeds, a third of them on each run.
 2. **Skip repeats** (`story_dedupe.py`): compares each story with everything covered in the last 14 days (same source article, same or near-identical headline, same person and subject, same fixture guide) before any AI request is spent.
 3. **Write** (`process_news.py`): reads the publisher pages and writes an attributed article with Groq. Minimum 1,000 words, target 1,200. Stories with too little source text wait instead of being padded. Claims are not independently fact-checked.
-4. **Illustrate** (`thumbnail_art.py`, `generate_featured_images.py`): draws an original thumbnail. It must score at least 85% relevance to the headline, otherwise the ChelseaFeeds logo is used. Photos from other publishers are not used.
+4. **Photo** (`commons_photos.py`, `generate_featured_images.py`): finds a real photo of the person in the story on Wikimedia Commons. It must score at least 85, allow commercial reuse and carry its credit. Otherwise a Stamford Bridge photo is used, then the logo. Photos from news publishers are not used.
 5. **Publish** (`auto-schedule-editorial-batch.yml`): posts go live on Blogger automatically, two minutes apart, then are announced on X.
 
-The relevance score is a rule-based check: 40 points for the illustration matching the headline's topic (30 for a spotlight on the person named) and 60 for how much of the headline is readable on the picture.
+The photo score is a rule-based check: 50 for the right person, 20 for a Chelsea setting, 15 for the right period and 15 for picture quality.
 
 Settings such as `MIN_ARTICLE_WORDS` are in `.github/workflows/process-news.yml`.
 
@@ -52,7 +52,7 @@ Never put these values in repository files, workflow inputs, issues, or chat. Th
 ### How to run it safely
 
 1. Add the four Blogger secrets listed above. Enable Blogger API v3 in the matching Google Cloud project and authorize the OAuth client for the blog owner account.
-2. No image service is needed: thumbnails are drawn by the workflow itself.
+2. No image service is needed: photos come from Wikimedia Commons.
 3. Open Actions → **ChelseaFeeds Publish Reviewed Article** → Run workflow.
 4. Enter the successful editorial processor run ID and the exact `event_id` from that run's `blogger_ready_posts.json`.
 5. The workflow automatically uploads the selected featured image, validates its source metadata and creates or updates the matching Blogger draft. There are no public-publish or X-posting switches.

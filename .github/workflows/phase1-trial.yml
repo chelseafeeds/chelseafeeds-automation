@@ -1,0 +1,21 @@
+name: Phase 1 trial (read only)
+on:
+  push:
+    branches: [phase-1-content-upgrade]
+permissions:
+  contents: read
+jobs:
+  trial:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - run: |
+          for t in "collect_news.py --self-test" "direct_source_discovery.py --self-test" publisher_sources.py story_dedupe.py "process_news.py --self-test" "update_processing_history.py --self-test" "persist_history.py --self-test" "related_links.py --self-test" "generate_featured_images.py --self-test" x_sharing_guard.py; do python $t; done
+      - run: python trial.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: trial, path: trial-output/, retention-days: 1}

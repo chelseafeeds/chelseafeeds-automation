@@ -39,14 +39,24 @@ def attach_featured_image(article_html, image_url, alt_text):
     source_type = os.getenv("FEATURED_IMAGE_SOURCE_TYPE", "").strip()
     credit_text = os.getenv("FEATURED_IMAGE_CREDIT_TEXT", "ChelseaFeeds").strip()
     credit_url = os.getenv("FEATURED_IMAGE_CREDIT_URL", "").strip()
-    if source_type in {"chelseafeeds_generated_illustration", "article_source_photo", "chelseafeeds_blog_logo"}:
-        credit = urlparse(credit_url)
+    credit = urlparse(credit_url)
+    style = '<figcaption style="font-size: small; color: #666; text-align: center;">'
+    if source_type == "wikimedia_commons_photo":
+        license_name = os.getenv("FEATURED_IMAGE_LICENSE_NAME", "").strip()
+        license_url = os.getenv("FEATURED_IMAGE_LICENSE_URL", "").strip()
+        if credit.scheme != "https" or credit.netloc != "commons.wikimedia.org" or not credit_text or not license_name:
+            raise RuntimeError("Commons photo is missing its required credit, licence or source page.")
+        terms = html.escape(license_name)
+        if urlparse(license_url).scheme == "https":
+            terms = f'<a href="{html.escape(license_url, quote=True)}" rel="noopener">{terms}</a>'
+        caption = f'{style}<a href="{html.escape(credit_url, quote=True)}" rel="noopener">{html.escape(credit_text)}</a>, {terms}</figcaption>'
+    elif source_type in {"article_source_photo", "chelseafeeds_blog_logo"}:
         if credit.scheme != "https" or credit.netloc != "www.chelseafeeds.com":
             raise RuntimeError("Featured image must use the approved ChelseaFeeds attribution link.")
-        caption = ('<figcaption style="font-size: small; color: #666; text-align: center;">'
-                   f'{html.escape(credit_text or "Featured by ChelseaFeeds")} · <a href="{html.escape(credit_url, quote=True)}" rel="noopener">ChelseaFeeds</a></figcaption>')
+        caption = (f'{style}{html.escape(credit_text or "Featured by ChelseaFeeds")} · '
+                   f'<a href="{html.escape(credit_url, quote=True)}" rel="noopener">ChelseaFeeds</a></figcaption>')
     else:
-        raise RuntimeError("Featured image must be a ChelseaFeeds illustration or the ChelseaFeeds blog logo.")
+        raise RuntimeError("Featured image must be a licensed photo or the ChelseaFeeds blog logo.")
     if image_url in article_html:
         return article_html
     image_block = ('<figure class="separator" style="clear: both; text-align: center; margin: 0 auto 1.2em;">'

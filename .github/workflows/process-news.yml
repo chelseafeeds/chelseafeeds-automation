@@ -88,11 +88,11 @@ jobs:
           python story_dedupe.py
           python update_processing_history.py --self-test
 
-      - name: Test original thumbnail illustrations and relevance scoring
+      - name: Test photo matching, licence and relevance checks
         run: python generate_featured_images.py --self-test
 
       - name: Compile-check publishing integration
-        run: python -m py_compile process_news.py story_dedupe.py related_links.py thumbnail_art.py generate_featured_images.py upload_featured_image.py publish_article.py update_processing_history.py
+        run: python -m py_compile process_news.py story_dedupe.py related_links.py commons_photos.py generate_featured_images.py upload_featured_image.py publish_article.py update_processing_history.py
 
       - name: Download collector candidates
         uses: actions/download-artifact@v4
@@ -106,7 +106,7 @@ jobs:
         run: |
           python process_news.py --input input/news_candidates.json --output output
 
-      - name: Draw original thumbnails (85% relevance minimum); otherwise use ChelseaFeeds logo
+      - name: Choose licensed photos (85% relevance minimum); otherwise Stamford Bridge or logo
         run: python generate_featured_images.py --output output
 
       - name: Save editorial results and generated images

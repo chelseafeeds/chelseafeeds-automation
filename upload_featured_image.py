@@ -84,11 +84,10 @@ def main():
     alt = str(featured.get("alt_text") or post.get("image_alt_text") or post.get("title") or "ChelseaFeeds article image").strip()
     alt = re.sub(r"\s+", " ", alt)[:250]
     source_type = str(featured.get("source_type") or "branded_graphic_fallback").strip()
-    if source_type not in {"chelseafeeds_generated_illustration", "article_source_photo", "chelseafeeds_blog_logo"}:
+    if source_type not in {"wikimedia_commons_photo", "article_source_photo", "chelseafeeds_blog_logo"}:
         raise RuntimeError(f"Unsupported featured image source type: {source_type}")
     # Display ChelseaFeeds attribution; preserve the original source URL internally.
-    credit_text = ("Illustration by ChelseaFeeds" if source_type == "chelseafeeds_generated_illustration"
-                   else "Featured by ChelseaFeeds")
+    credit_text = "Featured by ChelseaFeeds"
     credit_url = "https://www.chelseafeeds.com/"
     original_source_page = str(featured.get("source_page") or "").strip()
     license_name = re.sub(r"\s+", " ", str(featured.get("license_name") or "")).strip()[:100]
@@ -99,7 +98,13 @@ def main():
             raise RuntimeError("Source-article image must retain its original article page and image URL for internal traceability.")
         # Missing licence metadata is permitted by the configured selection policy.
         # It is not represented as verified permission or public-domain status.
-    if source_type in {"chelseafeeds_generated_illustration", "chelseafeeds_blog_logo"}:
+    if source_type == "wikimedia_commons_photo":
+        # The licence requires the photographer, the licence and the original page to be shown.
+        credit_text = re.sub(r"\s+", " ", str(featured.get("credit_text") or "")).strip()[:300]
+        credit_url = original_source_page
+        if not credit_url.startswith("https://commons.wikimedia.org/") or not license_name or "Photo:" not in credit_text:
+            raise RuntimeError("Commons photo is missing its required credit, licence or source page.")
+    if source_type == "chelseafeeds_blog_logo":
         license_name = ""
         license_url = ""
     output_file = os.environ.get("GITHUB_OUTPUT")
