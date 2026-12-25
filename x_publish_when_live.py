@@ -6,6 +6,7 @@ import requests
 from requests_oauthlib import OAuth1Session
 
 BLOGGER_API = "https://www.googleapis.com/blogger/v3"
+REQUIRED_X_TAGS = ["#cfc", "#chelsea", "#chelseanews", "#chelseafc"]
 
 def required(name):
     value = os.getenv(name, "").strip()
@@ -19,7 +20,7 @@ def make_tags(title, labels):
     stop = {"chelsea","the","and","for","with","from","after","before","into","their","this","that","over","under","news","latest"}
     words = re.findall(r"[A-Za-z0-9]+", title)
     candidates.extend(w for w in words if len(w) >= 4 and w.lower() not in stop)
-    tags, seen = [], set()
+    tags, seen = list(REQUIRED_X_TAGS), {tag.lower() for tag in REQUIRED_X_TAGS}
     for raw in candidates:
         words = re.findall(r"[A-Za-z0-9]+", str(raw))
         if not words:
@@ -99,12 +100,12 @@ def main():
 
     text = compose_text(tags)
     length = conservative_x_length(text)
-    while tags and length > 260:
+    while len(tags) > len(REQUIRED_X_TAGS) and length > 260:
         tags.pop()
         text = compose_text(tags)
         length = conservative_x_length(text)
     if length > 260:
-        raise RuntimeError(f"Article title plus permalink exceeds conservative Basic X limit ({length}/260); X post withheld.")
+        raise RuntimeError(f"Article title, required hashtags and permalink exceed conservative Basic X limit ({length}/260); X post withheld.")
 
     auth = OAuth1Session(
         required("X_API_KEY"), client_secret=required("X_API_SECRET"),
