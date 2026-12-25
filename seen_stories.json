@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-25T04:39:12.435462+00:00",
+  "updated_at": "2026-12-25T04:39:44.572530+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -380741,7 +380741,7 @@
         "talkchelsea.net",
         "vanguardngr.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "b62fdcac647e4dda47e65031",
         "title": "Chelsea announce huge new contract for young star",
@@ -380807,7 +380807,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4368930134270267726",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-tie-down-youngster-mike-penders.html",
+      "scheduled_for_utc": "2026-12-25T04:41:37Z",
+      "last_blogger_status_updated_at": "2026-12-25T04:39:44.572509+00:00"
     },
     "d4b41940480eac8b3166f888": {
       "event_id": "d4b41940480eac8b3166f888",
