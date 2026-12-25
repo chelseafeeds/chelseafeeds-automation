@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-25T08:29:39.655076+00:00",
+  "updated_at": "2026-12-25T08:30:11.254052+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -379366,7 +379366,7 @@
       "publisher_domains": [
         "football365.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "cd9c4a0511542ae6c6b3e9b0",
         "title": "Coventry vs Chelsea prediction: Returning stars to give visitors all three points",
@@ -379414,7 +379414,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "576469290295985221",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-vs-coventry-preview-and.html",
+      "scheduled_for_utc": "2026-12-25T08:32:04Z",
+      "last_blogger_status_updated_at": "2026-12-25T08:30:11.254028+00:00"
     },
     "6bba11c7c9cabd1564f85ccf": {
       "event_id": "6bba11c7c9cabd1564f85ccf",
