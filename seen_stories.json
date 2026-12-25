@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-25T16:58:04.914327+00:00",
+  "updated_at": "2026-12-25T16:58:34.417446+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -383061,7 +383061,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "61547d4ae7301215962f8125",
         "title": "Chelsea 2026 review from huge rival transfer blunder to panto villain booed by fans and hero you MUST watch next year",
@@ -383109,7 +383109,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5894379430612783783",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-chaotic-2026-four-managers.html",
+      "scheduled_for_utc": "2026-12-25T17:00:28Z",
+      "last_blogger_status_updated_at": "2026-12-25T16:58:34.417423+00:00"
     },
     "ba3d68ba898769c8dd25491a": {
       "event_id": "ba3d68ba898769c8dd25491a",
