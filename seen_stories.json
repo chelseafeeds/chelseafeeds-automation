@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-25T05:28:36.772779+00:00",
+  "updated_at": "2026-12-25T05:29:06.395683+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -378327,7 +378327,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "0f190f985e127b5614fc490d",
         "title": "Chelsea have already completed exciting transfer for 2027 but there is a problem",
@@ -378375,7 +378375,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4181408519619948857",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/report-claims-chelsea-have-secured-2027.html",
+      "scheduled_for_utc": "2026-12-25T05:31:01Z",
+      "last_blogger_status_updated_at": "2026-12-25T05:29:06.395658+00:00"
     },
     "058c67ca1bdb1767272958c9": {
       "event_id": "058c67ca1bdb1767272958c9",
