@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-25T14:14:02.601649+00:00",
+  "updated_at": "2026-12-25T14:14:34.696916+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -382875,7 +382875,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "d74276e163b2454227bc0c7f",
         "title": "Coventry City vs Chelsea: Sky Sports TV channel, live stream and kick-off time",
@@ -382923,7 +382923,12 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6186101818317274703",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/how-to-watch-coventry-city-vs-chelsea.html",
+      "scheduled_for_utc": "2026-12-25T14:16:27Z",
+      "last_blogger_status_updated_at": "2026-12-25T14:14:34.696894+00:00"
     }
   }
 }
