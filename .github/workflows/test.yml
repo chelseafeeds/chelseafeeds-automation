@@ -31,7 +31,14 @@ jobs:
         run: python collect_news.py --self-test
 
       - name: Run official source discovery regression tests
-        run: python direct_source_discovery.py --self-test
+        run: |
+          python direct_source_discovery.py --self-test
+          python publisher_sources.py
+
+      - name: Run repeated-story and X guard tests
+        run: |
+          python story_dedupe.py
+          python x_sharing_guard.py
 
       - name: Run processor regression tests
         run: python process_news.py --self-test
@@ -39,7 +46,7 @@ jobs:
       - name: Run processing history evidence persistence tests
         run: python update_processing_history.py --self-test
 
-      - name: Run featured-image sourcing and licence tests
+      - name: Run photo matching tests
         run: python generate_featured_images.py --self-test
 
       - name: Compile-check publishing integration

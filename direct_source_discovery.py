@@ -21,6 +21,7 @@ import requests
 from bs4 import BeautifulSoup
 
 import collect_news as c
+import publisher_sources
 
 ROOT = Path(__file__).resolve().parent
 CANDIDATES = ROOT / "news_candidates.json"
@@ -53,31 +54,10 @@ LANDING_PAGES = [
     {"name": "Chelsea FC official homepage news index", "url": "https://www.chelseafc.com/en"},
     {"name": "Chelsea FC official news index", "url": "https://www.chelseafc.com/en/news"},
 ];
+# collect_news.py reads the other RSS feeds in the same run; only list extra ones here.
 SPECIALIST_FEEDS = [
     {"name": "We Ain't Got No History", "url": "https://weaintgotnohistory.sbnation.com/rss/current.xml"},
     {"name": "The False 9", "url": "https://thefalse9.com/feed/"},
-    {"name": "Football London Chelsea", "url": "https://www.football.london/chelsea-fc/?service=rss"},
-    {"name": "90min Football", "url": "https://www.90min.com/posts.rss"},
-    {"name": "101 Great Goals", "url": "https://www.101greatgoals.com/feed/"},
-    {"name": "CaughtOffside", "url": "https://www.caughtoffside.com/feed/"},
-    {"name": "CBS Sports", "url": "https://www.cbssports.com/rss/headlines/"},
-    {"name": "FourFourTwo", "url": "https://www.fourfourtwo.com/feeds.xml"},
-    {"name": "Daily Mail Football", "url": "https://www.dailymail.co.uk/sport/football/index.rss"},
-    {"name": "The Mirror Football", "url": "https://www.mirror.co.uk/sport/football/rss.xml"},
-    {"name": "The Sun Football", "url": "https://www.thesun.co.uk/sport/football/feed/"},
-    {"name": "The i Paper Sport", "url": "https://inews.co.uk/sport/football/feed"},
-    {"name": "The Independent Football", "url": "https://www.independent.co.uk/sport/football/rss"},
-    {"name": "Evening Standard Sport", "url": "https://www.standard.co.uk/sport/rss"},
-    {"name": "talkSPORT Football", "url": "https://talksport.com/football/feed/"},
-    {"name": "Sky Sports Premier League", "url": "https://www.skysports.com/rss/11661"},
-    {"name": "BBC Sport Champions League", "url": "https://feeds.bbci.co.uk/sport/football/champions-league/rss.xml"},
-    {"name": "BBC Sport European Football", "url": "https://feeds.bbci.co.uk/sport/football/european/rss.xml"},
-    {"name": "Sky News Sport", "url": "https://feeds.skynews.com/feeds/rss/sports.xml"},
-    {"name": "Yahoo Sports", "url": "https://sports.yahoo.com/rss/"},
-    {"name": "Sports Illustrated", "url": "https://www.si.com/feed"},
-    {"name": "Football Italia", "url": "https://www.football-italia.net/feed/"},
-    {"name": "Planet Football", "url": "https://www.planetfootball.com/feed/"},
-    {"name": "Football España", "url": "https://www.football-espana.net/feed/"},
 ]
 ALLOWED_OFFICIAL = {"chelseafc.com", "wslfootball.com", "premierleague.com", "uefa.com", "thefa.com", "englandfootball.com"}
 c.OFFICIAL.add("englandfootball.com")
@@ -487,7 +467,7 @@ def discover_pinned_official_story(session, history):
         report["article_checks"].append(check)
 
     groups = c.cluster(observations)
-    terminal = {"draft_created_unpublished", "rejected_quality_gate", "scheduled", "published", "archived"}
+    terminal = {"draft_created_unpublished", "rejected_quality_gate", "duplicate_story", "scheduled", "published", "archived"}
     events = history.get("events", {}) if isinstance(history, dict) else {}
     pending = []
     for group in groups:
@@ -878,7 +858,8 @@ def main():
     bing_obs, bing_report = discover_bing_news(session)
     google_official_obs, google_official_report = discover_google_news_official(session, sitemap_report)
     google_publisher_obs, google_publisher_report = discover_google_news_publishers(session)
-    new_obs = official_obs + sitemap_obs + specialist_obs + bing_obs + google_official_obs + google_publisher_obs
+    publisher_obs, publisher_report = publisher_sources.discover_publishers()
+    new_obs = official_obs + sitemap_obs + specialist_obs + publisher_obs + bing_obs + google_official_obs + google_publisher_obs
     groups = c.cluster(new_obs)
     groups.extend(pinned_groups)
     for group in groups:
@@ -909,20 +890,22 @@ def main():
     c.write(HISTORY, history_updated)
     report = json.loads(REPORT.read_text(encoding="utf-8")) if REPORT.exists() else {}
     reports = report.setdefault("source_reports", [])
-    reports.extend(official_report + [sitemap_report, pinned_report] + specialist_report + [bing_report, google_official_report, google_publisher_report])
+    reports.extend(official_report + [sitemap_report, pinned_report] + specialist_report + publisher_report + [bing_report, google_official_report, google_publisher_report])
     report.update(source_discovery_version="1.7",
                   direct_source_observations=len(new_obs) + len(pinned_groups),
                   direct_official_observations=len(official_obs) + len(sitemap_obs) + len(google_official_obs) + len(pinned_groups),
                   specialist_feed_observations=len(specialist_obs),
+                  distinct_publishers_configured=len(publisher_sources.all_publishers(SPECIALIST_FEEDS)),
+                  publisher_search_observations=len(publisher_obs),
                   bing_discovery_observations=len(bing_obs),
                   google_publisher_discovery_observations=len(google_publisher_obs),
                   new_publisher_domains=google_publisher_report.get("publisher_domains_found", []),
                   selected_pending_candidates=len(selected),
                   recovered_from_history_candidates=sum(1 for x in selected if x.get("recovered_from_history")))
     REPORT.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print("Direct source discovery: official_pages=%d official_sitemap=%d pinned_official=%d specialist=%d bing=%d pending=%d" %
-          (len(official_obs), len(sitemap_obs), len(pinned_groups), len(specialist_obs), len(bing_obs) + len(google_publisher_obs), len(selected)))
-    for row in official_report + [sitemap_report, pinned_report] + specialist_report + [bing_report, google_official_report, google_publisher_report]:
+    print("Direct source discovery: official_pages=%d official_sitemap=%d pinned_official=%d specialist=%d publishers=%d bing=%d pending=%d" %
+          (len(official_obs), len(sitemap_obs), len(pinned_groups), len(specialist_obs), len(publisher_obs), len(bing_obs) + len(google_publisher_obs), len(selected)))
+    for row in official_report + [sitemap_report, pinned_report] + specialist_report + publisher_report + [bing_report, google_official_report, google_publisher_report]:
         print("SOURCE_REPORT " + json.dumps(row, ensure_ascii=False))
 
 if __name__ == "__main__":

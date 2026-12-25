@@ -43,7 +43,8 @@ def fetch_published_articles(session):
             summary = entry.get("summary", {}).get("$t", "")
             content = entry.get("content", {}).get("$t", "")
             text = BeautifulSoup(summary + " " + content, "html.parser").get_text(" ", strip=True)
-            articles.append({"title": title, "url": url, "description": text[:1800]})
+            articles.append({"title": title, "url": url, "description": text[:1800],
+                             "published": entry.get("published", {}).get("$t", "")})
         return articles
     except Exception as exc:
         logging.warning("Could not load public Blogger posts feed; internal links will be skipped: %s",
