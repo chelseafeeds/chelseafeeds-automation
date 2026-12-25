@@ -11,7 +11,6 @@ import requests
 
 LIMIT = 15
 THRESHOLD = 0.85
-COOLDOWN = timedelta(hours=2)
 LOOKBACK = timedelta(hours=72)
 STATE_BRANCH = "x-sharing-state"
 STATE_PATH = "x_publication_ledger.json"
@@ -54,8 +53,6 @@ def decision(records, post_id, title, now):
     current = [r for r in active if start <= parse_time(r["at"]) < end]
     if len(current) >= LIMIT:
         return "SKIPPED_DAILY_LIMIT", score
-    if any(now - COOLDOWN < parse_time(r["at"]) <= now for r in current):
-        return "SKIPPED_COOLDOWN", score
     return "APPROVED", score
 
 class Ledger:
@@ -121,8 +118,10 @@ def self_test():
     rows = [{"post_id":str(i),"title":"Story "+str(i),"at":(n-timedelta(minutes=3*i)).isoformat(),"status":"published"} for i in range(15)]
     assert decision(rows, "0", "different", n)[0] == "SKIPPED_DUPLICATE"
     assert decision(rows, "16", "completely unrelated topic", n)[0] == "SKIPPED_DAILY_LIMIT"
-    assert decision(rows[:1], "16", "completely unrelated topic", n)[0] == "SKIPPED_COOLDOWN"
-    assert decision(rows[:1], "16", "completely unrelated topic", n+timedelta(hours=3))[0] == "APPROVED"
+    # Distinct articles may share immediately, including in the same second.
+    assert decision(rows[:1], "16", "completely unrelated topic", n)[0] == "APPROVED"
+    assert decision(rows[:1], "17", "completely unrelated topic", n+timedelta(seconds=1))[0] == "APPROVED"
+    assert decision(rows[:1], "17", rows[0]["title"], n)[0] == "SKIPPED_SIMILAR"
     print("X sharing guard self-test passed")
 
 if __name__ == "__main__":
