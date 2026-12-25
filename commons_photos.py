@@ -116,13 +116,18 @@ def club_ids(session):
     return CHELSEA
 
 
+def commons_category(entity):
+    link = ((entity.get("sitelinks") or {}).get("commonswiki") or {}).get("title", "")
+    return link.split(":", 1)[1] if link.startswith("Category:") else None
+
+
 def identify(session, name):
     """The football person with this name, preferring one connected with Chelsea."""
     rows = get(session, WIKIDATA, {"action": "wbsearchentities", "search": name, "language": "en", "type": "item", "limit": 7}).get("search", [])
     if not rows:
         return None
     entities = get(session, WIKIDATA, {"action": "wbgetentities", "ids": "|".join(r["id"] for r in rows),
-                                       "props": "claims|labels|descriptions", "languages": "en"}).get("entities", {})
+                                       "props": "claims|labels|descriptions|sitelinks", "languages": "en", "sitefilter": "commonswiki"}).get("entities", {})
     clubs, best = club_ids(session), None
     for order, row in enumerate(rows):
         entity = entities.get(row["id"]) or {}
@@ -133,7 +138,7 @@ def identify(session, name):
         spells = [(qualifier_year(q, "P580"), qualifier_year(q, "P582")) for club, q in claims(entity, "P54") + claims(entity, "P6087") if club in clubs]
         person = {"id": row["id"], "name": ((entity.get("labels") or {}).get("en") or {}).get("value") or name,
                   "chelsea": bool(spells), "spells": spells,
-                  "category": next((v for v, _ in claims(entity, "P373")), None), "image": next((v for v, _ in claims(entity, "P18")), None)}
+                  "category": next((v for v, _ in claims(entity, "P373")), None) or commons_category(entity), "image": next((v for v, _ in claims(entity, "P18")), None)}
         if not person["category"] and not person["image"]:
             continue
         rank = (not person["chelsea"], order)
@@ -174,24 +179,36 @@ IMAGE_INFO = {"action": "query", "prop": "imageinfo", "iiprop": "url|size|mime|e
               "iiextmetadatafilter": "LicenseShortName|LicenseUrl|Artist|DateTimeOriginal|ImageDescription|ObjectName|Categories"}
 
 
-def category_photos(session, category, deeper=True):
+def search_photos(session, query, limit=150):
+    """Commons search. deepcat: also looks inside nested albums."""
     pages, more = [], {}
-    for _ in range(4):
-        data = get(session, COMMONS, dict(IMAGE_INFO, generator="categorymembers", gcmtitle="Category:" + category,
-                                          gcmtype="file", gcmlimit=50, gcmsort="timestamp", gcmdir="desc", **more))
+    while len(pages) < limit:
+        data = get(session, COMMONS, dict(IMAGE_INFO, generator="search", gsrsearch=query + " filetype:bitmap", gsrnamespace=6, gsrlimit=50, **more))
         pages += (data.get("query") or {}).get("pages") or []
         more = data.get("continue") or {}
         if not more:
             break
-    photos = [photo_record(p) for p in pages]
-    if deeper:
-        rows = (get(session, COMMONS, {"action": "query", "list": "categorymembers", "cmtitle": "Category:" + category,
-                                       "cmtype": "subcat", "cmlimit": 50}).get("query") or {}).get("categorymembers") or []
-        subs = [r["title"].split(":", 1)[1] for r in rows if not UNSUITABLE.search(r["title"])]
-        chosen = sorted((s for s in subs if re.search(r"chelsea|20[12]\d", s, re.I)), key=lambda s: (year_of(s) or 0, "chelsea" in s.lower()), reverse=True)
-        for sub in chosen[:4]:
-            photos += category_photos(session, sub, deeper=False)
-    return photos
+    return [photo_record(p) for p in pages if p.get("imageinfo")]
+
+
+def person_photos(session, person):
+    """Photos filed under, or tagged as showing, exactly this person."""
+    found, year = {}, datetime.now(timezone.utc).year
+    def add(photos, verified):
+        for photo in photos:
+            photo["verified"] = verified or found.get(photo["title"], {}).get("verified", False)
+            found[photo["title"]] = photo
+    if person["category"]:
+        album = f'deepcat:"{person["category"]}"'
+        add(search_photos(session, album + " Chelsea", 100), True)
+        add(search_photos(session, album), True)
+    add(search_photos(session, f"haswbstatement:P180={person['id']}", 100), True)
+    if person["image"]:
+        add(file_photo(session, person["image"]), True)
+    # A bare name can belong to someone else, so these must also mention Chelsea.
+    add([p for p in search_photos(session, f'intitle:"{person["name"]}" Chelsea', 50) if p["title"] not in found and "chelsea" in p["text"].lower()], False)
+    logging.info("PHOTO_POOL person=%s files=%d newest=%s", person["name"], len(found), max((p["year"] or 0 for p in found.values() if (p["year"] or 0) <= year), default="-"))
+    return list(found.values())
 
 
 def file_photo(session, filename):
@@ -204,7 +221,7 @@ def score_photo(photo, person, where, now_year=None):
     now_year = now_year or datetime.now(timezone.utc).year
     low, surname = plain(photo["text"]).lower(), plain(person["name"]).split()[-1].lower()
     own_text = plain(photo["title"]).lower()
-    points = {"person": (50 if where == "headline" else 45) if surname in own_text else 40 if surname in low else 25,
+    points = {"person": (50 if where == "headline" else 45) if surname in own_text or photo.get("verified") and surname in low else 35 if surname in low else 25,
               "setting": 20 if "chelsea" in low else 10}
     year, age = photo["year"], None
     if year:
@@ -227,10 +244,7 @@ def find_person_photo(session, title, article_text="", seed="", used=()):
         person = identify(session, name)
         if not person or (where == "article" and not person["chelsea"]):
             continue
-        photos = category_photos(session, person["category"]) if person["category"] else []
-        if person["image"]:
-            photos += file_photo(session, person["image"])
-        unique = {p["title"]: p for p in photos if usable(p)}
+        unique = {p["title"]: p for p in person_photos(session, person) if usable(p)}
         ranked = sorted(((score_photo(p, person, where), p) for p in unique.values()), key=lambda x: x[0][0], reverse=True)
         logging.info("PHOTO_SEARCH person=%s (%s, %s) usable=%d best=%s", person["name"], person["id"], where, len(ranked), ranked[0][0][0] if ranked else "-")
         if ranked and (closest is None or ranked[0][0][0] > closest[0]):
@@ -250,7 +264,7 @@ def find_person_photo(session, title, article_text="", seed="", used=()):
 def find_stadium_photo(session, seed="", used=()):
     """Stand-in when nobody in the story has a suitable photo. Not scored as a match."""
     for category in STADIUM_CATEGORIES:
-        photos = [p for p in category_photos(session, category) if usable(p) and p["width"] >= 1200
+        photos = [p for p in search_photos(session, f'deepcat:"{category}"', 200) if usable(p) and p["width"] >= 1200
                   and 1.2 <= p["width"] / p["height"] <= 2.2 and (p["year"] or 0) >= datetime.now(timezone.utc).year - 12
                   and p["title"] not in used and re.search(r"stamford bridge|chelsea", p["title"], re.I)
                   and not re.search(r"station|street|hotel|megastore|memorial|museum|tour\b|toilet|shed wall|construction|hospital", p["title"], re.I)]
