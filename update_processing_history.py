@@ -11,6 +11,7 @@ HISTORY = Path("seen_stories.json")
 TERMINAL = {
     "draft_created_unpublished": "draft_created_unpublished",
     "rejected_quality_gate": "rejected_quality_gate",
+    "duplicate_story": "duplicate_story",
 }
 
 def update(report_path: Path):
@@ -41,6 +42,8 @@ def update(report_path: Path):
             str(source.get("url")) for source in (result.get("source_checks") or [])
             if source.get("accessible") and source.get("url")
         })
+        if status == "duplicate_story":
+            record["duplicate_of"] = result.get("duplicate") or {}
         record["last_quality_failures"] = list(result.get("quality_failures") or [])
         # A manual one-shot evidence refresh is consumed by this editorial attempt.
         record["force_evidence_refresh"] = False

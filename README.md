@@ -1,14 +1,18 @@
 # ChelseaFeeds Automation
 
-Chelsea FC news collection, evidence triage, unpublished article drafting and mixed licensed-photo / AI-illustration featured images.
+Chelsea FC news collection, repeat checking, article writing, original illustrations and automatic Blogger publishing.
 
 ## Current pipeline
 
-1. `collect_news.py` collects Chelsea-related RSS items, clusters duplicate events and leaves every candidate pending.
-2. `process_news.py` checks up to eight source URLs per candidate, generates attributed article drafts with Groq (up to ten per run), applies the editorial quality gate, and creates a temporary branded fallback thumbnail.\n3. `generate_featured_images.py` replaces that fallback where possible with a relevant, licence-screened Wikimedia Commons photo; otherwise it requests an article-aware AI illustration if `OPENAI_API_KEY` is configured.
-3. It also exports `blogger_ready_posts.json`, containing Blogger title, HTML body, search description, labels, suggested permalink slug, source URLs and featured-image metadata.
-4. The `ChelseaFeeds Evidence and Article Drafts` workflow runs automatically after a successful `Chelsea News Collection` workflow on `main`.
-5. Results are saved as the `chelseafeeds-editorial-results` GitHub Actions artifact, including `article_drafts.json`, `editorial_report.json` and JPG thumbnails in `images/`.
+1. **Collect** (`collect_news.py`, `direct_source_discovery.py`, `publisher_sources.py`): checks 114 distinct publishers. 32 are read directly; 82 more are read through per-publisher search feeds, a third of them on each run.
+2. **Skip repeats** (`story_dedupe.py`): compares each story with everything covered in the last 14 days (same source article, same or near-identical headline, same person and subject, same fixture guide) before any AI request is spent.
+3. **Write** (`process_news.py`): reads the publisher pages and writes an attributed article with Groq. Minimum 1,000 words, target 1,200. Stories with too little source text wait instead of being padded. Claims are not independently fact-checked.
+4. **Illustrate** (`thumbnail_art.py`, `generate_featured_images.py`): draws an original thumbnail. It must score at least 85% relevance to the headline, otherwise the ChelseaFeeds logo is used. Photos from other publishers are not used.
+5. **Publish** (`auto-schedule-editorial-batch.yml`): posts go live on Blogger automatically, two minutes apart, then are announced on X.
+
+The relevance score is a rule-based check: 40 points for the illustration matching the headline's topic (30 for a spotlight on the person named) and 60 for how much of the headline is readable on the picture.
+
+Settings such as `MIN_ARTICLE_WORDS` are in `.github/workflows/process-news.yml`.
 
 ## Article generation (Groq)
 
@@ -20,34 +24,12 @@ The processor uses Groq's OpenAI-compatible API.
 
 Default model: `openai/gpt-oss-120b`. Model availability and rate limits can change.
 
-## Mixed featured-image generation and sourcing
-
-The featured-image pipeline now follows this order for every article:
-
-1. **Relevant licensed photograph:** search Wikimedia Commons using the article headline and context. A candidate must pass relevance and image validation checks. Licence metadata is not required by the current selection policy; the original article page and image URL are retained internally for traceability. This does not establish reuse permission.
-2. **AI-generated editorial illustration:** not currently active in the production image script.
-3. **Branded fallback:** if no sufficiently relevant original-article image is found, use the ChelseaFeeds logo.
-
-All final images are normalized to 1200 × 675 JPEGs. Source-article photos receive a visible “Featured by ChelseaFeeds” brand attribution linked to ChelseaFeeds.com. The original source page and image URL are retained in internal metadata for traceability; creator/licence details are not shown as the public credit. AI images are identified as illustrations. News-publisher and social-media images are never scraped.
-
-### Enable AI-generated fallback
-
-In GitHub repository Settings → Secrets and variables → Actions, optionally add:
-
-- `OPENAI_API_KEY` — an OpenAI API key with image-generation API access.
-
-AI image generation is not currently connected to the production thumbnail script. The presence of `OPENAI_API_KEY` alone does not enable thumbnail generation.
-
-The system never treats an AI illustration as a real match photograph. A Commons licence does not automatically clear every possible personality, trademark or other non-copyright restriction; source files still need appropriate editorial review.
-
 ## Editorial quality and publishing safeguards
 
 - Source accessibility and publisher counts are evidence triage, not factual verification.
-- Factual stories require an accessible official source or two distinct established publisher domains; opinion requires an accessible attributed source.
 - Automated quality checks cover substantive article length, title and description fields, headings, source links, allowed source URLs and unsafe HTML.
 - Direct quotations are not requested; unsupported claims should be omitted or flagged.
 - Every article remains `draft_requires_editorial_review`; `claims_verified` remains false.
-- Blogger and X publishing are disabled. No Blogger or X credentials are read.
 - A quality-passed article is not discarded if thumbnail creation fails; the image status is reported separately.
 
 
@@ -70,7 +52,7 @@ Never put these values in repository files, workflow inputs, issues, or chat. Th
 ### How to run it safely
 
 1. Add the four Blogger secrets listed above. Enable Blogger API v3 in the matching Google Cloud project and authorize the OAuth client for the blog owner account.
-2. For article-aware AI image fallback, optionally add `OPENAI_API_KEY` as a GitHub Actions secret. Without it, the workflow still searches Commons and uses the branded fallback when no suitable photo is found.
+2. No image service is needed: thumbnails are drawn by the workflow itself.
 3. Open Actions → **ChelseaFeeds Publish Reviewed Article** → Run workflow.
 4. Enter the successful editorial processor run ID and the exact `event_id` from that run's `blogger_ready_posts.json`.
 5. The workflow automatically uploads the selected featured image, validates its source metadata and creates or updates the matching Blogger draft. There are no public-publish or X-posting switches.

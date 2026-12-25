@@ -115,6 +115,7 @@ def self_test():
     assert reset_window(n - timedelta(seconds=1))[0] == n - timedelta(days=1)
     assert similarity("Chelsea prepare Osimhen offer", "Chelsea prepare Osimhen offer") == 1
     assert decision([], "1", "Chelsea confirm lineup", n)[0] == "APPROVED"
+    n += timedelta(hours=2)  # keep all 15 sample posts after the 12:00 UTC daily reset
     rows = [{"post_id":str(i),"title":"Story "+str(i),"at":(n-timedelta(minutes=3*i)).isoformat(),"status":"published"} for i in range(15)]
     assert decision(rows, "0", "different", n)[0] == "SKIPPED_DUPLICATE"
     assert decision(rows, "16", "completely unrelated topic", n)[0] == "SKIPPED_DAILY_LIMIT"

@@ -42,11 +42,17 @@ jobs:
       MAX_DRAFTS_PER_RUN: "15"
       MAX_SOURCE_PACK: "5"
       MAX_SOURCE_CHARS: "3500"
-      MAX_COMPLETION_TOKENS: "3200"
+      # Groq free plan: 8,000 tokens a minute. Raise these two after an upgrade.
+      GROQ_TOKENS_PER_REQUEST: "7800"
+      MAX_SOURCE_CHARS_TOTAL: "7500"
+      MAX_COMPLETION_TOKENS: "4300"
+      # Raised from 400 / 500 words (+150%).
+      MIN_ARTICLE_WORDS: "1000"
+      TARGET_ARTICLE_WORDS: "1200"
       RUN_TOKEN_BUDGET: "150000"
       SOURCE_FETCH_WORKERS: "8"
-      AI_REQUEST_TIMEOUT: "45"
-      AI_MAX_ATTEMPTS: "1"
+      AI_REQUEST_TIMEOUT: "90"
+      AI_MAX_ATTEMPTS: "3"
       AI_FALLBACK_ENABLED: "true"
       AI_FALLBACK_BASE_URL: https://api.openai.com/v1
       AI_FALLBACK_MODEL: gpt-4.1-mini
@@ -79,13 +85,14 @@ jobs:
       - name: Test related internal-link safeguards and history persistence
         run: |
           python related_links.py --self-test
+          python story_dedupe.py
           python update_processing_history.py --self-test
 
-      - name: Test relevant source-photo selection without a licence-metadata gate
+      - name: Test original thumbnail illustrations and relevance scoring
         run: python generate_featured_images.py --self-test
 
       - name: Compile-check publishing integration
-        run: python -m py_compile process_news.py related_links.py generate_featured_images.py upload_featured_image.py publish_article.py update_processing_history.py
+        run: python -m py_compile process_news.py story_dedupe.py related_links.py thumbnail_art.py generate_featured_images.py upload_featured_image.py publish_article.py update_processing_history.py
 
       - name: Download collector candidates
         uses: actions/download-artifact@v4
@@ -99,7 +106,7 @@ jobs:
         run: |
           python process_news.py --input input/news_candidates.json --output output
 
-      - name: Use relevant original-article photos without a licence-metadata gate; otherwise use ChelseaFeeds logo
+      - name: Draw original thumbnails (85% relevance minimum); otherwise use ChelseaFeeds logo
         run: python generate_featured_images.py --output output
 
       - name: Save editorial results and generated images
