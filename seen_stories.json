@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-26T04:19:19.598167+00:00",
+  "updated_at": "2026-12-26T04:19:47.830747+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -381303,7 +381303,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "11405fcbcc4269279f733fc7",
         "title": "Xabi Alonso's dream Chelsea line-up if £100m January transfer deal is struck",
@@ -381355,7 +381355,12 @@
         "https://www.football.london/chelsea-fc/transfer-news/xabi-alonsos-dream-chelsea-line-35058985"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5264306900017192852",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonsos-blueprint-dream-chelsea-xi-if.html",
+      "scheduled_for_utc": "2026-12-26T04:21:43Z",
+      "last_blogger_status_updated_at": "2026-12-26T04:19:47.830727+00:00"
     },
     "04cd119c4067f004ea3fcc45": {
       "event_id": "04cd119c4067f004ea3fcc45",
