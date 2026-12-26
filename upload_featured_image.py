@@ -18,6 +18,22 @@ IMAGE_ROOT = INPUT_DIR.resolve()
 def run(*args):
     return subprocess.run(args, check=True, text=True, capture_output=True)
 
+def push_image(destination, branch, run_id, attempts=6):
+    """Commit just this image. Other workflows also push to main, so retry on the newest copy."""
+    for attempt in range(1, attempts + 1):
+        run("git", "add", str(destination))
+        if not run("git", "diff", "--cached", "--name-only", "--", str(destination)).stdout.strip():
+            return
+        run("git", "commit", "-m", f"Add ChelseaFeeds featured image for run {run_id}", "--", str(destination))
+        pushed = subprocess.run(["git", "push", "origin", f"HEAD:refs/heads/{branch}"], text=True, capture_output=True)
+        if pushed.returncode == 0:
+            return
+        print(f"Image push raced with another update (attempt {attempt}); retrying.", file=sys.stderr)
+        time.sleep(min(2 * attempt, 10))
+        run("git", "fetch", "--depth=1", "origin", branch)
+        run("git", "reset", "--mixed", "FETCH_HEAD")  # keeps the files on disk
+    raise RuntimeError(f"Could not push the image after {attempts} attempts: {pushed.stderr[-300:]}")
+
 def main():
     payload = json.loads(READY_FILE.read_text(encoding="utf-8"))
     posts = payload.get("posts", []) if isinstance(payload, dict) else payload
@@ -58,11 +74,7 @@ def main():
 
     run("git", "config", "user.name", "github-actions[bot]")
     run("git", "config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com")
-    run("git", "add", str(destination))
-    staged = run("git", "diff", "--cached", "--name-only").stdout.strip()
-    if staged:
-        run("git", "commit", "-m", f"Add ChelseaFeeds featured image for run {run_id}")
-        run("git", "push", "origin", f"HEAD:refs/heads/{branch}")
+    push_image(destination, branch, run_id)
     commit = run("git", "rev-parse", "HEAD").stdout.strip()
     image_url = f"https://raw.githubusercontent.com/{repository}/{commit}/{destination.as_posix()}"
 
