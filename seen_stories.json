@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-26T15:19:05.247459+00:00",
+  "updated_at": "2026-12-26T15:19:29.398009+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -390048,7 +390048,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "4c9bda47f18b9e8e68f2264d",
         "title": "Chelsea risk costly mistake with Jamie Gittens as loan update emerges",
@@ -390100,7 +390100,12 @@
         "https://www.footballinsider247.com/chelsea/chelsea-risk-costly-mistake-with-jamie-gittens-as-loan-update-emerges"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8790450686724452970",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-risk-stalling-jamie-gittens.html",
+      "scheduled_for_utc": "2026-12-26T15:21:25Z",
+      "last_blogger_status_updated_at": "2026-12-26T15:19:29.397984+00:00"
     },
     "8d61b5e1d26ad21a759226cf": {
       "event_id": "8d61b5e1d26ad21a759226cf",
