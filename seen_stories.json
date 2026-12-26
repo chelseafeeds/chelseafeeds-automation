@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-26T16:08:39.803552+00:00",
+  "updated_at": "2026-12-26T16:09:06.253850+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -383539,7 +383539,7 @@
         "khelnow.com",
         "theprideoflondon.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "2d7b1ba87427b9eb924570cb",
         "title": "Top five players who should leave Chelsea in January transfer window ft. Gusto & Fofana",
@@ -383611,7 +383611,12 @@
         "https://theprideoflondon.com/chelsea-could-keep-malo-gusto-in-january-for-one-very-good-reason"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6837894092518713335",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/five-chelsea-players-earmarked-for.html",
+      "scheduled_for_utc": "2026-12-26T16:11:01Z",
+      "last_blogger_status_updated_at": "2026-12-26T16:09:06.253828+00:00"
     },
     "ac22bf4ae7a607ae0e54d28d": {
       "event_id": "ac22bf4ae7a607ae0e54d28d",
