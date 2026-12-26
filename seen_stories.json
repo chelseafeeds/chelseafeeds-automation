@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-26T17:58:45.616889+00:00",
+  "updated_at": "2026-12-26T17:59:16.602019+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -391607,7 +391607,7 @@
       "publisher_domains": [
         "sportsmole.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "f0da41d09e0a8bff27e5b395",
         "title": "Chelsea transfer news: Xabi Alonso keen on 'stellar' former Liverpool star as £56m defender wanted in January",
@@ -391659,7 +391659,12 @@
         "https://www.sportsmole.co.uk/football/chelsea/transfer-talk/news/blues-keen-on-stellar-former-red-as-alonso-looks-to-strengthen-defence_611838.html"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8231164119468770929",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-eye-former-liverpool-defender.html",
+      "scheduled_for_utc": "2026-12-26T18:01:09Z",
+      "last_blogger_status_updated_at": "2026-12-26T17:59:16.601996+00:00"
     },
     "6f21cd991a92dad97d09b45a": {
       "event_id": "6f21cd991a92dad97d09b45a",
