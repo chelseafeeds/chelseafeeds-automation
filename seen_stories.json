@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-26T03:51:43.477078+00:00",
+  "updated_at": "2026-12-26T03:51:48.328167+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -383250,7 +383250,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "589d2ad583a0c6565af4d39c",
         "title": "Chelsea's first January transfer 'decided' with £47m deal already agreed",
@@ -383302,7 +383302,12 @@
         "https://www.football.london/chelsea-fc/transfer-news/chelsea-january-transfer-news-camara-35090023"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2910351011159858952",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-january-transfer-puzzle-47m.html",
+      "scheduled_for_utc": "2026-12-26T03:53:42Z",
+      "last_blogger_status_updated_at": "2026-12-26T03:51:48.328142+00:00"
     },
     "b2810daa7090ffefc14761ba": {
       "event_id": "b2810daa7090ffefc14761ba",
