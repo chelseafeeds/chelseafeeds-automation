@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-26T08:53:50.469725+00:00",
+  "updated_at": "2026-12-26T08:54:26.423591+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -387224,7 +387224,7 @@
       "publisher_domains": [
         "skysports.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "a52b7de07e4a2976fb6ce5a3",
         "title": "Lampard offers Alonso backing ahead of Chelsea reunion",
@@ -387276,7 +387276,12 @@
         "https://www.skysports.com/football/news/12040/13627141/frank-lampard-lends-support-to-xabi-alonso-and-says-chelsea-will-return-to-top-in-future"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2986487631732876879",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/lampard-backs-alonso-ahead-of-coventry.html",
+      "scheduled_for_utc": "2026-12-26T08:56:19Z",
+      "last_blogger_status_updated_at": "2026-12-26T08:54:26.423555+00:00"
     },
     "a9815d32c6a5aa8eb991630b": {
       "event_id": "a9815d32c6a5aa8eb991630b",
