@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-26T22:23:27.540805+00:00",
+  "updated_at": "2026-12-26T22:24:07.407992+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -395352,7 +395352,7 @@
       "publisher_domains": [
         "bbc.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "598e3b6f8f65d855f38eab23",
         "title": "Premier League: Coventry visit Chelsea in first of three games",
@@ -395394,31 +395394,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-26T22:24:07.407992+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Premier League: Coventry visit Chelsea in first of three games",
+      "last_editorial_source_domains": [
+        "bbc.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.bbc.com/sport/football/live/cmzx919g7xz3t"
+      ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false,
-      "unfinished_draft": {
-        "title": "Coventry City Head to Stamford Bridge for First of Three Premier League Clashes",
-        "search_description": "Coventry travel to Chelsea for the opening game of a three‑match Premier League series, a fixture that could reshape both clubs' mid‑season trajectories.",
-        "focus_keyword": "Coventry vs Chelsea Premier League preview",
-        "labels": [
-          "Chelsea",
-          "Coventry City",
-          "Premier League",
-          "fixture preview"
-        ],
-        "article_html": "<h2>Match context and stakes</h2>\n<p>Coventry City travel to Stamford Bridge on 27 December for the first of three Premier League meetings with the Blues. Both sides sit around the lower half of the table, with Chelsea currently in 10th place after 16 matches – seven wins, two draws and seven defeats – while Coventry linger in 16th after the same number of games, recording five wins, one draw and ten losses. The result could prove pivotal: a win for Chelsea would help arrest a slide that has left them just one point above the relegation zone, whereas Coventry would look to climb out of the bottom‑sixteen and gain momentum for the busy festive period.</p>\n<p>The fixture is scheduled for 14:00 GMT, a slot that follows a relatively light morning programme and precedes a high‑profile clash between Manchester United and Nottingham Forest later in the day. The timing underlines the importance the league places on this early‑evening encounter, offering both clubs a chance to secure three points before the Christmas fixture pile‑up intensifies.</p>\n\n<h2>Recent form and league position</h2>\n<p>Chelsea’s campaign has been characterised by inconsistency. After a promising start that saw them reach the top‑four early in the season, a run of defeats has dragged them into a precarious position. Their recent form includes two wins, two draws and two losses in their last six outings, a pattern that reflects both attacking potential – 30 goals scored – and defensive frailty – 29 conceded. The team’s goal difference stands at +1, suggesting that marginal improvements could swing results in their favour.</p>\n<p>Coventry, meanwhile, have struggled to find consistency. Their solitary draw this season came against an opponent of comparable standing, while their ten defeats underline defensive vulnerabilities – 34 goals against – and a modest attack that has managed just 17 strikes. Their goal difference of –17 highlights the challenge they face in turning the tide against a side that, despite recent setbacks, still boasts a higher scoring rate.</p>\n\n<h2>Key tactical considerations</h2>\n<p>Without confirmed line‑ups, speculation must remain tentative. However, Chelsea’s recent fixtures suggest a preference for a flexible midfield that can transition quickly from defence to attack. Their ability to generate chances against top‑six opposition indicates a capacity for incisive passing and movement in the final third. Coventry will likely adopt a more compact shape, aiming to limit space for Chelsea’s creative players and to exploit set‑piece opportunities – a domain where they have occasionally found success this season.</p>\n<p>The battle in the centre of the park will be decisive. Chelsea’s midfield must dominate possession and dictate tempo, while Coventry will seek to disrupt rhythm with pressing and quick transitions. Defensive organization will also be under scrutiny: Chelsea’s back line has conceded 29 goals, and a disciplined Coventry side could test their resilience, especially in the closing stages of a potentially tight encounter.</p>\n\n<h2>Impact on the festive fixture run‑in</h2>\n<p>Both clubs face a congested schedule over the holiday period, with three league games packed into ten days. A positive result for Chelsea would provide a psychological lift before they host Manchester United later on 27 December, a match that could define their European ambitions. Conversely, a victory for Coventry would not only grant them three valuable points but also raise confidence ahead of their subsequent meetings with Chelsea later in the season.</p>\n<p>The outcome will also influence squad rotation decisions. Managers are likely to manage player workloads carefully, balancing the need for immediate results with the longer‑term goal of maintaining fitness through the demanding festive calendar. Injuries and squad depth will therefore be critical variables, though the source material does not specify current availability.</p>\n\n<h2>Broadcast and fan engagement</h2>\n<p>The match will be available via BBC Radio 5 Live, with a dedicated pre‑match build‑up scheduled for 13:55. This coverage underscores the fixture’s relevance within the broader Premier League narrative, offering fans insight into tactical previews and live commentary. The live text feed on BBC Sport provides real‑time updates, including score changes, build‑up moments and statistical snapshots as the game unfolds.</p>\n<p>Stamford Bridge’s atmosphere on a winter afternoon is traditionally lively, and supporters will be keen to see whether the home side can harness that energy to secure a vital win. For Coventry fans traveling north, the journey presents an opportunity to witness their team’s resilience against a historically dominant opponent.</p>\n\n<h2>Looking ahead</h2>\n<p>Regardless of the result, this opening encounter sets the tone for a trio of fixtures that could shape the trajectories of both clubs in the second half of the season. A win for Chelsea could act as a catalyst for a climb up the table, while Coventry will aim to use any points earned as a springboard to escape the relegation battle. The match promises to be a litmus test for each side’s tactical adaptability, squad depth and mental fortitude as they navigate the congested festive period.</p>\n<p>With the league standings, recent form and the looming schedule all hanging in the balance, the Coventry‑Chelsea showdown offers more than three points; it provides a glimpse into how each club will manage the challenges that lie ahead.</p>",
-        "excerpt": "Coventry travel to Stamford Bridge for the opening game of a three‑match Premier League series, a fixture that could reshape both clubs' mid‑season trajectories.",
-        "image_prompt": "Illustrate a stylised editorial scene of Coventry City players entering Stamford Bridge under a winter sky, with Chelsea blue and navy colour accents, emphasizing the clash of two Premier League clubs during the festive period.",
-        "image_alt_text": "Coventry City squad walking onto the pitch at Stamford Bridge for their Premier League match.",
-        "editorial_notes": "The supplied source material provides limited detail beyond the fixture announcement and league positions. Consequently, the article focuses on contextual analysis derived from the available data, avoiding speculation on line‑ups, injuries or tactical specifics not mentioned in the source. The length requirement of 1000+ words could not be met without fabricating information; this limitation is noted.",
-        "unsupported_or_unverified_points": [],
-        "ai_provider_used": "groq"
-      }
+      "force_evidence_refresh": false
     },
     "63574445341165274128cfcf": {
       "event_id": "63574445341165274128cfcf",
