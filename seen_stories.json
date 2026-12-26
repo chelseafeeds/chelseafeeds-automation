@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-26T08:04:10.389993+00:00",
+  "updated_at": "2026-12-26T08:04:38.568591+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -387186,7 +387186,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "f94b0e94609930cb7827fb24",
         "title": "Why Estevao enjoys his very different Christmas at Chelsea | News | Official Site - Chelsea Football Club",
@@ -387239,7 +387239,12 @@
         "https://www.chelseafc.com/en/news/article/why-estevao-enjoys-his-very-different-christmas-at-chelsea"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5180018580052972975",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/estevaos-unusual-christmas-embracing.html",
+      "scheduled_for_utc": "2026-12-26T08:06:34Z",
+      "last_blogger_status_updated_at": "2026-12-26T08:04:38.568557+00:00"
     }
   }
 }
