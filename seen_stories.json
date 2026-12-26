@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-26T16:32:57.017454+00:00",
+  "updated_at": "2026-12-26T16:33:49.633416+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -391414,7 +391414,7 @@
         "msn.com",
         "pulse.ng"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "67ca0a60263c8b956a7d4c19",
         "title": "Palmer’s mansion burgled during Chelsea-Aston Villa match",
@@ -391456,11 +391456,15 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-26T16:33:49.633416+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Alejandro Garnacho transfer bombshell as Unai Emery confirms stance of Chelsea star",
+      "last_editorial_source_domains": [
+        "football.london"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.football.london/chelsea-fc/transfer-news/alejandro-garnacho-transfer-bombshell-unai-35107053"
+      ],
       "last_quality_failures": [],
       "force_evidence_refresh": false
     },
@@ -391658,7 +391662,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "6f21cd991a92dad97d09b45a",
         "title": "‘It’s clear’: Aston Villa confirm Alejandro Garnacho transfer decision amid uncertain Chelsea future",
@@ -391700,13 +391704,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-26T16:33:49.633416+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "‘It’s clear’: Aston Villa confirm Alejandro Garnacho transfer decision amid uncertain Chelsea future",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same transfer story about Garnacho",
+        "matched": "Alejandro Garnacho transfer bombshell as Unai Emery confirms stance of Chelsea star"
+      }
     },
     "71b7c9fabc8333ac0a9e83de": {
       "event_id": "71b7c9fabc8333ac0a9e83de",
@@ -391838,7 +391846,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "67fbc66ae2b57c07681ef65a",
         "title": "Blues vs Sky Blues! Lampard says Chelsea fame cuts both ways as dugout toll hits",
@@ -391880,13 +391888,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-26T16:33:49.633416+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Blues vs Sky Blues! Lampard says Chelsea fame cuts both ways as dugout toll hits",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "near-identical headline",
+        "matched": "Sky Blues vs Blues! Lampard says Chelsea fame cuts both ways as dugout toll hits"
+      }
     },
     "faddc4a5913c514472612b14": {
       "event_id": "faddc4a5913c514472612b14",
