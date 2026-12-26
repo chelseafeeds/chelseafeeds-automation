@@ -11,21 +11,18 @@ jobs:
     steps:
       - run: |
           python3 - <<'P'
+          # recheck after theme edit
           import urllib.request as u, re
-          H={"User-Agent":"Twitterbot/1.0"}
           def g(x):
               try:
-                  r=u.urlopen(u.Request(x,headers=H),timeout=30); return r.status,r.geturl(),dict(r.headers),r.read()
-              except Exception as e: return getattr(e,'code',0),x,{},str(e).encode()
-          print("ROBOTS",g("https://www.chelseafeeds.com/robots.txt")[3].decode()[:900])
-          for p in ("alonsos-blueprint-dream-chelsea-xi-if","three-chelsea-academy-products-who","lampards-emotional-tightrope-ahead-of"):
-              s,f,h,b=g(f"https://www.chelseafeeds.com/2026/12/{p}.html"); t=b.decode("utf8","replace"); head=t.split("</head>")[0]
-              print("PAGE",s,f,len(t),"head bytes",len(head.encode()))
-              for m in re.finditer(r"<(?:meta|link)[^>]*(?:og:|twitter:|image_src|canonical|description)[^>]*>",t,re.I): print("  TAG",m.start(),m.group(0)[:420])
-              print("  IMGS",re.findall(r"<img[^>]+src=['\"]([^'\"]+)",t)[:6])
-              for o in set(re.findall(r"<meta[^>]*(?:og:image|twitter:image)[^>]*>",t)):
-                  c=re.search(r"content=['\"]([^'\"]+)",o)
-                  if c and c.group(1).startswith("http"):
-                      q=g(c.group(1).replace("&amp;","&")); print("  IMAGE",c.group(1)[:200],q[0],q[2].get("Content-Type"),len(q[3]))
-              if p.startswith("three"): print("HEAD",re.sub(r"<style.*?</style>|<script.*?</script>","",head,flags=re.S)[:3500])
+                  r=u.urlopen(u.Request(x,headers={"User-Agent":"Twitterbot/1.0"}),timeout=30); return r.status,r.read().decode("utf8","replace")
+              except Exception as e: return getattr(e,'code',0),str(e)
+          s,home=g("https://www.chelseafeeds.com/")
+          links=list(dict.fromkeys(re.findall(r"https://www\.chelseafeeds\.com/20\d\d/\d\d/[\w-]+\.html",home)))[:3]
+          for l in ["https://www.chelseafeeds.com/"]+links+["https://www.chelseafeeds.com/2026/12/three-chelsea-academy-products-who.html"]:
+              s,t=g(l); i=t.find("</head>")
+              print("PAGE",s,l)
+              for m in re.finditer(r"<meta[^>]*(?:twitter:|og:image|og:title)[^>]*>",t): print("  ","HEAD" if m.start()<i else "BODY",m.start(),m.group(0)[:130])
+              print("   mentions of twitter:card anywhere:",t.count("twitter:card"),[t[max(0,k.start()-60):k.start()+40] for k in re.finditer("twitter:card",t)][:2])
+              print("   head opens:",re.sub(r"\s+"," ",t[t.find("<head"):][:260]))
           P
