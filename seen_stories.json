@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-26T13:38:17.950407+00:00",
+  "updated_at": "2026-12-26T13:38:55.736630+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -384060,7 +384060,7 @@
       "publisher_domains": [
         "dailypost.ng"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "9c5179a276b21320c41cc12f",
         "title": "EPL: Shearer predicts Man Utd vs Nottingham, Palace vs Arsenal, Chelsea fixtures",
@@ -384102,13 +384102,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-26T13:38:55.736630+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Transfer news LIVE: Vinicius Jr to Arsenal boost, Fernandez twist; Man Utd double deal; Chelsea, Liverpool latest",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "near-identical headline",
+        "matched": "Transfer news LIVE: Arsenal get Nusa boost; Vinicius Jr loan; £60m Man Utd bid; Chelsea, Liverpool latest"
+      }
     },
     "c81d7c43f86fc4f28aeee70b": {
       "event_id": "c81d7c43f86fc4f28aeee70b",
@@ -388845,7 +388849,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "43e8cc6fbc97226b43783b61",
         "title": "Chelsea's lost deal: Liverpool close in on snatching an African gem",
@@ -388887,36 +388891,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-26T13:38:55.736630+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Chelsea's lost deal: Liverpool close in on snatching an African gem",
+      "last_editorial_source_domains": [
+        "goal.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.goal.com/en/news/chelsea-s-lost-deal-liverpool-close-in-on-snatching-an-african-gem/blt94af8e67ec2f19b2"
+      ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false,
-      "unfinished_draft": {
-        "title": "Liverpool Edge Chelsea for Monaco Midfielder Lamine Camara as the Blues’ Summer Miss Turns into a January Battle",
-        "search_description": "Liverpool are reported to be close to signing Monaco's Senegalese midfielder Lamine Camara, a deal Chelsea missed last summer, shifting the transfer race in Anfield's favour.",
-        "focus_keyword": "Liverpool Liverpool interest Lamine Camara Chelsea missed deal",
-        "labels": [
-          "Transfer News",
-          "Chelsea",
-          "Liverpool",
-          "Premier League",
-          "Ligue 1"
-        ],
-        "article_html": "<h2>Late‑summer collapse hands Liverpool an opening</h2>\n<p>According to Goal.com, the final minutes of the previous summer’s transfer window saw Monaco pull the plug on a move that would have taken 22‑year‑old Senegalese midfielder Lamine Camara to Stamford Bridge. The report describes the failed negotiation as a turning point that soured relations between Chelsea and the Ligue 1 side, leaving the English club without the player it had been courting.</p>\n<p>While Chelsea’s pursuit fizzled, Liverpool have reportedly begun to act early, aiming to secure the midfielder before the January window opens. The source suggests that the Reds are close to agreeing personal terms with Camara, and that an agreement may already be in place, pending formal completion in the winter.</p>\n<p>This development re‑positions the midfield race, giving Liverpool a tactical edge while Chelsea must now look elsewhere to fill the gap the Blues identified last term.</p>\n<h2>Why Camara matters for Anfield</h2>\n<p>Goal’s coverage emphasizes Liverpool’s “clear tactical need” for a player who can restore defensive balance and blunt quick attacking transitions. The article cites league data showing Liverpool conceding attacks at an average of 1.96 metres per second – the second‑fastest rate in the Premier League – underscoring a midfield deficiency in both physicality and transition control.</p>\n<p>Camara, described as a “star” at Monaco, is positioned as a player capable of meeting that need. While the source does not provide specific scouting details, the implication is that his blend of defensive solidity and athleticism aligns with Liverpool’s requirement to slow down rapid opponent breaks.</p>\n<p>For Chelsea, the missed opportunity means the club must reassess its own midfield recruitment strategy. The report notes that Chelsea have redirected their focus toward other targets, but offers no further specifics.</p>\n<h2>Transfer dynamics and the January window</h2>\n<p>The Goal article frames Liverpool’s approach as proactive, with the club “starting to move early” to shape its midfield for the next phase. It hints that personal terms are nearly sealed, leaving only the formalities of a January transfer to complete the deal.</p>\n<p>By contrast, Chelsea’s position is portrayed as reactive. The report states that the London club has “turned their attention to other targets rather than continuing their pursuit of Camara,” suggesting a strategic pivot after the Monaco collapse.</p>\n<p>Both clubs are operating under the same deadline constraints, but Liverpool’s alleged head‑start could force Chelsea into a bidding war for alternative players in the winter market, potentially inflating fees and complicating squad planning.</p>\n<h2>Broader squad implications for Liverpool</h2>\n<p>Goal mentions that Liverpool have a number of players slated to leave on free transfers next summer – Konstantinos Tsimikas, Wataru Endo and Joe Gomez – indicating a broader defensive overhaul. The acquisition of Camara would therefore be part of a larger reshaping of the back‑line and midfield, complementing a planned out‑flow of aging personnel.</p>\n<p>Additionally, the report references Liverpool’s ability to re‑activate a clause for Jarell Quansah from Bayer Leverkusen, though not until the following summer. This suggests the club is mapping out a phased recruitment plan, with Camara as an immediate winter reinforcement.</p>\n<p>For Chelsea, losing Camara may exacerbate any existing midfield depth concerns, especially if the club’s alternative targets do not materialise before the January window closes.</p>\n<h2>Potential fallout for Chelsea‑Monaco relations</h2>\n<p>The source notes that the failed deal “soured relations between Chelsea and Monaco,” a diplomatic nuance that could have longer‑term repercussions. Should Liverpool secure Camara, Monaco may find themselves negotiating with the Premier League giants rather than the Blues, potentially reshaping future transfer pathways for both English clubs.\n</p>\n<p>For Chelsea, repairing that relationship may become a priority if the club wishes to revisit Monaco’s talent pool in upcoming windows. The article, however, provides no indication of any remedial steps being taken.</p>\n<p>Meanwhile, Liverpool’s apparent willingness to act swiftly could be interpreted as a strategic move to capitalize on Chelsea’s weakened negotiating position.</p>\n<h2>What the next weeks could hold</h2>\n<p>If the reports are accurate, the coming weeks will see Liverpool finalising personal terms with Camara, followed by Monaco’s formal approval and the paperwork for a January transfer. The outcome will likely be monitored closely by Chelsea’s recruitment staff, who may need to accelerate their own scouting and negotiation processes.\n</p>\n<p>The situation also raises questions about how both clubs will manage squad balance ahead of the congested winter fixture list. Liverpool’s need to curb rapid opponent transitions suggests Camara could be thrust into the starting eleven quickly, while Chelsea may have to rely on existing midfield options until a suitable replacement is found.\n</p>\n<p>Until official confirmations emerge, the narrative remains based on Goal’s unverified reporting, but the strategic implications for both Premier League clubs are already evident.</p>",
-        "excerpt": "Liverpool are reported to be close to signing Monaco's Senegalese midfielder Lamine Camara, a deal Chelsea missed last summer, shifting the transfer race in Anfield's favour.",
-        "image_prompt": "Illustrate a stylised editorial graphic showing a blue Chelsea crest on the left and a red Liverpool crest on the right, with a shadowed silhouette of a young African midfielder in the centre, set against a gradient of Chelsea blue and Liverpool red. Include subtle football elements like a midfield line and tactical arrows, using Chelsea blue #034694, navy #071426, white and gold accents.",
-        "image_alt_text": "Editorial illustration of Liverpool and Chelsea crests flanking a silhouette of a midfielder, representing the transfer tug‑of‑war over Lamine Camara.",
-        "editorial_notes": "The supplied source material provides limited detail – mainly a Goal.com report linking Liverpool’s interest in Lamine Camara to a Chelsea missed deal. To meet the required word count, the article expands on the implications, tactical context, and transfer dynamics using only the information explicitly given. No additional facts, statistics, or quotes have been invented. All analysis is framed as interpretation of the supplied reporting.",
-        "unsupported_or_unverified_points": [
-          "The exact terms of any personal agreement between Liverpool and Camara are unverified.",
-          "Chelsea's alternative midfield targets are not named in the source.",
-          "Specific tactical attributes of Camara are not detailed beyond the source’s general description."
-        ],
-        "ai_provider_used": "groq"
-      }
+      "force_evidence_refresh": false
     },
     "861ed3c306f531b0aa94da61": {
       "event_id": "861ed3c306f531b0aa94da61",
@@ -389178,7 +389163,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "a859014466e2360a67becf35",
         "title": "Transfer news LIVE: Vinicius Jr to Arsenal boost, Fernandez twist; Man Utd double deal; Chelsea, Liverpool latest",
@@ -389220,13 +389205,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-26T13:38:55.736630+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Transfer news LIVE: Vinicius Jr to Arsenal boost, Fernandez twist; Man Utd double deal; Chelsea, Liverpool latest",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "near-identical headline",
+        "matched": "Transfer news LIVE: Arsenal get Nusa boost; Vinicius Jr loan; £60m Man Utd bid; Chelsea, Liverpool latest"
+      }
     },
     "6c684194803f676510d1d22b": {
       "event_id": "6c684194803f676510d1d22b",
@@ -389969,7 +389958,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "189373002a56cb9bde507fa1",
         "title": "Transfer news LIVE: Vinicius Jr to Arsenal boost, Fernandez twist; Man Utd double deal; Chelsea, Liverpool latest",
@@ -390011,13 +390000,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-26T13:38:55.736630+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Transfer news LIVE: Vinicius Jr to Arsenal boost, Fernandez twist; Man Utd double deal; Chelsea, Liverpool latest",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "near-identical headline",
+        "matched": "Transfer news LIVE: Arsenal get Nusa boost; Vinicius Jr loan; £60m Man Utd bid; Chelsea, Liverpool latest"
+      }
     },
     "4c9bda47f18b9e8e68f2264d": {
       "event_id": "4c9bda47f18b9e8e68f2264d",
@@ -390569,7 +390562,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "b2d981aef336fdb5c37d9ea5",
         "title": "Agent Moises! Chelsea star Caicedo reveals his secret role in Romeo Lavia transfer as midfield partnership blossoms",
@@ -390611,13 +390604,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-26T13:38:55.736630+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Agent Moises! Chelsea star Caicedo reveals his secret role in Romeo Lavia transfer as midfield partnership blossoms",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same transfer story about Caicedo",
+        "matched": "Caicedo’s quotes about his best midfield partner should affect Chelsea’s major January transfer plans"
+      }
     },
     "4270683d5ca10c74520fad6d": {
       "event_id": "4270683d5ca10c74520fad6d",
