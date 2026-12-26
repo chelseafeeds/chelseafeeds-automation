@@ -1,0 +1,31 @@
+name: X card check (read only)
+on:
+  push:
+    branches: [x-card-check]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: |
+          python3 - <<'P'
+          import urllib.request as u, re
+          H={"User-Agent":"Twitterbot/1.0"}
+          def g(x):
+              try:
+                  r=u.urlopen(u.Request(x,headers=H),timeout=30); return r.status,r.geturl(),dict(r.headers),r.read()
+              except Exception as e: return getattr(e,'code',0),x,{},str(e).encode()
+          print("ROBOTS",g("https://www.chelseafeeds.com/robots.txt")[3].decode()[:900])
+          for p in ("alonsos-blueprint-dream-chelsea-xi-if","three-chelsea-academy-products-who","lampards-emotional-tightrope-ahead-of"):
+              s,f,h,b=g(f"https://www.chelseafeeds.com/2026/12/{p}.html"); t=b.decode("utf8","replace"); head=t.split("</head>")[0]
+              print("PAGE",s,f,len(t),"head bytes",len(head.encode()))
+              for m in re.finditer(r"<(?:meta|link)[^>]*(?:og:|twitter:|image_src|canonical|description)[^>]*>",t,re.I): print("  TAG",m.start(),m.group(0)[:420])
+              print("  IMGS",re.findall(r"<img[^>]+src=['\"]([^'\"]+)",t)[:6])
+              for o in set(re.findall(r"<meta[^>]*(?:og:image|twitter:image)[^>]*>",t)):
+                  c=re.search(r"content=['\"]([^'\"]+)",o)
+                  if c and c.group(1).startswith("http"):
+                      q=g(c.group(1).replace("&amp;","&")); print("  IMAGE",c.group(1)[:200],q[0],q[2].get("Content-Type"),len(q[3]))
+              if p.startswith("three"): print("HEAD",re.sub(r"<style.*?</style>|<script.*?</script>","",head,flags=re.S)[:3500])
+          P
