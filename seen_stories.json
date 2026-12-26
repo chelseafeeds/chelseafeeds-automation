@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-26T21:33:24.020452+00:00",
+  "updated_at": "2026-12-26T21:34:09.624702+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -389317,7 +389317,7 @@
       "publisher_domains": [
         "caughtoffside.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "748c75dd8c7a05ae8d2860de",
         "title": "Update on Alex Scott to Chelsea and two other midfield transfer targets",
@@ -389359,13 +389359,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-26T21:34:09.624702+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Update on Alex Scott to Chelsea and two other midfield transfer targets",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same transfer story about Scott",
+        "matched": "Seminyo Hails Alex Scott as Underrated Midfield Target Amid £80‑100m Chelsea Rumour"
+      }
     },
     "a88de79cdba4e5b7eb4793fb": {
       "event_id": "a88de79cdba4e5b7eb4793fb",
@@ -393416,7 +393420,7 @@
       "publisher_domains": [
         "afrik-foot.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "e00414f093ac8cdc05951927",
         "title": "Super Eagles target lands on Chelsea and Man United’s radar: What we know",
@@ -393458,11 +393462,15 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-26T21:34:09.624702+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Super Eagles target lands on Chelsea and Man United’s radar: What we know",
+      "last_editorial_source_domains": [
+        "afrik-foot.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.afrik-foot.com/en-ng/bright-ede-chelsea-man-utd-super-eagles"
+      ],
       "last_quality_failures": [],
       "force_evidence_refresh": false
     },
@@ -393739,7 +393747,7 @@
       "publisher_domains": [
         "tribuna.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "00ace0bb8e207a1ed602df59",
         "title": "Chelsea still listening to offers for Malo Gusto, but not desperate to offload him — The Athletic",
@@ -393781,13 +393789,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-26T21:34:09.624702+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Chelsea still listening to offers for Malo Gusto, but not desperate to offload him — The Athletic",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same source article",
+        "matched": "Chelsea could keep Malo Gusto in January for one very good reason"
+      }
     },
     "b3aeb536f9224401037ef3f1": {
       "event_id": "b3aeb536f9224401037ef3f1",
@@ -394190,7 +394202,7 @@
       "publisher_domains": [
         "msn.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "f45a5fc976c633461e46e0f3",
         "title": "Update on Alex Scott to Chelsea and two other midfield transfer targets",
@@ -394232,13 +394244,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-26T21:34:09.624702+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Update on Alex Scott to Chelsea and two other midfield transfer targets",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same transfer story about Scott",
+        "matched": "Seminyo Hails Alex Scott as Underrated Midfield Target Amid £80‑100m Chelsea Rumour"
+      }
     },
     "862e89e53ec50294f786aea8": {
       "event_id": "862e89e53ec50294f786aea8",
@@ -394430,7 +394446,7 @@
       "publisher_domains": [
         "msn.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "0b0ef8cd9e724c8e2f08675f",
         "title": "Update on Alex Scott to Chelsea and two other midfield transfer targets",
@@ -394472,13 +394488,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-26T21:34:09.624702+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Update on Alex Scott to Chelsea and two other midfield transfer targets",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same transfer story about Scott",
+        "matched": "Seminyo Hails Alex Scott as Underrated Midfield Target Amid £80‑100m Chelsea Rumour"
+      }
     },
     "504997319d06341d235e1b82": {
       "event_id": "504997319d06341d235e1b82",
