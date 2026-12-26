@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-26T17:30:15.719609+00:00",
+  "updated_at": "2026-12-26T17:31:01.460172+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -391715,7 +391715,7 @@
       "publisher_domains": [
         "talksport.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "71b7c9fabc8333ac0a9e83de",
         "title": "Chelsea considering loan exit for star just six months after joining club",
@@ -391757,11 +391757,15 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-26T17:31:01.460172+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Chelsea considering loan exit for star just six months after joining club",
+      "last_editorial_source_domains": [
+        "talksport.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://talksport.com/football/4789637/chelsea-loan-kendry-paez-geovany-quenda-january-transfer-window"
+      ],
       "last_quality_failures": [],
       "force_evidence_refresh": false
     },
@@ -392404,7 +392408,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "bac0d8e06fbba5eafe61e03f",
         "title": "Morocco star rejects new Chelsea contract amid widespread European interest",
@@ -392446,13 +392450,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-26T17:31:01.460172+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Morocco star rejects new Chelsea contract amid widespread European interest",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "near-identical headline",
+        "matched": "Morocco star rejects Chelsea renewal amid widespread European interest"
+      }
     },
     "be459357e5c7f94991504ea9": {
       "event_id": "be459357e5c7f94991504ea9",
