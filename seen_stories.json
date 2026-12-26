@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-26T20:19:06.371431+00:00",
+  "updated_at": "2026-12-26T20:19:53.133583+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -392140,7 +392140,7 @@
         "theprideoflondon.com",
         "tribuna.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "0093985ebec3fd1f48ae5212",
         "title": "Chelsea could keep Malo Gusto in January for one very good reason",
@@ -392210,7 +392210,12 @@
         "https://theprideoflondon.com/chelsea-could-keep-malo-gusto-in-january-for-one-very-good-reason"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8901418679493419672",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-may-retain-malo-gusto-through.html",
+      "scheduled_for_utc": "2026-12-26T20:21:47Z",
+      "last_blogger_status_updated_at": "2026-12-26T20:19:53.133558+00:00"
     },
     "7734129450a65b0810c1f914": {
       "event_id": "7734129450a65b0810c1f914",
