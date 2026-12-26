@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-26T11:18:32.960716+00:00",
+  "updated_at": "2026-12-26T11:19:02.566037+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -388106,7 +388106,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "3ad7fc6a3b75dc507f9ec45e",
         "title": "Former Chelsea star, 51, to become a dad again with glamorous fiancee, 33, as they share sweet baby bump pic",
@@ -388158,7 +388158,12 @@
         "https://www.thesun.co.uk/sport/41506447/hernan-crespo-chelsea-star-become-dad-again"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "94762998345676716",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/hernan-crespo-to-welcome-fourth-child.html",
+      "scheduled_for_utc": "2026-12-26T11:20:57Z",
+      "last_blogger_status_updated_at": "2026-12-26T11:19:02.566015+00:00"
     },
     "32fd8d8476729dd39f5e42be": {
       "event_id": "32fd8d8476729dd39f5e42be",
