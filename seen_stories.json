@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-26T22:24:07.407992+00:00",
+  "updated_at": "2026-12-26T22:24:38.459281+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -395352,7 +395352,7 @@
       "publisher_domains": [
         "bbc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "598e3b6f8f65d855f38eab23",
         "title": "Premier League: Coventry visit Chelsea in first of three games",
@@ -395404,7 +395404,12 @@
         "https://www.bbc.com/sport/football/live/cmzx919g7xz3t"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2291228357487414696",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/coventry-city-head-to-stamford-bridge.html",
+      "scheduled_for_utc": "2026-12-26T22:26:32Z",
+      "last_blogger_status_updated_at": "2026-12-26T22:24:38.459243+00:00"
     },
     "63574445341165274128cfcf": {
       "event_id": "63574445341165274128cfcf",
