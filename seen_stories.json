@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-26T14:28:40.686386+00:00",
+  "updated_at": "2026-12-26T14:29:10.857466+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -390447,7 +390447,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "cdbdd8593afc57acc61a02c8",
         "title": "Sky Blues vs Blues! Lampard says Chelsea fame cuts both ways as dugout toll hits",
@@ -390499,7 +390499,12 @@
         "https://www.goal.com/en-us/news/frank-lampard-chelsea-legend-status-management-scrutiny/blte3eb0e2d8708d162"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3584698698749781365",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/lampards-chelsea-legacy-doubleedged.html",
+      "scheduled_for_utc": "2026-12-26T14:31:05Z",
+      "last_blogger_status_updated_at": "2026-12-26T14:29:10.857441+00:00"
     },
     "d263ff6ad862db70e3ea2e7e": {
       "event_id": "d263ff6ad862db70e3ea2e7e",
