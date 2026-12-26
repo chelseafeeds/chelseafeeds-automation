@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-26T20:54:06.754860+00:00",
+  "updated_at": "2026-12-26T20:54:41.985887+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -388195,7 +388195,7 @@
       "publisher_domains": [
         "caughtoffside.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "32fd8d8476729dd39f5e42be",
         "title": "Man United rival Chelsea for transfer of former Premier League star",
@@ -388247,7 +388247,12 @@
         "https://www.caughtoffside.com/2026/12/26/man-united-rival-chelsea-for-jarell-quansah-transfer"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "9099309262918051124",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-and-manchester-united-eye-bayer_01875614015.html",
+      "scheduled_for_utc": "2026-12-26T20:56:36Z",
+      "last_blogger_status_updated_at": "2026-12-26T20:54:41.985865+00:00"
     },
     "d22e346368a582f76819e1f0": {
       "event_id": "d22e346368a582f76819e1f0",
