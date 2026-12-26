@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-26T00:33:13.267622+00:00",
+  "updated_at": "2026-12-26T00:33:48.872058+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -383753,7 +383753,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "517fe97397d2311972951f73",
         "title": "Maxence Lacroix should get Chelsea recall vs Coventry City after confirmed news",
@@ -383795,13 +383795,21 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-26T00:33:48.872058+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Maxence Lacroix should get Chelsea recall vs Coventry City after confirmed news",
+      "last_editorial_source_domains": [
+        "footballinsider247.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.footballinsider247.com/chelsea/maxence-lacroix-should-get-chelsea-recall-vs-coventry-city-after-confirmed-news"
+      ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same suspension story about Colwill",
+        "matched": "Xabi Alonso faces Levi Colwill replacement decision as Chelsea star hit with one-match ban"
+      }
     },
     "42d69ed7c4baaf31fe118e39": {
       "event_id": "42d69ed7c4baaf31fe118e39",
