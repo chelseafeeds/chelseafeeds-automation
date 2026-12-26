@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-26T17:04:15.321755+00:00",
+  "updated_at": "2026-12-26T17:04:48.722239+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -392353,7 +392353,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "3defebb16075df623c12209d",
         "title": "Morocco star rejects Chelsea renewal amid widespread European interest",
@@ -392421,7 +392421,12 @@
         "https://www.goal.com/en/news/morocco-star-rejects-chelsea-renewal-amid-widespread-european-interest/bltc745da60ed5f83fb"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7359823006314081409",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/ibrahim-rabbajs-contract-standoff-what.html",
+      "scheduled_for_utc": "2026-12-26T17:06:44Z",
+      "last_blogger_status_updated_at": "2026-12-26T17:04:48.722214+00:00"
     }
   }
 }
