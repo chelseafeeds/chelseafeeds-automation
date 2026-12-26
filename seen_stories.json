@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-26T03:13:54.983809+00:00",
+  "updated_at": "2026-12-26T03:14:20.070643+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -382369,7 +382369,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "3ebc8ca849a4ca7dbe9ee4d8",
         "title": "Transfer news LIVE: Arsenal get Nusa boost; Vinicius Jr loan; £60m Man Utd bid; Chelsea, Liverpool latest",
@@ -382421,7 +382421,12 @@
         "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-chelsea-man-utd-liverpool-nusa-vini-jr-mateta-b1310010.html?page=198"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5699058976840182367",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-transfer-radar-yildiz.html",
+      "scheduled_for_utc": "2026-12-26T03:16:15Z",
+      "last_blogger_status_updated_at": "2026-12-26T03:14:20.070613+00:00"
     },
     "e3dceed8f4d4ab46317c1d35": {
       "event_id": "e3dceed8f4d4ab46317c1d35",
