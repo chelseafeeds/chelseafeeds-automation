@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-26T05:58:12.876356+00:00",
+  "updated_at": "2026-12-26T05:58:56.486246+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -383012,7 +383012,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "7a517c40f82225c94fe5e486",
         "title": "Jarell Quansah would be transformative Chelsea signing, 97th percentile stat shows why",
@@ -383064,7 +383064,12 @@
         "https://www.footballinsider247.com/chelsea/jarell-quansah-would-be-transformative-chelsea-signing-97th-percentile-stat-shows-why"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8926712244625982165",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-eye-defensive-upgrade-as-jarell.html",
+      "scheduled_for_utc": "2026-12-26T06:00:50Z",
+      "last_blogger_status_updated_at": "2026-12-26T05:58:56.486220+00:00"
     },
     "61547d4ae7301215962f8125": {
       "event_id": "61547d4ae7301215962f8125",
