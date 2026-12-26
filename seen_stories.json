@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-26T06:48:25.556737+00:00",
+  "updated_at": "2026-12-26T06:49:05.478203+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -382335,7 +382335,7 @@
         "sports.yahoo.com",
         "talkchelsea.net"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "cd2cfd1736408df7e538de00",
         "title": "Caicedo’s quotes about his best midfield partner should affect Chelsea’s major January transfer plans",
@@ -382389,7 +382389,12 @@
         "https://www.talkchelsea.net/news/caicedos-midfielder-quotes-affect-chelseas-transfer-plans"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4242441869726787704",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/caicedos-doublepivot-preference-could.html",
+      "scheduled_for_utc": "2026-12-26T06:50:59Z",
+      "last_blogger_status_updated_at": "2026-12-26T06:49:05.478181+00:00"
     },
     "3ebc8ca849a4ca7dbe9ee4d8": {
       "event_id": "3ebc8ca849a4ca7dbe9ee4d8",
