@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-26T09:43:32.167893+00:00",
+  "updated_at": "2026-12-26T09:44:00.116444+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -387669,7 +387669,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "838b110b97ddda1ba70ee10f",
         "title": "Championship’s top three scorers lined up for Premier League transfers including Lankshear and Chelsea legend’s son",
@@ -387721,7 +387721,12 @@
         "https://www.thesun.co.uk/sport/41469834/championship-top-scorers-premier-league-transfers-will-lankshear"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7991575024568085934",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/championships-top-scorers-catch.html",
+      "scheduled_for_utc": "2026-12-26T09:45:55Z",
+      "last_blogger_status_updated_at": "2026-12-26T09:44:00.116417+00:00"
     },
     "6d3b500bf5a855b6d06df4a6": {
       "event_id": "6d3b500bf5a855b6d06df4a6",
