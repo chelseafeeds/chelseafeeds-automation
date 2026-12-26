@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-26T17:03:14.391507+00:00",
+  "updated_at": "2026-12-26T17:04:15.321755+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -392353,7 +392353,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "3defebb16075df623c12209d",
         "title": "Morocco star rejects Chelsea renewal amid widespread European interest",
@@ -392411,11 +392411,15 @@
         "observation_count": 2,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-26T17:04:15.321755+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Morocco star rejects Chelsea renewal amid widespread European interest",
+      "last_editorial_source_domains": [
+        "goal.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.goal.com/en/news/morocco-star-rejects-chelsea-renewal-amid-widespread-european-interest/bltc745da60ed5f83fb"
+      ],
       "last_quality_failures": [],
       "force_evidence_refresh": false
     }
