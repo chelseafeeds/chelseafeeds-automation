@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-26T01:08:02.759461+00:00",
+  "updated_at": "2026-12-26T01:08:45.118591+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -383821,7 +383821,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "42d69ed7c4baaf31fe118e39",
         "title": "Frank Lampard insists he has ‘no regrets’ over taking Chelsea job and second stint was ‘completely different animal’",
@@ -383863,11 +383863,15 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-26T01:08:45.118591+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Frank Lampard insists he has ‘no regrets’ over taking Chelsea job and second stint was ‘completely different animal’",
+      "last_editorial_source_domains": [
+        "thesun.co.uk"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.thesun.co.uk/sport/41504138/frank-lampard-chelsea-coventry-manager"
+      ],
       "last_quality_failures": [],
       "force_evidence_refresh": false
     },
