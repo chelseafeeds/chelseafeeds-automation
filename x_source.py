@@ -24,7 +24,7 @@ import requests
 
 import collect_news as c
 import publisher_sources as p
-from story_dedupe import people, plain, title_terms
+from story_dedupe import NOT_PEOPLE, people, plain, title_terms
 
 ACCOUNTS = {"FabrizioRomano": "Fabrizio Romano on X"}
 SEARCH_URL = "https://api.x.com/2/tweets/search/recent"
@@ -69,9 +69,16 @@ def headline(text):
     return title if "chelsea" in title.lower() else "Chelsea: " + title
 
 
+def about_chelsea(text):
+    """Chelsea must be part of the news itself, not one line in a list of results."""
+    text = re.sub(r"\d+\s*[-–]\s*\d+\s+(?:vs?\.?|against)\s+chelsea\b", " ", text, flags=re.I)
+    found = re.search(r"\bchelsea\b|\bcfc\b", text, re.I)
+    return bool(found) and found.start() <= 200
+
+
 def to_observation(post, account):
     text = clean_post(post.get("text"))
-    if len(text) < 40 or ADVERT.search(str(post.get("text"))) or not re.search(r"\bchelsea\b|\bcfc\b", text, re.I):
+    if len(text) < 40 or ADVERT.search(str(post.get("text"))) or not about_chelsea(text):
         return None
     try:
         published = datetime.fromisoformat(post["created_at"].replace("Z", "+00:00"))
@@ -133,7 +140,7 @@ def waiting_posts(history):
         if not isinstance(event, dict) or event.get("status", "observed_not_processed") != "observed_not_processed":
             continue
         seen = (event.get("candidate_snapshot") or {}).get("source_observations") or []
-        if seen and all(is_x(x.get("url", "")) for x in seen):
+        if seen and all(is_x(x.get("url", "")) for x in seen) and about_chelsea(seen[0].get("summary", "")):
             when = c.parse_observation_datetime(seen[0])
             if when and c.now() - when < timedelta(hours=c.MAX_AGE_HOURS):
                 waiting.append(dict(seen[0]))
@@ -141,29 +148,34 @@ def waiting_posts(history):
 
 
 def search_terms(post):
+    """(names the coverage must mention, web search query)"""
     names = [f"{' '.join(first)} {last}" for last, first in people(post["title"], post["summary"]).items()
              if last != "romano" and len(first) == 1][:2]
+    if not names:  # players known by one name, or named by surname only
+        words = re.findall(r"(?<=[a-z,:] )[A-Z][A-Za-z'-]{4,}", plain(post["title"]))
+        names = [w.lower() for w in words if w.lower() not in NOT_PEOPLE][:1]
     if names:
-        return names, "Chelsea " + " ".join(names[:1])
+        return names, "Chelsea " + names[0]
     words = [w for w in re.findall(r"[A-Za-z]+", plain(post["title"])) if title_terms(w)]
     return [], "Chelsea " + " ".join(words[:5])
 
 
 def supports(post, title, summary, names):
-    """Is this article about the same development as the post?"""
-    text = plain(title + " " + summary).lower()
-    if "chelsea" not in text:
-        return False
+    """How closely an article matches the post; 0 means it is a different story."""
+    if "chelsea" not in plain(title + " " + summary).lower() or re.search(r"\blive\b\s*:|\blive updates\b|\blive blog\b", title, re.I):
+        return 0
     shared = title_terms(post["title"] + " " + post["summary"]) & title_terms(title + " " + summary)
     if names:
-        surname = names[0].split()[-1]
-        own = title_terms(" ".join(names))
-        return bool(re.search(rf"\b{re.escape(surname)}\b", plain(title).lower())) and len(shared - own) >= 2
-    return len(shared) >= 4
+        surname = re.escape(names[0].split()[-1])
+        if not re.search(rf"\b{surname}\b", plain(title).lower()):
+            return 0
+        shared -= title_terms(" ".join(names))
+        return len(shared)
+    return len(shared) if len(shared) >= 4 else 0
 
 
 def find_coverage(post):
-    """Fresh publisher articles about the post, strongest publishers first."""
+    """Fresh publisher articles about the post, closest match and strongest publishers first."""
     names, query = search_terms(post)
     response = requests.get("https://www.bing.com/news/search?q=" + quote_plus(query) + "&format=rss",
                             timeout=c.TIMEOUT, headers=HEADERS)
@@ -173,13 +185,13 @@ def find_coverage(post):
         title, summary = c.textval(entry.get("title")), c.textval(entry.get("summary", ""))
         link, published = p.article_url(entry.get("link", "")), c.parse_date(entry)
         site = p.base_domain(link) if link else ""
-        if not site or site in found or c.matches(site, REPRINTS) or not supports(post, title, summary, names):
+        if not site or site in found or c.matches(site, REPRINTS) or not (closeness := supports(post, title, summary, names)):
             continue
         item = c.observation(title, summary, link, "Search for X post", site, published)
         if item:
-            found[site] = dict(item, story_type=post["story_type"], team_scope=post["team_scope"])
+            found[site] = dict(item, story_type=post["story_type"], team_scope=post["team_scope"], match_strength=closeness)
     rank = {"official_domain": 0, "established_domain": 1}
-    return sorted(found.values(), key=lambda x: rank.get(x["publisher_type"], 2))[:MAX_SUPPORT]
+    return sorted(found.values(), key=lambda x: (-min(x["match_strength"], 3), rank.get(x["publisher_type"], 2)))[:MAX_SUPPORT]
 
 
 def build_group(post, coverage):
@@ -232,6 +244,7 @@ def self_test():
     iso = lambda hours: (stamp - timedelta(hours=hours)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
     raw = "🚨🔵 EXCLUSIVE: Chelsea have opened talks to sign Jérémy Jacquet from Rennes.\n\nPersonal terms discussed. #CFC https://t.co/abc"
     assert headline(clean_post(raw)) == "Chelsea have opened talks to sign Jérémy Jacquet from Rennes."
+    assert not about_chelsea("Aston Villa’s last 13 Premier League games\n2-0 vs Leeds\n2-0 vs Chelsea")
     late = clean_post("Understand the deal is close! Jackson to leave Chelsea in January, fee agreed.")
     assert "Chelsea" in headline(late)
 
@@ -253,6 +266,7 @@ def self_test():
     item = lambda link, title, text: f"<item><title>{title}</title><link>{link}</link><description>{text}</description><pubDate>{when}</pubDate></item>"
     feed = ("<rss><channel>" + item("https://www.goal.com/a", "Chelsea open Jacquet talks with Rennes", "Chelsea want to sign the defender")
             + item("https://www.skysports.com/b", "Jacquet: Chelsea in talks to sign Rennes defender", "Talks opened")
+            + item("https://www.mirror.co.uk/l", "Transfer news LIVE: Chelsea open Jacquet talks; Arsenal bid", "Chelsea sign talks")
             + item("https://www.msn.com/c", "Chelsea open Jacquet talks with Rennes", "Chelsea sign talks")
             + item("https://www.bbc.co.uk/d", "Chelsea beat Coventry to go second", "Palmer scored for Chelsea") + "</channel></rss>").encode()
     original = requests.get
