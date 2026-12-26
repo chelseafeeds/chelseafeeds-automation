@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-26T16:33:49.633416+00:00",
+  "updated_at": "2026-12-26T16:34:17.818033+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -391414,7 +391414,7 @@
         "msn.com",
         "pulse.ng"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "67ca0a60263c8b956a7d4c19",
         "title": "Palmer’s mansion burgled during Chelsea-Aston Villa match",
@@ -391466,7 +391466,12 @@
         "https://www.football.london/chelsea-fc/transfer-news/alejandro-garnacho-transfer-bombshell-unai-35107053"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "9084158288833997927",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/garnachos-villa-loan-in-jeopardy-as.html",
+      "scheduled_for_utc": "2026-12-26T16:36:12Z",
+      "last_blogger_status_updated_at": "2026-12-26T16:34:17.818011+00:00"
     },
     "e38b079f8595c299da9df2a7": {
       "event_id": "e38b079f8595c299da9df2a7",
