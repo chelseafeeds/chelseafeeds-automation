@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-26T10:25:01.734093+00:00",
+  "updated_at": "2026-12-26T10:25:47.667134+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -388058,7 +388058,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "b45e2451301ca841b5fa7f00",
         "title": "Chelsea XI vs Coventry: Predicted lineup, confirmed team news, injury latest for Premier League",
@@ -388100,13 +388100,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-26T10:25:47.667134+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Chelsea XI vs Coventry: Predicted lineup, confirmed team news, injury latest for Premier League",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same lineup article for Coventry",
+        "matched": "Welbeck’s Future in the Starting XI Questioned Ahead of Coventry Clash"
+      }
     },
     "3ad7fc6a3b75dc507f9ec45e": {
       "event_id": "3ad7fc6a3b75dc507f9ec45e",
@@ -388298,7 +388302,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "7ea744c6bfb3485a23df59c9",
         "title": "Moises Caicedo on his affection and respect for 'top player' Romeo Lavia | News | Official Site - Chelsea Football Club",
@@ -388341,31 +388345,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-26T10:25:47.667134+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Moises Caicedo on his affection and respect for 'top player' Romeo Lavia | News | Official Site - Chelsea Football Club",
+      "last_editorial_source_domains": [
+        "chelseafc.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.chelseafc.com/en/news/article/moises-caicedo-on-his-affection-and-respect-for-top-player-romeo-lavia"
+      ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false,
-      "unfinished_draft": {
-        "title": "Caicedo’s Tribute to Lavia Highlights Growing Midfield Cohesion at Chelsea",
-        "search_description": "Moises Caicedo praises Romeo Lavia’s progress and their off‑field friendship, underlining a strengthening partnership in Chelsea’s midfield this season.",
-        "focus_keyword": "Caicedo Lavia partnership Chelsea midfield",
-        "labels": [
-          "Chelsea",
-          "Midfield",
-          "Player Profiles",
-          "Team Dynamics"
-        ],
-        "article_html": "<h2>From Record Signings to Shared Success</h2>\n<p>Both Moís Caicedo and Romeo Lavia arrived at Stamford Bridge in the summer of 2023, each completing high‑profile moves from the south coast. Caicedo’s transfer from Brighton and Hove Albion set a new club‑record fee, while Lavia joined from Southampton just four days later. The initial excitement surrounding both acquisitions has now taken on a new dimension: the two have forged a partnership that is already paying dividends on the pitch.</p>\n<p>According to the official Chelsea website, Caicedo has become a fixture in the midfield over three seasons, earning recognition as one of the world’s best in his role. Lavia, by contrast, endured a spell of injury setbacks that stalled his progress. This season, however, the Belgium international has logged 16 appearances, 13 of them as a starter, signalling a return to form that has not gone unnoticed by his teammate.</p>\n<p>Caicedo’s remarks, published on 26 December 2026, underline how their shared journey has evolved from separate signings into a genuine on‑field partnership, built on mutual respect and a friendship that extends beyond training sessions.</p>\n<h2>Off‑Pitch Rapport Fuelling On‑Pitch Understanding</h2>\n<p>Caicedo explicitly credited the bond they have cultivated away from football for the ease with which they combine on the field. He noted that Lavia consistently checks on him after a knock and maintains regular contact through messages, a level of camaraderie that \"I really appreciate\". In return, Caicedo says he is \"very attentive\" to Lavia’s well‑being, ensuring his teammate feels at ease.</p>\n<p>This off‑pitch rapport translates into a tactical awareness that the duo describe as instinctive. When Lavia pushes forward, Caicedo drops back; when he surges ahead, Lavia provides the defensive cover. Their constant communication, both in the dressing room and during matches, allows them to balance the midfield’s responsibilities without hesitation.</p>\n<p>The Chelsea source emphasises that such an understanding is rarely achieved so quickly, especially after both players have faced different challenges in their first year at the club. Their friendship appears to have accelerated the development of a cohesive midfield unit.</p>\n<h2>Statistical Snapshot of Lavia’s Return</h2>\n<p>The official club article records Lavia’s involvement in 16 competitive fixtures this season, with 13 starts. While the source does not break down minutes or specific contributions, the sheer volume of appearances suggests a growing trust from the coaching staff. Caicedo’s praise indicates that Lavia’s performances have impressed his midfield partner, hinting at an upward trajectory in form.</p>\n<p>Caicedo’s description of Lavia as a \"top player\" and his repeated references to the Belgian’s \"brilliant\" displays imply that the midfielder’s impact goes beyond mere participation. The mutual feedback loop—where each player’s positioning informs the other's movements—has likely contributed to Chelsea’s ability to maintain midfield stability in a season that has seen several personnel changes.</p>\n<p>Given that Caicedo has been a mainstay for three years, Lavia’s emergence alongside him could represent a strategic shift, allowing Chelsea to deploy a more flexible midfield shape, with one player anchoring while the other joins attacks.</p>\n<h2>Implications for Chelsea’s Tactical Flexibility</h2>\n<p>Midfield balance is a critical component of Thomas Tuchel’s system, which often requires a blend of defensive solidity and forward thrust. The reported communication between Caicedo and Lavia—\"if he goes forward, I stay back\"—mirrors the dual‑role expectations placed on the pair. Their ability to switch roles seamlessly offers Tuchel a reliable platform for both a double‑pivot and a more advanced midfield configuration.</p>\n<p>Should Lavia continue to stay fit and maintain his current involvement, the partnership could free up other midfield options. Players like Conor Gallagher or Enzo Fernandez may find themselves deployed in wider or more attacking roles, knowing that the core central axis remains secure.</p>\n<p>The article’s emphasis on their regular on‑pitch dialogue suggests that tactical adjustments can be made in real time, a valuable asset in a league where games can turn on a single midfield decision. This dynamic could prove decisive in tightly contested fixtures ahead.</p>\n<h2>Psychological Edge and Squad Morale</h2>\n<p>Beyond the tactical benefits, Caicedo’s public admiration for Lavia adds a layer of psychological reinforcement within the squad. Acknowledging a teammate’s quality and expressing personal affection can boost confidence, especially for a player who has battled injuries.\n<p>By highlighting Lavia’s resilience—\"hard work and perseverance\"—Caicedo not only validates the Belgian’s comeback but also sets a standard for the broader group. Such narratives can permeate the dressing room, encouraging other players to view setbacks as surmountable.</p>\n<p>The mutual concern for each other's health, as described by Caicedo, may also foster a supportive environment that reduces the risk of rushed returns from injury. This culture of care aligns with contemporary approaches to player welfare, potentially extending the squad’s overall availability.</p>\n<h2>Future Outlook for the Caicedo‑Lavia Duo</h2>\n<p>Looking ahead, the partnership’s trajectory will likely hinge on Lavia’s ability to stay injury‑free and Caicedo’s continued form. The source quotes Caicedo stating, \"I hope to continue showing that alongside him on the pitch,\" indicating a desire for sustained collaboration.\n<p>Should the pair maintain their current rhythm, Chelsea could benefit from a stable midfield core that adapts to both defensive duties and attacking transitions. Their off‑field friendship, already cited as a catalyst for on‑field success, may become a hallmark of the club’s internal cohesion.\n<p>In a season where squad depth is tested, the emerging synergy between Caicedo and Lavia offers a promising narrative for Blues supporters, blending personal affection with professional ambition.</p>",
-        "excerpt": "Moís Caicedo praises Romeo Lavia’s resurgence and the off‑field friendship that underpins their growing midfield partnership at Chelsea.",
-        "image_prompt": "Create an editorial illustration depicting Moís Caicedo and Romeo Lavia in Chelsea blue kits, standing side by side on a stylised Stamford Bridge pitch, with subtle navy and gold accents highlighting teamwork and friendship.",
-        "image_alt_text": "Illustration of Moís Caicedo and Romeo Lavia together in Chelsea colours, symbolising their midfield partnership.",
-        "editorial_notes": "The article relies exclusively on the supplied Chelsea FC source, treating all statements as reported by the club’s official website. No external facts or speculation have been added.",
-        "unsupported_or_unverified_points": [],
-        "ai_provider_used": "groq"
-      }
+      "force_evidence_refresh": false
     },
     "2d5233ec85c1530ae444ad08": {
       "event_id": "2d5233ec85c1530ae444ad08",
