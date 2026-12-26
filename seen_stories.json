@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-26T13:38:55.736630+00:00",
+  "updated_at": "2026-12-26T13:39:23.493488+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -388849,7 +388849,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "43e8cc6fbc97226b43783b61",
         "title": "Chelsea's lost deal: Liverpool close in on snatching an African gem",
@@ -388901,7 +388901,12 @@
         "https://www.goal.com/en/news/chelsea-s-lost-deal-liverpool-close-in-on-snatching-an-african-gem/blt94af8e67ec2f19b2"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2135770058748497764",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-lost-deal-liverpool-close-in.html",
+      "scheduled_for_utc": "2026-12-26T13:41:19Z",
+      "last_blogger_status_updated_at": "2026-12-26T13:39:23.493459+00:00"
     },
     "861ed3c306f531b0aa94da61": {
       "event_id": "861ed3c306f531b0aa94da61",
