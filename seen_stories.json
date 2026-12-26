@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-26T19:54:35.419517+00:00",
+  "updated_at": "2026-12-26T19:55:15.069105+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -393886,7 +393886,7 @@
       "publisher_domains": [
         "eplindex.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "fbffcdb356c59d99305c3f7f",
         "title": "Chelsea set for quiet January transfer window with multiple targets ruled out",
@@ -393938,7 +393938,12 @@
         "https://eplindex.com/154408/chelsea-set-for-quiet-january-transfer-window-with-multiple-targets-ruled-out.html"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7588571215343405963",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-january-transfer-window-likely.html",
+      "scheduled_for_utc": "2026-12-26T19:57:07Z",
+      "last_blogger_status_updated_at": "2026-12-26T19:55:15.069082+00:00"
     },
     "285ba222f9e78227b4850bc6": {
       "event_id": "285ba222f9e78227b4850bc6",
