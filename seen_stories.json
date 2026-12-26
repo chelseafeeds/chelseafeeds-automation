@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-26T02:23:55.738211+00:00",
+  "updated_at": "2026-12-26T02:24:24.674504+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -375400,7 +375400,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "1e8aaf48faefeba43f43cbb2",
         "title": "Three Chelsea youngsters who can save club millions in transfer market",
@@ -375452,7 +375452,12 @@
         "https://www.standard.co.uk/sport/football/chelsea-fc-transfer-news-three-youngsters-b1309798.html"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "9010724488894799017",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/three-chelsea-academy-products-who.html",
+      "scheduled_for_utc": "2026-12-26T02:26:20Z",
+      "last_blogger_status_updated_at": "2026-12-26T02:24:24.674478+00:00"
     },
     "93ab455a41e7c298fc9b908d": {
       "event_id": "93ab455a41e7c298fc9b908d",
