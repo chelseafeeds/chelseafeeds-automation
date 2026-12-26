@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-26T17:31:01.460172+00:00",
+  "updated_at": "2026-12-26T17:31:37.087759+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -391715,7 +391715,7 @@
       "publisher_domains": [
         "talksport.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "71b7c9fabc8333ac0a9e83de",
         "title": "Chelsea considering loan exit for star just six months after joining club",
@@ -391767,7 +391767,12 @@
         "https://talksport.com/football/4789637/chelsea-loan-kendry-paez-geovany-quenda-january-transfer-window"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5675559044436186179",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-weigh-january-loan-exits-for.html",
+      "scheduled_for_utc": "2026-12-26T17:33:32Z",
+      "last_blogger_status_updated_at": "2026-12-26T17:31:37.087736+00:00"
     },
     "a0a28b3c60afeb3ef6c9a073": {
       "event_id": "a0a28b3c60afeb3ef6c9a073",
