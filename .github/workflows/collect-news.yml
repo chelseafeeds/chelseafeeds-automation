@@ -7,6 +7,7 @@ on:
       - "collect_news.py"
       - "direct_source_discovery.py"
       - "publisher_sources.py"
+      - "x_source.py"
       - "story_dedupe.py"
       - "commons_photos.py"
       - "persist_history.py"
@@ -56,6 +57,11 @@ jobs:
         run: python collect_news.py
 
       - name: Discover direct official and specialist Chelsea sources
+        env:  # read-only use: Chelsea posts from the reporters listed in x_source.py
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
         run: python direct_source_discovery.py
 
       - name: Merge and save duplicate history safely

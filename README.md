@@ -4,7 +4,7 @@ Chelsea FC news collection, repeat checking, article writing, original illustrat
 
 ## Current pipeline
 
-1. **Collect** (`collect_news.py`, `direct_source_discovery.py`, `publisher_sources.py`): checks 114 distinct publishers. 32 are read directly; 82 more are read through per-publisher search feeds, a third of them on each run.
+1. **Collect** (`collect_news.py`, `direct_source_discovery.py`, `publisher_sources.py`): checks 114 distinct publishers. 32 are read directly; 82 more are read through per-publisher search feeds, a third of them on each run. `x_source.py` adds Chelsea posts by Fabrizio Romano (@FabrizioRomano) as leads: each headline is searched on the web and matching publisher articles supply the detail. X charges per post read, so reads are capped at 40 a day (`X_SOURCE_DAILY_READS`). Photos attached to posts are not used.
 2. **Skip repeats** (`story_dedupe.py`): compares each story with everything covered in the last 14 days (same source article, same or near-identical headline, same person and subject, same fixture guide) before any AI request is spent.
 3. **Write** (`process_news.py`): reads the publisher pages and writes an attributed article with Groq. Minimum 1,000 words, target 1,200. Stories with too little source text wait instead of being padded. Claims are not independently fact-checked.
 4. **Photo** (`commons_photos.py`, `generate_featured_images.py`): finds a real photo of the person in the story on Wikimedia Commons. It must score at least 85, allow commercial reuse and carry its credit. Otherwise a Stamford Bridge photo is used, then the logo. Photos from news publishers are not used.

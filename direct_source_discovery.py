@@ -22,6 +22,7 @@ from bs4 import BeautifulSoup
 
 import collect_news as c
 import publisher_sources
+import x_source
 
 ROOT = Path(__file__).resolve().parent
 CANDIDATES = ROOT / "news_candidates.json"
@@ -862,6 +863,8 @@ def main():
     new_obs = official_obs + sitemap_obs + specialist_obs + publisher_obs + bing_obs + google_official_obs + google_publisher_obs
     groups = c.cluster(new_obs)
     groups.extend(pinned_groups)
+    x_groups, x_report = x_source.discover(history)
+    groups.extend(x_groups)
     for group in groups:
         c.score(group)
         group["verification_status"] = "not_started"
@@ -890,13 +893,14 @@ def main():
     c.write(HISTORY, history_updated)
     report = json.loads(REPORT.read_text(encoding="utf-8")) if REPORT.exists() else {}
     reports = report.setdefault("source_reports", [])
-    reports.extend(official_report + [sitemap_report, pinned_report] + specialist_report + publisher_report + [bing_report, google_official_report, google_publisher_report])
+    reports.extend(official_report + [sitemap_report, pinned_report] + specialist_report + publisher_report + [bing_report, google_official_report, google_publisher_report] + x_report)
     report.update(source_discovery_version="1.7",
                   direct_source_observations=len(new_obs) + len(pinned_groups),
                   direct_official_observations=len(official_obs) + len(sitemap_obs) + len(google_official_obs) + len(pinned_groups),
                   specialist_feed_observations=len(specialist_obs),
                   distinct_publishers_configured=len(publisher_sources.all_publishers(SPECIALIST_FEEDS)),
                   publisher_search_observations=len(publisher_obs),
+                  x_reporter_leads=len(x_groups),
                   bing_discovery_observations=len(bing_obs),
                   google_publisher_discovery_observations=len(google_publisher_obs),
                   new_publisher_domains=google_publisher_report.get("publisher_domains_found", []),
@@ -905,7 +909,7 @@ def main():
     REPORT.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print("Direct source discovery: official_pages=%d official_sitemap=%d pinned_official=%d specialist=%d publishers=%d bing=%d pending=%d" %
           (len(official_obs), len(sitemap_obs), len(pinned_groups), len(specialist_obs), len(publisher_obs), len(bing_obs) + len(google_publisher_obs), len(selected)))
-    for row in official_report + [sitemap_report, pinned_report] + specialist_report + publisher_report + [bing_report, google_official_report, google_publisher_report]:
+    for row in official_report + [sitemap_report, pinned_report] + specialist_report + publisher_report + [bing_report, google_official_report, google_publisher_report] + x_report:
         print("SOURCE_REPORT " + json.dumps(row, ensure_ascii=False))
 
 if __name__ == "__main__":

@@ -267,7 +267,9 @@ def ranked_source_urls(story, limit=8):
     raw = list(story.get("source_urls") or [])
     raw.extend(x.get("url") for x in story.get("source_observations", []) if isinstance(x, dict))
     raw.append(story.get("representative_url"))
-    unique = list(dict.fromkeys(str(url).strip() for url in raw if str(url or "").strip()))
+    # X pages cannot be read here; the post's text already arrives as its summary.
+    unique = [url for url in dict.fromkeys(str(url).strip() for url in raw if str(url or "").strip())
+              if not in_domains(url, {"x.com", "twitter.com"})]
     def rank(url):
         if in_domains(url, OFFICIAL): return 0
         if in_domains(url, ESTABLISHED): return 1

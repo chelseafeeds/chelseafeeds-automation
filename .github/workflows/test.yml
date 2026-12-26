@@ -34,6 +34,7 @@ jobs:
         run: |
           python direct_source_discovery.py --self-test
           python publisher_sources.py
+          python x_source.py
 
       - name: Run repeated-story and X guard tests
         run: |
