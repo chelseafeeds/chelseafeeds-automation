@@ -8,6 +8,10 @@ from requests_oauthlib import OAuth1Session
 BLOGGER_API = "https://www.googleapis.com/blogger/v3"
 REQUIRED_X_TAGS = ["#cfc", "#chelsea", "#chelseanews", "#chelseafc"]
 
+X_LIMIT = 260
+# Words that read badly just before an ellipsis.
+DANGLING_WORDS = set("a an and as at but by for from his her in into its of on or the their to with".split())
+
 def required(name):
     value = os.getenv(name, "").strip()
     if not value:
@@ -51,6 +55,49 @@ def conservative_x_length(text):
             total += 2
     return total
 
+def shorten_headline(title, keep):
+    """First `keep` words, ending cleanly with an ellipsis."""
+    short = " ".join(title.split()[:keep]).rstrip(" ,;:-–—‑.")
+    while len(short.split()) > 3 and short.split()[-1].lower() in DANGLING_WORDS:
+        short = short.rsplit(" ", 1)[0].rstrip(" ,;:-–—‑.")
+    return short + "…"
+
+def fit_post(title, tags, article_url, limit=X_LIMIT):
+    """Fit the post to the limit: drop optional tags first, then trim the headline.
+
+    The link and the required hashtags are always kept. Only the X text is shortened.
+    """
+    title, tags = " ".join(title.split()), list(tags)
+    def compose(headline):
+        text = "\n\n".join(part for part in (headline, " ".join(tags), article_url) if part)
+        return text, conservative_x_length(text)
+    text, length = compose(title)
+    while len(tags) > len(REQUIRED_X_TAGS) and length > limit:
+        tags.pop()
+        text, length = compose(title)
+    keep = len(title.split()) - 1
+    while length > limit and keep >= 3:
+        text, length = compose(shorten_headline(title, keep))
+        keep -= 1
+    if length > limit:
+        raise RuntimeError(f"Post cannot fit the X limit ({length}/{limit}); X post withheld.")
+    return text, tags, length
+
+def self_test():
+    url = "https://www.chelseafeeds.com/2026/12/example-article.html"
+    for title in ("Lampard reflects on Chelsea tenure: no regrets and a ‘different animal’ second spell",
+                  "Chelsea’s January Transfer Puzzle: £47m Camara Deal Looms as Alonso Eyes Reinforcements",
+                  "Chelsea's Transfer Radar: Yildiz, Kvaratskhelia and Quansah on the Club’s Wish List",
+                  "Jamie Gittens back in training as Xabi Alonso weighs his role ahead of Coventry clash"):
+        text, tags, length = fit_post(title, make_tags(title, ["Transfer"]), url)
+        headline = text.split("\n\n")[0]
+        assert length <= X_LIMIT and headline.endswith("…") and text.endswith(url), (length, text)
+        assert tags == REQUIRED_X_TAGS and title.startswith(headline[:-1]), text
+        print(f"{length}/{X_LIMIT} {headline}")
+    title = "Chelsea win again"
+    assert fit_post(title, make_tags(title, []), url)[0].startswith(title + "\n\n")
+    print("PASS: long headlines are shortened for X; short ones are unchanged")
+
 def main():
     blog_id = required("BLOGGER_BLOG_ID")
     client_id = required("BLOGGER_CLIENT_ID")
@@ -91,21 +138,7 @@ def main():
         raise RuntimeError(f"Unexpected Blogger permalink; refusing to publish an unsafe or non-ChelseaFeeds link: {article_url!r}")
 
     tags = make_tags(title, labels)
-    def compose_text(current_tags):
-        parts = [title.strip()]
-        if current_tags:
-            parts.append(" ".join(current_tags))
-        parts.append(article_url)
-        return "\n\n".join(parts)
-
-    text = compose_text(tags)
-    length = conservative_x_length(text)
-    while len(tags) > len(REQUIRED_X_TAGS) and length > 260:
-        tags.pop()
-        text = compose_text(tags)
-        length = conservative_x_length(text)
-    if length > 260:
-        raise RuntimeError(f"Article title, required hashtags and permalink exceed conservative Basic X limit ({length}/260); X post withheld.")
+    text, tags, length = fit_post(title, tags, article_url)
 
     auth = OAuth1Session(
         required("X_API_KEY"), client_secret=required("X_API_SECRET"),
@@ -147,6 +180,9 @@ def main():
     }, ensure_ascii=False))
 
 if __name__ == "__main__":
+    if "--self-test" in sys.argv:
+        self_test()
+        sys.exit(0)
     try:
         main()
     except Exception as exc:

@@ -39,6 +39,8 @@ jobs:
         run: |
           python story_dedupe.py
           python x_sharing_guard.py
+          pip install requests-oauthlib
+          python x_publish_when_live.py --self-test
 
       - name: Run processor regression tests
         run: python process_news.py --self-test
