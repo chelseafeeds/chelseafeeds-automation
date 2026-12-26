@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-26T10:25:47.667134+00:00",
+  "updated_at": "2026-12-26T10:26:29.155033+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -388302,7 +388302,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "7ea744c6bfb3485a23df59c9",
         "title": "Moises Caicedo on his affection and respect for 'top player' Romeo Lavia | News | Official Site - Chelsea Football Club",
@@ -388355,7 +388355,12 @@
         "https://www.chelseafc.com/en/news/article/moises-caicedo-on-his-affection-and-respect-for-top-player-romeo-lavia"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5483860286383423801",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/caicedos-tribute-to-lavia-highlights.html",
+      "scheduled_for_utc": "2026-12-26T10:28:23Z",
+      "last_blogger_status_updated_at": "2026-12-26T10:26:29.155011+00:00"
     },
     "2d5233ec85c1530ae444ad08": {
       "event_id": "2d5233ec85c1530ae444ad08",
