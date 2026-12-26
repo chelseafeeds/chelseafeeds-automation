@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-26T12:23:34.961997+00:00",
+  "updated_at": "2026-12-26T12:24:03.236432+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -388965,7 +388965,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "83a354f630f2a3f61dcb6bfc",
         "title": "McCabe on iconic Drogba moment and winning trophies of her own at Chelsea | News | Official Site - Chelsea Football Club",
@@ -389018,7 +389018,12 @@
         "https://www.chelseafc.com/en/news/article/mccabe-on-iconic-drogba-moment-and-winning-trophies-of-her-own-at-chelsea"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3731045722171180428",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/katiemccabe-on-drogba-legacy-and-her.html",
+      "scheduled_for_utc": "2026-12-26T12:25:58Z",
+      "last_blogger_status_updated_at": "2026-12-26T12:24:03.236410+00:00"
     },
     "b60406c4568799d78a3436f1": {
       "event_id": "b60406c4568799d78a3436f1",
