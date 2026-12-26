@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-26T15:44:04.688123+00:00",
+  "updated_at": "2026-12-26T16:07:55.249905+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -383279,7 +383279,7 @@
       "event_id": "589d2ad583a0c6565af4d39c",
       "title": "Chelsea's first January transfer 'decided' with £47m deal already agreed",
       "first_seen_at": "2026-12-25T17:21:08.485830+00:00",
-      "last_seen_at": "2026-12-26T15:41:11.296204+00:00",
+      "last_seen_at": "2026-12-26T16:06:02.599072+00:00",
       "last_published_at": "2026-12-25T17:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -383532,7 +383532,7 @@
       "event_id": "2d7b1ba87427b9eb924570cb",
       "title": "Top five players who should leave Chelsea in January transfer window ft. Gusto & Fofana",
       "first_seen_at": "2026-12-25T19:43:13.393409+00:00",
-      "last_seen_at": "2026-12-26T15:43:27.227162+00:00",
+      "last_seen_at": "2026-12-26T16:07:55.249905+00:00",
       "last_published_at": "2026-12-25T16:40:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -383546,7 +383546,7 @@
         "story_type": "transfer_rumour",
         "team_scope": "mens_first_team_or_club",
         "published": "2026-12-25T16:40:00+00:00",
-        "best_summary": "Chelsea could sell multiple players, including Malo Gusto & Wesley Fofana, in the January 2027 transfer window. Read about five such players.",
+        "best_summary": "Malo Gusto has been linked with a move away from Chelsea for months, but there’s a good chance he’ll still be at Stamford Bridge when the January window closes.",
         "representative_title": "Top five players who should leave Chelsea in January transfer window ft. Gusto & Fofana",
         "representative_url": "https://khelnow.com/football/players-who-should-leave-chelsea-in-january-transfer-window-202612",
         "representative_publisher": "khelnow.com",
@@ -383566,20 +383566,38 @@
             "opponent_key": "",
             "fixture_key": "",
             "subject_key": "malo_gusto"
+          },
+          {
+            "title": "Chelsea could keep Malo Gusto in January for one very good reason",
+            "summary": "Malo Gusto has been linked with a move away from Chelsea for months, but there’s a good chance he’ll still be at Stamford Bridge when the January window closes.",
+            "url": "https://theprideoflondon.com/chelsea-could-keep-malo-gusto-in-january-for-one-very-good-reason",
+            "publisher_domain": "theprideoflondon.com",
+            "publisher_name_hint": "theprideoflondon.com",
+            "source_feed": "Publisher search: theprideoflondon.com",
+            "published": "2026-12-26T05:23:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "transfer_rumour",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "malo_gusto"
           }
         ],
         "source_urls": [
-          "https://khelnow.com/football/players-who-should-leave-chelsea-in-january-transfer-window-202612"
+          "https://khelnow.com/football/players-who-should-leave-chelsea-in-january-transfer-window-202612",
+          "https://theprideoflondon.com/chelsea-could-keep-malo-gusto-in-january-for-one-very-good-reason"
         ],
         "publisher_domains": [
-          "khelnow.com"
+          "khelnow.com",
+          "theprideoflondon.com"
         ],
         "source_feeds": [
-          "Bing News discovery: Chelsea loan players"
+          "Bing News discovery: Chelsea loan players",
+          "Publisher search: theprideoflondon.com"
         ],
-        "publisher_count": 1,
-        "observation_count": 1,
-        "corroboration_status": "single_publisher_observation"
+        "publisher_count": 2,
+        "observation_count": 2,
+        "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
       "last_processed_at": null,
       "last_editorial_outcome": null,
@@ -385844,8 +385862,8 @@
       "event_id": "64afc732355f5bdc9da801c8",
       "title": "Flamengo x Chelsea: no trem com a torcida na Filadélfia | OneFootball",
       "first_seen_at": "2026-12-26T02:47:51.586692+00:00",
-      "last_seen_at": "2026-12-26T14:52:56.680714+00:00",
-      "last_published_at": "2026-12-26T06:52:00+00:00",
+      "last_seen_at": "2026-12-26T16:07:55.249905+00:00",
+      "last_published_at": "2026-12-26T08:07:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
         "onefootball.com"
@@ -385856,7 +385874,7 @@
         "title": "Flamengo x Chelsea: no trem com a torcida na Filadélfia | OneFootball",
         "story_type": "match_preview",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-26T06:52:00+00:00",
+        "published": "2026-12-26T08:07:00+00:00",
         "best_summary": "To view videos with matches, highlights & goals, previews, iconic moments and more, visit OneFootball.",
         "representative_title": "Flamengo x Chelsea: no trem com a torcida na Filadélfia | OneFootball",
         "representative_url": "https://onefootball.com/en/video/flamengo-x-chelsea-no-trem-com-a-torcida-na-filadelfia-44024203",
@@ -385870,7 +385888,7 @@
             "publisher_domain": "onefootball.com",
             "publisher_name_hint": "onefootball.com",
             "source_feed": "Publisher search: onefootball.com",
-            "published": "2026-12-26T06:52:00+00:00",
+            "published": "2026-12-26T08:07:00+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "match_preview",
@@ -386024,7 +386042,7 @@
       "event_id": "4db0fc4c84d44ad950399735",
       "title": "Coventry City vs Chelsea Lineups and Team News: Colwill Banned, Rudoni Doubt",
       "first_seen_at": "2026-12-26T05:07:32.632202+00:00",
-      "last_seen_at": "2026-12-26T15:43:27.227162+00:00",
+      "last_seen_at": "2026-12-26T16:07:55.249905+00:00",
       "last_published_at": "2026-12-26T04:48:19+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -386324,7 +386342,7 @@
       "event_id": "b4956058f601be41f02e591b",
       "title": "Watch Chelsea’s 2005 Boxing Day thriller against Fulham in full! | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-26T06:23:07.966047+00:00",
-      "last_seen_at": "2026-12-26T15:43:27.227162+00:00",
+      "last_seen_at": "2026-12-26T16:07:55.249905+00:00",
       "last_published_at": "2026-12-26T06:02:04+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -386385,7 +386403,7 @@
       "event_id": "fb06ad6a09de551dc6284b67",
       "title": "How should Chelsea line up against Frank Lampard’s Coventry City?",
       "first_seen_at": "2026-12-26T06:23:07.966047+00:00",
-      "last_seen_at": "2026-12-26T15:43:27.227162+00:00",
+      "last_seen_at": "2026-12-26T16:07:55.249905+00:00",
       "last_published_at": "2026-12-26T06:07:51+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -386505,7 +386523,7 @@
       "event_id": "64d5872fd59067a650caf16c",
       "title": "Chelsea must recall Maxence Lacroix against Coventry City",
       "first_seen_at": "2026-12-26T06:46:10.219815+00:00",
-      "last_seen_at": "2026-12-26T15:41:11.296204+00:00",
+      "last_seen_at": "2026-12-26T16:06:02.599072+00:00",
       "last_published_at": "2026-12-26T06:25:21+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -386565,7 +386583,7 @@
       "event_id": "226123ceb34133ded78badc9",
       "title": "The seven players set to miss Coventry vs Chelsea as Xabi Alonso hopes for attacking boost",
       "first_seen_at": "2026-12-26T06:46:10.219815+00:00",
-      "last_seen_at": "2026-12-26T15:41:11.296204+00:00",
+      "last_seen_at": "2026-12-26T16:06:02.599072+00:00",
       "last_published_at": "2026-12-26T06:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -386694,7 +386712,7 @@
       "event_id": "76aa07c9f3a61f0ebadb00c9",
       "title": "Joao Pedro agreement reached and brutal Estevao decision - Chelsea line-ups for Coventry clash",
       "first_seen_at": "2026-12-26T07:11:04.032220+00:00",
-      "last_seen_at": "2026-12-26T15:41:11.296204+00:00",
+      "last_seen_at": "2026-12-26T16:06:02.599072+00:00",
       "last_published_at": "2026-12-26T07:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -386758,7 +386776,7 @@
       "event_id": "d0c2fd4eb6bfe4e7851e4bbb",
       "title": "Pressure mounts: Where Alonso stands at Chelsea | OneFootball",
       "first_seen_at": "2026-12-26T07:38:11.599177+00:00",
-      "last_seen_at": "2026-12-26T14:52:56.680714+00:00",
+      "last_seen_at": "2026-12-26T16:07:55.249905+00:00",
       "last_published_at": "2026-12-25T22:35:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -386938,7 +386956,7 @@
       "event_id": "335c838cfd639761fbac3660",
       "title": "Chelsea January Transfer DealSheet: Latest on Scott and Kone ahead of window",
       "first_seen_at": "2026-12-26T08:01:27.143122+00:00",
-      "last_seen_at": "2026-12-26T15:43:27.227162+00:00",
+      "last_seen_at": "2026-12-26T16:07:55.249905+00:00",
       "last_published_at": "2026-12-25T23:40:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -386963,7 +386981,7 @@
             "url": "https://www.nytimes.com/athletic/7877336/2026/12/26/chelsea-transfer-dealsheet-january-2027",
             "publisher_domain": "nytimes.com",
             "publisher_name_hint": "nytimes.com",
-            "source_feed": "Bing News discovery: \"Chelsea FC\" latest",
+            "source_feed": "Bing News discovery: Chelsea transfer news",
             "published": "2026-12-25T23:40:00+00:00",
             "publisher_type": "established_domain",
             "team_scope": "mens_first_team_or_club",
@@ -386980,7 +386998,7 @@
           "nytimes.com"
         ],
         "source_feeds": [
-          "Bing News discovery: \"Chelsea FC\" latest"
+          "Bing News discovery: Chelsea transfer news"
         ],
         "publisher_count": 1,
         "observation_count": 1,
@@ -386998,7 +387016,7 @@
       "event_id": "00c9a43760ebc20bf21c33ce",
       "title": "Coventry v Chelsea: Preview, expected line-ups, stats and where to watch",
       "first_seen_at": "2026-12-26T08:01:27.143122+00:00",
-      "last_seen_at": "2026-12-26T15:41:11.296204+00:00",
+      "last_seen_at": "2026-12-26T16:06:02.599072+00:00",
       "last_published_at": "2026-12-26T08:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -387178,7 +387196,7 @@
       "event_id": "f94b0e94609930cb7827fb24",
       "title": "Why Estevao enjoys his very different Christmas at Chelsea | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-26T08:03:30.663349+00:00",
-      "last_seen_at": "2026-12-26T15:43:27.227162+00:00",
+      "last_seen_at": "2026-12-26T16:07:55.249905+00:00",
       "last_published_at": "2026-12-26T08:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -387445,7 +387463,7 @@
       "event_id": "0a8f05e1b3630cd2222b9312",
       "title": "Transfer news LIVE: Vinicius Jr to Arsenal boost, Fernandez twist; Man Utd deal; Chelsea, Liverpool latest",
       "first_seen_at": "2026-12-26T08:26:02.806250+00:00",
-      "last_seen_at": "2026-12-26T15:41:11.296204+00:00",
+      "last_seen_at": "2026-12-26T16:06:02.599072+00:00",
       "last_published_at": "2026-12-26T15:04:16+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -388066,7 +388084,7 @@
       "event_id": "b45e2451301ca841b5fa7f00",
       "title": "Chelsea XI vs Coventry: Predicted lineup, confirmed team news, injury latest for Premier League",
       "first_seen_at": "2026-12-26T10:06:13.397575+00:00",
-      "last_seen_at": "2026-12-26T15:41:11.296204+00:00",
+      "last_seen_at": "2026-12-26T16:06:02.599072+00:00",
       "last_published_at": "2026-12-26T09:53:32+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -388319,7 +388337,7 @@
       "event_id": "7ea744c6bfb3485a23df59c9",
       "title": "Moises Caicedo on his affection and respect for 'top player' Romeo Lavia | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-26T10:08:29.190716+00:00",
-      "last_seen_at": "2026-12-26T15:43:27.227162+00:00",
+      "last_seen_at": "2026-12-26T16:07:55.249905+00:00",
       "last_published_at": "2026-12-26T10:02:49+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -388869,7 +388887,7 @@
       "event_id": "43e8cc6fbc97226b43783b61",
       "title": "Chelsea's lost deal: Liverpool close in on snatching an African gem",
       "first_seen_at": "2026-12-26T11:17:52.864814+00:00",
-      "last_seen_at": "2026-12-26T14:52:56.680714+00:00",
+      "last_seen_at": "2026-12-26T16:07:55.249905+00:00",
       "last_published_at": "2026-12-26T02:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -388938,7 +388956,7 @@
       "event_id": "861ed3c306f531b0aa94da61",
       "title": "Coventry vs. Chelsea Predicted Lineups: Pedro, Palmer Back for Post-Xmas Showdown",
       "first_seen_at": "2026-12-26T11:17:52.864814+00:00",
-      "last_seen_at": "2026-12-26T15:43:27.227162+00:00",
+      "last_seen_at": "2026-12-26T16:07:55.249905+00:00",
       "last_published_at": "2026-12-26T03:00:02+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -388998,7 +389016,7 @@
       "event_id": "83a354f630f2a3f61dcb6bfc",
       "title": "McCabe on iconic Drogba moment and winning trophies of her own at Chelsea | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-26T11:17:52.864814+00:00",
-      "last_seen_at": "2026-12-26T15:43:27.227162+00:00",
+      "last_seen_at": "2026-12-26T16:07:55.249905+00:00",
       "last_published_at": "2026-12-26T11:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -389068,7 +389086,7 @@
       "event_id": "b60406c4568799d78a3436f1",
       "title": "New Chelsea update hands potentially huge transfer boost to Arsenal",
       "first_seen_at": "2026-12-26T11:41:14.291515+00:00",
-      "last_seen_at": "2026-12-26T15:43:27.227162+00:00",
+      "last_seen_at": "2026-12-26T16:07:55.249905+00:00",
       "last_published_at": "2026-12-26T11:28:46+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -389312,7 +389330,7 @@
       "event_id": "748c75dd8c7a05ae8d2860de",
       "title": "Update on Alex Scott to Chelsea and two other midfield transfer targets",
       "first_seen_at": "2026-12-26T12:21:05.815796+00:00",
-      "last_seen_at": "2026-12-26T15:43:27.227162+00:00",
+      "last_seen_at": "2026-12-26T16:07:55.249905+00:00",
       "last_published_at": "2026-12-26T11:54:17+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -389372,7 +389390,7 @@
       "event_id": "a88de79cdba4e5b7eb4793fb",
       "title": "Jamie Carragher hit nail on head with Chelsea transfer verdict with Xabi Alonso priority clear",
       "first_seen_at": "2026-12-26T12:21:05.815796+00:00",
-      "last_seen_at": "2026-12-26T15:41:11.296204+00:00",
+      "last_seen_at": "2026-12-26T16:06:02.599072+00:00",
       "last_published_at": "2026-12-26T12:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -389432,7 +389450,7 @@
       "event_id": "4518fd6359fdd5ef9805d358",
       "title": "The evolution of Frank Lampard: Coventry boss has made key changes to his style as he closes in on 300 games in management, with his beloved Chelsea up next",
       "first_seen_at": "2026-12-26T12:21:05.815796+00:00",
-      "last_seen_at": "2026-12-26T15:41:11.296204+00:00",
+      "last_seen_at": "2026-12-26T16:06:02.599072+00:00",
       "last_published_at": "2026-12-26T12:00:46+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -389552,7 +389570,7 @@
       "event_id": "e7a5b174d17ba799ab2a3771",
       "title": "Chelsea transfer news: Shim Mheuka, Landon Emenalo Celtic loans to be 'discussed in January'",
       "first_seen_at": "2026-12-26T12:22:52.573668+00:00",
-      "last_seen_at": "2026-12-26T14:52:56.680714+00:00",
+      "last_seen_at": "2026-12-26T16:07:55.249905+00:00",
       "last_published_at": "2026-12-26T03:55:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -389612,7 +389630,7 @@
       "event_id": "cdb5d5db86ad387a10056981",
       "title": "Jamie Carragher hit nail on head with Chelsea transfer verdict with Xabi Alonso priority clear",
       "first_seen_at": "2026-12-26T12:22:52.573668+00:00",
-      "last_seen_at": "2026-12-26T15:43:27.227162+00:00",
+      "last_seen_at": "2026-12-26T16:07:55.249905+00:00",
       "last_published_at": "2026-12-26T04:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -389672,7 +389690,7 @@
       "event_id": "f09605a8e9c405f3cdbc1632",
       "title": "All you need to know: Coventry City vs Chelsea | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-26T12:22:52.573668+00:00",
-      "last_seen_at": "2026-12-26T15:43:27.227162+00:00",
+      "last_seen_at": "2026-12-26T16:07:55.249905+00:00",
       "last_published_at": "2026-12-26T12:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -389742,7 +389760,7 @@
       "event_id": "2506b985dcfd5a8839745138",
       "title": "Talking Tactics: Sent to Coventry | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-26T12:22:52.573668+00:00",
-      "last_seen_at": "2026-12-26T15:43:27.227162+00:00",
+      "last_seen_at": "2026-12-26T16:07:55.249905+00:00",
       "last_published_at": "2026-12-26T12:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -390047,7 +390065,7 @@
       "event_id": "4c9bda47f18b9e8e68f2264d",
       "title": "Chelsea risk costly mistake with Jamie Gittens as loan update emerges",
       "first_seen_at": "2026-12-26T13:11:17.302984+00:00",
-      "last_seen_at": "2026-12-26T15:41:11.296204+00:00",
+      "last_seen_at": "2026-12-26T16:06:02.599072+00:00",
       "last_published_at": "2026-12-26T12:37:49+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -390416,7 +390434,7 @@
       "event_id": "ee71af79f91d443c6e843cd7",
       "title": "Lampard backs Alonso to get Chelsea back in form",
       "first_seen_at": "2026-12-26T13:38:17.950407+00:00",
-      "last_seen_at": "2026-12-26T14:52:56.680714+00:00",
+      "last_seen_at": "2026-12-26T16:07:55.249905+00:00",
       "last_published_at": "2026-12-25T20:02:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -390476,7 +390494,7 @@
       "event_id": "cdbdd8593afc57acc61a02c8",
       "title": "Sky Blues vs Blues! Lampard says Chelsea fame cuts both ways as dugout toll hits",
       "first_seen_at": "2026-12-26T13:38:17.950407+00:00",
-      "last_seen_at": "2026-12-26T14:52:56.680714+00:00",
+      "last_seen_at": "2026-12-26T16:07:55.249905+00:00",
       "last_published_at": "2026-12-25T23:41:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -390605,7 +390623,7 @@
       "event_id": "b2d981aef336fdb5c37d9ea5",
       "title": "Agent Moises! Chelsea star Caicedo reveals his secret role in Romeo Lavia transfer as midfield partnership blossoms",
       "first_seen_at": "2026-12-26T13:38:17.950407+00:00",
-      "last_seen_at": "2026-12-26T14:52:56.680714+00:00",
+      "last_seen_at": "2026-12-26T16:07:55.249905+00:00",
       "last_published_at": "2026-12-26T04:29:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -390729,7 +390747,7 @@
       "event_id": "c67374c51cd4624cbd595366",
       "title": "Chelsea could keep Malo Gusto in January for one very good reason",
       "first_seen_at": "2026-12-26T13:38:17.950407+00:00",
-      "last_seen_at": "2026-12-26T15:43:27.227162+00:00",
+      "last_seen_at": "2026-12-26T16:07:55.249905+00:00",
       "last_published_at": "2026-12-26T05:22:36+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -390849,7 +390867,7 @@
       "event_id": "525b8652aa2cb9304cfd1027",
       "title": "Chelsea make bold transfer decision ahead of January window - Reports",
       "first_seen_at": "2026-12-26T14:27:53.905238+00:00",
-      "last_seen_at": "2026-12-26T15:43:27.227162+00:00",
+      "last_seen_at": "2026-12-26T16:07:55.249905+00:00",
       "last_published_at": "2026-12-26T05:57:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -390874,7 +390892,7 @@
             "url": "https://www.sportskeeda.com/football/rumor-chelsea-make-bold-transfer-decision-ahead-january-window-reports",
             "publisher_domain": "sportskeeda.com",
             "publisher_name_hint": "sportskeeda.com",
-            "source_feed": "Publisher search: sportskeeda.com",
+            "source_feed": "Bing News discovery: Chelsea transfer news",
             "published": "2026-12-26T05:57:00+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
@@ -390891,7 +390909,7 @@
           "sportskeeda.com"
         ],
         "source_feeds": [
-          "Publisher search: sportskeeda.com"
+          "Bing News discovery: Chelsea transfer news"
         ],
         "publisher_count": 1,
         "observation_count": 1,
@@ -390909,7 +390927,7 @@
       "event_id": "727cba23aade4dec0e5d25bd",
       "title": "Team News: Coventry City vs. Chelsea injury, suspension list, predicted XIs",
       "first_seen_at": "2026-12-26T14:27:53.905238+00:00",
-      "last_seen_at": "2026-12-26T14:52:56.680714+00:00",
+      "last_seen_at": "2026-12-26T16:07:55.249905+00:00",
       "last_published_at": "2026-12-26T06:00:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -390942,21 +390960,6 @@
             "opponent_key": "",
             "fixture_key": "",
             "subject_key": ""
-          },
-          {
-            "title": "Team News: Coventry City vs. Chelsea injury, suspension list, predicted XIs",
-            "summary": "Sports Mole rounds up all of the latest injury and suspension news ahead of Sunday’s Premier League match between Coventry City and Chelsea.",
-            "url": "https://www.sportsmole.co.uk/football/coventry-city/injury-news/team-news/coventry-vs-chelsea-injury-suspension-list-predicted-xis_611811.html",
-            "publisher_domain": "sportsmole.co.uk",
-            "publisher_name_hint": "sportsmole.co.uk",
-            "source_feed": "Bing News discovery: Chelsea injury team news",
-            "published": "2026-12-26T06:00:00+00:00",
-            "publisher_type": "other_direct_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "injury_update",
-            "opponent_key": "",
-            "fixture_key": "",
-            "subject_key": ""
           }
         ],
         "source_urls": [
@@ -390966,11 +390969,10 @@
           "sportsmole.co.uk"
         ],
         "source_feeds": [
-          "Bing News discovery: Chelsea injury team news",
           "Publisher search: sportsmole.co.uk"
         ],
         "publisher_count": 1,
-        "observation_count": 2,
+        "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
       "last_processed_at": null,
@@ -390985,7 +390987,7 @@
       "event_id": "ae10f9d1ce25bb79efbe1e52",
       "title": "Coventry vs. Chelsea: Prediction, date, venue, and how to watch Premier League match",
       "first_seen_at": "2026-12-26T14:27:53.905238+00:00",
-      "last_seen_at": "2026-12-26T15:43:27.227162+00:00",
+      "last_seen_at": "2026-12-26T16:07:55.249905+00:00",
       "last_published_at": "2026-12-26T06:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -391045,7 +391047,7 @@
       "event_id": "d817239c7e2a392fe66b541d",
       "title": "Emmanuel Emegha's latest injury update has just changed Chelsea's transfer plans",
       "first_seen_at": "2026-12-26T14:52:56.680714+00:00",
-      "last_seen_at": "2026-12-26T14:52:56.680714+00:00",
+      "last_seen_at": "2026-12-26T16:07:55.249905+00:00",
       "last_published_at": "2026-12-26T05:47:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -391233,7 +391235,7 @@
       "event_id": "21679eb39dbbae64a5fac898",
       "title": "Chelsea's greatest ever Boxing Day XI but with a twist",
       "first_seen_at": "2026-12-26T14:52:56.680714+00:00",
-      "last_seen_at": "2026-12-26T14:52:56.680714+00:00",
+      "last_seen_at": "2026-12-26T16:07:55.249905+00:00",
       "last_published_at": "2026-12-26T06:18:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -391417,11 +391419,12 @@
       "event_id": "67ca0a60263c8b956a7d4c19",
       "title": "Palmer’s mansion burgled during Chelsea-Aston Villa match",
       "first_seen_at": "2026-12-26T15:43:27.227162+00:00",
-      "last_seen_at": "2026-12-26T15:43:27.227162+00:00",
+      "last_seen_at": "2026-12-26T16:07:55.249905+00:00",
       "last_published_at": "2026-12-26T06:10:20+00:00",
-      "last_observation_count": 1,
+      "last_observation_count": 2,
       "publisher_domains": [
-        "msn.com"
+        "msn.com",
+        "pulse.ng"
       ],
       "status": "observed_not_processed",
       "candidate_snapshot": {
@@ -391450,16 +391453,214 @@
             "opponent_key": "aston_villa",
             "fixture_key": "",
             "subject_key": "cole_palmer"
+          },
+          {
+            "title": "African Excellence: Chelsea dumped Nicolas Jackson — Now only Haaland has more Premier League goals",
+            "summary": "Nicolas Jackson scored his 10th Premier League goal as Aston Villa beat Leeds 2-0. Only Erling Haaland has scored more in the league this season.",
+            "url": "https://www.pulse.ng/story/nicolas-jackson-aston-villa-premier-league-goals-haaland-2026122615031226905",
+            "publisher_domain": "pulse.ng",
+            "publisher_name_hint": "pulse.ng",
+            "source_feed": "Publisher search: pulse.ng",
+            "published": "2026-12-26T08:02:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "aston_villa",
+            "fixture_key": "",
+            "subject_key": ""
           }
         ],
         "source_urls": [
-          "https://www.msn.com/en-xl/news/other/palmer-s-mansion-burgled-during-chelsea-aston-villa-match/ar-AA2knP2q"
+          "https://www.msn.com/en-xl/news/other/palmer-s-mansion-burgled-during-chelsea-aston-villa-match/ar-AA2knP2q",
+          "https://www.pulse.ng/story/nicolas-jackson-aston-villa-premier-league-goals-haaland-2026122615031226905"
         ],
         "publisher_domains": [
-          "msn.com"
+          "msn.com",
+          "pulse.ng"
         ],
         "source_feeds": [
-          "Bing News discovery: Cole Palmer Chelsea"
+          "Bing News discovery: Cole Palmer Chelsea",
+          "Publisher search: pulse.ng"
+        ],
+        "publisher_count": 2,
+        "observation_count": 2,
+        "corroboration_status": "multiple_publishers_observed_independence_not_proven"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "e38b079f8595c299da9df2a7": {
+      "event_id": "e38b079f8595c299da9df2a7",
+      "title": "Caicedo 'very happy playing alongside' Lavia in Chelsea midfield",
+      "first_seen_at": "2026-12-26T16:07:55.249905+00:00",
+      "last_seen_at": "2026-12-26T16:07:55.249905+00:00",
+      "last_published_at": "2026-12-25T21:59:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "beinsports.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "e38b079f8595c299da9df2a7",
+        "title": "Caicedo 'very happy playing alongside' Lavia in Chelsea midfield",
+        "story_type": "team_news",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-25T21:59:00+00:00",
+        "best_summary": "Romeo Lavia's availability has increased so far in 2026-27, and Moises Caicedo is enjoying playing next to his Chelsea team-mate.",
+        "representative_title": "Caicedo 'very happy playing alongside' Lavia in Chelsea midfield",
+        "representative_url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/caicedo-very-happy-playing-alongside-lavia-in-chelsea-midfield-2026-12-26",
+        "representative_publisher": "beinsports.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Caicedo 'very happy playing alongside' Lavia in Chelsea midfield",
+            "summary": "Romeo Lavia's availability has increased so far in 2026-27, and Moises Caicedo is enjoying playing next to his Chelsea team-mate.",
+            "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/caicedo-very-happy-playing-alongside-lavia-in-chelsea-midfield-2026-12-26",
+            "publisher_domain": "beinsports.com",
+            "publisher_name_hint": "beinsports.com",
+            "source_feed": "Publisher search: beinsports.com",
+            "published": "2026-12-25T21:59:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "team_news",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "moises_caicedo"
+          }
+        ],
+        "source_urls": [
+          "https://www.beinsports.com/en-us/soccer/premier-league/articles/caicedo-very-happy-playing-alongside-lavia-in-chelsea-midfield-2026-12-26"
+        ],
+        "publisher_domains": [
+          "beinsports.com"
+        ],
+        "source_feeds": [
+          "Publisher search: beinsports.com"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "fcf9e1b5b135bfc4fd31a7d7": {
+      "event_id": "fcf9e1b5b135bfc4fd31a7d7",
+      "title": "Watch Coventry City vs Chelsea live today: Who is broadcasting the match on TV and via live stream?",
+      "first_seen_at": "2026-12-26T16:07:55.249905+00:00",
+      "last_seen_at": "2026-12-26T16:07:55.249905+00:00",
+      "last_published_at": "2026-12-26T06:00:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "goal.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "fcf9e1b5b135bfc4fd31a7d7",
+        "title": "Watch Coventry City vs Chelsea live today: Who is broadcasting the match on TV and via live stream?",
+        "story_type": "match_report",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-26T06:00:00+00:00",
+        "best_summary": "Find out where to watch Coventry vs Chelsea in the Premier League, including the live stream and TV channel options, kick-off time, team news, form and head-to-head record.",
+        "representative_title": "Watch Coventry City vs Chelsea live today: Who is broadcasting the match on TV and via live stream?",
+        "representative_url": "https://www.goal.com/en-us/news/live-stream-online-tv-where-to-watch-coventry-city-v-chelsea/blt58fd6949d3dae1e1",
+        "representative_publisher": "goal.com",
+        "representative_publisher_type": "established_domain",
+        "source_observations": [
+          {
+            "title": "Watch Coventry City vs Chelsea live today: Who is broadcasting the match on TV and via live stream?",
+            "summary": "Find out where to watch Coventry vs Chelsea in the Premier League, including the live stream and TV channel options, kick-off time, team news, form and head-to-head record.",
+            "url": "https://www.goal.com/en-us/news/live-stream-online-tv-where-to-watch-coventry-city-v-chelsea/blt58fd6949d3dae1e1",
+            "publisher_domain": "goal.com",
+            "publisher_name_hint": "goal.com",
+            "source_feed": "Publisher search: goal.com",
+            "published": "2026-12-26T06:00:00+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.goal.com/en-us/news/live-stream-online-tv-where-to-watch-coventry-city-v-chelsea/blt58fd6949d3dae1e1"
+        ],
+        "publisher_domains": [
+          "goal.com"
+        ],
+        "source_feeds": [
+          "Publisher search: goal.com"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "f0da41d09e0a8bff27e5b395": {
+      "event_id": "f0da41d09e0a8bff27e5b395",
+      "title": "Chelsea transfer news: Xabi Alonso keen on 'stellar' former Liverpool star as £56m defender wanted in January",
+      "first_seen_at": "2026-12-26T16:07:55.249905+00:00",
+      "last_seen_at": "2026-12-26T16:07:55.249905+00:00",
+      "last_published_at": "2026-12-26T06:44:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "sportsmole.co.uk"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "f0da41d09e0a8bff27e5b395",
+        "title": "Chelsea transfer news: Xabi Alonso keen on 'stellar' former Liverpool star as £56m defender wanted in January",
+        "story_type": "transfer_rumour",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-26T06:44:00+00:00",
+        "best_summary": "Chelsea are reportedly keen on signing a former Liverpool star in the January transfer window, with Xabi Alonso looking to improve his side's defence.",
+        "representative_title": "Chelsea transfer news: Xabi Alonso keen on 'stellar' former Liverpool star as £56m defender wanted in January",
+        "representative_url": "https://www.sportsmole.co.uk/football/chelsea/transfer-talk/news/blues-keen-on-stellar-former-red-as-alonso-looks-to-strengthen-defence_611838.html",
+        "representative_publisher": "sportsmole.co.uk",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Chelsea transfer news: Xabi Alonso keen on 'stellar' former Liverpool star as £56m defender wanted in January",
+            "summary": "Chelsea are reportedly keen on signing a former Liverpool star in the January transfer window, with Xabi Alonso looking to improve his side's defence.",
+            "url": "https://www.sportsmole.co.uk/football/chelsea/transfer-talk/news/blues-keen-on-stellar-former-red-as-alonso-looks-to-strengthen-defence_611838.html",
+            "publisher_domain": "sportsmole.co.uk",
+            "publisher_name_hint": "sportsmole.co.uk",
+            "source_feed": "Publisher search: sportsmole.co.uk",
+            "published": "2026-12-26T06:44:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "transfer_rumour",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.sportsmole.co.uk/football/chelsea/transfer-talk/news/blues-keen-on-stellar-former-red-as-alonso-looks-to-strengthen-defence_611838.html"
+        ],
+        "publisher_domains": [
+          "sportsmole.co.uk"
+        ],
+        "source_feeds": [
+          "Publisher search: sportsmole.co.uk"
         ],
         "publisher_count": 1,
         "observation_count": 1,
