@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-26T01:09:20.534682+00:00",
+  "updated_at": "2026-12-26T01:11:19.141789+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -383821,7 +383821,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "42d69ed7c4baaf31fe118e39",
         "title": "Frank Lampard insists he has ‘no regrets’ over taking Chelsea job and second stint was ‘completely different animal’",
@@ -383873,7 +383873,12 @@
         "https://www.thesun.co.uk/sport/41504138/frank-lampard-chelsea-coventry-manager"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3453851567971267781",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/lampard-reflects-on-chelsea-tenure-no.html",
+      "scheduled_for_utc": "2026-12-26T01:13:13Z",
+      "last_blogger_status_updated_at": "2026-12-26T01:11:19.141769+00:00"
     },
     "8fa464d0f01bddb62a6f4390": {
       "event_id": "8fa464d0f01bddb62a6f4390",
