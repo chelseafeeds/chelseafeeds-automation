@@ -196,7 +196,7 @@ def same_people(a, b):
     return shared
 
 
-def compare(new, old, names=None):
+def compare(new, old, names=None, headline_only=False):
     """Return the reason `new` repeats `old`, or an empty string."""
     gap = abs(new["when"] - old["when"])
     shared_urls = new["urls"] & old["urls"]
@@ -210,6 +210,8 @@ def compare(new, old, names=None):
     different_match = bool(new["opponents"] and old["opponents"] and not new["opponents"] & old["opponents"])
     if gap <= SIMILAR_WINDOW and not different_match and similarity(new["terms"], old["terms"]) >= SIMILAR_TITLE:
         return "near-identical headline"
+    if headline_only:
+        return ""
     shared = same_people(new["people"], old["people"]) - COMMON_PEOPLE
     if names is not None:
         shared &= names
@@ -236,9 +238,9 @@ def compare(new, old, names=None):
     return ""
 
 
-def find_duplicate(new, records, names=None):
+def find_duplicate(new, records, names=None, headline_only=False):
     for old in records:
-        reason = compare(new, old, names)
+        reason = compare(new, old, names, headline_only)
         if reason:
             return {"reason": reason, "matched": old["label"][:200]}
     return None
@@ -264,6 +266,9 @@ def self_test():
     assert not compare(rec("Arsenal vs Chelsea: TV channel, live stream and kick-off time"), watch)
     lauren = rec("Lauren James injury leaves Chelsea needing a new spark", hours=5, scope="chelsea_women")
     assert not compare(rec("Reece James injury latest before Coventry"), lauren)
+    # Once written, an article is only a repeat if its headline is.
+    assert not compare(rec("Mike Penders contract gives Chelsea a new goalkeeping question"), penders, headline_only=True)
+    assert compare(rec("Chelsea announce huge new contract for young star"), penders, headline_only=True)
     old_injury = rec("Reece James injury update from Alonso", hours=24 * 6)
     assert not compare(rec("Reece James injury latest before Arsenal"), old_injury)
     print("PASS: repeated articles, headlines, people/topic pairs and fixture guides are caught; new developments pass")

@@ -837,7 +837,10 @@ def process(input_path, output_dir):
                     draft["related_internal_links"] = [{"title": x["title"], "url": x["url"], "score": x["score"]} for x in related]
                     title_fallback_applied = apply_source_title_fallback(draft, story)
                     quality = quality_gate(draft, fetched, story, {x["url"] for x in related})
-                    if extensions >= 2 or not should_retry_length_only(quality):
+                    # The story passed the full repeat check; now make sure its new headline is not a repeat.
+                    final_record = make_record(draft.get("title"), draft.get("excerpt"), (), utcnow(), story.get("team_scope"))
+                    repeat = find_duplicate(final_record, [x for x in covered if x["event_id"] != story.get("event_id")], names, headline_only=True)
+                    if repeat or extensions >= 2 or not should_retry_length_only(quality):
                         break
                     extensions += 1
                     logging.info("QUALITY_LENGTH_EXTENSION event=%s words=%s needs=%s", story.get("event_id"), quality["word_count"], MIN_ARTICLE_WORDS)
@@ -847,8 +850,6 @@ def process(input_path, output_dir):
                 record["quality_gate"] = quality
                 record["length_repair_attempted"] = length_repair_attempted
                 record["title_fallback_applied"] = title_fallback_applied
-                final_record = make_record(draft.get("title"), draft.get("excerpt"), (), utcnow(), story.get("team_scope"))
-                repeat = find_duplicate(final_record, [x for x in covered if x["event_id"] != story.get("event_id")], names)
                 if repeat:
                     record["processing_status"], record["duplicate"] = "duplicate_story", repeat
                     counters["duplicate_story"] += 1
