@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-26T23:38:45.668036+00:00",
+  "updated_at": "2026-12-26T23:39:34.042773+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -395781,7 +395781,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "e4301162db6148de8f4187fb",
         "title": "Xabi Alonso makes honest Frank Lampard claim and shares Chelsea top-four prediction",
@@ -395823,11 +395823,15 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-26T23:39:34.042773+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Xabi Alonso makes honest Frank Lampard claim and shares Chelsea top-four prediction",
+      "last_editorial_source_domains": [
+        "football.london"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.football.london/chelsea-fc/news/xabi-alonso-frank-lampard-coventry-35100041"
+      ],
       "last_quality_failures": [],
       "force_evidence_refresh": false
     },
@@ -395910,7 +395914,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "a82ff08e2eaeff291c71df79",
         "title": "Chelsea: Xabi Alonso reveals latest on Wesley Fofana’s future in triple transfer update",
@@ -395952,13 +395956,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-26T23:39:34.042773+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Chelsea: Xabi Alonso reveals latest on Wesley Fofana’s future in triple transfer update",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same transfer story about Fofana",
+        "matched": "Top five players who should leave Chelsea in January transfer window ft. Gusto & Fofana"
+      }
     },
     "a6180cf08f82d89a6660dec8": {
       "event_id": "a6180cf08f82d89a6660dec8",
