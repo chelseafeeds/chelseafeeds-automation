@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-26T12:48:32.747901+00:00",
+  "updated_at": "2026-12-26T12:48:59.414359+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -389651,7 +389651,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "f09605a8e9c405f3cdbc1632",
         "title": "All you need to know: Coventry City vs Chelsea | News | Official Site - Chelsea Football Club",
@@ -389704,7 +389704,12 @@
         "https://www.chelseafc.com/en/news/article/all-you-need-to-know-coventry-city-vs-chelsea"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7988670161099337028",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-prepare-for-festive-showdown-at.html",
+      "scheduled_for_utc": "2026-12-26T12:50:55Z",
+      "last_blogger_status_updated_at": "2026-12-26T12:48:59.414334+00:00"
     },
     "2506b985dcfd5a8839745138": {
       "event_id": "2506b985dcfd5a8839745138",
