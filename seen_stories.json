@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-26T23:14:00.666654+00:00",
+  "updated_at": "2026-12-26T23:14:28.504655+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -395841,7 +395841,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "cf18facdd259e28e40cea1ac",
         "title": "Emmanuel Emegha injury latest: Xabi Alonso reveals new timeline for Chelsea striker return",
@@ -395893,7 +395893,12 @@
         "https://www.standard.co.uk/sport/football/emmanuel-emegha-injury-latest-chelsea-fc-alonso-b1310145.html"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7611885576925352516",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-sets-new-return-window-for.html",
+      "scheduled_for_utc": "2026-12-26T23:16:23Z",
+      "last_blogger_status_updated_at": "2026-12-26T23:14:28.504631+00:00"
     },
     "a82ff08e2eaeff291c71df79": {
       "event_id": "a82ff08e2eaeff291c71df79",
