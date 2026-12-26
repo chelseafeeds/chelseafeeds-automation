@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-26T07:38:11.599177+00:00",
+  "updated_at": "2026-12-26T07:39:05.190360+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -381931,7 +381931,7 @@
         "sports.yahoo.com",
         "talkchelsea.net"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "3f932e0981259e32bbfc9338",
         "title": "Caicedo’s quotes about his best midfield partner should affect Chelsea’s major January transfer plans",
@@ -381991,13 +381991,17 @@
         "observation_count": 2,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-26T07:39:05.190360+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Caicedo’s quotes about his best midfield partner should affect Chelsea’s major January transfer plans",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same source article",
+        "matched": "Caicedo’s quotes about his best midfield partner should affect Chelsea’s major January transfer plans"
+      }
     },
     "e2a9133cdb4537df547890db": {
       "event_id": "e2a9133cdb4537df547890db",
@@ -383346,7 +383350,7 @@
       "publisher_domains": [
         "msn.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "b2810daa7090ffefc14761ba",
         "title": "Chelsea's first January transfer decided with £47m deal already agreed",
@@ -383388,13 +383392,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-26T07:39:05.190360+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Chelsea's first January transfer decided with £47m deal already agreed",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same headline",
+        "matched": "Chelsea's first January transfer 'decided' with £47m deal already agreed"
+      }
     },
     "4919eb20bf4c62c627a8ef4b": {
       "event_id": "4919eb20bf4c62c627a8ef4b",
@@ -386533,7 +386541,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "226123ceb34133ded78badc9",
         "title": "The seven players set to miss Coventry vs Chelsea as Xabi Alonso hopes for attacking boost",
@@ -386575,32 +386583,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-26T07:39:05.190360+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "The seven players set to miss Coventry vs Chelsea as Xabi Alonso hopes for attacking boost",
+      "last_editorial_source_domains": [
+        "football.london"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.football.london/chelsea-fc/news/chelsea-injury-news-coventry-lampard-35094602"
+      ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false,
-      "unfinished_draft": {
-        "title": "Chelsea face Coventry with seven absentees as Xabi Alonso eyes attacking options",
-        "search_description": "Chelsea travel to Coventry with seven players unavailable, including Jamie Gittens, while Xabi Alonso hopes the midfielder can provide an attacking lift for the Blues.",
-        "focus_keyword": "Chelsea vs Coventry injury news",
-        "labels": [
-          "Chelsea",
-          "Coventry City",
-          "Premier League",
-          "Injury Update",
-          "Xabi Alonso"
-        ],
-        "article_html": "<h2>Injury list looms over Chelsea’s Coventry trip</h2>\n<p>Sunday’s clash at the CBS Arena sees Chelsea depart for Coventry with a sizable injury tally, according to football.london. The report lists seven players who are likely to miss the fixture, a circumstance that adds pressure on Xabi Alonso to find a viable attacking solution.</p>\n<p>Among those ruled out is 22‑year‑old Jamie Gittens, whose return to full fitness has been hampered by a series of setbacks since joining from Borussia Dortmund. The club’s own monitoring of his rehabilitation has been cautious, with Alonso reportedly stating that the decision was made not to risk him ahead of the match. Gittens’ absence removes a familiar face from the squad and narrows the options for a creative outlet on the right flank.</p>\n<p>Additional absences include Aaron Anselmino and Emmanuel Emegha, both listed as sidelined. The report does not specify the nature of their injuries, but their unavailability further compresses the pool of midfield and forward alternatives for the Blues.</p>\n<h2>Potential returns and available options</h2>\n<p>While the injury list is extensive, football.london notes that Joao Pedro and Cole Palmer are fit and could feature. Both players offer different dimensions – Pedro with his physical presence and Palmer with his versatility across the front line. Their inclusion would be a logical step to compensate for the missing creative spark from Gittens.</p>\n<p>Alonso also anticipates the possible return of Jorrel Hato and Reece James after the Christmas period. Though not immediately available for the Coventry game, their impending re‑integration could shape the squad’s longer‑term planning, especially given James’ importance in the defensive line and Hato’s emerging role at centre‑back.</p>\n<p>In midfield, the report highlights that the only confirmed fit player from the recent fixtures is Joao Pedro, suggesting a limited selection for a balanced midfield shape. This scarcity may force Alonso to experiment with a more compact formation, possibly deploying a single pivot to shield the defence while relying on the full‑backs for width.</p>\n<h2>Coventry’s own injury concerns</h2>\n<p>Frank Lampard’s fledgling Premier League side is not without its own fitness headaches. Football.london indicates that Jack Rudoni, a key attacking midfielder who has contributed five goals this season, suffered a calf issue in the previous match and was limited to 60 minutes against Bournemouth. Lampard appears optimistic that Rudoni will be available, but the uncertainty remains.</p>\n<p>Further doubts loom over Taiwo Awoniyi and Josh Eccles, both listed with ankle problems, and Haji Wright, who is still building fitness after a thigh injury suffered in pre‑season. The cumulative effect of these absences means Coventry will likely rely heavily on the players they do have, which could leave gaps for Chelsea to exploit.</p>\n<p>Both managers entered the fixture after defeats to Aston Villa, adding a psychological edge to the encounter. The need for points is acute for Chelsea, who sit six points outside the top four, while Coventry aim to solidify a position just above the relegation zone.</p>\n<h2>Strategic implications for Alonso</h2>\n<p>Alonso’s tactical toolbox has been stretched by the injury list. With Gittens unavailable, the manager may need to reshuffle his attacking pattern, perhaps by encouraging the full‑backs to provide overlapping runs or by deploying a false‑nine system to free up space for midfield runners.</p>\n<p>The availability of Jojo Pedro and Cole Palmer offers a degree of flexibility. Pedro’s ability to hold up play could allow Chelsea to retain possession against a Coventry side that may press high, while Palmer’s mobility can be used to stretch the opposition defence on the counter‑attack.</p>\n<p>Alonso’s previous comments after the Villa loss – that he could have fielded Gittens – hint at a desire to integrate the youngster once his fitness is confirmed. For the immediate match, however, the emphasis will likely be on stability and exploiting set‑piece opportunities, an area where Chelsea’s aerial threats remain potent despite the injuries.</p>\n<h2>Potential impact on the league table</h2>\n<p>Should Chelsea secure a victory, the three points would bring them closer to the top‑four chase, narrowing the gap to the leaders and reinforcing their push for a European‑qualifying spot. A loss, conversely, could see them slip further behind the chase, intensifying the pressure on Alonso and his squad.</p>\n<p>Coventry, sitting four points above the relegation zone, will view this fixture as a chance to cement their safety. A win could create a comfortable buffer, while a defeat might see them drift back toward the danger zone as the festive period approaches.</p>\n<p>The match also offers a platform for younger players like Joao Pedro and Cole Palmer to showcase their readiness for regular Premier League action. Strong performances could influence selection decisions in the congested weeks ahead, especially if injuries persist.</p>\n<h2>Looking beyond the fixture</h2>\n<p>In the longer term, the expected returns of Jorrel Hato and Reece James after the Christmas break will be crucial for Chelsea’s defensive stability. Their reintegration could also free up midfield resources, allowing Alonso to experiment with more attacking formations once the squad is at full strength.</p>\n<p>For Coventry, the health of Jack Rudoni will be pivotal. His five‑goal contribution underlines his importance in Lampard’s system, and a fit Rudoni could provide the creative spark needed to secure vital points.</p>\n<p>Both clubs will be monitoring the fitness of their fringe players closely, as the congested fixture list in the weeks after the holiday period will test squad depth. The outcomes of this match will therefore have ramifications beyond the immediate three points, influencing squad rotation strategies and the broader trajectory of each team's season.</p>",
-        "excerpt": "Chelsea travel to Coventry with seven players unavailable, including Jamie Gittens, while Xabi Alonso hopes the midfielder can provide an attacking lift for the Blues.",
-        "image_prompt": "Illustration of a Chelsea blue and navy themed football scene showing a tactical board with player silhouettes, highlighting injury symbols and a coach's hand pointing to attacking options, in a stylised editorial style.",
-        "image_alt_text": "Editorial illustration of Chelsea's injury list and tactical options before the Coventry match.",
-        "editorial_notes": "The supplied source material contains limited factual details, making it challenging to produce a 1000‑word article without excessive speculation. The piece adheres to the requirement to use only the provided information, attributing all claims to football.london. No unverified facts were added.",
-        "unsupported_or_unverified_points": [],
-        "ai_provider_used": "groq"
-      }
+      "force_evidence_refresh": false
     },
     "e3a5a38aa957c5a69e4ed0cc": {
       "event_id": "e3a5a38aa957c5a69e4ed0cc",
@@ -386672,7 +386665,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "76aa07c9f3a61f0ebadb00c9",
         "title": "Joao Pedro agreement reached and brutal Estevao decision - Chelsea line-ups for Coventry clash",
@@ -386714,13 +386707,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-26T07:39:05.190360+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Joao Pedro agreement reached and brutal Estevao decision - Chelsea line-ups for Coventry clash",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same lineup article for Coventry",
+        "matched": "Welbeck’s Future in the Starting XI Questioned Ahead of Coventry Clash"
+      }
     },
     "d0c2fd4eb6bfe4e7851e4bbb": {
       "event_id": "d0c2fd4eb6bfe4e7851e4bbb",
