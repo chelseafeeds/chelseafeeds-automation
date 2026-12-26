@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-26T05:08:17.736650+00:00",
+  "updated_at": "2026-12-26T05:09:05.540605+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -382197,7 +382197,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "baddf9aee9decaeac41eb042",
         "title": "Chelsea: Forgotten £55m signing spotted in training after setback and Xabi Alonso update",
@@ -382249,7 +382249,12 @@
         "https://www.standard.co.uk/sport/football/chelsea-fc-jamie-gittens-training-xabi-alonso-b1310194.html"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8217020933721246953",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/jamie-gittens-back-in-training-as-xabi.html",
+      "scheduled_for_utc": "2026-12-26T05:10:59Z",
+      "last_blogger_status_updated_at": "2026-12-26T05:09:05.540582+00:00"
     },
     "34eae5113d86aab24895e1f3": {
       "event_id": "34eae5113d86aab24895e1f3",
