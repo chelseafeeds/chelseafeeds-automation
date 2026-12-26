@@ -25,6 +25,9 @@ def update(report_path: Path):
     for result in report.get("results", []):
         event_id = str(result.get("event_id") or "").strip()
         status = result.get("processing_status")
+        if event_id in events and status == "draft_unfinished" and result.get("unfinished_draft"):
+            events[event_id]["unfinished_draft"] = result["unfinished_draft"]
+            print(f"Saved unfinished article for {event_id}")
         if not event_id or status not in TERMINAL:
             continue
         record = events.get(event_id)
@@ -42,6 +45,7 @@ def update(report_path: Path):
             str(source.get("url")) for source in (result.get("source_checks") or [])
             if source.get("accessible") and source.get("url")
         })
+        record["unfinished_draft"] = None
         if status == "duplicate_story":
             record["duplicate_of"] = result.get("duplicate") or {}
         record["last_quality_failures"] = list(result.get("quality_failures") or [])

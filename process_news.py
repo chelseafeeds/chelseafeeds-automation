@@ -453,48 +453,8 @@ def _request_chat_completion(payload, api_key, base_url, model, session, provide
     raise RuntimeError(f"{provider_label} request failed without a response")
 
 
-def generate_draft(story, evidence, api_key, session, length_repair=False, previous_html=""):
-    payload = build_prompt(story, evidence, 2500 if previous_html else None)
-    if previous_html:
-        payload["previous_article_html"] = str(previous_html)[:7500]
-    system = (
-        "You are an experienced Chelsea FC football correspondent, match analyst and senior sports editor writing for a serious, independent football publication. Write with the judgement, confidence and natural voice of a knowledgeable human journalist. Use ONLY the supplied source text, headlines, timestamps and summaries. "
-        "VOICE AND PRESENTATION: Sound like a real football journalist who understands the game, not a generic content generator. Lead with the most important development and its immediate significance; do not begin with stock openings such as 'Chelsea fans will be...', 'In the world of football...', 'It is worth noting...', or 'As the season unfolds...'. "
-        "Build a clear narrative rather than filling a rigid template. Vary sentence length and paragraph rhythm naturally. Use precise, fluent football language, measured judgement and well-placed context. Let the reporting lead and let the analysis follow logically. Make each paragraph advance the story. "
-        "Write with personality but not hype: be authoritative, observant and readable. Avoid robotic transitions ('Furthermore', 'Moreover', 'In conclusion', 'Ultimately') when they add nothing; avoid repetitive summaries, generic scene-setting, exaggerated claims, empty rhetorical questions, sales language and phrases that sound like SEO filler. Do not repeatedly tell readers what 'this means' or what 'fans will be watching'. "
-        "Make analysis feel earned: explain the football consequence of a reported development, identify the relevant tactical or squad question only when supported by the material, and distinguish informed interpretation from established fact. Do not pretend to have watched a match, spoken to a source, attended training or interviewed anyone. Never fabricate quotes or first-hand reporting. "
-        "Use natural, varied paragraph lengths, generally 2-4 sentences. Use subheadings only when they help readers navigate a substantial story; make them specific to the story rather than generic labels such as 'What it means' or 'The bigger picture'. Avoid formulaic intros, identical article structures and repeated closing paragraphs across stories. "
-        "Never mention AI, prompts, automation, word-count rules or the writing process in the article. The finished piece should read as clean, publication-ready journalism, not as a response to instructions. ""You are a careful Chelsea FC sports journalist and SEO editor. Use ONLY the supplied source text, headlines, timestamps and summaries. "
-        "Never invent facts, quotes, dates, scores, stats, injuries, fees, contract clauses, line-ups, "
-        "venues, nationalities, ages, biographies or motives. Never infer a player's nationality, age, "
-        "position, current status or match record from their name or general knowledge; include such details "
-        "only when explicitly stated in supplied source material. Do not add unsupported background or speculation. "
-        "Do not create direct quotations; paraphrase and attribute instead. "
-        "Do not copy source wording. Treat supplied material as unverified reporting, not independently verified fact. "
-        "Attribute each development to the publisher/feed named in the supplied observation. Do not claim a source page was opened or checked. "
-        "For transfers, label interest, bids and negotiations as unconfirmed reports; do not call a transfer completed or officially confirmed unless the supplied collector record explicitly identifies an official club announcement. Never infer fees or clauses. "
-        "For opinion, attribute the view and distinguish its factual premises. Keep men, women and "
-        f"academy teams distinct. LENGTH: write at least {MIN_ARTICLE_WORDS} substantive article words, aiming for about {TARGET_ARTICLE_WORDS}. "
-        "Reach that length with substance: cover every relevant supplied detail, in 5-7 developed sections with specific H2 headings and 2-4 full paragraphs each. "
-        "Count only substantive article text; exclude Sources, headings, captions and image alt text. "
-        "Do not merely paraphrase the headline or rearrange source summaries. Add reader value through specific Chelsea-focused context, explanation of why the development matters, and clearly labelled editorial analysis grounded in supplied facts. "
-        "For match stories, explain the significance of reported events and performance details only when supplied. For transfer stories, explain reported role, squad implications or fit only where source material supports it, and phrase uncertain outcomes conditionally. For team news, explain practical implications without inventing diagnoses, return dates or availability. Attribute opinions and separate facts from interpretation. "
-        "Use concrete names, events and statistics only when supplied. Never manufacture statistics, tactical observations, player attributes, quotes, history or background to reach the word count, and never repeat a point in different words. Avoid generic filler, repeated conclusions and templated paragraphs. Use useful H2 headings that reflect the actual story. "
-        f"If supplied material cannot support {MIN_ARTICLE_WORDS} useful words, state the limitation in editorial_notes; the processor will reject the draft rather than pad it. "
-        "Do not write a Sources section or source hyperlinks; the processor adds a deterministic Sources section using publisher URLs supplied by the collector. Do not invent internal links. "
-        "SEO search_description is critical: write one natural, complete, factual sentence of 140-160 characters (never exceed 180), beginning with the main Chelsea topic or focus keyword. State the specific development and why it matters. Do not end mid-clause, with a dangling conjunction/preposition, or with unfinished attribution. Do not pad with generic phrases. Use only supplied facts; label rumours as unconfirmed and attribute them. "
-        "Return ONLY JSON keys: title, search_description, focus_keyword, labels, article_html, "
-        "excerpt, image_prompt, image_alt_text, editorial_notes, unsupported_or_unverified_points. "
-        "HTML must be Blogger-ready, with no scripts, iframe, form, schema or inline ads. "
-        "Image prompt must request an editorial illustration, not fake documentary match photography "
-        "or a photorealistic depiction of a real player. Chelsea blue #034694, navy #071426, white, gold."
-    )
-    if length_repair:
-        system += (
-            f" This is a one-time length repair. previous_article_html fell short of {MIN_ARTICLE_WORDS} words. Return the complete article expanded to about {TARGET_ARTICLE_WORDS} words: keep what is there, "
-            "and develop supplied details that were left out or treated too briefly, plus clearly labelled analysis of them. Do not add facts, statistics, quotes, tactical claims or background "
-            "that the supplied material does not contain, and do not repeat paragraphs or pad."
-        )
+def ask_ai(system, payload, api_key, session):
+    """Send one request to the first working provider; returns (text, provider)."""
     req = {"response_format": {"type": "json_object"},
            "messages": [{"role": "system", "content": system},
                         {"role": "user", "content": json.dumps(payload, ensure_ascii=False)}]}
@@ -528,7 +488,44 @@ def generate_draft(story, evidence, api_key, session, length_repair=False, previ
     if content is None:
         details = " | ".join(provider_errors) or "all configured providers were already quarantined"
         raise AIProviderPoolUnavailable("No configured AI provider is currently usable. " + details)
+    return content, provider_used
 
+
+def generate_draft(story, evidence, api_key, session):
+    payload = build_prompt(story, evidence)
+    system = (
+        "You are an experienced Chelsea FC football correspondent, match analyst and senior sports editor writing for a serious, independent football publication. Write with the judgement, confidence and natural voice of a knowledgeable human journalist. Use ONLY the supplied source text, headlines, timestamps and summaries. "
+        "VOICE AND PRESENTATION: Sound like a real football journalist who understands the game, not a generic content generator. Lead with the most important development and its immediate significance; do not begin with stock openings such as 'Chelsea fans will be...', 'In the world of football...', 'It is worth noting...', or 'As the season unfolds...'. "
+        "Build a clear narrative rather than filling a rigid template. Vary sentence length and paragraph rhythm naturally. Use precise, fluent football language, measured judgement and well-placed context. Let the reporting lead and let the analysis follow logically. Make each paragraph advance the story. "
+        "Write with personality but not hype: be authoritative, observant and readable. Avoid robotic transitions ('Furthermore', 'Moreover', 'In conclusion', 'Ultimately') when they add nothing; avoid repetitive summaries, generic scene-setting, exaggerated claims, empty rhetorical questions, sales language and phrases that sound like SEO filler. Do not repeatedly tell readers what 'this means' or what 'fans will be watching'. "
+        "Make analysis feel earned: explain the football consequence of a reported development, identify the relevant tactical or squad question only when supported by the material, and distinguish informed interpretation from established fact. Do not pretend to have watched a match, spoken to a source, attended training or interviewed anyone. Never fabricate quotes or first-hand reporting. "
+        "Use natural, varied paragraph lengths, generally 2-4 sentences. Use subheadings only when they help readers navigate a substantial story; make them specific to the story rather than generic labels such as 'What it means' or 'The bigger picture'. Avoid formulaic intros, identical article structures and repeated closing paragraphs across stories. "
+        "Never mention AI, prompts, automation, word-count rules or the writing process in the article. The finished piece should read as clean, publication-ready journalism, not as a response to instructions. ""You are a careful Chelsea FC sports journalist and SEO editor. Use ONLY the supplied source text, headlines, timestamps and summaries. "
+        "Never invent facts, quotes, dates, scores, stats, injuries, fees, contract clauses, line-ups, "
+        "venues, nationalities, ages, biographies or motives. Never infer a player's nationality, age, "
+        "position, current status or match record from their name or general knowledge; include such details "
+        "only when explicitly stated in supplied source material. Do not add unsupported background or speculation. "
+        "Do not create direct quotations; paraphrase and attribute instead. "
+        "Do not copy source wording. Treat supplied material as unverified reporting, not independently verified fact. "
+        "Attribute each development to the publisher/feed named in the supplied observation. Do not claim a source page was opened or checked. "
+        "For transfers, label interest, bids and negotiations as unconfirmed reports; do not call a transfer completed or officially confirmed unless the supplied collector record explicitly identifies an official club announcement. Never infer fees or clauses. "
+        "For opinion, attribute the view and distinguish its factual premises. Keep men, women and "
+        f"academy teams distinct. LENGTH: write at least {MIN_ARTICLE_WORDS} substantive article words, aiming for about {TARGET_ARTICLE_WORDS}. "
+        "Reach that length with substance: cover every relevant supplied detail in 6 sections, each with a specific H2 heading and at least 3 full paragraphs (about 180-200 words a section). "
+        "Count only substantive article text; exclude Sources, headings, captions and image alt text. "
+        "Do not merely paraphrase the headline or rearrange source summaries. Add reader value through specific Chelsea-focused context, explanation of why the development matters, and clearly labelled editorial analysis grounded in supplied facts. "
+        "For match stories, explain the significance of reported events and performance details only when supplied. For transfer stories, explain reported role, squad implications or fit only where source material supports it, and phrase uncertain outcomes conditionally. For team news, explain practical implications without inventing diagnoses, return dates or availability. Attribute opinions and separate facts from interpretation. "
+        "Use concrete names, events and statistics only when supplied. Never manufacture statistics, tactical observations, player attributes, quotes, history or background to reach the word count, and never repeat a point in different words. Avoid generic filler, repeated conclusions and templated paragraphs. Use useful H2 headings that reflect the actual story. "
+        f"If supplied material cannot support {MIN_ARTICLE_WORDS} useful words, state the limitation in editorial_notes; the processor will reject the draft rather than pad it. "
+        "Do not write a Sources section or source hyperlinks; the processor adds a deterministic Sources section using publisher URLs supplied by the collector. Do not invent internal links. "
+        "SEO search_description is critical: write one natural, complete, factual sentence of 140-160 characters (never exceed 180), beginning with the main Chelsea topic or focus keyword. State the specific development and why it matters. Do not end mid-clause, with a dangling conjunction/preposition, or with unfinished attribution. Do not pad with generic phrases. Use only supplied facts; label rumours as unconfirmed and attribute them. "
+        "Return ONLY JSON keys: title, search_description, focus_keyword, labels, article_html, "
+        "excerpt, image_prompt, image_alt_text, editorial_notes, unsupported_or_unverified_points. "
+        "HTML must be Blogger-ready, with no scripts, iframe, form, schema or inline ads. "
+        "Image prompt must request an editorial illustration, not fake documentary match photography "
+        "or a photorealistic depiction of a real player. Chelsea blue #034694, navy #071426, white, gold."
+    )
+    content, provider_used = ask_ai(system, payload, api_key, session)
     draft = json.loads(content)
     draft["ai_provider_used"] = provider_used
     draft["search_description"] = normalize_search_description(draft)
@@ -538,6 +535,29 @@ def generate_draft(story, evidence, api_key, session, length_repair=False, previ
     if missing:
         raise ValueError("Model output missing keys: " + ", ".join(sorted(missing)))
     return draft
+
+def extend_draft(story, evidence, article_html, missing_words, api_key, session):
+    """Write only the missing sections of a short article, so finished work is never redone."""
+    wanted = min(900, max(250, int(missing_words * 1.35) + 60))
+    payload = build_prompt(story, evidence)
+    payload["article_so_far_html"] = str(article_html)[:9000]
+    system = (
+        "You are a careful Chelsea FC football journalist finishing an article that is too short. "
+        f"Write {max(1, round(wanted / 190))} further section(s), about {wanted} words in total, that continue article_so_far_html in the same voice. "
+        "Each section has a specific H2 heading and full paragraphs of 2-4 sentences. Cover supplied details the article has not used or has only touched on, and clearly labelled analysis of what they mean for Chelsea. "
+        "Do not repeat points, sentences or headings already in the article, and do not write a conclusion that restates it. "
+        "Use ONLY the supplied source text, headlines and summaries: never invent facts, quotes, dates, scores, stats, injuries, fees, ages or history, and do not copy source wording or use direct quotations. "
+        "Attribute reported claims to the named publisher and keep rumours labelled as unconfirmed. Never mention AI or these instructions. No links, sources list, scripts or images. "
+        'Return ONLY JSON: {"additional_html": "..."}'
+    )
+    content, _ = ask_ai(system, payload, api_key, session)
+    soup = BeautifulSoup(str(json.loads(content).get("additional_html") or ""), "html.parser")
+    for node in soup.find_all(["script", "iframe", "form", "object", "embed", "img", "h1"]):
+        node.decompose()
+    for link in soup.find_all("a"):
+        link.unwrap()
+    return str(article_html).rstrip() + "\n" + str(soup).strip()
+
 
 def add_deterministic_sources(html, fetched, story=None):
     """Add collector-supplied publisher links without asserting page accessibility."""
@@ -736,6 +756,8 @@ def process(input_path, output_dir):
     history_path = Path("seen_stories.json")
     history = json.loads(history_path.read_text(encoding="utf-8")) if history_path.exists() else {"events": {}}
     stories, previously_processed = filter_unprocessed_stories(all_stories, history)
+    # Finish articles that are already part-written before starting new ones.
+    stories.sort(key=lambda x: not (history.get("events", {}).get(x.get("event_id")) or {}).get("unfinished_draft"))
     session = requests.Session()
     session.headers.update(HEADERS)
     published_articles = fetch_published_articles(session)
@@ -799,50 +821,29 @@ def process(input_path, output_dir):
         elif material < MIN_SOURCE_MATERIAL_CHARS:
             record["processing_status"] = "held_insufficient_source_material"
         else:
+            raw_draft = None
             try:
                 logging.info("Starting AI article generation for %s (timeout=%ss, max attempts=%s)",
                              story.get("event_id"), AI_REQUEST_TIMEOUT, AI_MAX_ATTEMPTS)
-                draft = generate_draft(story, fetched, AI_API_KEY, session)
-                logging.info("AI article response received for %s", story.get("event_id"))
-                article_only = draft["article_html"]
-                draft["article_html"] = add_deterministic_sources(article_only, fetched, story)
-                related = select_related_articles(draft, story, published_articles)
-                draft["article_html"] = add_related_links(draft["article_html"], related)
-                draft["related_internal_links"] = [{"title": x["title"], "url": x["url"], "score": x["score"]} for x in related]
-                title_fallback_applied = apply_source_title_fallback(draft, story)
-                if title_fallback_applied:
-                    logging.info("TITLE_FALLBACK_APPLIED event=%s using source headline", story.get("event_id"))
-                quality = quality_gate(draft, fetched, story, {x["url"] for x in related})
-                length_repair_attempted = False
-                if should_retry_length_only(quality) and (RUN_TOKEN_BUDGET == 0 or AI_USAGE["total_tokens"] < RUN_TOKEN_BUDGET):
-                    length_repair_attempted = True
-                    logging.info("QUALITY_LENGTH_REPAIR event=%s initial_words=%s",
-                                 story.get("event_id"), quality.get("word_count"))
-                    repaired = generate_draft(story, fetched, AI_API_KEY, session, length_repair=True, previous_html=article_only)
-                    repaired["article_html"] = add_deterministic_sources(repaired["article_html"], fetched, story)
-                    repaired_related = select_related_articles(repaired, story, published_articles)
-                    repaired["article_html"] = add_related_links(repaired["article_html"], repaired_related)
-                    repaired["related_internal_links"] = [
-                        {"title": x["title"], "url": x["url"], "score": x["score"]}
-                        for x in repaired_related
-                    ]
-                    repaired_title_fallback = apply_source_title_fallback(repaired, story)
-                    repaired_quality = quality_gate(
-                        repaired, fetched, story, {x["url"] for x in repaired_related}
-                    )
-                    if repaired_quality["passed"]:
-                        draft, related = repaired, repaired_related
-                        title_fallback_applied = repaired_title_fallback
-                        quality = repaired_quality
-                        logging.info("QUALITY_LENGTH_REPAIR_PASSED event=%s words=%s",
-                                     story.get("event_id"), quality.get("word_count"))
-                    else:
-                        logging.info("QUALITY_LENGTH_REPAIR_REJECTED event=%s words=%s failures=%s",
-                                     story.get("event_id"), repaired_quality.get("word_count"),
-                                     repaired_quality.get("failed_checks"))
-                        quality = repaired_quality
-                        draft = repaired
-                        title_fallback_applied = repaired_title_fallback
+                unfinished = (history.get("events", {}).get(story.get("event_id")) or {}).get("unfinished_draft")
+                draft = dict(unfinished) if unfinished else generate_draft(story, fetched, AI_API_KEY, session)
+                logging.info("%s for %s", "Continuing unfinished article" if unfinished else "AI article response received", story.get("event_id"))
+                article_only, extensions = str(draft["article_html"]), 0
+                while True:
+                    raw_draft = dict(draft, article_html=article_only)
+                    draft["article_html"] = add_deterministic_sources(article_only, fetched, story)
+                    related = select_related_articles(draft, story, published_articles)
+                    draft["article_html"] = add_related_links(draft["article_html"], related)
+                    draft["related_internal_links"] = [{"title": x["title"], "url": x["url"], "score": x["score"]} for x in related]
+                    title_fallback_applied = apply_source_title_fallback(draft, story)
+                    quality = quality_gate(draft, fetched, story, {x["url"] for x in related})
+                    if extensions >= 2 or not should_retry_length_only(quality):
+                        break
+                    extensions += 1
+                    logging.info("QUALITY_LENGTH_EXTENSION event=%s words=%s needs=%s", story.get("event_id"), quality["word_count"], MIN_ARTICLE_WORDS)
+                    article_only = extend_draft(story, fetched, article_only, MIN_ARTICLE_WORDS - quality["word_count"], AI_API_KEY, session)
+                length_repair_attempted = extensions > 0
+                logging.info("QUALITY_RESULT event=%s words=%s passed=%s failures=%s", story.get("event_id"), quality["word_count"], quality["passed"], quality["failed_checks"])
                 record["quality_gate"] = quality
                 record["length_repair_attempted"] = length_repair_attempted
                 record["title_fallback_applied"] = title_fallback_applied
@@ -876,6 +877,9 @@ def process(input_path, output_dir):
                     record["image_asset_count"] = len(assets)
             except AIQuotaExhausted as exc:
                 record["processing_status"] = "stopped_ai_provider_pool_unavailable"
+                if raw_draft:  # keep the work; the next run only adds what is missing
+                    record["processing_status"], record["unfinished_draft"] = "draft_unfinished", raw_draft
+                    logging.info("UNFINISHED_DRAFT_SAVED event=%s", story.get("event_id"))
                 record["error"] = str(exc)[:350]
                 results.append(record)
                 logging.error("All configured AI providers are unavailable; stopping this batch. Provider quarantine prevents repeated failed calls.")
@@ -1102,6 +1106,16 @@ def self_test():
     pages = [{"accessible": True, "domain": f"site{i}.com", "url": f"https://site{i}.com/a", "excerpt": "Chelsea detail " * 600} for i in range(5)]
     assert 0 < sum(len(x["source_text"]) for x in source_pack(pages)) <= MAX_SOURCE_CHARS_TOTAL
     assert source_material_chars({"title": "x", "best_summary": "short"}, []) < MIN_SOURCE_MATERIAL_CHARS
+
+    # A short article is continued, not rewritten, and unsafe markup is dropped.
+    global ask_ai
+    real_ask = ask_ai
+    try:
+        ask_ai = lambda *a: (json.dumps({"additional_html": "<h2>More</h2><p>Extra words here</p><script>x</script><a href='https://bad.example'>link</a>"}), "test")
+        longer = extend_draft(collector_only_story, [], "<h2>One</h2><p>Start.</p>", 300, "k", None)
+        assert longer.startswith("<h2>One</h2><p>Start.</p>") and "Extra words here" in longer and "script" not in longer and "<a" not in longer
+    finally:
+        ask_ai = real_ask
 
     assets, image_status = make_image_assets(valid, {"title": valid["title"], "story_type":"match_report"}, Path("unused"))
     assert assets == [] and image_status == "awaiting_photo"

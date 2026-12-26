@@ -118,6 +118,11 @@ def merge_histories(*documents):
                     record[field] = previous[field]
                 elif field in incoming:
                     record[field] = incoming[field]
+            # A part-written article survives until its story is finished, whichever copy holds it.
+            unfinished = incoming.get("unfinished_draft") or previous.get("unfinished_draft")
+            record["unfinished_draft"] = unfinished if record.get("status", "observed_not_processed") == "observed_not_processed" else None
+            if not record["unfinished_draft"]:
+                del record["unfinished_draft"]
             merged[event_id] = record
 
     cutoff = datetime.now(timezone.utc) - timedelta(days=RETENTION_DAYS)
@@ -183,6 +188,14 @@ def persist():
 
 
 def self_test():
+    part = {"events": {"p": {"event_id": "p", "status": "observed_not_processed", "last_seen_at": "2026-12-26T00:00:00+00:00", "unfinished_draft": {"title": "x"}}}}
+    fresh = {"events": {"p": {"event_id": "p", "status": "observed_not_processed", "last_seen_at": "2026-12-26T00:30:00+00:00"}}}
+    done = {"events": {"p": {"event_id": "p", "status": "scheduled", "last_seen_at": "2026-12-26T00:30:00+00:00"}}}
+    for pair in ((part, fresh), (fresh, part)):
+        kept = merge_histories(*json.loads(json.dumps(pair)))["events"]
+        assert not kept or kept["p"]["unfinished_draft"] == {"title": "x"}
+    for pair in ((part, done), (done, part)):
+        assert "unfinished_draft" not in merge_histories(*json.loads(json.dumps(pair)))["events"].get("p", {})
     a = {"history_version": "4.0", "updated_at": "2026-11-11T10:00:00+00:00", "events": {
         "a": {"event_id": "a", "title": "Older title", "first_seen_at": "2026-11-10T00:00:00+00:00",
               "last_seen_at": "2026-11-11T09:00:00+00:00", "last_published_at": "2026-11-10T00:00:00+00:00",
