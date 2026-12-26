@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-26T18:49:00.461347+00:00",
+  "updated_at": "2026-12-26T18:49:29.645214+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -391978,7 +391978,7 @@
       "publisher_domains": [
         "thechelseachronicle.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "a07df096b4f1a3b5780885b9",
         "title": "Antoine Semenyo claims Chelsea target Alex Scott is severely underrated",
@@ -392030,7 +392030,12 @@
         "https://www.thechelseachronicle.com/news/semenyo-says-alex-scott-is-the-most-underrated-player-hes-ever-shared-a-team-with"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2736661290031700663",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/seminyo-hails-alexscott-as-underrated.html",
+      "scheduled_for_utc": "2026-12-26T18:51:25Z",
+      "last_blogger_status_updated_at": "2026-12-26T18:49:29.645193+00:00"
     },
     "3f82f28df844665c19999f35": {
       "event_id": "3f82f28df844665c19999f35",
