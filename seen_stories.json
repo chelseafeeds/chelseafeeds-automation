@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-26T21:34:09.624702+00:00",
+  "updated_at": "2026-12-26T21:34:44.757434+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -393420,7 +393420,7 @@
       "publisher_domains": [
         "afrik-foot.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "e00414f093ac8cdc05951927",
         "title": "Super Eagles target lands on Chelsea and Man United’s radar: What we know",
@@ -393472,7 +393472,12 @@
         "https://www.afrik-foot.com/en-ng/bright-ede-chelsea-man-utd-super-eagles"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5478422379493508176",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/bright-ede-on-radar-of-chelsea.html",
+      "scheduled_for_utc": "2026-12-26T21:36:38Z",
+      "last_blogger_status_updated_at": "2026-12-26T21:34:44.757412+00:00"
     },
     "a1d0ec46cf541105fb1ba640": {
       "event_id": "a1d0ec46cf541105fb1ba640",
