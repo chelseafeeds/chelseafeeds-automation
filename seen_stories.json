@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T16:33:40.683001+00:00",
+  "updated_at": "2026-12-27T16:58:05.640109+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -630,10 +630,10 @@
     },
     "5f596cb901f438b5057f6780": {
       "event_id": "5f596cb901f438b5057f6780",
-      "title": "Chelsea latest: Penders signs contract extension",
+      "title": "Chelsea latest: Gusto and Penders staying in January, says Alonso",
       "first_seen_at": "2026-11-11T12:51:34.962528+00:00",
-      "last_seen_at": "2026-12-25T08:01:15.060527+00:00",
-      "last_published_at": "2026-12-24T11:38:00+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
+      "last_published_at": "2026-12-27T11:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
         "skysports.com"
@@ -644,24 +644,24 @@
       "last_processed_headline": "Chelsea latest: 'Blues join race to sign Arsenal midfielder'",
       "candidate_snapshot": {
         "event_id": "5f596cb901f438b5057f6780",
-        "title": "Chelsea latest: Penders signs contract extension",
+        "title": "Chelsea latest: Gusto and Penders staying in January, says Alonso",
         "story_type": "general_news",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-24T11:38:00+00:00",
+        "published": "2026-12-27T11:00:00+00:00",
         "best_summary": "",
-        "representative_title": "Chelsea latest: Penders signs contract extension",
+        "representative_title": "Chelsea latest: Gusto and Penders staying in January, says Alonso",
         "representative_url": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
         "representative_publisher": "skysports.com",
         "representative_publisher_type": "established_domain",
         "source_observations": [
           {
-            "title": "Chelsea latest: Penders signs contract extension",
+            "title": "Chelsea latest: Gusto and Penders staying in January, says Alonso",
             "summary": "",
             "url": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
             "publisher_domain": "skysports.com",
             "publisher_name_hint": null,
             "source_feed": "Sky Sports Football",
-            "published": "2026-12-24T11:38:00+00:00",
+            "published": "2026-12-27T11:00:00+00:00",
             "publisher_type": "established_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "general_news",
@@ -367922,7 +367922,7 @@
       "event_id": "a0f9f417eb5d20bfd505fd90",
       "title": "Coventry vs Chelsea preview: TV channel, kick-off time and how to watch | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-23T09:18:20.292118+00:00",
-      "last_seen_at": "2026-12-27T16:33:03.885444+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-26T23:10:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -391502,12 +391502,13 @@
       "event_id": "67ca0a60263c8b956a7d4c19",
       "title": "Joao Pedro dilemma, Xabi Alonso drops Estevao - Predicted Chelsea XI vs Coventry City",
       "first_seen_at": "2026-12-26T15:43:27.227162+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
       "last_published_at": "2026-12-27T07:00:00+00:00",
-      "last_observation_count": 2,
+      "last_observation_count": 4,
       "publisher_domains": [
         "caughtoffside.com",
         "football.london",
+        "independent.co.uk",
         "msn.com",
         "pulse.ng",
         "sports.yahoo.com"
@@ -391554,22 +391555,58 @@
             "opponent_key": "aston_villa",
             "fixture_key": "",
             "subject_key": "joao_pedro"
+          },
+          {
+            "title": "Joao Pedro magic downs Coventry to show Chelsea’s true potential",
+            "summary": "Coventry 1-3 Chelsea : The Brazilian’s return fired Xabi Alonso’s side to a much-needed three points, rebounding from defeat to Aston Villa, with Frank Lampard’s Sky Blues just three points above the relegation zone",
+            "url": "https://www.independent.co.uk/sport/football/coventry-chelsea-result-joao-pedro-hat-trick-highlights-b3108855.html",
+            "publisher_domain": "independent.co.uk",
+            "publisher_name_hint": null,
+            "source_feed": "The Independent Football",
+            "published": "2026-12-27T16:36:42+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "aston_villa",
+            "fixture_key": "",
+            "subject_key": "joao_pedro"
+          },
+          {
+            "title": "Joao Pedro magic downs Coventry to show Chelsea’s true potential",
+            "summary": "Coventry 1-3 Chelsea: The Brazilian’s return fired Xabi Alonso’s side to a much-needed three points, rebounding from defeat to Aston Villa, with Frank Lampard’s Sky Blues just three points above the relegation zone",
+            "url": "https://sports.yahoo.com/soccer/articles/joao-pedro-magic-downs-coventry-163642490.html",
+            "publisher_domain": "sports.yahoo.com",
+            "publisher_name_hint": "The Independent",
+            "source_feed": "Yahoo Sports",
+            "published": "2026-12-27T16:36:42+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "aston_villa",
+            "fixture_key": "",
+            "subject_key": "joao_pedro"
           }
         ],
         "source_urls": [
+          "https://sports.yahoo.com/soccer/articles/joao-pedro-magic-downs-coventry-163642490.html",
           "https://www.caughtoffside.com/2026/12/27/unai-emery-confirms-major-january-exit-request-at-aston-villa",
-          "https://www.football.london/chelsea-fc/news/joao-pedro-dilemma-xabi-alonso-35090891"
+          "https://www.football.london/chelsea-fc/news/joao-pedro-dilemma-xabi-alonso-35090891",
+          "https://www.independent.co.uk/sport/football/coventry-chelsea-result-joao-pedro-hat-trick-highlights-b3108855.html"
         ],
         "publisher_domains": [
           "caughtoffside.com",
-          "football.london"
+          "football.london",
+          "independent.co.uk",
+          "sports.yahoo.com"
         ],
         "source_feeds": [
           "CaughtOffside",
-          "Football London Chelsea"
+          "Football London Chelsea",
+          "The Independent Football",
+          "Yahoo Sports"
         ],
-        "publisher_count": 2,
-        "observation_count": 2,
+        "publisher_count": 4,
+        "observation_count": 4,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
       "last_processed_at": "2026-12-26T16:33:49.633416+00:00",
@@ -393767,7 +393804,7 @@
       "event_id": "87efdca705b38b6df5ce2c2f",
       "title": "“He wants to go” – Chelsea on red alert for January transfer after major manager announcement",
       "first_seen_at": "2026-12-26T18:46:19.632943+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
       "last_published_at": "2026-12-26T18:33:50+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -394289,8 +394326,8 @@
       "title": "",
       "status": "source_cursor",
       "first_seen_at": "2026-12-26T19:22:35.379365+00:00",
-      "last_seen_at": "2026-12-27T16:33:02.027048+00:00",
-      "last_poll_at": "2026-12-27T16:33:02.027048+00:00",
+      "last_seen_at": "2026-12-27T16:58:04.815969+00:00",
+      "last_poll_at": "2026-12-27T16:58:04.815969+00:00",
       "since_id": "2137215763404685539",
       "reads_day": "2026-12-27",
       "reads_today": 2,
@@ -394554,7 +394591,7 @@
       "event_id": "24ac5f768583547efa571636",
       "title": "Fans set to be disappointed by Chelsea’s January transfer plans according to Athletic piece",
       "first_seen_at": "2026-12-26T20:16:17.642534+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
       "last_published_at": "2026-12-26T20:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -396014,7 +396051,7 @@
       "event_id": "e4301162db6148de8f4187fb",
       "title": "Xabi Alonso makes honest Frank Lampard claim and shares Chelsea top-four prediction",
       "first_seen_at": "2026-12-26T22:46:07.625667+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
       "last_published_at": "2026-12-26T22:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -396083,7 +396120,7 @@
       "event_id": "cf18facdd259e28e40cea1ac",
       "title": "Emmanuel Emegha injury latest: Xabi Alonso reveals new timeline for Chelsea striker return",
       "first_seen_at": "2026-12-26T22:46:07.625667+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
       "last_published_at": "2026-12-27T09:58:41+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -396152,7 +396189,7 @@
       "event_id": "a82ff08e2eaeff291c71df79",
       "title": "Chelsea: Xabi Alonso reveals latest on Wesley Fofana’s future in triple transfer update",
       "first_seen_at": "2026-12-26T22:46:07.625667+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
       "last_published_at": "2026-12-27T09:58:24+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -396216,7 +396253,7 @@
       "event_id": "a6180cf08f82d89a6660dec8",
       "title": "Chelsea's 'good energy' plan! Xabi Alonso has his players smiling after gifting them Christmas Day off - and he declares Malo Gusto is not for sale",
       "first_seen_at": "2026-12-26T22:46:07.625667+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
       "last_published_at": "2026-12-26T22:30:49+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -396471,7 +396508,7 @@
       "event_id": "0629763772996882e31d9147",
       "title": "Alonso updates on Lacroix and Emegha fitness ahead of Coventry | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-26T22:48:04.439918+00:00",
-      "last_seen_at": "2026-12-27T16:33:03.885444+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-26T22:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -396592,7 +396629,7 @@
       "event_id": "d4ed612dfc3c6bf9fda98ccd",
       "title": "Alonso reveals latest on Fofana future in new Chelsea transfer update",
       "first_seen_at": "2026-12-26T23:13:17.370569+00:00",
-      "last_seen_at": "2026-12-27T16:33:03.885444+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-27T01:58:24+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -397906,7 +397943,7 @@
       "event_id": "1d5542b067ac2112af1ac025",
       "title": "Frank Lampard opens up on Chelsea reunion and his 'love' for Coventry City",
       "first_seen_at": "2026-12-27T05:23:17.668404+00:00",
-      "last_seen_at": "2026-12-27T15:43:26.519994+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-26T21:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -398026,7 +398063,7 @@
       "event_id": "b25e6b9dda33d93616fc6d2b",
       "title": "Transfer: PSG join Arsenal, Chelsea for Yildiz's signature",
       "first_seen_at": "2026-12-27T05:58:37.581846+00:00",
-      "last_seen_at": "2026-12-27T16:33:03.885444+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-26T21:32:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -398206,7 +398243,7 @@
       "event_id": "95fc200efec4000e8652ca58",
       "title": "Chelsea guaranteed to be without seven players for Coventry City as squad decided",
       "first_seen_at": "2026-12-27T06:21:07.367049+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
       "last_published_at": "2026-12-27T06:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -398275,7 +398312,7 @@
       "event_id": "f28f821c934b782467629e29",
       "title": "How to watch Coventry vs Chelsea: TV channel and live stream for Premier League today",
       "first_seen_at": "2026-12-27T06:21:07.367049+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
       "last_published_at": "2026-12-27T06:00:10+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -398399,7 +398436,7 @@
       "event_id": "c410ac5bb5c51aa34f9d91e5",
       "title": "Chelsea guaranteed to be without seven players for Coventry City as squad decided",
       "first_seen_at": "2026-12-27T06:23:10.586078+00:00",
-      "last_seen_at": "2026-12-27T16:33:03.885444+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-26T22:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -398587,7 +398624,7 @@
       "event_id": "b91de544cb3366efe1cc5b88",
       "title": "Alonso excited to come up against Blues legend Lampard once more | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-27T06:23:10.586078+00:00",
-      "last_seen_at": "2026-12-27T16:33:03.885444+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-27T06:02:54+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -398656,7 +398693,7 @@
       "event_id": "bc8e8d58de53b30cb06c51d8",
       "title": "Caicedo on fighting for consistency and learning from Alonso | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-27T06:23:10.586078+00:00",
-      "last_seen_at": "2026-12-27T16:33:03.885444+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-27T08:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -398966,7 +399003,7 @@
       "event_id": "47fb568f2ea4db160db2c856",
       "title": "Coventry City vs. Chelsea, Premier League: Preview, team news, how to watch",
       "first_seen_at": "2026-12-27T06:40:35.331341+00:00",
-      "last_seen_at": "2026-12-27T16:33:03.885444+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-27T06:29:36+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -399086,7 +399123,7 @@
       "event_id": "5aa845a34d13dbed597c6a6d",
       "title": "Coventry vs Chelsea | Premier League predictions, preview and free bets",
       "first_seen_at": "2026-12-27T07:06:18.864730+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
       "last_published_at": "2026-12-27T07:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -399588,7 +399625,7 @@
       "event_id": "7cbe8c3e304a0f8427d45ce0",
       "title": "Premier League GW17 predictions, including Chelsea, Man Utd, and Arsenal",
       "first_seen_at": "2026-12-27T07:58:09.767594+00:00",
-      "last_seen_at": "2026-12-27T09:16:45.806799+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-26T23:00:29+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -399613,7 +399650,7 @@
             "url": "https://www.msn.com/en-au/news/other/premier-league-gw17-predictions-including-chelsea-man-utd-and-arsenal/ar-AA2koJUl",
             "publisher_domain": "msn.com",
             "publisher_name_hint": "msn.com",
-            "source_feed": "Bing News discovery: Chelsea Premier League",
+            "source_feed": "Bing News discovery: Chelsea fixtures results",
             "published": "2026-12-26T23:00:29+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
@@ -399630,7 +399667,7 @@
           "msn.com"
         ],
         "source_feeds": [
-          "Bing News discovery: Chelsea Premier League"
+          "Bing News discovery: Chelsea fixtures results"
         ],
         "publisher_count": 1,
         "observation_count": 1,
@@ -399652,7 +399689,7 @@
       "event_id": "052df9c7a0e74c3bb718146a",
       "title": "“Multiple sources” give superb news on Chelsea striker after injury",
       "first_seen_at": "2026-12-27T08:21:19.574948+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
       "last_published_at": "2026-12-27T08:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -399772,7 +399809,7 @@
       "event_id": "47c9d8a4cc59592df04a8707",
       "title": "Frank Lampard makes honest Xabi Alonso admission ahead of Coventry vs Chelsea and reveals private text to Blues boss",
       "first_seen_at": "2026-12-27T08:21:19.574948+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
       "last_published_at": "2026-12-27T08:19:30+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -400161,7 +400198,7 @@
       "event_id": "9354d06cd4f1eaa62a7e07cd",
       "title": "Transfer news LIVE: Arsenal in £84m Nusa talks; Man Utd triple deal; Chelsea, Liverpool latest",
       "first_seen_at": "2026-12-27T08:46:13.009455+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
       "last_published_at": "2026-12-27T14:20:19+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -400221,7 +400258,7 @@
       "event_id": "25910aa620c6993bbac5cf3c",
       "title": "Xabi Alonso set to keep Chelsea duo Malo Gusto and Mike Penders despite exit links",
       "first_seen_at": "2026-12-27T08:46:13.009455+00:00",
-      "last_seen_at": "2026-12-27T16:33:03.885444+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-27T08:25:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -400409,7 +400446,7 @@
       "event_id": "871723cd9bfec133e5e6ceab",
       "title": "'Multiple sources' give superb news on Chelsea striker after injury",
       "first_seen_at": "2026-12-27T08:48:02.349255+00:00",
-      "last_seen_at": "2026-12-27T15:43:26.519994+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-27T00:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -400469,7 +400506,7 @@
       "event_id": "1cf064d19c71a5ef2f7cd169",
       "title": "Chelsea have already signed a more exciting talent than Estevao",
       "first_seen_at": "2026-12-27T08:48:02.349255+00:00",
-      "last_seen_at": "2026-12-27T15:43:26.519994+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-27T00:11:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -400722,7 +400759,7 @@
       "event_id": "64b2423fba97a9d0e3cc725e",
       "title": "Coventry vs Chelsea: Get 3/1 on Chelsea to win, Palmer 1+ shot on target & Rushworth 3+ saves",
       "first_seen_at": "2026-12-27T09:11:00.994366+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
       "last_published_at": "2026-12-27T09:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -401035,7 +401072,7 @@
       "event_id": "e63576f9bdecf3e6e477f6cc",
       "title": "Can Coventry City boss Frank Lampard give Chelsea the blues?",
       "first_seen_at": "2026-12-27T09:13:14.282083+00:00",
-      "last_seen_at": "2026-12-27T15:43:26.519994+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-27T01:01:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -401485,7 +401522,7 @@
       "event_id": "2572c63ab05017300e19e9d8",
       "title": "Will Arsenal, Liverpool or Chelsea sign Alex Scott in January? Romano reveals all",
       "first_seen_at": "2026-12-27T09:41:07.520416+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
       "last_published_at": "2026-12-27T09:37:24+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -401549,7 +401586,7 @@
       "event_id": "d2934a7ac9ee0dc1c844bd07",
       "title": "Where to watch Coventry vs. Chelsea live stream, TV channel, start time for Premier League match",
       "first_seen_at": "2026-12-27T09:42:51.250608+00:00",
-      "last_seen_at": "2026-12-27T15:43:26.519994+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-27T01:01:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -401669,7 +401706,7 @@
       "event_id": "18ba4fa9797638ef5414285b",
       "title": "Chelsea fans’ preferred lineup against Coventry City: Maxence Lacroix and João Pedro back!",
       "first_seen_at": "2026-12-27T09:42:51.250608+00:00",
-      "last_seen_at": "2026-12-27T16:08:32.234534+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-27T09:07:23+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -402117,7 +402154,7 @@
       "event_id": "73c4ce992e011f975c86e5d9",
       "title": "Wieke Kaptein: 'We want to inspire women and girls to have big dreams' | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-27T10:07:51.312502+00:00",
-      "last_seen_at": "2026-12-27T16:33:03.885444+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-27T10:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -402846,7 +402883,7 @@
       "event_id": "243708026fc6e91c3708c60c",
       "title": "Chelsea reach final decision on selling Malo Gusto to Man Utd in January",
       "first_seen_at": "2026-12-27T10:58:29.267362+00:00",
-      "last_seen_at": "2026-12-27T16:08:32.234534+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-27T01:34:13+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -402906,7 +402943,7 @@
       "event_id": "cd686ed767e82a44f841ab63",
       "title": "Frank Lampard backs under-pressure Xabi Alonso as Coventry City prepare to host Chelsea",
       "first_seen_at": "2026-12-27T10:58:29.267362+00:00",
-      "last_seen_at": "2026-12-27T15:43:26.519994+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-27T02:09:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -403104,7 +403141,7 @@
       "event_id": "07963eac98e77c963b459108",
       "title": "Watch Coventry City vs Chelsea: FREE streams and TV channels",
       "first_seen_at": "2026-12-27T11:21:02.323008+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
       "last_published_at": "2026-12-27T11:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -403841,7 +403878,7 @@
       "event_id": "b0cfb8dff4e7d7e4631aac8f",
       "title": "How to watch Coventry City vs Chelsea live: Stream, TV, team news, prediction",
       "first_seen_at": "2026-12-27T11:48:26.131411+00:00",
-      "last_seen_at": "2026-12-27T16:33:03.885444+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-26T22:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -404081,7 +404118,7 @@
       "event_id": "e011e2c4b88fbb45f6dfa80f",
       "title": "Chelsea have already signed a more exciting talent than Estevao",
       "first_seen_at": "2026-12-27T12:02:46.545424+00:00",
-      "last_seen_at": "2026-12-27T15:43:26.519994+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-27T00:11:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -404265,7 +404302,7 @@
       "event_id": "3f5ab4c1a98e912c350b0e0a",
       "title": "Can you name Chelsea’s top 30 goalscorers of all-time?",
       "first_seen_at": "2026-12-27T12:26:13.480820+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
       "last_published_at": "2026-12-27T12:02:39+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -404660,7 +404697,7 @@
       "event_id": "81ec4a9eca3af8be1c5404b4",
       "title": "Xabi Alonso confirms Malo Gusto will stay but offers no January assurances over £70m Chelsea defender",
       "first_seen_at": "2026-12-27T12:28:12.108146+00:00",
-      "last_seen_at": "2026-12-27T16:33:03.885444+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-27T04:23:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -404720,7 +404757,7 @@
       "event_id": "d7ed184acf3fc36340e32049",
       "title": "Joao Pedro hat-trick guides Chelsea to win at Coventry",
       "first_seen_at": "2026-12-27T12:51:11.557767+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
       "last_published_at": "2026-12-27T16:00:00+00:00",
       "last_observation_count": 3,
       "publisher_domains": [
@@ -404891,7 +404928,7 @@
       "event_id": "2b098722ecf77282a95c7ed8",
       "title": "Chelsea reach final verdict on selling Malo Gusto to Liverpool, Man Utd in January",
       "first_seen_at": "2026-12-27T12:51:11.557767+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
       "last_published_at": "2026-12-27T12:29:51+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -405026,7 +405063,7 @@
       "event_id": "a798e842f972a0cf28d3a18c",
       "title": "Coventry City vs Chelsea LIVE: Joao Pedro back with a bang as Cole Palmer also impresses",
       "first_seen_at": "2026-12-27T12:51:11.557767+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
       "last_published_at": "2026-12-27T15:18:18+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -405517,9 +405554,9 @@
     },
     "e9f31c31adaf5ebbccd753cf": {
       "event_id": "e9f31c31adaf5ebbccd753cf",
-      "title": "Coventry City vs Chelsea LIVE: Premier League updates, score and commentary",
+      "title": "Alejandro Garnacho’s ‘Clear’ Stance on Aston Villa Future Puts Chelsea in Tough Position",
       "first_seen_at": "2026-12-27T12:52:38.596854+00:00",
-      "last_seen_at": "2026-12-27T15:17:57.603031+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-27T04:40:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -405529,31 +405566,16 @@
       "status": "observed_not_processed",
       "candidate_snapshot": {
         "event_id": "e9f31c31adaf5ebbccd753cf",
-        "title": "Coventry City vs Chelsea LIVE: Premier League updates, score and commentary",
+        "title": "Alejandro Garnacho’s ‘Clear’ Stance on Aston Villa Future Puts Chelsea in Tough Position",
         "story_type": "match_report",
         "team_scope": "mens_first_team_or_club",
         "published": "2026-12-27T04:40:00+00:00",
         "best_summary": "Aston Villa manager Unai Emery has revealed on-loan winger Alejandro Garnacho “wants to leave” the club this January. Garnacho has played seven times for Villa ...",
-        "representative_title": "Coventry City vs Chelsea LIVE: Premier League updates, score and commentary",
-        "representative_url": "https://www.espn.com/soccer/story/_/id/50890419/coventry-city-chelsea-live-premier-league-updates",
-        "representative_publisher": "espn.com",
-        "representative_publisher_type": "established_domain",
+        "representative_title": "Alejandro Garnacho’s ‘Clear’ Stance on Aston Villa Future Puts Chelsea in Tough Position",
+        "representative_url": "https://www.msn.com/en-us/news/other/alejandro-garnacho-s-clear-stance-on-aston-villa-future-puts-chelsea-in-tough-position/ar-AA2kpkC6",
+        "representative_publisher": "msn.com",
+        "representative_publisher_type": "other_direct_domain",
         "source_observations": [
-          {
-            "title": "Coventry City vs Chelsea LIVE: Premier League updates, score and commentary",
-            "summary": "Chelsea visit Coventry City with a win in mind as they look to bounce back from their defeat to Aston Villa at home, and you can follow it right here on ESPN.",
-            "url": "https://www.espn.com/soccer/story/_/id/50890419/coventry-city-chelsea-live-premier-league-updates",
-            "publisher_domain": "espn.com",
-            "publisher_name_hint": "espn.com",
-            "source_feed": "Bing News discovery: Chelsea Premier League",
-            "published": "2026-12-27T06:45:00+00:00",
-            "publisher_type": "established_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "match_report",
-            "opponent_key": "aston_villa",
-            "fixture_key": "",
-            "subject_key": ""
-          },
           {
             "title": "Alejandro Garnacho’s ‘Clear’ Stance on Aston Villa Future Puts Chelsea in Tough Position",
             "summary": "Aston Villa manager Unai Emery has revealed on-loan winger Alejandro Garnacho “wants to leave” the club this January. Garnacho has played seven times for Villa ...",
@@ -405571,19 +405593,17 @@
           }
         ],
         "source_urls": [
-          "https://www.espn.com/soccer/story/_/id/50890419/coventry-city-chelsea-live-premier-league-updates",
           "https://www.msn.com/en-us/news/other/alejandro-garnacho-s-clear-stance-on-aston-villa-future-puts-chelsea-in-tough-position/ar-AA2kpkC6"
         ],
         "publisher_domains": [
-          "espn.com",
           "msn.com"
         ],
         "source_feeds": [
           "Bing News discovery: Chelsea Premier League"
         ],
-        "publisher_count": 2,
-        "observation_count": 2,
-        "corroboration_status": "multiple_publishers_observed_independence_not_proven"
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
       },
       "last_processed_at": null,
       "last_editorial_outcome": null,
@@ -405777,7 +405797,7 @@
       "event_id": "526fb9c64ed9571899fc2127",
       "title": "Chelsea tipped to make shock Bruno Fernandes transfer if Man Utd are relegated and squad falls apart",
       "first_seen_at": "2026-12-27T13:16:07.179970+00:00",
-      "last_seen_at": "2026-12-27T16:33:03.885444+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-27T12:55:03+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -405846,7 +405866,7 @@
       "event_id": "f84328c4e9a40be326e8c75b",
       "title": "Why Roma star Koné is not a transfer priority for Chelsea in January",
       "first_seen_at": "2026-12-27T13:16:07.179970+00:00",
-      "last_seen_at": "2026-12-27T16:33:03.885444+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-27T12:58:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -405906,7 +405926,7 @@
       "event_id": "ac65c9f7ac91be73c6c3a2fa",
       "title": "Why Roma star Koné is not a transfer priority for Chelsea in January",
       "first_seen_at": "2026-12-27T13:16:07.179970+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
       "last_published_at": "2026-12-27T12:58:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -405966,7 +405986,7 @@
       "event_id": "2f1d434fc9a756ca8d73c12b",
       "title": "Chelsea quiz: Name the starting XI from Frank Lampard’s debut, 2001",
       "first_seen_at": "2026-12-27T13:16:07.179970+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
       "last_published_at": "2026-12-27T13:04:07+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -406026,7 +406046,7 @@
       "event_id": "4b98204935c45883ed06d835",
       "title": "Coventry v Chelsea: Confirmed team news and line-ups as Lampard faces former side",
       "first_seen_at": "2026-12-27T13:16:07.179970+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
       "last_published_at": "2026-12-27T13:05:22+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -406206,7 +406226,7 @@
       "event_id": "0e2c0b455ea3b66c518229cd",
       "title": "Lazio Pondering Loan Move for Underused Chelsea Midfielder",
       "first_seen_at": "2026-12-27T13:17:44.020045+00:00",
-      "last_seen_at": "2026-12-27T15:43:26.519994+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-27T02:39:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -406266,7 +406286,7 @@
       "event_id": "e60bac725bcc6d5fd6377555",
       "title": "Blake Monroe Mocks Chelsea Green's Injury With Hilarious Social Media Post",
       "first_seen_at": "2026-12-27T13:17:44.020045+00:00",
-      "last_seen_at": "2026-12-27T15:43:26.519994+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-27T04:06:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -406324,9 +406344,9 @@
     },
     "cf9ad95612f4df8bc5fb4654": {
       "event_id": "cf9ad95612f4df8bc5fb4654",
-      "title": "Chelsea reach final verdict on selling Malo Gusto to Liverpool, Man Utd in January",
+      "title": "Xabi Alonso confirms Chelsea star will not be sold in the January window amid Manchester United interest - Reports",
       "first_seen_at": "2026-12-27T13:17:44.020045+00:00",
-      "last_seen_at": "2026-12-27T13:17:44.020045+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-27T04:15:00+00:00",
       "last_observation_count": 3,
       "publisher_domains": [
@@ -406336,31 +406356,16 @@
       "status": "observed_not_processed",
       "candidate_snapshot": {
         "event_id": "cf9ad95612f4df8bc5fb4654",
-        "title": "Chelsea reach final verdict on selling Malo Gusto to Liverpool, Man Utd in January",
+        "title": "Xabi Alonso confirms Chelsea star will not be sold in the January window amid Manchester United interest - Reports",
         "story_type": "transfer_rumour",
         "team_scope": "mens_first_team_or_club",
         "published": "2026-12-27T04:15:00+00:00",
-        "best_summary": "And Fabrizio Romano recently claimed that a big January offer is likely to persuade Chelsea to part with the Liverpool and Man Utd target in the winter market. Romano said on the YouTube channel: “For ...",
-        "representative_title": "Chelsea reach final verdict on selling Malo Gusto to Liverpool, Man Utd in January",
-        "representative_url": "https://www.football365.com/news/chelsea-malo-gusto-final-verdict-liverpool-man-utd-january",
-        "representative_publisher": "football365.com",
-        "representative_publisher_type": "established_domain",
+        "best_summary": "Chelsea manager Xabi Alonso has ruled out selling Manchester United target Malo Gusto in the winter transfer window.",
+        "representative_title": "Xabi Alonso confirms Chelsea star will not be sold in the January window amid Manchester United interest - Reports",
+        "representative_url": "https://www.sportskeeda.com/football/news-xabi-alonso-confirms-chelsea-star-will-sold-january-window-amid-manchester-united-interest-reports",
+        "representative_publisher": "sportskeeda.com",
+        "representative_publisher_type": "other_direct_domain",
         "source_observations": [
-          {
-            "title": "Chelsea reach final verdict on selling Malo Gusto to Liverpool, Man Utd in January",
-            "summary": "And Fabrizio Romano recently claimed that a big January offer is likely to persuade Chelsea to part with the Liverpool and Man Utd target in the winter market. Romano said on the YouTube channel: “For ...",
-            "url": "https://www.football365.com/news/chelsea-malo-gusto-final-verdict-liverpool-man-utd-january",
-            "publisher_domain": "football365.com",
-            "publisher_name_hint": "football365.com",
-            "source_feed": "Bing News discovery: Malo Gusto Chelsea",
-            "published": "2026-12-27T04:29:00+00:00",
-            "publisher_type": "established_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "transfer_rumour",
-            "opponent_key": "",
-            "fixture_key": "",
-            "subject_key": "malo_gusto"
-          },
           {
             "title": "Xabi Alonso confirms Chelsea star will not be sold in the January window amid Manchester United interest - Reports",
             "summary": "Chelsea manager Xabi Alonso has ruled out selling Manchester United target Malo Gusto in the winter transfer window.",
@@ -406375,38 +406380,20 @@
             "opponent_key": "",
             "fixture_key": "",
             "subject_key": "malo_gusto"
-          },
-          {
-            "title": "Xabi Alonso confirms Chelsea star will not be sold in the January window amid Manchester United interest - Reports",
-            "summary": "Chelsea manager Xabi Alonso has ruled out selling Manchester United target Malo Gusto in the winter transfer window.",
-            "url": "https://www.sportskeeda.com/football/news-xabi-alonso-confirms-chelsea-star-will-sold-january-window-amid-manchester-united-interest-reports",
-            "publisher_domain": "sportskeeda.com",
-            "publisher_name_hint": "sportskeeda.com",
-            "source_feed": "Bing News discovery: Malo Gusto Chelsea",
-            "published": "2026-12-27T04:15:00+00:00",
-            "publisher_type": "other_direct_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "transfer_rumour",
-            "opponent_key": "",
-            "fixture_key": "",
-            "subject_key": "malo_gusto"
           }
         ],
         "source_urls": [
-          "https://www.football365.com/news/chelsea-malo-gusto-final-verdict-liverpool-man-utd-january",
           "https://www.sportskeeda.com/football/news-xabi-alonso-confirms-chelsea-star-will-sold-january-window-amid-manchester-united-interest-reports"
         ],
         "publisher_domains": [
-          "football365.com",
           "sportskeeda.com"
         ],
         "source_feeds": [
-          "Bing News discovery: Malo Gusto Chelsea",
           "Publisher search: sportskeeda.com"
         ],
-        "publisher_count": 2,
-        "observation_count": 3,
-        "corroboration_status": "multiple_publishers_observed_independence_not_proven"
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
       },
       "last_processed_at": null,
       "last_editorial_outcome": null,
@@ -406420,7 +406407,7 @@
       "event_id": "d90875ce7931a189b61825b8",
       "title": "Coventry City vs Chelsea live: Premier League updates, score and commentary",
       "first_seen_at": "2026-12-27T13:17:44.020045+00:00",
-      "last_seen_at": "2026-12-27T16:33:03.885444+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-27T07:38:11+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -406660,7 +406647,7 @@
       "event_id": "4f14010e0924cff992595ca7",
       "title": "Coventry City vs. Chelsea, Premier League: Lineups & Game Thread",
       "first_seen_at": "2026-12-27T13:17:44.020045+00:00",
-      "last_seen_at": "2026-12-27T16:33:03.885444+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-27T12:50:59+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -406780,7 +406767,7 @@
       "event_id": "3a24166e1e1179a09deb735c",
       "title": "Chelsea lead Coventry in early Premier League kick off",
       "first_seen_at": "2026-12-27T13:41:04.883920+00:00",
-      "last_seen_at": "2026-12-27T16:33:03.885444+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-27T13:31:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -406805,7 +406792,7 @@
             "url": "https://sports.yahoo.com/soccer/articles/chelsea-coventry-kick-off-early-133100076.html",
             "publisher_domain": "sports.yahoo.com",
             "publisher_name_hint": "sports.yahoo.com",
-            "source_feed": "Bing News discovery: \"Chelsea FC\" latest",
+            "source_feed": "Bing News discovery: Chelsea Premier League",
             "published": "2026-12-27T05:32:00+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
@@ -406822,7 +406809,7 @@
           "sports.yahoo.com"
         ],
         "source_feeds": [
-          "Bing News discovery: \"Chelsea FC\" latest"
+          "Bing News discovery: Chelsea Premier League"
         ],
         "publisher_count": 1,
         "observation_count": 1,
@@ -406840,7 +406827,7 @@
       "event_id": "64db13a49040defba7e411cd",
       "title": "Chelsea tipped to sign Arsenal star after Mikel Arteta transfer decision",
       "first_seen_at": "2026-12-27T13:41:04.883920+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
       "last_published_at": "2026-12-27T13:35:01+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -406900,7 +406887,7 @@
       "event_id": "e4749a9fd43d20ff406dfd8e",
       "title": "Team News: Chelsea’s key attacking star returns, with yet another defensive change too",
       "first_seen_at": "2026-12-27T13:41:04.883920+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
       "last_published_at": "2026-12-27T13:40:29+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -407382,7 +407369,7 @@
       "event_id": "0aef96d79509d21013630050",
       "title": "Why isn’t Reece James playing for Chelsea against Coventry City in the Premier League?",
       "first_seen_at": "2026-12-27T13:43:03.060069+00:00",
-      "last_seen_at": "2026-12-27T16:33:03.885444+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-27T05:08:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -407407,21 +407394,6 @@
             "url": "https://en.as.com/soccer/why-isnt-reece-james-playing-for-chelsea-against-coventry-city-in-the-premier-league-f202612-n",
             "publisher_domain": "en.as.com",
             "publisher_name_hint": "en.as.com",
-            "source_feed": "Publisher search: en.as.com",
-            "published": "2026-12-27T05:08:00+00:00",
-            "publisher_type": "other_direct_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "match_report",
-            "opponent_key": "",
-            "fixture_key": "",
-            "subject_key": "reece_james"
-          },
-          {
-            "title": "Why isn’t Reece James playing for Chelsea against Coventry City in the Premier League?",
-            "summary": "Xabi Alonso must make do without his captain again as the Blues visit Frank Lampard during the hectic festive schedule.",
-            "url": "https://en.as.com/soccer/why-isnt-reece-james-playing-for-chelsea-against-coventry-city-in-the-premier-league-f202612-n",
-            "publisher_domain": "en.as.com",
-            "publisher_name_hint": "en.as.com",
             "source_feed": "Bing News discovery: Reece James Chelsea",
             "published": "2026-12-27T05:08:00+00:00",
             "publisher_type": "other_direct_domain",
@@ -407439,11 +407411,10 @@
           "en.as.com"
         ],
         "source_feeds": [
-          "Bing News discovery: Reece James Chelsea",
-          "Publisher search: en.as.com"
+          "Bing News discovery: Reece James Chelsea"
         ],
         "publisher_count": 1,
-        "observation_count": 2,
+        "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
       "last_processed_at": null,
@@ -407458,7 +407429,7 @@
       "event_id": "8de6f16dd443ad6f4f17bfdf",
       "title": "\"Can't defend him anymore\" - Chelsea fans slam Xabi Alonso for starting two players vs Coventry City",
       "first_seen_at": "2026-12-27T13:43:03.060069+00:00",
-      "last_seen_at": "2026-12-27T15:43:26.519994+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-27T05:22:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -407578,7 +407549,7 @@
       "event_id": "22d7e1ee5ce3133a44fbe291",
       "title": "Xabi Alonso on how Blues will benefit from Joao Pedro's return | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-27T13:43:03.060069+00:00",
-      "last_seen_at": "2026-12-27T16:33:03.885444+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-27T13:28:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -407639,7 +407610,7 @@
       "event_id": "791b27505a2490fab8e439bc",
       "title": "Team News: Chelsea’s key attacking star returns, with yet another defensive change too",
       "first_seen_at": "2026-12-27T14:00:16.677163+00:00",
-      "last_seen_at": "2026-12-27T16:33:03.885444+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-27T13:40:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -407699,7 +407670,7 @@
       "event_id": "5b1e7df8d079c544ea550efc",
       "title": "Tip of the Day: Hearts, Chelsea and Arsenal feature in Sunday’s football treble",
       "first_seen_at": "2026-12-27T14:00:16.677163+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
       "last_published_at": "2026-12-27T13:48:17+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -407759,7 +407730,7 @@
       "event_id": "b73b5b9da37cac60621ea87e",
       "title": "Returning defender gives thoughts on how Chelsea struggled without him",
       "first_seen_at": "2026-12-27T14:00:16.677163+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
       "last_published_at": "2026-12-27T13:55:03+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -408059,11 +408030,13 @@
       "event_id": "2ffcc05b6dce06c6d091f79a",
       "title": "Chelsea star Joao Pedro forced off injured moments after hat-trick and declaring ‘I’m back’ on first start in two months",
       "first_seen_at": "2026-12-27T14:02:09.782791+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
       "last_published_at": "2026-12-27T15:30:33+00:00",
-      "last_observation_count": 5,
+      "last_observation_count": 9,
       "publisher_domains": [
         "football.london",
+        "independent.co.uk",
+        "sports.yahoo.com",
         "standard.co.uk",
         "thesun.co.uk",
         "tribuna.com"
@@ -408097,14 +408070,59 @@
             "subject_key": "joao_pedro"
           },
           {
-            "title": "Chelsea get huge injury scare as Joao Pedro forced off after sealing hat-trick",
-            "summary": "Brazilian seemed in pain after lashing home third goal of the afternoon",
-            "url": "https://www.standard.co.uk/sport/football/chelsea-get-huge-injury-scare-as-joao-pedro-forced-off-after-sealing-hattrick-b1310341.html",
-            "publisher_domain": "standard.co.uk",
+            "title": "Joao Pedro injury update given by Chelsea boss Xabi Alonso after another setback",
+            "summary": "Joao Pedro was forced off the pitch an hour into Chelsea's 3-1 win over Coventry City on Sunday, with Xabi Alonso providing an update at full-time",
+            "url": "https://www.football.london/chelsea-fc/news/joao-pedro-injury-chelsea-coventry-35109739",
+            "publisher_domain": "football.london",
             "publisher_name_hint": null,
-            "source_feed": "Evening Standard Sport",
-            "published": "2026-12-27T15:42:51+00:00",
+            "source_feed": "Football London Chelsea",
+            "published": "2026-12-27T16:35:07+00:00",
             "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "injury_update",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "joao_pedro"
+          },
+          {
+            "title": "Every word Xabi Alonso said on Joao Pedro injury, Chelsea win and Fofana needing to apologise",
+            "summary": "The full transcript from Xabi Alonso's post-match press conference after Chelsea's win over Coventry City",
+            "url": "https://www.football.london/chelsea-fc/news/every-word-xabi-alonso-said-35108888",
+            "publisher_domain": "football.london",
+            "publisher_name_hint": null,
+            "source_feed": "Football London Chelsea",
+            "published": "2026-12-27T16:38:51+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "injury_update",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "joao_pedro"
+          },
+          {
+            "title": "Xabi Alonso reveals new Joao Pedro injury issue after Chelsea hat-trick",
+            "summary": "Pedro netted three goals against Coventry City in his first start for the Blues in more than two months",
+            "url": "https://www.independent.co.uk/sport/football/joao-pedro-injury-update-chelsea-xabi-alonso-coventry-b3108861.html",
+            "publisher_domain": "independent.co.uk",
+            "publisher_name_hint": null,
+            "source_feed": "The Independent Football",
+            "published": "2026-12-27T16:45:59+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "injury_update",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "joao_pedro"
+          },
+          {
+            "title": "Alonso hails ‘special’ Joao Pedro – and gives update on Chelsea forward’s injury concern",
+            "summary": "Chelsea boss Xabi Alonso hailed Joao Pedro as one of the best strikers in the world after his hat-trick in the 3-1 win over Coventry City.Joao Pedro marked his return to the starting line-up in style ...",
+            "url": "https://sports.yahoo.com/soccer/articles/alonso-hails-special-joao-pedro-163100329.html",
+            "publisher_domain": "sports.yahoo.com",
+            "publisher_name_hint": "Hayters TV",
+            "source_feed": "Yahoo Sports",
+            "published": "2026-12-27T16:31:00+00:00",
+            "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "injury_update",
             "opponent_key": "",
@@ -408119,6 +408137,21 @@
             "publisher_name_hint": null,
             "source_feed": "Evening Standard Sport",
             "published": "2026-12-27T15:59:41+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "injury_update",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "joao_pedro"
+          },
+          {
+            "title": "Xabi Alonso issues Joao Pedro injury update as Chelsea star forced off after Coventry hat-trick",
+            "summary": "Brazilian was in clear pain after lashing home third goal of the afternoon",
+            "url": "https://www.standard.co.uk/sport/football/joao-pedro-alonso-update-chelsea-fc-injury-latest-b1310341.html",
+            "publisher_domain": "standard.co.uk",
+            "publisher_name_hint": null,
+            "source_feed": "Evening Standard Sport",
+            "published": "2026-12-27T16:34:09+00:00",
             "publisher_type": "established_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "injury_update",
@@ -408158,24 +408191,32 @@
           }
         ],
         "source_urls": [
+          "https://sports.yahoo.com/soccer/articles/alonso-hails-special-joao-pedro-163100329.html",
+          "https://www.football.london/chelsea-fc/news/every-word-xabi-alonso-said-35108888",
+          "https://www.football.london/chelsea-fc/news/joao-pedro-injury-chelsea-coventry-35109739",
           "https://www.football.london/chelsea-fc/news/joao-pedro-injury-coventry-city-35109542",
-          "https://www.standard.co.uk/sport/football/chelsea-get-huge-injury-scare-as-joao-pedro-forced-off-after-sealing-hattrick-b1310341.html",
+          "https://www.independent.co.uk/sport/football/joao-pedro-injury-update-chelsea-xabi-alonso-coventry-b3108861.html",
           "https://www.standard.co.uk/sport/football/coventry-chelsea-fc-result-joao-pedro-hat-trick-b1310345.html",
+          "https://www.standard.co.uk/sport/football/joao-pedro-alonso-update-chelsea-fc-injury-latest-b1310341.html",
           "https://www.thesun.co.uk/sport/41526686/coventry-chelsea-match-report-joao-pedro-hat-trick",
           "https://www.thesun.co.uk/sport/41526864/chelsea-joao-pedro-injured-coventry-latest-updates"
         ],
         "publisher_domains": [
           "football.london",
+          "independent.co.uk",
+          "sports.yahoo.com",
           "standard.co.uk",
           "thesun.co.uk"
         ],
         "source_feeds": [
           "Evening Standard Sport",
           "Football London Chelsea",
-          "The Sun Football"
+          "The Independent Football",
+          "The Sun Football",
+          "Yahoo Sports"
         ],
-        "publisher_count": 3,
-        "observation_count": 5,
+        "publisher_count": 5,
+        "observation_count": 9,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
       "last_processed_at": "2026-12-27T16:09:18.648444+00:00",
@@ -408206,7 +408247,7 @@
       "event_id": "e7b1fb66574d4552ee13e69f",
       "title": "Transfer news LIVE: Arsenal in £84m Nusa talks; Man Utd triple deal; Chelsea, Liverpool latest",
       "first_seen_at": "2026-12-27T14:02:09.782791+00:00",
-      "last_seen_at": "2026-12-27T16:33:03.885444+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-27T08:07:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -408386,7 +408427,7 @@
       "event_id": "76ca9999508d7fbefaee68a7",
       "title": "Coventry vs Chelsea hit by technical fault as Sky Sports forced to apologise for series of issues",
       "first_seen_at": "2026-12-27T14:26:16.084578+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
       "last_published_at": "2026-12-27T14:09:13+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -408455,7 +408496,7 @@
       "event_id": "b0ba86f6546ea27f765a6fc2",
       "title": "Joao Pedro opens scoring after Chelsea carve through Coventry defence",
       "first_seen_at": "2026-12-27T14:26:16.084578+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
       "last_published_at": "2026-12-27T14:12:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -408488,21 +408529,6 @@
             "opponent_key": "",
             "fixture_key": "",
             "subject_key": "joao_pedro"
-          },
-          {
-            "title": "Joao Pedro opens scoring after Chelsea carve through Coventry defence",
-            "summary": "Joao Pedro scores early on to silence the home crowd and give Chelsea a 1-0 lead.",
-            "url": "https://www.skysports.com/watch/video/13627843/goal-j-pedro-7-coventry-0-1-chelsea",
-            "publisher_domain": "skysports.com",
-            "publisher_name_hint": null,
-            "source_feed": "Sky Sports Football",
-            "published": "2026-12-27T14:12:00+00:00",
-            "publisher_type": "established_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "general_news",
-            "opponent_key": "",
-            "fixture_key": "",
-            "subject_key": "joao_pedro"
           }
         ],
         "source_urls": [
@@ -408512,11 +408538,10 @@
           "skysports.com"
         ],
         "source_feeds": [
-          "Sky Sports",
-          "Sky Sports Football"
+          "Sky Sports"
         ],
         "publisher_count": 1,
-        "observation_count": 2,
+        "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
       "last_processed_at": null,
@@ -408531,7 +408556,7 @@
       "event_id": "169ed1cadfbeab7cb7cf4eb5",
       "title": "WATCH: Joao Pedro fires Chelsea ahead against Coventry after brilliant Malo Gusto assist",
       "first_seen_at": "2026-12-27T14:26:16.084578+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-27T14:21:08+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -408543,8 +408568,8 @@
         "title": "WATCH: Joao Pedro fires Chelsea ahead against Coventry after brilliant Malo Gusto assist",
         "story_type": "match_report",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-27T14:21:08+00:00",
-        "best_summary": "Watch the opening goal between Coventry and Chelsea in the Premier League.",
+        "published": "2026-12-27T06:20:00+00:00",
+        "best_summary": "Joao Pedro has fired Chelsea into an early 1-0 lead against Coventry City in their Premier League clash. The Brazilian striker broke the deadlock in the seventh minute as the Blues capitalised on ...",
         "representative_title": "WATCH: Joao Pedro fires Chelsea ahead against Coventry after brilliant Malo Gusto assist",
         "representative_url": "https://www.101greatgoals.com/news/watch-joao-pedro-fires-chelsea-ahead-coventry",
         "representative_publisher": "101greatgoals.com",
@@ -408552,12 +408577,12 @@
         "source_observations": [
           {
             "title": "WATCH: Joao Pedro fires Chelsea ahead against Coventry after brilliant Malo Gusto assist",
-            "summary": "Watch the opening goal between Coventry and Chelsea in the Premier League.",
+            "summary": "Joao Pedro has fired Chelsea into an early 1-0 lead against Coventry City in their Premier League clash. The Brazilian striker broke the deadlock in the seventh minute as the Blues capitalised on ...",
             "url": "https://www.101greatgoals.com/news/watch-joao-pedro-fires-chelsea-ahead-coventry",
             "publisher_domain": "101greatgoals.com",
-            "publisher_name_hint": null,
-            "source_feed": "101 Great Goals",
-            "published": "2026-12-27T14:21:08+00:00",
+            "publisher_name_hint": "101greatgoals.com",
+            "source_feed": "Bing News discovery: Malo Gusto Chelsea",
+            "published": "2026-12-27T06:20:00+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "match_report",
@@ -408573,7 +408598,7 @@
           "101greatgoals.com"
         ],
         "source_feeds": [
-          "101 Great Goals"
+          "Bing News discovery: Malo Gusto Chelsea"
         ],
         "publisher_count": 1,
         "observation_count": 1,
@@ -408591,7 +408616,7 @@
       "event_id": "f0feab6beb6efd9eccd62d37",
       "title": "Chelsea tipped to sign Arsenal star after Arteta transfer decision",
       "first_seen_at": "2026-12-27T14:28:14.647977+00:00",
-      "last_seen_at": "2026-12-27T16:33:03.885444+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-27T05:35:01+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -408955,7 +408980,7 @@
       "event_id": "c32e64582996ac404bb35f53",
       "title": "Chelsea legend’s daughter sends Instagram wild as she flaunts incredible figure in bikini while poolside",
       "first_seen_at": "2026-12-27T14:51:17.649017+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
       "last_published_at": "2026-12-27T14:32:34+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -409024,7 +409049,7 @@
       "event_id": "42c70784966be25dca2ea28d",
       "title": "Roy Keane blasts Chelsea’s ‘schoolboy errors’ and picks out inconsistency that is ‘real bad reflection on the group’",
       "first_seen_at": "2026-12-27T14:51:17.649017+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
       "last_published_at": "2026-12-27T14:42:23+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -409084,7 +409109,7 @@
       "event_id": "bd02a8cb03413244d912ef68",
       "title": "(Video): Joao Pedro puts Chelsea ahead with calm finish after sweeping move",
       "first_seen_at": "2026-12-27T14:51:17.649017+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
       "last_published_at": "2026-12-27T14:50:20+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -409324,7 +409349,7 @@
       "event_id": "af728365c19e7af67b848ef5",
       "title": "Chelsea reach final verdict on selling Malo Gusto to Liverpool, Man Utd in January",
       "first_seen_at": "2026-12-27T14:53:09.258641+00:00",
-      "last_seen_at": "2026-12-27T16:33:03.885444+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-27T04:29:51+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -409444,7 +409469,7 @@
       "event_id": "f5f1e2ab13a3ec4cfdc9a7e6",
       "title": "(Video): What Joao Pedro did in goal celebration shows something about Chelsea’s squad",
       "first_seen_at": "2026-12-27T15:16:13.022142+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
       "last_published_at": "2026-12-27T15:09:28+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -409924,7 +409949,7 @@
       "event_id": "944ab692c9fe9c550a51ecde",
       "title": "Xabi Alonso rules out January transfers for two Chelsea stars",
       "first_seen_at": "2026-12-27T15:41:11.079582+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
       "last_published_at": "2026-12-27T15:16:49+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -409984,7 +410009,7 @@
       "event_id": "1bf1d839b35bd07285925eb3",
       "title": "Joao Pedro and Palmer combine for Chelsea's second",
       "first_seen_at": "2026-12-27T15:41:11.079582+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
       "last_published_at": "2026-12-27T15:21:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -410017,21 +410042,6 @@
             "opponent_key": "",
             "fixture_key": "",
             "subject_key": "cole_palmer"
-          },
-          {
-            "title": "Joao Pedro and Palmer combine for Chelsea's second",
-            "summary": "Joao Pedro gets on the end of a flowing Chelsea move orchestrated by Cole Palmer to score his second at Coventry.",
-            "url": "https://www.skysports.com/watch/video/13627863/goal-j-pedro-56-coventry-0-2-chelsea",
-            "publisher_domain": "skysports.com",
-            "publisher_name_hint": null,
-            "source_feed": "Sky Sports Football",
-            "published": "2026-12-27T15:21:00+00:00",
-            "publisher_type": "established_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "match_report",
-            "opponent_key": "",
-            "fixture_key": "",
-            "subject_key": "cole_palmer"
           }
         ],
         "source_urls": [
@@ -410041,11 +410051,10 @@
           "skysports.com"
         ],
         "source_feeds": [
-          "Sky Sports",
-          "Sky Sports Football"
+          "Sky Sports"
         ],
         "publisher_count": 1,
-        "observation_count": 2,
+        "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
       "last_processed_at": null,
@@ -410180,7 +410189,7 @@
       "event_id": "8d367ecbd69e5295b0af79c4",
       "title": "Chelsea vs. Coventry City Lineups & Confirmed Team News for Premier League Match",
       "first_seen_at": "2026-12-27T15:43:26.519994+00:00",
-      "last_seen_at": "2026-12-27T16:33:03.885444+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-27T04:31:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -410300,7 +410309,7 @@
       "event_id": "607a42df715ec0676c1da7cc",
       "title": "Returning defender gives thoughts on how Chelsea struggled without him",
       "first_seen_at": "2026-12-27T15:43:26.519994+00:00",
-      "last_seen_at": "2026-12-27T15:43:26.519994+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-27T05:55:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -410420,7 +410429,7 @@
       "event_id": "01698acac13a66e6c64ff16c",
       "title": "Made In Chelsea star Maeva D'Ascanio diagnosed with thyroid cancer",
       "first_seen_at": "2026-12-27T15:43:26.519994+00:00",
-      "last_seen_at": "2026-12-27T15:43:26.519994+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-27T07:06:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -410786,7 +410795,7 @@
       "event_id": "3b4b2e0a2f25a60114372750",
       "title": "Chelsea player ratings vs Coventry as Joao Pedro dazzles, Cole Palmer shines but 3/10 poor",
       "first_seen_at": "2026-12-27T16:06:16.022850+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
       "last_published_at": "2026-12-27T15:54:40+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -410846,7 +410855,7 @@
       "event_id": "31bfc6cbb6b018b4b6011ae8",
       "title": "Coventry 1 Joao Pedro 3: Breaking down the Chelsea star’s imperious hat-trick",
       "first_seen_at": "2026-12-27T16:06:16.022850+00:00",
-      "last_seen_at": "2026-12-27T16:33:03.885444+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-27T08:10:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -411026,7 +411035,7 @@
       "event_id": "edb9e63508c568e142cced69",
       "title": "Coventry 1-3 Chelsea: Joao Pedro hat-trick on return inspires Blues to big away win",
       "first_seen_at": "2026-12-27T16:06:16.022850+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
       "last_published_at": "2026-12-27T16:03:19+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -411086,7 +411095,7 @@
       "event_id": "dc7f315e1048a0546f9c396f",
       "title": "Chelsea boo their new favourite enemy – and he responds with a mistake",
       "first_seen_at": "2026-12-27T16:06:16.022850+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
       "last_published_at": "2026-12-27T16:03:50+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -411474,7 +411483,7 @@
       "event_id": "fca24b11f5887917cf021ea4",
       "title": "Bad Taste: Xabi Alonso rules out January exit for Malo Gusto",
       "first_seen_at": "2026-12-27T16:08:32.234534+00:00",
-      "last_seen_at": "2026-12-27T16:33:03.885444+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-27T07:26:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -411594,7 +411603,7 @@
       "event_id": "e292c41b0ac83237fefefe21",
       "title": "Joao Pedro outstanding, 4/10 stinks, duo get 8/10: Chelsea player ratings vs Coventry",
       "first_seen_at": "2026-12-27T16:31:08.894136+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
       "last_published_at": "2026-12-27T15:58:13+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -411654,7 +411663,7 @@
       "event_id": "49db197797e349af33dfd89a",
       "title": "Gustavo Hamer shines, 2/10 horrible, quintet get 4/10: Coventry City player ratings vs Chelsea",
       "first_seen_at": "2026-12-27T16:31:08.894136+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
       "last_published_at": "2026-12-27T15:58:50+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -411714,7 +411723,7 @@
       "event_id": "d42239e05a67a1b3420a3f5d",
       "title": "Chelsea get approval to sign Bruno Fernandes if Man Utd relegated",
       "first_seen_at": "2026-12-27T16:31:08.894136+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
       "last_published_at": "2026-12-27T15:58:52+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -411774,7 +411783,7 @@
       "event_id": "0481e77e5fca3937fe652683",
       "title": "Chelsea player ratings vs Coventry: 9/10 striker magnificent on return as 7/10 star shows improvement",
       "first_seen_at": "2026-12-27T16:31:08.894136+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
       "last_published_at": "2026-12-27T15:59:48+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -412014,7 +412023,7 @@
       "event_id": "4c01ff1d66ce2b6de3c178d6",
       "title": "Chelsea Player Ratings vs. Coventry: Pedro Celebrates Return in Style",
       "first_seen_at": "2026-12-27T16:31:08.894136+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
       "last_published_at": "2026-12-27T16:12:04+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -412074,7 +412083,7 @@
       "event_id": "8a49bb56c560118f64daf5a5",
       "title": "Joao Pedro is (briefly?) back but Cole Palmer might be too to give iffy Chelsea new hope",
       "first_seen_at": "2026-12-27T16:31:08.894136+00:00",
-      "last_seen_at": "2026-12-27T16:33:03.885444+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-27T08:15:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -412194,8 +412203,8 @@
       "event_id": "dc248c6cb9256178162edf91",
       "title": "Chelsea's hopes of Champions League football rest solely on Joao Pedro, writes KIERAN GILL - and the moment that made it clear Wesley Fofana's time is up",
       "first_seen_at": "2026-12-27T16:31:08.894136+00:00",
-      "last_seen_at": "2026-12-27T16:31:08.894136+00:00",
-      "last_published_at": "2026-12-27T16:27:35+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
+      "last_published_at": "2026-12-27T16:46:38+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
         "dailymail.com"
@@ -412206,8 +412215,8 @@
         "title": "Chelsea's hopes of Champions League football rest solely on Joao Pedro, writes KIERAN GILL - and the moment that made it clear Wesley Fofana's time is up",
         "story_type": "match_report",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-27T16:27:35+00:00",
-        "best_summary": "KIERAN GILL: Chelsea can only pray it is precautionary. They need him if they are to get back to where they believe they belong - in the Champions League.",
+        "published": "2026-12-27T16:46:38+00:00",
+        "best_summary": "COVENTRY CITY 1-3 CHELSEA - KIERAN GILL: The Blues need the striker if they are to get back to where they believe they belong - in the Champions League.",
         "representative_title": "Chelsea's hopes of Champions League football rest solely on Joao Pedro, writes KIERAN GILL - and the moment that made it clear Wesley Fofana's time is up",
         "representative_url": "https://www.dailymail.com/sport/football/article-16388991/chelsea-joao-pedro-champions-league-fofana.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
         "representative_publisher": "dailymail.com",
@@ -412215,12 +412224,12 @@
         "source_observations": [
           {
             "title": "Chelsea's hopes of Champions League football rest solely on Joao Pedro, writes KIERAN GILL - and the moment that made it clear Wesley Fofana's time is up",
-            "summary": "KIERAN GILL: Chelsea can only pray it is precautionary. They need him if they are to get back to where they believe they belong - in the Champions League.",
+            "summary": "COVENTRY CITY 1-3 CHELSEA - KIERAN GILL: The Blues need the striker if they are to get back to where they believe they belong - in the Champions League.",
             "url": "https://www.dailymail.com/sport/football/article-16388991/chelsea-joao-pedro-champions-league-fofana.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
             "publisher_domain": "dailymail.com",
             "publisher_name_hint": null,
             "source_feed": "Daily Mail Football",
-            "published": "2026-12-27T16:27:35+00:00",
+            "published": "2026-12-27T16:46:38+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "match_report",
@@ -412230,12 +412239,12 @@
           },
           {
             "title": "Chelsea's hopes of Champions League football rest solely on Joao Pedro, writes KIERAN GILL - and the moment that made it clear Wesley Fofana's time is up",
-            "summary": "KIERAN GILL: Chelsea can only pray it is precautionary. They need him if they are to get back to where they believe they belong - in the Champions League.",
+            "summary": "COVENTRY CITY 1-3 CHELSEA - KIERAN GILL: The Blues need the striker if they are to get back to where they believe they belong - in the Champions League.",
             "url": "https://www.dailymail.com/sport/football/article-16388991/chelsea-joao-pedro-champions-league-fofana.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
             "publisher_domain": "dailymail.com",
             "publisher_name_hint": null,
             "source_feed": "Daily Mail Football",
-            "published": "2026-12-27T16:27:35+00:00",
+            "published": "2026-12-27T16:46:38+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "match_report",
@@ -412573,7 +412582,7 @@
       "event_id": "ffaa036f96ffb8eb37bc69b8",
       "title": "Chelsea XI vs Coventry: Starting lineup and confirmed team news today",
       "first_seen_at": "2026-12-27T16:33:03.885444+00:00",
-      "last_seen_at": "2026-12-27T16:33:03.885444+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-27T04:41:16+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -412631,52 +412640,38 @@
     },
     "190d4b2ea1a4a959cbb1e2aa": {
       "event_id": "190d4b2ea1a4a959cbb1e2aa",
-      "title": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
+      "title": "João Pedro injury: Chelsea star exits after hat trick vs. Coventry",
       "first_seen_at": "2026-12-27T16:33:03.885444+00:00",
-      "last_seen_at": "2026-12-27T16:33:03.885444+00:00",
-      "last_published_at": "2026-12-27T06:00:00+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
+      "last_published_at": "2026-12-27T16:39:14+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
         "msn.com",
+        "sports.yahoo.com",
         "theguardian.com"
       ],
       "status": "observed_not_processed",
       "candidate_snapshot": {
         "event_id": "190d4b2ea1a4a959cbb1e2aa",
-        "title": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
+        "title": "João Pedro injury: Chelsea star exits after hat trick vs. Coventry",
         "story_type": "injury_update",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-27T06:00:00+00:00",
-        "best_summary": "Chelsea striker João Pedro returned to the side and scored a hat trick against Frank Lampard's Coventry City, but then went off injured. Join ESPN for live updates.",
-        "representative_title": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
-        "representative_url": "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report",
-        "representative_publisher": "theguardian.com",
-        "representative_publisher_type": "established_domain",
+        "published": "2026-12-27T16:39:14+00:00",
+        "best_summary": "João Pedro scored a hat trick in his first Chelsea start since October but exited with an apparent knee injury against Coventry City.",
+        "representative_title": "João Pedro injury: Chelsea star exits after hat trick vs. Coventry",
+        "representative_url": "https://sports.yahoo.com/soccer/articles/jo-o-pedro-injury-chelsea-163914640.html",
+        "representative_publisher": "sports.yahoo.com",
+        "representative_publisher_type": "other_direct_domain",
         "source_observations": [
           {
-            "title": "Premier League live updates: João Pedro hits hat trick, leaves injured, in Chelsea win",
-            "summary": "Chelsea striker João Pedro returned to the side and scored a hat trick against Frank Lampard's Coventry City, but then went off injured. Join ESPN for live updates.",
-            "url": "https://www.msn.com/en-us/news/other/premier-league-live-updates-jo%C3%A3o-pedro-hits-hat-trick-leaves-injured-in-chelsea-win/ar-AA2kpmlA",
-            "publisher_domain": "msn.com",
-            "publisher_name_hint": "msn.com",
-            "source_feed": "Bing News discovery: Chelsea Premier League",
-            "published": "2026-12-27T07:41:55+00:00",
+            "title": "João Pedro injury: Chelsea star exits after hat trick vs. Coventry",
+            "summary": "João Pedro scored a hat trick in his first Chelsea start since October but exited with an apparent knee injury against Coventry City.",
+            "url": "https://sports.yahoo.com/soccer/articles/jo-o-pedro-injury-chelsea-163914640.html",
+            "publisher_domain": "sports.yahoo.com",
+            "publisher_name_hint": "USA TODAY Sports",
+            "source_feed": "Yahoo Sports",
+            "published": "2026-12-27T16:39:14+00:00",
             "publisher_type": "other_direct_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "injury_update",
-            "opponent_key": "",
-            "fixture_key": "",
-            "subject_key": "joão_pedro"
-          },
-          {
-            "title": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
-            "summary": "Chelsea’s João Pedro scored a hat-trick but was taken off injured in a 3-1 win at Coventry that piled more pressure on Frank Lampard ...",
-            "url": "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report",
-            "publisher_domain": "theguardian.com",
-            "publisher_name_hint": "theguardian.com",
-            "source_feed": "Bing News discovery: Chelsea injury team news",
-            "published": "2026-12-27T06:00:00+00:00",
-            "publisher_type": "established_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "injury_update",
             "opponent_key": "",
@@ -412685,20 +412680,17 @@
           }
         ],
         "source_urls": [
-          "https://www.msn.com/en-us/news/other/premier-league-live-updates-jo%C3%A3o-pedro-hits-hat-trick-leaves-injured-in-chelsea-win/ar-AA2kpmlA",
-          "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report"
+          "https://sports.yahoo.com/soccer/articles/jo-o-pedro-injury-chelsea-163914640.html"
         ],
         "publisher_domains": [
-          "msn.com",
-          "theguardian.com"
+          "sports.yahoo.com"
         ],
         "source_feeds": [
-          "Bing News discovery: Chelsea Premier League",
-          "Bing News discovery: Chelsea injury team news"
+          "Yahoo Sports"
         ],
-        "publisher_count": 2,
-        "observation_count": 2,
-        "corroboration_status": "multiple_publishers_observed_independence_not_proven"
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
       },
       "last_processed_at": null,
       "last_editorial_outcome": null,
@@ -412712,8 +412704,8 @@
       "event_id": "314b411dedb2ecd4508eafce",
       "title": "Coventry City vs Chelsea; Premier League",
       "first_seen_at": "2026-12-27T16:33:03.885444+00:00",
-      "last_seen_at": "2026-12-27T16:33:03.885444+00:00",
-      "last_published_at": "2026-12-27T06:00:00+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
+      "last_published_at": "2026-12-27T08:44:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
         "skysports.com"
@@ -412724,7 +412716,7 @@
         "title": "Coventry City vs Chelsea; Premier League",
         "story_type": "match_report",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-27T06:00:00+00:00",
+        "published": "2026-12-27T08:44:00+00:00",
         "best_summary": "Match report and free highlights as Chelsea won 3-1 at Coventry City as a result of Joao Pedro’s hat-trick on his return; the Brazilian was forced off shortly after third goal, with Ephram Mason-Clark ...",
         "representative_title": "Coventry City vs Chelsea; Premier League",
         "representative_url": "https://www.skysports.com/football/coventry-city-vs-chelsea/report/559605",
@@ -412738,7 +412730,7 @@
             "publisher_domain": "skysports.com",
             "publisher_name_hint": "skysports.com",
             "source_feed": "Bing News discovery: Chelsea Premier League",
-            "published": "2026-12-27T06:00:00+00:00",
+            "published": "2026-12-27T08:44:00+00:00",
             "publisher_type": "established_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "match_report",
@@ -413012,7 +413004,7 @@
       "event_id": "ad54e601f07abb43ec361073",
       "title": "Watch: João Pedro scores twice in six minutes to finish Chelsea hat trick",
       "first_seen_at": "2026-12-27T16:33:03.885444+00:00",
-      "last_seen_at": "2026-12-27T16:33:03.885444+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-27T07:59:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -413037,7 +413029,7 @@
             "url": "https://www.yardbarker.com/soccer/articles/watch_joo_pedro_scores_twice_in_six_minutes_to_finish_chelsea_hat_trick/s1_17668_44765314",
             "publisher_domain": "yardbarker.com",
             "publisher_name_hint": "yardbarker.com",
-            "source_feed": "Bing News discovery: Malo Gusto Chelsea",
+            "source_feed": "Publisher search: yardbarker.com",
             "published": "2026-12-27T07:59:00+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
@@ -413054,7 +413046,7 @@
           "yardbarker.com"
         ],
         "source_feeds": [
-          "Bing News discovery: Malo Gusto Chelsea"
+          "Publisher search: yardbarker.com"
         ],
         "publisher_count": 1,
         "observation_count": 1,
@@ -413132,10 +413124,11 @@
       "event_id": "2bb9df10f8147d89e247b3c5",
       "title": "Chelsea ratings: Joao Pedro and Cole Palmer sizzle as star parntership revived but woeful Wes Fofana can’t escape heat",
       "first_seen_at": "2026-12-27T16:33:03.885444+00:00",
-      "last_seen_at": "2026-12-27T16:33:03.885444+00:00",
-      "last_published_at": "2026-12-27T08:00:00+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
+      "last_published_at": "2026-12-27T16:01:26+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
+        "thesun.co.uk",
         "thesun.ie"
       ],
       "status": "observed_not_processed",
@@ -413144,22 +413137,22 @@
         "title": "Chelsea ratings: Joao Pedro and Cole Palmer sizzle as star parntership revived but woeful Wes Fofana can’t escape heat",
         "story_type": "injury_update",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-27T08:00:00+00:00",
-        "best_summary": "CPR’ stole the show at the CBS Arena, with Coventry left stunned by a Joao Pedro hat-trick who declared “I’m back” before going off injured. Pedro’s early ...",
+        "published": "2026-12-27T16:01:26+00:00",
+        "best_summary": "'CPR' stole the show at the CBS Arena, with Coventry left stunned by a Joao Pedro hat-trick who declared \"I'm back\" before going off injured. Pedro's early finish from close range set the tone early on, with Chelsea relatively comfortable from there on despite not creating much. Coventry almost got on back early on in...",
         "representative_title": "Chelsea ratings: Joao Pedro and Cole Palmer sizzle as star parntership revived but woeful Wes Fofana can’t escape heat",
-        "representative_url": "https://www.thesun.ie/sport/18122685/chelsea-ratings-coventry-joao-pedro-hat-trick-wesley-fofana",
-        "representative_publisher": "thesun.ie",
-        "representative_publisher_type": "other_direct_domain",
+        "representative_url": "https://www.thesun.co.uk/sport/41526069/chelsea-ratings-coventry-joao-pedro-hat-trick-wesley-fofana",
+        "representative_publisher": "thesun.co.uk",
+        "representative_publisher_type": "established_domain",
         "source_observations": [
           {
             "title": "Chelsea ratings: Joao Pedro and Cole Palmer sizzle as star parntership revived but woeful Wes Fofana can’t escape heat",
-            "summary": "CPR’ stole the show at the CBS Arena, with Coventry left stunned by a Joao Pedro hat-trick who declared “I’m back” before going off injured. Pedro’s early ...",
-            "url": "https://www.thesun.ie/sport/18122685/chelsea-ratings-coventry-joao-pedro-hat-trick-wesley-fofana",
-            "publisher_domain": "thesun.ie",
-            "publisher_name_hint": "thesun.ie",
-            "source_feed": "Publisher search: thesun.ie",
-            "published": "2026-12-27T08:00:00+00:00",
-            "publisher_type": "other_direct_domain",
+            "summary": "'CPR' stole the show at the CBS Arena, with Coventry left stunned by a Joao Pedro hat-trick who declared \"I'm back\" before going off injured. Pedro's early finish from close range set the tone early on, with Chelsea relatively comfortable from there on despite not creating much. Coventry almost got on back early on in...",
+            "url": "https://www.thesun.co.uk/sport/41526069/chelsea-ratings-coventry-joao-pedro-hat-trick-wesley-fofana",
+            "publisher_domain": "thesun.co.uk",
+            "publisher_name_hint": null,
+            "source_feed": "The Sun Football",
+            "published": "2026-12-27T16:01:26+00:00",
+            "publisher_type": "established_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "injury_update",
             "opponent_key": "",
@@ -413168,13 +413161,13 @@
           }
         ],
         "source_urls": [
-          "https://www.thesun.ie/sport/18122685/chelsea-ratings-coventry-joao-pedro-hat-trick-wesley-fofana"
+          "https://www.thesun.co.uk/sport/41526069/chelsea-ratings-coventry-joao-pedro-hat-trick-wesley-fofana"
         ],
         "publisher_domains": [
-          "thesun.ie"
+          "thesun.co.uk"
         ],
         "source_feeds": [
-          "Publisher search: thesun.ie"
+          "The Sun Football"
         ],
         "publisher_count": 1,
         "observation_count": 1,
@@ -413448,7 +413441,7 @@
       "event_id": "42d1ac806a4baada29871da0",
       "title": "Coventry City 1-3 Chelsea, Premier League: Post-match reaction, ratings",
       "first_seen_at": "2026-12-27T16:33:03.885444+00:00",
-      "last_seen_at": "2026-12-27T16:33:03.885444+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-27T15:55:33+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -413508,7 +413501,7 @@
       "event_id": "d8038ea3e3df64169e844173",
       "title": "Match report: Coventry City 1-3 Chelsea | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-27T16:33:03.885444+00:00",
-      "last_seen_at": "2026-12-27T16:33:03.885444+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
       "last_published_at": "2026-12-27T16:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -413631,6 +413624,1928 @@
         ],
         "source_feeds": [
           "The False 9"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "91bdf6c8510f8daa43e8d670": {
+      "event_id": "91bdf6c8510f8daa43e8d670",
+      "title": "Premier League live updates: Pedro hits hat trick for Chelsea, leaves injured",
+      "first_seen_at": "2026-12-27T16:56:22.344588+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
+      "last_published_at": "2026-12-27T15:31:05+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "espn.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "91bdf6c8510f8daa43e8d670",
+        "title": "Premier League live updates: Pedro hits hat trick for Chelsea, leaves injured",
+        "story_type": "injury_update",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-27T15:31:05+00:00",
+        "best_summary": "Mauricio Pochettino and Man United are aiming to get off the foot of the table vs. Nottingham Forest. Join ESPN for updates.",
+        "representative_title": "Premier League live updates: Pedro hits hat trick for Chelsea, leaves injured",
+        "representative_url": "https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal",
+        "representative_publisher": "espn.com",
+        "representative_publisher_type": "established_domain",
+        "source_observations": [
+          {
+            "title": "Premier League live updates: Pedro hits hat trick for Chelsea, leaves injured",
+            "summary": "Mauricio Pochettino and Man United are aiming to get off the foot of the table vs. Nottingham Forest. Join ESPN for updates.",
+            "url": "https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal",
+            "publisher_domain": "espn.com",
+            "publisher_name_hint": null,
+            "source_feed": "ESPN Soccer",
+            "published": "2026-12-27T15:31:05+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "injury_update",
+            "opponent_key": "arsenal",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal"
+        ],
+        "publisher_domains": [
+          "espn.com"
+        ],
+        "source_feeds": [
+          "ESPN Soccer"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "69966c393c236cacc8dfa2d0": {
+      "event_id": "69966c393c236cacc8dfa2d0",
+      "title": "João Pedro nets sublime hat-trick on return to sink Coventry",
+      "first_seen_at": "2026-12-27T16:56:22.344588+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
+      "last_published_at": "2026-12-27T16:08:49+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "espn.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "69966c393c236cacc8dfa2d0",
+        "title": "João Pedro nets sublime hat-trick on return to sink Coventry",
+        "story_type": "team_news",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-27T16:08:49+00:00",
+        "best_summary": "João Pedro marked his return to Chelsea's starting line-up with a hat-trick which helped the Blues to a much-needed 3-1 victory over Coventry.",
+        "representative_title": "João Pedro nets sublime hat-trick on return to sink Coventry",
+        "representative_url": "https://www.espn.com/soccer/report/_/gameId/401878736",
+        "representative_publisher": "espn.com",
+        "representative_publisher_type": "established_domain",
+        "source_observations": [
+          {
+            "title": "João Pedro nets sublime hat-trick on return to sink Coventry",
+            "summary": "João Pedro marked his return to Chelsea's starting line-up with a hat-trick which helped the Blues to a much-needed 3-1 victory over Coventry.",
+            "url": "https://www.espn.com/soccer/report/_/gameId/401878736",
+            "publisher_domain": "espn.com",
+            "publisher_name_hint": null,
+            "source_feed": "ESPN Soccer",
+            "published": "2026-12-27T16:08:49+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "team_news",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "joão_pedro"
+          }
+        ],
+        "source_urls": [
+          "https://www.espn.com/soccer/report/_/gameId/401878736"
+        ],
+        "publisher_domains": [
+          "espn.com"
+        ],
+        "source_feeds": [
+          "ESPN Soccer"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "d1db1c5d700dc7f090ad3163": {
+      "event_id": "d1db1c5d700dc7f090ad3163",
+      "title": "Joao Pedro scores hat-trick as Chelsea see off Coventry",
+      "first_seen_at": "2026-12-27T16:56:22.344588+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
+      "last_published_at": "2026-12-27T16:11:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "skysports.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "d1db1c5d700dc7f090ad3163",
+        "title": "Joao Pedro scores hat-trick as Chelsea see off Coventry",
+        "story_type": "match_report",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-27T16:11:00+00:00",
+        "best_summary": "Highlights from the Premier League match between Coventry and Chelsea.",
+        "representative_title": "Joao Pedro scores hat-trick as Chelsea see off Coventry",
+        "representative_url": "https://www.skysports.com/watch/video/13627883/coventry-1-3-chelsea-premier-league-highlights",
+        "representative_publisher": "skysports.com",
+        "representative_publisher_type": "established_domain",
+        "source_observations": [
+          {
+            "title": "Joao Pedro scores hat-trick as Chelsea see off Coventry",
+            "summary": "Highlights from the Premier League match between Coventry and Chelsea.",
+            "url": "https://www.skysports.com/watch/video/13627883/coventry-1-3-chelsea-premier-league-highlights",
+            "publisher_domain": "skysports.com",
+            "publisher_name_hint": null,
+            "source_feed": "Sky Sports Football",
+            "published": "2026-12-27T16:11:00+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "joao_pedro"
+          }
+        ],
+        "source_urls": [
+          "https://www.skysports.com/watch/video/13627883/coventry-1-3-chelsea-premier-league-highlights"
+        ],
+        "publisher_domains": [
+          "skysports.com"
+        ],
+        "source_feeds": [
+          "Sky Sports Football"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "bc987e6acc11bb4bdb3b2446": {
+      "event_id": "bc987e6acc11bb4bdb3b2446",
+      "title": "Ref Watch: VAR snub among four Farai Hallam blunders in Coventry vs Chelsea",
+      "first_seen_at": "2026-12-27T16:56:22.344588+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
+      "last_published_at": "2026-12-27T16:24:39+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "footballinsider247.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "bc987e6acc11bb4bdb3b2446",
+        "title": "Ref Watch: VAR snub among four Farai Hallam blunders in Coventry vs Chelsea",
+        "story_type": "match_report",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-27T16:24:39+00:00",
+        "best_summary": "",
+        "representative_title": "Ref Watch: VAR snub among four Farai Hallam blunders in Coventry vs Chelsea",
+        "representative_url": "https://www.footballinsider247.com/chelsea/ref-watch-var-snub-among-four-farai-hallam-blunders-in-coventry-vs-chelsea",
+        "representative_publisher": "footballinsider247.com",
+        "representative_publisher_type": "established_domain",
+        "source_observations": [
+          {
+            "title": "Ref Watch: VAR snub among four Farai Hallam blunders in Coventry vs Chelsea",
+            "summary": "",
+            "url": "https://www.footballinsider247.com/chelsea/ref-watch-var-snub-among-four-farai-hallam-blunders-in-coventry-vs-chelsea",
+            "publisher_domain": "footballinsider247.com",
+            "publisher_name_hint": null,
+            "source_feed": "Football Insider",
+            "published": "2026-12-27T16:24:39+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.footballinsider247.com/chelsea/ref-watch-var-snub-among-four-farai-hallam-blunders-in-coventry-vs-chelsea"
+        ],
+        "publisher_domains": [
+          "footballinsider247.com"
+        ],
+        "source_feeds": [
+          "Football Insider"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "a54b1a1ecd4ef4f7f4216e2f": {
+      "event_id": "a54b1a1ecd4ef4f7f4216e2f",
+      "title": "Joao Pedro hat-trick on Chelsea return shows value of true No 9",
+      "first_seen_at": "2026-12-27T16:56:22.344588+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
+      "last_published_at": "2026-12-27T16:34:31+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "sports.yahoo.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "a54b1a1ecd4ef4f7f4216e2f",
+        "title": "Joao Pedro hat-trick on Chelsea return shows value of true No 9",
+        "story_type": "confirmed_transfer",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-27T16:34:31+00:00",
+        "best_summary": "It took little time for João Pedro to illustrate why clubs are scouring the globe for No 9s in the January transfer market. The Brazil striker returned to Chelsea’s starting line-up and scored with his first shot on goal, then completed a hat-trick.",
+        "representative_title": "Joao Pedro hat-trick on Chelsea return shows value of true No 9",
+        "representative_url": "https://sports.yahoo.com/soccer/articles/joao-pedro-hat-trick-chelsea-163431918.html",
+        "representative_publisher": "sports.yahoo.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Joao Pedro hat-trick on Chelsea return shows value of true No 9",
+            "summary": "It took little time for João Pedro to illustrate why clubs are scouring the globe for No 9s in the January transfer market. The Brazil striker returned to Chelsea’s starting line-up and scored with his first shot on goal, then completed a hat-trick.",
+            "url": "https://sports.yahoo.com/soccer/articles/joao-pedro-hat-trick-chelsea-163431918.html",
+            "publisher_domain": "sports.yahoo.com",
+            "publisher_name_hint": "The Telegraph",
+            "source_feed": "Yahoo Sports",
+            "published": "2026-12-27T16:34:31+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "confirmed_transfer",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "joao_pedro"
+          }
+        ],
+        "source_urls": [
+          "https://sports.yahoo.com/soccer/articles/joao-pedro-hat-trick-chelsea-163431918.html"
+        ],
+        "publisher_domains": [
+          "sports.yahoo.com"
+        ],
+        "source_feeds": [
+          "Yahoo Sports"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "133c022e3bd750fc168366c0": {
+      "event_id": "133c022e3bd750fc168366c0",
+      "title": "Joao Pedro proves importance to Chelsea - but issues are highlighted ahead of pivotal run",
+      "first_seen_at": "2026-12-27T16:56:22.344588+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
+      "last_published_at": "2026-12-27T16:45:14+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "standard.co.uk"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "133c022e3bd750fc168366c0",
+        "title": "Joao Pedro proves importance to Chelsea - but issues are highlighted ahead of pivotal run",
+        "story_type": "match_preview",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-27T16:45:14+00:00",
+        "best_summary": "Joao Pedro enjoyed a perfect return to the Chelsea XI - scoring a hat-trick in victory over Coventry",
+        "representative_title": "Joao Pedro proves importance to Chelsea - but issues are highlighted ahead of pivotal run",
+        "representative_url": "https://www.standard.co.uk/sport/football/chelsea-fc-analysis-joao-pedro-b1310331.html",
+        "representative_publisher": "standard.co.uk",
+        "representative_publisher_type": "established_domain",
+        "source_observations": [
+          {
+            "title": "Joao Pedro proves importance to Chelsea - but issues are highlighted ahead of pivotal run",
+            "summary": "Joao Pedro enjoyed a perfect return to the Chelsea XI - scoring a hat-trick in victory over Coventry",
+            "url": "https://www.standard.co.uk/sport/football/chelsea-fc-analysis-joao-pedro-b1310331.html",
+            "publisher_domain": "standard.co.uk",
+            "publisher_name_hint": null,
+            "source_feed": "Evening Standard Sport",
+            "published": "2026-12-27T16:45:14+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_preview",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "joao_pedro"
+          }
+        ],
+        "source_urls": [
+          "https://www.standard.co.uk/sport/football/chelsea-fc-analysis-joao-pedro-b1310331.html"
+        ],
+        "publisher_domains": [
+          "standard.co.uk"
+        ],
+        "source_feeds": [
+          "Evening Standard Sport"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "abdb6fc52089d46a9e3b7687": {
+      "event_id": "abdb6fc52089d46a9e3b7687",
+      "title": "Frank Lampard post-match interview - Coventry v Chelsea",
+      "first_seen_at": "2026-12-27T16:56:22.344588+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
+      "last_published_at": "2026-12-27T16:45:54+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "bbc.co.uk"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "abdb6fc52089d46a9e3b7687",
+        "title": "Frank Lampard post-match interview - Coventry v Chelsea",
+        "story_type": "match_preview",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-27T16:45:54+00:00",
+        "best_summary": "Frank Lampard post match reaction to his side loss against Chelsea leaving the just above the relegation zone ahead of the new year.",
+        "representative_title": "Frank Lampard post-match interview - Coventry v Chelsea",
+        "representative_url": "https://www.bbc.co.uk/sport/football/videos/cr3wwp8v9nd0o?at_medium=RSS&at_campaign=rss",
+        "representative_publisher": "bbc.co.uk",
+        "representative_publisher_type": "established_domain",
+        "source_observations": [
+          {
+            "title": "Frank Lampard post-match interview - Coventry v Chelsea",
+            "summary": "Frank Lampard post match reaction to his side loss against Chelsea leaving the just above the relegation zone ahead of the new year.",
+            "url": "https://www.bbc.co.uk/sport/football/videos/cr3wwp8v9nd0o?at_medium=RSS&at_campaign=rss",
+            "publisher_domain": "bbc.co.uk",
+            "publisher_name_hint": null,
+            "source_feed": "BBC Sport Premier League",
+            "published": "2026-12-27T16:45:54+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_preview",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.bbc.co.uk/sport/football/videos/cr3wwp8v9nd0o?at_medium=RSS&at_campaign=rss"
+        ],
+        "publisher_domains": [
+          "bbc.co.uk"
+        ],
+        "source_feeds": [
+          "BBC Sport Premier League"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "3ff502bbd1a4d26200c2575b": {
+      "event_id": "3ff502bbd1a4d26200c2575b",
+      "title": "Xabi Alonso post-match interview - Coventry 1-3 Chelsea",
+      "first_seen_at": "2026-12-27T16:56:22.344588+00:00",
+      "last_seen_at": "2026-12-27T16:56:22.344588+00:00",
+      "last_published_at": "2026-12-27T16:45:56+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "bbc.co.uk"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "3ff502bbd1a4d26200c2575b",
+        "title": "Xabi Alonso post-match interview - Coventry 1-3 Chelsea",
+        "story_type": "match_reaction",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-27T16:45:56+00:00",
+        "best_summary": "Chelsea head coach Xabi Alonso reacts following his side's much needed win away at Coventry to close the gap on the top four.",
+        "representative_title": "Xabi Alonso post-match interview - Coventry 1-3 Chelsea",
+        "representative_url": "https://www.bbc.co.uk/sport/football/videos/cmqxxr95g9ggo?at_medium=RSS&at_campaign=rss",
+        "representative_publisher": "bbc.co.uk",
+        "representative_publisher_type": "established_domain",
+        "source_observations": [
+          {
+            "title": "Xabi Alonso post-match interview - Coventry 1-3 Chelsea",
+            "summary": "Chelsea head coach Xabi Alonso reacts following his side's much needed win away at Coventry to close the gap on the top four.",
+            "url": "https://www.bbc.co.uk/sport/football/videos/cmqxxr95g9ggo?at_medium=RSS&at_campaign=rss",
+            "publisher_domain": "bbc.co.uk",
+            "publisher_name_hint": null,
+            "source_feed": "BBC Sport Premier League",
+            "published": "2026-12-27T16:45:56+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_reaction",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.bbc.co.uk/sport/football/videos/cmqxxr95g9ggo?at_medium=RSS&at_campaign=rss"
+        ],
+        "publisher_domains": [
+          "bbc.co.uk"
+        ],
+        "source_feeds": [
+          "BBC Sport Premier League"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "f81f9c21e876ebc395e3be8e": {
+      "event_id": "f81f9c21e876ebc395e3be8e",
+      "title": "Xabi Alonso on Joao Pedro fitness after hat-trick heroics at Coventry | News | Official Site - Chelsea Football Club",
+      "first_seen_at": "2026-12-27T16:58:05.640109+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
+      "last_published_at": "2026-12-26T19:52:00+00:00",
+      "last_observation_count": 8,
+      "publisher_domains": [
+        "apnews.com",
+        "chelseafc.com",
+        "msn.com",
+        "newsday.com",
+        "punchng.com",
+        "sports.yahoo.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "f81f9c21e876ebc395e3be8e",
+        "title": "Xabi Alonso on Joao Pedro fitness after hat-trick heroics at Coventry | News | Official Site - Chelsea Football Club",
+        "story_type": "injury_update",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-26T19:52:00+00:00",
+        "best_summary": "Chelsea boss Xabi Alonso hailed Joao Pedro as one of the best strikers in the world after his hat-trick in the 3-1 win over Coventry City.Joao Pedro marked his return to the starting line-up in style ...",
+        "representative_title": "Xabi Alonso on Joao Pedro fitness after hat-trick heroics at Coventry | News | Official Site - Chelsea Football Club",
+        "representative_url": "https://www.chelseafc.com/en/news/article/xabi-alonso-on-joao-pedro-fitness-after-hat-trick-heroics-at-coventry",
+        "representative_publisher": "chelseafc.com",
+        "representative_publisher_type": "official_domain",
+        "source_observations": [
+          {
+            "title": "Joao Pedro scores a hat trick then goes off injured for Chelsea",
+            "summary": "Brazil striker Joao Pedro has come off injured in his first start in more than two months for Chelsea but only after scoring a hat trick against Coventry in the Premier League.",
+            "url": "https://apnews.com/article/joao-pedro-chelsea-injury-brazil-08f5821784edd07008266d044a47d0da",
+            "publisher_domain": "apnews.com",
+            "publisher_name_hint": "apnews.com",
+            "source_feed": "Publisher search: apnews.com",
+            "published": "2026-12-27T07:39:00+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "injury_update",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "joao_pedro"
+          },
+          {
+            "title": "Premier League: Joao Pedro goes from joy of hat trick to pain of injury in Chelsea’s win at Coventry",
+            "summary": "Joao Pedro has gone from joy to despair in his first start for Chelsea in more than two months. The Brazil striker scored a hat trick but then had to leave the field with a right-knee injury in the ...",
+            "url": "https://apnews.com/article/premier-league-man-united-arsenal-chelsea-pedro-627e215bb7c31467f5844855adc16bc2",
+            "publisher_domain": "apnews.com",
+            "publisher_name_hint": "apnews.com",
+            "source_feed": "Publisher search: apnews.com",
+            "published": "2026-12-27T08:02:00+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "injury_update",
+            "opponent_key": "arsenal",
+            "fixture_key": "",
+            "subject_key": "joao_pedro"
+          },
+          {
+            "title": "Xabi Alonso on Joao Pedro fitness after hat-trick heroics at Coventry | News | Official Site - Chelsea Football Club",
+            "summary": "Xabi Alonso on Joao Pedro fitness after hat-trick heroics at Coventry | News | Official Site Chelsea Football Club",
+            "url": "https://www.chelseafc.com/en/news/article/xabi-alonso-on-joao-pedro-fitness-after-hat-trick-heroics-at-coventry",
+            "publisher_domain": "chelseafc.com",
+            "publisher_name_hint": "Chelsea Football Club",
+            "source_feed": "Google News official-source discovery",
+            "published": "2026-12-27T16:50:00+00:00",
+            "publisher_type": "official_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "injury_update",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "joao_pedro",
+            "discovery_timestamp_source": "Google News RSS; discovery only"
+          },
+          {
+            "title": "Joao Pedro hat-trick inspires Chelsea's win over Coventry",
+            "summary": "Joao Pedro hit a hat-trick in his first start for Chelsea since October as the Brazilian's return from injury inspired a 3-1 win at Coventry on Sunday. Pedro took just seven minutes to announce his ...",
+            "url": "https://www.msn.com/en-us/news/other/joao-pedro-hat-trick-inspires-chelseas-win-over-coventry/ar-AA2kpZoR",
+            "publisher_domain": "msn.com",
+            "publisher_name_hint": "msn.com",
+            "source_feed": "Bing News discovery: Chelsea Champions League",
+            "published": "2026-12-27T08:00:28+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "injury_update",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "joao_pedro"
+          },
+          {
+            "title": "Alonso issues Joao Pedro injury update as Chelsea star forced off",
+            "summary": "Xabi Alonso issues Joao Pedro injury update as Chelsea star forced off after Coventry hat-trick - Brazilian was in clear pain after lashing home third goal of the afternoon ...",
+            "url": "https://www.msn.com/en-gb/news/other/chelsea-injury-scare-as-joao-pedro-forced-off-after-sealing-hat-trick/ar-AA2kqyu6",
+            "publisher_domain": "msn.com",
+            "publisher_name_hint": "msn.com",
+            "source_feed": "Bing News discovery: Chelsea injury team news",
+            "published": "2026-12-27T08:34:09+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "injury_update",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "joao_pedro"
+          },
+          {
+            "title": "Premier League: Joao Pedro goes from joy of hat trick to pain of injury in Chelsea's win at Coventry",
+            "summary": "Joao Pedro went from joy to despair in his first start for Chelsea in more than two months. The Brazil striker scored a hat trick but then had to leave the field with a right-knee injury in the 66th ...",
+            "url": "https://www.newsday.com/sports/soccer/premier-league-man-united-arsenal-chelsea-pedro-c99604",
+            "publisher_domain": "newsday.com",
+            "publisher_name_hint": "newsday.com",
+            "source_feed": "Bing News discovery: Chelsea Premier League",
+            "published": "2026-12-27T03:03:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "injury_update",
+            "opponent_key": "arsenal",
+            "fixture_key": "",
+            "subject_key": "joao_pedro"
+          },
+          {
+            "title": "EPL: Alonso hails Joao Pedro as one of world’s best strikers",
+            "summary": "Xabi Alonso calls Joao Pedro one of the world's top strikers after his hat-trick on return from injury inspired Chelsea's 3-1 EPL win over Coventry.",
+            "url": "https://punchng.com/epl-alonso-hails-joao-pedro-as-one-of-worlds-best-strikers",
+            "publisher_domain": "punchng.com",
+            "publisher_name_hint": "punchng.com",
+            "source_feed": "Publisher search: punchng.com",
+            "published": "2026-12-26T19:52:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "injury_update",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "joao_pedro"
+          },
+          {
+            "title": "Alonso hails ‘special’ Joao Pedro – and gives update on Chelsea forward’s injury concern",
+            "summary": "Chelsea boss Xabi Alonso hailed Joao Pedro as one of the best strikers in the world after his hat-trick in the 3-1 win over Coventry City.Joao Pedro marked his return to the starting line-up in style ...",
+            "url": "https://sports.yahoo.com/soccer/articles/alonso-hails-special-joao-pedro-163100329.html",
+            "publisher_domain": "sports.yahoo.com",
+            "publisher_name_hint": "sports.yahoo.com",
+            "source_feed": "Bing News discovery: Chelsea injury team news",
+            "published": "2026-12-27T08:31:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "injury_update",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "joao_pedro"
+          }
+        ],
+        "source_urls": [
+          "https://apnews.com/article/joao-pedro-chelsea-injury-brazil-08f5821784edd07008266d044a47d0da",
+          "https://apnews.com/article/premier-league-man-united-arsenal-chelsea-pedro-627e215bb7c31467f5844855adc16bc2",
+          "https://punchng.com/epl-alonso-hails-joao-pedro-as-one-of-worlds-best-strikers",
+          "https://sports.yahoo.com/soccer/articles/alonso-hails-special-joao-pedro-163100329.html",
+          "https://www.chelseafc.com/en/news/article/xabi-alonso-on-joao-pedro-fitness-after-hat-trick-heroics-at-coventry",
+          "https://www.msn.com/en-gb/news/other/chelsea-injury-scare-as-joao-pedro-forced-off-after-sealing-hat-trick/ar-AA2kqyu6",
+          "https://www.msn.com/en-us/news/other/joao-pedro-hat-trick-inspires-chelseas-win-over-coventry/ar-AA2kpZoR",
+          "https://www.newsday.com/sports/soccer/premier-league-man-united-arsenal-chelsea-pedro-c99604"
+        ],
+        "publisher_domains": [
+          "apnews.com",
+          "chelseafc.com",
+          "msn.com",
+          "newsday.com",
+          "punchng.com",
+          "sports.yahoo.com"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Chelsea Champions League",
+          "Bing News discovery: Chelsea Premier League",
+          "Bing News discovery: Chelsea injury team news",
+          "Google News official-source discovery",
+          "Publisher search: apnews.com",
+          "Publisher search: punchng.com"
+        ],
+        "publisher_count": 6,
+        "observation_count": 8,
+        "corroboration_status": "multiple_publishers_observed_independence_not_proven"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "186a0f90c7ee04d8654df2ea": {
+      "event_id": "186a0f90c7ee04d8654df2ea",
+      "title": "Coventry City 1-3 Chelsea – Five key takeaways from Premier League 2026-27 clash",
+      "first_seen_at": "2026-12-27T16:58:05.640109+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
+      "last_published_at": "2026-12-26T23:47:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "khelnow.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "186a0f90c7ee04d8654df2ea",
+        "title": "Coventry City 1-3 Chelsea – Five key takeaways from Premier League 2026-27 clash",
+        "story_type": "match_report",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-26T23:47:00+00:00",
+        "best_summary": "Chelsea defeated Coventry City 3-1 in their Premier League 2026-27 clash at Coventry Building Society Arena on Sunday, December 27, 2026.",
+        "representative_title": "Coventry City 1-3 Chelsea – Five key takeaways from Premier League 2026-27 clash",
+        "representative_url": "https://khelnow.com/football/coventry-city-chelsea-key-takeaways-premier-league-202612",
+        "representative_publisher": "khelnow.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Coventry City 1-3 Chelsea – Five key takeaways from Premier League 2026-27 clash",
+            "summary": "Chelsea defeated Coventry City 3-1 in their Premier League 2026-27 clash at Coventry Building Society Arena on Sunday, December 27, 2026.",
+            "url": "https://khelnow.com/football/coventry-city-chelsea-key-takeaways-premier-league-202612",
+            "publisher_domain": "khelnow.com",
+            "publisher_name_hint": "khelnow.com",
+            "source_feed": "Bing News discovery: \"Chelsea FC\" latest",
+            "published": "2026-12-26T23:47:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://khelnow.com/football/coventry-city-chelsea-key-takeaways-premier-league-202612"
+        ],
+        "publisher_domains": [
+          "khelnow.com"
+        ],
+        "source_feeds": [
+          "Bing News discovery: \"Chelsea FC\" latest"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "3495696a6f30f75bfe5caabd": {
+      "event_id": "3495696a6f30f75bfe5caabd",
+      "title": "Joao Pedro treble as Lampard suffers unhappy Chelsea reunion",
+      "first_seen_at": "2026-12-27T16:58:05.640109+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
+      "last_published_at": "2026-12-27T02:13:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "straitstimes.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "3495696a6f30f75bfe5caabd",
+        "title": "Joao Pedro treble as Lampard suffers unhappy Chelsea reunion",
+        "story_type": "general_news",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-27T02:13:00+00:00",
+        "best_summary": "COVENTRY, England, Dec 27 - Joao Pedro marked his first Chelsea start since October with a superb hat-trick as the London club swept aside Coventry City 3-1 on Sunday to spoil former Stamford Bridge ...",
+        "representative_title": "Joao Pedro treble as Lampard suffers unhappy Chelsea reunion",
+        "representative_url": "https://www.straitstimes.com/sport/football/joao-pedro-treble-as-lampard-suffers-unhappy-chelsea-reunion",
+        "representative_publisher": "straitstimes.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Joao Pedro treble as Lampard suffers unhappy Chelsea reunion",
+            "summary": "COVENTRY, England, Dec 27 - Joao Pedro marked his first Chelsea start since October with a superb hat-trick as the London club swept aside Coventry City 3-1 on Sunday to spoil former Stamford Bridge ...",
+            "url": "https://www.straitstimes.com/sport/football/joao-pedro-treble-as-lampard-suffers-unhappy-chelsea-reunion",
+            "publisher_domain": "straitstimes.com",
+            "publisher_name_hint": "straitstimes.com",
+            "source_feed": "Publisher search: straitstimes.com",
+            "published": "2026-12-27T02:13:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "general_news",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "joao_pedro"
+          }
+        ],
+        "source_urls": [
+          "https://www.straitstimes.com/sport/football/joao-pedro-treble-as-lampard-suffers-unhappy-chelsea-reunion"
+        ],
+        "publisher_domains": [
+          "straitstimes.com"
+        ],
+        "source_feeds": [
+          "Publisher search: straitstimes.com"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "176f0d1d9953ab8e708c1980": {
+      "event_id": "176f0d1d9953ab8e708c1980",
+      "title": "Chelsea, Aston Villa in talks to terminate Garnacho loan with Saudi offer coming",
+      "first_seen_at": "2026-12-27T16:58:05.640109+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
+      "last_published_at": "2026-12-27T07:27:58+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "msn.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "176f0d1d9953ab8e708c1980",
+        "title": "Chelsea, Aston Villa in talks to terminate Garnacho loan with Saudi offer coming",
+        "story_type": "transfer_rumour",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-27T07:27:58+00:00",
+        "best_summary": "Alejandro Garnacho will leave Aston Villa in January, with both the Midlands club and parent side Chelsea actively working to arrange a move ...",
+        "representative_title": "Chelsea, Aston Villa in talks to terminate Garnacho loan with Saudi offer coming",
+        "representative_url": "https://www.msn.com/en-us/news/other/chelsea-aston-villa-in-talks-to-terminate-garnacho-loan-with-saudi-offer-coming/ar-AA2kqDCv",
+        "representative_publisher": "msn.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Chelsea, Aston Villa in talks to terminate Garnacho loan with Saudi offer coming",
+            "summary": "Alejandro Garnacho will leave Aston Villa in January, with both the Midlands club and parent side Chelsea actively working to arrange a move ...",
+            "url": "https://www.msn.com/en-us/news/other/chelsea-aston-villa-in-talks-to-terminate-garnacho-loan-with-saudi-offer-coming/ar-AA2kqDCv",
+            "publisher_domain": "msn.com",
+            "publisher_name_hint": "msn.com",
+            "source_feed": "Bing News discovery: Chelsea loan players",
+            "published": "2026-12-27T07:27:58+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "transfer_rumour",
+            "opponent_key": "aston_villa",
+            "fixture_key": "",
+            "subject_key": "alejandro_garnacho"
+          }
+        ],
+        "source_urls": [
+          "https://www.msn.com/en-us/news/other/chelsea-aston-villa-in-talks-to-terminate-garnacho-loan-with-saudi-offer-coming/ar-AA2kqDCv"
+        ],
+        "publisher_domains": [
+          "msn.com"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Chelsea loan players"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "0648b5f237e9a66c051b1b8d": {
+      "event_id": "0648b5f237e9a66c051b1b8d",
+      "title": "Premier League live updates: Struggling Man United host Forest after Chelsea win",
+      "first_seen_at": "2026-12-27T16:58:05.640109+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
+      "last_published_at": "2026-12-27T07:53:42+00:00",
+      "last_observation_count": 4,
+      "publisher_domains": [
+        "irishtimes.com",
+        "msn.com",
+        "usatoday.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "0648b5f237e9a66c051b1b8d",
+        "title": "Premier League live updates: Struggling Man United host Forest after Chelsea win",
+        "story_type": "injury_update",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-27T07:53:42+00:00",
+        "best_summary": "For João Pedro, a devastating hat-trick on his return to the Chelsea starting line-up was potentially bittersweet. A couple of minutes after netting his third of the afternoon, the No 9 was grounded ...",
+        "representative_title": "Premier League live updates: Struggling Man United host Forest after Chelsea win",
+        "representative_url": "https://www.msn.com/en-us/news/other/premier-league-live-updates-struggling-man-united-host-forest-after-chelsea-win/ar-AA2kpmlA",
+        "representative_publisher": "msn.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
+            "summary": "For João Pedro, a devastating hat-trick on his return to the Chelsea starting line-up was potentially bittersweet. A couple of minutes after netting his third of the afternoon, the No 9 was grounded ...",
+            "url": "https://www.irishtimes.com/sport/soccer/2026/12/27/joao-pedro-hits-hat-trick-but-succumbs-to-injury-again-as-chelsea-beat-coventry",
+            "publisher_domain": "irishtimes.com",
+            "publisher_name_hint": "irishtimes.com",
+            "source_feed": "Publisher search: irishtimes.com",
+            "published": "2026-12-27T08:33:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "injury_update",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "joão_pedro"
+          },
+          {
+            "title": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
+            "summary": "For João Pedro, a devastating hat-trick on his return to the Chelsea starting line-up was potentially bittersweet. A couple of minutes after netting his third of the afternoon, the No 9 was grounded ...",
+            "url": "https://www.irishtimes.com/sport/soccer/2026/12/27/joao-pedro-hits-hat-trick-but-succumbs-to-injury-again-as-chelsea-beat-coventry",
+            "publisher_domain": "irishtimes.com",
+            "publisher_name_hint": "irishtimes.com",
+            "source_feed": "Bing News discovery: Chelsea injury team news",
+            "published": "2026-12-27T08:33:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "injury_update",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "joão_pedro"
+          },
+          {
+            "title": "Premier League live updates: Struggling Man United host Forest after Chelsea win",
+            "summary": "Chelsea striker João Pedro returned to the side and scored a hat trick in a 3-1 win against Frank Lampard's Coventry City, but then went off injured. Join ESPN for live updates.",
+            "url": "https://www.msn.com/en-us/news/other/premier-league-live-updates-struggling-man-united-host-forest-after-chelsea-win/ar-AA2kpmlA",
+            "publisher_domain": "msn.com",
+            "publisher_name_hint": "msn.com",
+            "source_feed": "Bing News discovery: Chelsea Premier League",
+            "published": "2026-12-27T07:53:42+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "injury_update",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "joão_pedro"
+          },
+          {
+            "title": "João Pedro injury: Chelsea star exits after hat trick vs. Coventry",
+            "summary": "João Pedro scored a hat trick in his first Chelsea start since October but exited with an apparent knee injury against Coventry City.",
+            "url": "https://www.usatoday.com/story/sports/soccer/epl/2026/12/27/joao-pedro-injury-chelsea-coventry-hat-trick/93387657007",
+            "publisher_domain": "usatoday.com",
+            "publisher_name_hint": "usatoday.com",
+            "source_feed": "Publisher search: usatoday.com",
+            "published": "2026-12-27T08:40:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "injury_update",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "joão_pedro"
+          }
+        ],
+        "source_urls": [
+          "https://www.irishtimes.com/sport/soccer/2026/12/27/joao-pedro-hits-hat-trick-but-succumbs-to-injury-again-as-chelsea-beat-coventry",
+          "https://www.msn.com/en-us/news/other/premier-league-live-updates-struggling-man-united-host-forest-after-chelsea-win/ar-AA2kpmlA",
+          "https://www.usatoday.com/story/sports/soccer/epl/2026/12/27/joao-pedro-injury-chelsea-coventry-hat-trick/93387657007"
+        ],
+        "publisher_domains": [
+          "irishtimes.com",
+          "msn.com",
+          "usatoday.com"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Chelsea Premier League",
+          "Bing News discovery: Chelsea injury team news",
+          "Publisher search: irishtimes.com",
+          "Publisher search: usatoday.com"
+        ],
+        "publisher_count": 3,
+        "observation_count": 4,
+        "corroboration_status": "multiple_publishers_observed_independence_not_proven"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "472f0348228451d371c6d25c": {
+      "event_id": "472f0348228451d371c6d25c",
+      "title": "Joao Pedro produces hat-trick as Chelsea sweep aside Coventry",
+      "first_seen_at": "2026-12-27T16:58:05.640109+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
+      "last_published_at": "2026-12-27T07:59:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "expressandstar.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "472f0348228451d371c6d25c",
+        "title": "Joao Pedro produces hat-trick as Chelsea sweep aside Coventry",
+        "story_type": "team_news",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-27T07:59:00+00:00",
+        "best_summary": "Joao Pedro marked his return to Chelsea’s starting line-up with a hat-trick which helped the Blues to a much-needed 3-1 victory over Coventry. The Brazilian has been out of action since October with a ...",
+        "representative_title": "Joao Pedro produces hat-trick as Chelsea sweep aside Coventry",
+        "representative_url": "https://www.expressandstar.com/uk-sports/joao-pedro-produces-hat-trick-as-chelsea-sweep-aside-coventry-9528334",
+        "representative_publisher": "expressandstar.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Joao Pedro produces hat-trick as Chelsea sweep aside Coventry",
+            "summary": "Joao Pedro marked his return to Chelsea’s starting line-up with a hat-trick which helped the Blues to a much-needed 3-1 victory over Coventry. The Brazilian has been out of action since October with a ...",
+            "url": "https://www.expressandstar.com/uk-sports/joao-pedro-produces-hat-trick-as-chelsea-sweep-aside-coventry-9528334",
+            "publisher_domain": "expressandstar.com",
+            "publisher_name_hint": "expressandstar.com",
+            "source_feed": "Publisher search: expressandstar.com",
+            "published": "2026-12-27T07:59:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "team_news",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "joao_pedro"
+          }
+        ],
+        "source_urls": [
+          "https://www.expressandstar.com/uk-sports/joao-pedro-produces-hat-trick-as-chelsea-sweep-aside-coventry-9528334"
+        ],
+        "publisher_domains": [
+          "expressandstar.com"
+        ],
+        "source_feeds": [
+          "Publisher search: expressandstar.com"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "4d03d0a778aca5ef73722929": {
+      "event_id": "4d03d0a778aca5ef73722929",
+      "title": "Chelsea boo their new favourite enemy – and he responds with a mistake",
+      "first_seen_at": "2026-12-27T16:58:05.640109+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
+      "last_published_at": "2026-12-27T08:03:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "yardbarker.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "4d03d0a778aca5ef73722929",
+        "title": "Chelsea boo their new favourite enemy – and he responds with a mistake",
+        "story_type": "match_reaction",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-27T08:03:00+00:00",
+        "best_summary": "Chelsea fans booed Wesley Fofana when he came on against Coventry today in the Premier League game. Wesley Fofana lost his position as a Chelsea starter a few weeks ago because of his terrible form, ...",
+        "representative_title": "Chelsea boo their new favourite enemy – and he responds with a mistake",
+        "representative_url": "https://www.yardbarker.com/soccer/articles/chelsea_boo_their_new_favourite_enemy_and_he_responds_with_a_mistake/s1_15956_44765335",
+        "representative_publisher": "yardbarker.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Chelsea boo their new favourite enemy – and he responds with a mistake",
+            "summary": "Chelsea fans booed Wesley Fofana when he came on against Coventry today in the Premier League game. Wesley Fofana lost his position as a Chelsea starter a few weeks ago because of his terrible form, ...",
+            "url": "https://www.yardbarker.com/soccer/articles/chelsea_boo_their_new_favourite_enemy_and_he_responds_with_a_mistake/s1_15956_44765335",
+            "publisher_domain": "yardbarker.com",
+            "publisher_name_hint": "yardbarker.com",
+            "source_feed": "Publisher search: yardbarker.com",
+            "published": "2026-12-27T08:03:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_reaction",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.yardbarker.com/soccer/articles/chelsea_boo_their_new_favourite_enemy_and_he_responds_with_a_mistake/s1_15956_44765335"
+        ],
+        "publisher_domains": [
+          "yardbarker.com"
+        ],
+        "source_feeds": [
+          "Publisher search: yardbarker.com"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "6a22edcbde2559471fec351d": {
+      "event_id": "6a22edcbde2559471fec351d",
+      "title": "Joao Pedro produces hat-trick as Chelsea sweep aside Coventry",
+      "first_seen_at": "2026-12-27T16:58:05.640109+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
+      "last_published_at": "2026-12-27T08:03:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "rte.ie"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "6a22edcbde2559471fec351d",
+        "title": "Joao Pedro produces hat-trick as Chelsea sweep aside Coventry",
+        "story_type": "team_news",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-27T08:03:00+00:00",
+        "best_summary": "Joao Pedro marked his return to Chelsea's starting line-up with a hat-trick which helped the Blues to a much-needed 3-1 victory over Coventry.",
+        "representative_title": "Joao Pedro produces hat-trick as Chelsea sweep aside Coventry",
+        "representative_url": "https://www.rte.ie/sport/soccer/2026/1227/1604095-joao-pedro-produces-hat-trick-to-sweep-aside-coventry",
+        "representative_publisher": "rte.ie",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Joao Pedro produces hat-trick as Chelsea sweep aside Coventry",
+            "summary": "Joao Pedro marked his return to Chelsea's starting line-up with a hat-trick which helped the Blues to a much-needed 3-1 victory over Coventry.",
+            "url": "https://www.rte.ie/sport/soccer/2026/1227/1604095-joao-pedro-produces-hat-trick-to-sweep-aside-coventry",
+            "publisher_domain": "rte.ie",
+            "publisher_name_hint": "rte.ie",
+            "source_feed": "Publisher search: rte.ie",
+            "published": "2026-12-27T08:03:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "team_news",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "joao_pedro"
+          }
+        ],
+        "source_urls": [
+          "https://www.rte.ie/sport/soccer/2026/1227/1604095-joao-pedro-produces-hat-trick-to-sweep-aside-coventry"
+        ],
+        "publisher_domains": [
+          "rte.ie"
+        ],
+        "source_feeds": [
+          "Publisher search: rte.ie"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "f5a55e724487341b8bef86d1": {
+      "event_id": "f5a55e724487341b8bef86d1",
+      "title": "Player Ratings: Joao Pedro steals the show as Chelsea beat Coventry City",
+      "first_seen_at": "2026-12-27T16:58:05.640109+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
+      "last_published_at": "2026-12-27T08:07:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "eplindex.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "f5a55e724487341b8bef86d1",
+        "title": "Player Ratings: Joao Pedro steals the show as Chelsea beat Coventry City",
+        "story_type": "match_report",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-27T08:07:00+00:00",
+        "best_summary": "Chelsea reignited their pursuit of Champions League qualification with a deserved 3-1 victory over Coventry City at the Coventry Building Society Arena, courtesy of an outstanding hat-trick from Joao ...",
+        "representative_title": "Player Ratings: Joao Pedro steals the show as Chelsea beat Coventry City",
+        "representative_url": "https://eplindex.com/154451/player-ratings-joao-pedro-steals-the-show-as-chelsea-beat-coventry-city.html",
+        "representative_publisher": "eplindex.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Player Ratings: Joao Pedro steals the show as Chelsea beat Coventry City",
+            "summary": "Chelsea reignited their pursuit of Champions League qualification with a deserved 3-1 victory over Coventry City at the Coventry Building Society Arena, courtesy of an outstanding hat-trick from Joao ...",
+            "url": "https://eplindex.com/154451/player-ratings-joao-pedro-steals-the-show-as-chelsea-beat-coventry-city.html",
+            "publisher_domain": "eplindex.com",
+            "publisher_name_hint": "eplindex.com",
+            "source_feed": "Publisher search: eplindex.com",
+            "published": "2026-12-27T08:07:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "joao_pedro"
+          }
+        ],
+        "source_urls": [
+          "https://eplindex.com/154451/player-ratings-joao-pedro-steals-the-show-as-chelsea-beat-coventry-city.html"
+        ],
+        "publisher_domains": [
+          "eplindex.com"
+        ],
+        "source_feeds": [
+          "Publisher search: eplindex.com"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "8a5ba37da3848e087d05b977": {
+      "event_id": "8a5ba37da3848e087d05b977",
+      "title": "Coventry City v Chelsea player ratings as super Hamer display obscured by Joao Pedro quality",
+      "first_seen_at": "2026-12-27T16:58:05.640109+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
+      "last_published_at": "2026-12-27T08:07:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "coventrytelegraph.net"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "8a5ba37da3848e087d05b977",
+        "title": "Coventry City v Chelsea player ratings as super Hamer display obscured by Joao Pedro quality",
+        "story_type": "match_report",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-27T08:07:00+00:00",
+        "best_summary": "Coventry City faced Chelsea in the Premier League this afternoon - here's how we rated the Sky Blues players in today's 3-1 loss ...",
+        "representative_title": "Coventry City v Chelsea player ratings as super Hamer display obscured by Joao Pedro quality",
+        "representative_url": "https://www.coventrytelegraph.net/sport/football/match-reports/coventry-city-v-chelsea-player-35108813",
+        "representative_publisher": "coventrytelegraph.net",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Coventry City v Chelsea player ratings as super Hamer display obscured by Joao Pedro quality",
+            "summary": "Coventry City faced Chelsea in the Premier League this afternoon - here's how we rated the Sky Blues players in today's 3-1 loss ...",
+            "url": "https://www.coventrytelegraph.net/sport/football/match-reports/coventry-city-v-chelsea-player-35108813",
+            "publisher_domain": "coventrytelegraph.net",
+            "publisher_name_hint": "coventrytelegraph.net",
+            "source_feed": "Publisher search: coventrytelegraph.net",
+            "published": "2026-12-27T08:07:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "joao_pedro"
+          }
+        ],
+        "source_urls": [
+          "https://www.coventrytelegraph.net/sport/football/match-reports/coventry-city-v-chelsea-player-35108813"
+        ],
+        "publisher_domains": [
+          "coventrytelegraph.net"
+        ],
+        "source_feeds": [
+          "Publisher search: coventrytelegraph.net"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "53b66368eed61027087d04a7": {
+      "event_id": "53b66368eed61027087d04a7",
+      "title": "Chelsea's hopes of Champions League football rest solely on Joao Pedro, writes Kieran Gill",
+      "first_seen_at": "2026-12-27T16:58:05.640109+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
+      "last_published_at": "2026-12-27T08:08:59+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "msn.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "53b66368eed61027087d04a7",
+        "title": "Chelsea's hopes of Champions League football rest solely on Joao Pedro, writes Kieran Gill",
+        "story_type": "match_report",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-27T08:08:59+00:00",
+        "best_summary": "KIERAN GILL: Chelsea can only pray it is precautionary. They need him if they are to get back to where they believe they belong - in the Champions League.",
+        "representative_title": "Chelsea's hopes of Champions League football rest solely on Joao Pedro, writes Kieran Gill",
+        "representative_url": "https://www.msn.com/en-us/sports/soccer/chelsea-s-hopes-of-champions-league-football-rest-solely-on-joao-pedro-writes-kieran-gill/ar-AA2kqjXr",
+        "representative_publisher": "msn.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Chelsea's hopes of Champions League football rest solely on Joao Pedro, writes Kieran Gill",
+            "summary": "KIERAN GILL: Chelsea can only pray it is precautionary. They need him if they are to get back to where they believe they belong - in the Champions League.",
+            "url": "https://www.msn.com/en-us/sports/soccer/chelsea-s-hopes-of-champions-league-football-rest-solely-on-joao-pedro-writes-kieran-gill/ar-AA2kqjXr",
+            "publisher_domain": "msn.com",
+            "publisher_name_hint": "msn.com",
+            "source_feed": "Bing News discovery: Chelsea Champions League",
+            "published": "2026-12-27T08:08:59+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "joao_pedro"
+          }
+        ],
+        "source_urls": [
+          "https://www.msn.com/en-us/sports/soccer/chelsea-s-hopes-of-champions-league-football-rest-solely-on-joao-pedro-writes-kieran-gill/ar-AA2kqjXr"
+        ],
+        "publisher_domains": [
+          "msn.com"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Chelsea Champions League"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "6b56939a7a7b358f1176b66c": {
+      "event_id": "6b56939a7a7b358f1176b66c",
+      "title": "Chelsea Player Ratings vs. Coventry: Pedro Celebrates Return in Style",
+      "first_seen_at": "2026-12-27T16:58:05.640109+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
+      "last_published_at": "2026-12-27T08:12:05+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "msn.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "6b56939a7a7b358f1176b66c",
+        "title": "Chelsea Player Ratings vs. Coventry: Pedro Celebrates Return in Style",
+        "story_type": "general_news",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-27T08:12:05+00:00",
+        "best_summary": "João Pedro’s hattrick inspired the Blues’ 3–1 victory at the newly promoted Coventry City.",
+        "representative_title": "Chelsea Player Ratings vs. Coventry: Pedro Celebrates Return in Style",
+        "representative_url": "https://www.msn.com/en-us/news/other/chelsea-player-ratings-vs-coventry-pedro-celebrates-return-in-style/ar-AA2kq2u2",
+        "representative_publisher": "msn.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Chelsea Player Ratings vs. Coventry: Pedro Celebrates Return in Style",
+            "summary": "João Pedro’s hattrick inspired the Blues’ 3–1 victory at the newly promoted Coventry City.",
+            "url": "https://www.msn.com/en-us/news/other/chelsea-player-ratings-vs-coventry-pedro-celebrates-return-in-style/ar-AA2kq2u2",
+            "publisher_domain": "msn.com",
+            "publisher_name_hint": "msn.com",
+            "source_feed": "Bing News discovery: Chelsea Premier League",
+            "published": "2026-12-27T08:12:05+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "general_news",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "joão_pedro"
+          }
+        ],
+        "source_urls": [
+          "https://www.msn.com/en-us/news/other/chelsea-player-ratings-vs-coventry-pedro-celebrates-return-in-style/ar-AA2kq2u2"
+        ],
+        "publisher_domains": [
+          "msn.com"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Chelsea Premier League"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "d082561b5bcb3ff9eadb2577": {
+      "event_id": "d082561b5bcb3ff9eadb2577",
+      "title": "Video: Chelsea get the better of their legend as João Pedro strikes and leaves them anxious!",
+      "first_seen_at": "2026-12-27T16:58:05.640109+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
+      "last_published_at": "2026-12-27T08:12:48+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "msn.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "d082561b5bcb3ff9eadb2577",
+        "title": "Video: Chelsea get the better of their legend as João Pedro strikes and leaves them anxious!",
+        "story_type": "team_news",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-27T08:12:48+00:00",
+        "best_summary": "Brazilian forward João Pedro's return to Chelsea's starting line-up was more than a fleeting appearance after a long absence. It turned into an exceptional attacking display that put the spotlight ...",
+        "representative_title": "Video: Chelsea get the better of their legend as João Pedro strikes and leaves them anxious!",
+        "representative_url": "https://www.msn.com/en-us/news/other/video-chelsea-get-the-better-of-their-legend-as-jo%C3%A3o-pedro-strikes-and-leaves-them-anxious/ar-AA2kqhkm",
+        "representative_publisher": "msn.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Video: Chelsea get the better of their legend as João Pedro strikes and leaves them anxious!",
+            "summary": "Brazilian forward João Pedro's return to Chelsea's starting line-up was more than a fleeting appearance after a long absence. It turned into an exceptional attacking display that put the spotlight ...",
+            "url": "https://www.msn.com/en-us/news/other/video-chelsea-get-the-better-of-their-legend-as-jo%C3%A3o-pedro-strikes-and-leaves-them-anxious/ar-AA2kqhkm",
+            "publisher_domain": "msn.com",
+            "publisher_name_hint": "msn.com",
+            "source_feed": "Bing News discovery: Chelsea injury team news",
+            "published": "2026-12-27T08:12:48+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "team_news",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "joão_pedro"
+          }
+        ],
+        "source_urls": [
+          "https://www.msn.com/en-us/news/other/video-chelsea-get-the-better-of-their-legend-as-jo%C3%A3o-pedro-strikes-and-leaves-them-anxious/ar-AA2kqhkm"
+        ],
+        "publisher_domains": [
+          "msn.com"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Chelsea injury team news"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "02cc6f175d42ead67038a931": {
+      "event_id": "02cc6f175d42ead67038a931",
+      "title": "Chelsea player ratings vs Coventry City: Joao Pedro hat-trick masterclass destroys the Sky Blues as Xabi Alonso outwits Frank Lampard",
+      "first_seen_at": "2026-12-27T16:58:05.640109+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
+      "last_published_at": "2026-12-27T08:15:55+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "msn.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "02cc6f175d42ead67038a931",
+        "title": "Chelsea player ratings vs Coventry City: Joao Pedro hat-trick masterclass destroys the Sky Blues as Xabi Alonso outwits Frank Lampard",
+        "story_type": "match_report",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-27T08:15:55+00:00",
+        "best_summary": "Joao Pedro produced a clinical finishing masterclass to secure a 3-1 victory for Chelsea at the Coventry Building Society Arena. The Brazilian's hat-trick showcased the tactical evolution under Xabi ...",
+        "representative_title": "Chelsea player ratings vs Coventry City: Joao Pedro hat-trick masterclass destroys the Sky Blues as Xabi Alonso outwits Frank Lampard",
+        "representative_url": "https://www.msn.com/en-gb/news/other/chelsea-player-ratings-vs-coventry-city-joao-pedro-hat-trick-masterclass-destroys-the-sky-blues-as-xabi-alonso-outwits-frank-lampard/ar-AA2kqDCH",
+        "representative_publisher": "msn.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Chelsea player ratings vs Coventry City: Joao Pedro hat-trick masterclass destroys the Sky Blues as Xabi Alonso outwits Frank Lampard",
+            "summary": "Joao Pedro produced a clinical finishing masterclass to secure a 3-1 victory for Chelsea at the Coventry Building Society Arena. The Brazilian's hat-trick showcased the tactical evolution under Xabi ...",
+            "url": "https://www.msn.com/en-gb/news/other/chelsea-player-ratings-vs-coventry-city-joao-pedro-hat-trick-masterclass-destroys-the-sky-blues-as-xabi-alonso-outwits-frank-lampard/ar-AA2kqDCH",
+            "publisher_domain": "msn.com",
+            "publisher_name_hint": "msn.com",
+            "source_feed": "Bing News discovery: Malo Gusto Chelsea",
+            "published": "2026-12-27T08:15:55+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "joao_pedro"
+          }
+        ],
+        "source_urls": [
+          "https://www.msn.com/en-gb/news/other/chelsea-player-ratings-vs-coventry-city-joao-pedro-hat-trick-masterclass-destroys-the-sky-blues-as-xabi-alonso-outwits-frank-lampard/ar-AA2kqDCH"
+        ],
+        "publisher_domains": [
+          "msn.com"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Malo Gusto Chelsea"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "0a053edcf7a1daca78c756d1": {
+      "event_id": "0a053edcf7a1daca78c756d1",
+      "title": "João Pedro suffers injury scare after Chelsea striker scores hat-trick in Coventry win",
+      "first_seen_at": "2026-12-27T16:58:05.640109+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
+      "last_published_at": "2026-12-27T08:21:15+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "msn.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "0a053edcf7a1daca78c756d1",
+        "title": "João Pedro suffers injury scare after Chelsea striker scores hat-trick in Coventry win",
+        "story_type": "injury_update",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-27T08:21:15+00:00",
+        "best_summary": "João Pedro limped off injured in Chelsea's Premier League win against Coventry City after stealing the show on his return to the Blues line-up with a superb hat-trick ...",
+        "representative_title": "João Pedro suffers injury scare after Chelsea striker scores hat-trick in Coventry win",
+        "representative_url": "https://www.msn.com/en-us/sports/soccer/jo%C3%A3o-pedro-suffers-injury-scare-after-chelsea-striker-scores-hat-trick-in-coventry-win/ar-AA2kq9PR",
+        "representative_publisher": "msn.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "João Pedro suffers injury scare after Chelsea striker scores hat-trick in Coventry win",
+            "summary": "João Pedro limped off injured in Chelsea's Premier League win against Coventry City after stealing the show on his return to the Blues line-up with a superb hat-trick ...",
+            "url": "https://www.msn.com/en-us/sports/soccer/jo%C3%A3o-pedro-suffers-injury-scare-after-chelsea-striker-scores-hat-trick-in-coventry-win/ar-AA2kq9PR",
+            "publisher_domain": "msn.com",
+            "publisher_name_hint": "msn.com",
+            "source_feed": "Bing News discovery: \"Chelsea FC\" latest",
+            "published": "2026-12-27T08:21:15+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "injury_update",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "joão_pedro"
+          }
+        ],
+        "source_urls": [
+          "https://www.msn.com/en-us/sports/soccer/jo%C3%A3o-pedro-suffers-injury-scare-after-chelsea-striker-scores-hat-trick-in-coventry-win/ar-AA2kq9PR"
+        ],
+        "publisher_domains": [
+          "msn.com"
+        ],
+        "source_feeds": [
+          "Bing News discovery: \"Chelsea FC\" latest"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "94aee55e8c69b098713cd504": {
+      "event_id": "94aee55e8c69b098713cd504",
+      "title": "Joao Pedro hat-trick earns Chelsea victory at Coventry",
+      "first_seen_at": "2026-12-27T16:58:05.640109+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
+      "last_published_at": "2026-12-27T08:30:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "msn.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "94aee55e8c69b098713cd504",
+        "title": "Joao Pedro hat-trick earns Chelsea victory at Coventry",
+        "story_type": "match_report",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-27T08:30:00+00:00",
+        "best_summary": "Joao Pedro's hat-trick fires Chelsea to a deserved win at Coventry to close the gap on the Premier League's top four.",
+        "representative_title": "Joao Pedro hat-trick earns Chelsea victory at Coventry",
+        "representative_url": "https://www.msn.com/en-us/news/other/joao-pedro-hat-trick-earns-chelsea-victory-at-coventry/ar-AA2kq72d",
+        "representative_publisher": "msn.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Joao Pedro hat-trick earns Chelsea victory at Coventry",
+            "summary": "Joao Pedro's hat-trick fires Chelsea to a deserved win at Coventry to close the gap on the Premier League's top four.",
+            "url": "https://www.msn.com/en-us/news/other/joao-pedro-hat-trick-earns-chelsea-victory-at-coventry/ar-AA2kq72d",
+            "publisher_domain": "msn.com",
+            "publisher_name_hint": "msn.com",
+            "source_feed": "Bing News discovery: Chelsea injury team news",
+            "published": "2026-12-27T08:30:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "joao_pedro"
+          }
+        ],
+        "source_urls": [
+          "https://www.msn.com/en-us/news/other/joao-pedro-hat-trick-earns-chelsea-victory-at-coventry/ar-AA2kq72d"
+        ],
+        "publisher_domains": [
+          "msn.com"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Chelsea injury team news"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "c68bac4569b88d531dccf74b": {
+      "event_id": "c68bac4569b88d531dccf74b",
+      "title": "Joao Pedro hat-trick on Chelsea return shows value of true No 9",
+      "first_seen_at": "2026-12-27T16:58:05.640109+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
+      "last_published_at": "2026-12-27T08:33:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "telegraph.co.uk"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "c68bac4569b88d531dccf74b",
+        "title": "Joao Pedro hat-trick on Chelsea return shows value of true No 9",
+        "story_type": "match_report",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-27T08:33:00+00:00",
+        "best_summary": "Lampard’s Coventry City have come a cropper in recent weeks, but showed grit to snatch a draw against Bournemouth last time out. A run of five wins in nine matches earlier in the season is keeping ...",
+        "representative_title": "Joao Pedro hat-trick on Chelsea return shows value of true No 9",
+        "representative_url": "https://www.telegraph.co.uk/football/2026/12/27/coventry-city-vs-chelsea-live-score-latest-premier-league",
+        "representative_publisher": "telegraph.co.uk",
+        "representative_publisher_type": "established_domain",
+        "source_observations": [
+          {
+            "title": "Joao Pedro hat-trick on Chelsea return shows value of true No 9",
+            "summary": "Lampard’s Coventry City have come a cropper in recent weeks, but showed grit to snatch a draw against Bournemouth last time out. A run of five wins in nine matches earlier in the season is keeping ...",
+            "url": "https://www.telegraph.co.uk/football/2026/12/27/coventry-city-vs-chelsea-live-score-latest-premier-league",
+            "publisher_domain": "telegraph.co.uk",
+            "publisher_name_hint": "telegraph.co.uk",
+            "source_feed": "Publisher search: telegraph.co.uk",
+            "published": "2026-12-27T08:33:00+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "joao_pedro"
+          }
+        ],
+        "source_urls": [
+          "https://www.telegraph.co.uk/football/2026/12/27/coventry-city-vs-chelsea-live-score-latest-premier-league"
+        ],
+        "publisher_domains": [
+          "telegraph.co.uk"
+        ],
+        "source_feeds": [
+          "Publisher search: telegraph.co.uk"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "f274e662883a20d575fe447e": {
+      "event_id": "f274e662883a20d575fe447e",
+      "title": "Chelsea's Joao Pedro hailed as 'one of the top strikers in the world' after hat-trick against Coventry",
+      "first_seen_at": "2026-12-27T16:58:05.640109+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
+      "last_published_at": "2026-12-27T08:40:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "dazn.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "f274e662883a20d575fe447e",
+        "title": "Chelsea's Joao Pedro hailed as 'one of the top strikers in the world' after hat-trick against Coventry",
+        "story_type": "team_news",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-27T08:40:00+00:00",
+        "best_summary": "Joao Pedro's return to Chelsea's starting lineup did not disappoint as he scored all three of his team's goals in Sunday's victory over Coventry City. Read more at DAZN News.",
+        "representative_title": "Chelsea's Joao Pedro hailed as 'one of the top strikers in the world' after hat-trick against Coventry",
+        "representative_url": "https://www.dazn.com/en-US/news/soccer/coventry-city-vs-chelsea-reaction-premier-league-joao-pedro-hat-trick-xabi-alonso/qmnn1uczkbig1vaxxdwai55fg",
+        "representative_publisher": "dazn.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Chelsea's Joao Pedro hailed as 'one of the top strikers in the world' after hat-trick against Coventry",
+            "summary": "Joao Pedro's return to Chelsea's starting lineup did not disappoint as he scored all three of his team's goals in Sunday's victory over Coventry City. Read more at DAZN News.",
+            "url": "https://www.dazn.com/en-US/news/soccer/coventry-city-vs-chelsea-reaction-premier-league-joao-pedro-hat-trick-xabi-alonso/qmnn1uczkbig1vaxxdwai55fg",
+            "publisher_domain": "dazn.com",
+            "publisher_name_hint": "dazn.com",
+            "source_feed": "Publisher search: dazn.com",
+            "published": "2026-12-27T08:40:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "team_news",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "joao_pedro"
+          }
+        ],
+        "source_urls": [
+          "https://www.dazn.com/en-US/news/soccer/coventry-city-vs-chelsea-reaction-premier-league-joao-pedro-hat-trick-xabi-alonso/qmnn1uczkbig1vaxxdwai55fg"
+        ],
+        "publisher_domains": [
+          "dazn.com"
+        ],
+        "source_feeds": [
+          "Publisher search: dazn.com"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "d8a3df9847710fe67235dbf0": {
+      "event_id": "d8a3df9847710fe67235dbf0",
+      "title": "Chelsea's Joao Pedro hailed as 'one of the top strikers in the world' after hat-trick against Coventry",
+      "first_seen_at": "2026-12-27T16:58:05.640109+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
+      "last_published_at": "2026-12-27T08:40:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "dazn.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "d8a3df9847710fe67235dbf0",
+        "title": "Chelsea's Joao Pedro hailed as 'one of the top strikers in the world' after hat-trick against Coventry",
+        "story_type": "team_news",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-27T08:40:00+00:00",
+        "best_summary": "Joao Pedro's return to Chelsea's starting lineup did not disappoint as he scored all three of his team's goals in Sunday's victory over Coventry City. Read more at DAZN News.",
+        "representative_title": "Chelsea's Joao Pedro hailed as 'one of the top strikers in the world' after hat-trick against Coventry",
+        "representative_url": "https://www.dazn.com/en-GB/news/football/coventry-city-vs-chelsea-reaction-premier-league-joao-pedro-hat-trick-xabi-alonso/qmnn1uczkbig1vaxxdwai55fg",
+        "representative_publisher": "dazn.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Chelsea's Joao Pedro hailed as 'one of the top strikers in the world' after hat-trick against Coventry",
+            "summary": "Joao Pedro's return to Chelsea's starting lineup did not disappoint as he scored all three of his team's goals in Sunday's victory over Coventry City. Read more at DAZN News.",
+            "url": "https://www.dazn.com/en-GB/news/football/coventry-city-vs-chelsea-reaction-premier-league-joao-pedro-hat-trick-xabi-alonso/qmnn1uczkbig1vaxxdwai55fg",
+            "publisher_domain": "dazn.com",
+            "publisher_name_hint": "dazn.com",
+            "source_feed": "Bing News discovery: Chelsea Premier League",
+            "published": "2026-12-27T08:40:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "team_news",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "joao_pedro"
+          }
+        ],
+        "source_urls": [
+          "https://www.dazn.com/en-GB/news/football/coventry-city-vs-chelsea-reaction-premier-league-joao-pedro-hat-trick-xabi-alonso/qmnn1uczkbig1vaxxdwai55fg"
+        ],
+        "publisher_domains": [
+          "dazn.com"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Chelsea Premier League"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "24c612c8c523def1941decd5": {
+      "event_id": "24c612c8c523def1941decd5",
+      "title": "Coventry City can only look enviously as 'lethal' Chelsea star proves gulf in class",
+      "first_seen_at": "2026-12-27T16:58:05.640109+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
+      "last_published_at": "2026-12-27T08:42:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "coventrytelegraph.net"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "24c612c8c523def1941decd5",
+        "title": "Coventry City can only look enviously as 'lethal' Chelsea star proves gulf in class",
+        "story_type": "match_report",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-27T08:42:00+00:00",
+        "best_summary": "Coventry City didn’t lose 3-1 because of Sidiki Cherif, but they could have lost it because they were up against a player who was able to apply a finishing touch to his side’s best build-up play, Xabi ...",
+        "representative_title": "Coventry City can only look enviously as 'lethal' Chelsea star proves gulf in class",
+        "representative_url": "https://www.coventrytelegraph.net/sport/football/match-reports/coventry-city-v-chelsea-premier-35108841",
+        "representative_publisher": "coventrytelegraph.net",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Coventry City can only look enviously as 'lethal' Chelsea star proves gulf in class",
+            "summary": "Coventry City didn’t lose 3-1 because of Sidiki Cherif, but they could have lost it because they were up against a player who was able to apply a finishing touch to his side’s best build-up play, Xabi ...",
+            "url": "https://www.coventrytelegraph.net/sport/football/match-reports/coventry-city-v-chelsea-premier-35108841",
+            "publisher_domain": "coventrytelegraph.net",
+            "publisher_name_hint": "coventrytelegraph.net",
+            "source_feed": "Publisher search: coventrytelegraph.net",
+            "published": "2026-12-27T08:42:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.coventrytelegraph.net/sport/football/match-reports/coventry-city-v-chelsea-premier-35108841"
+        ],
+        "publisher_domains": [
+          "coventrytelegraph.net"
+        ],
+        "source_feeds": [
+          "Publisher search: coventrytelegraph.net"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "7e489066a9988d2ebaff0c60": {
+      "event_id": "7e489066a9988d2ebaff0c60",
+      "title": "Joao Pedro Hat-Trick Fires Chelsea Past Coventry",
+      "first_seen_at": "2026-12-27T16:58:05.640109+00:00",
+      "last_seen_at": "2026-12-27T16:58:05.640109+00:00",
+      "last_published_at": "2026-12-27T08:53:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "leadership.ng"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "7e489066a9988d2ebaff0c60",
+        "title": "Joao Pedro Hat-Trick Fires Chelsea Past Coventry",
+        "story_type": "general_news",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-27T08:53:00+00:00",
+        "best_summary": "Joao Pedro marked his first Chelsea start since October with a clinical hat-trick as the Blues secured a 3-1 Premier ...",
+        "representative_title": "Joao Pedro Hat-Trick Fires Chelsea Past Coventry",
+        "representative_url": "https://leadership.ng/joao-pedro-hat-trick-fires-chelsea-past-coventry",
+        "representative_publisher": "leadership.ng",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Joao Pedro Hat-Trick Fires Chelsea Past Coventry",
+            "summary": "Joao Pedro marked his first Chelsea start since October with a clinical hat-trick as the Blues secured a 3-1 Premier ...",
+            "url": "https://leadership.ng/joao-pedro-hat-trick-fires-chelsea-past-coventry",
+            "publisher_domain": "leadership.ng",
+            "publisher_name_hint": "leadership.ng",
+            "source_feed": "Bing News discovery: Chelsea Champions League",
+            "published": "2026-12-27T08:53:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "general_news",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "joao_pedro"
+          }
+        ],
+        "source_urls": [
+          "https://leadership.ng/joao-pedro-hat-trick-fires-chelsea-past-coventry"
+        ],
+        "publisher_domains": [
+          "leadership.ng"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Chelsea Champions League"
         ],
         "publisher_count": 1,
         "observation_count": 1,
