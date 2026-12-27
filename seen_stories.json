@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T13:43:51.220035+00:00",
+  "updated_at": "2026-12-27T13:44:22.702453+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -405762,7 +405762,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "526fb9c64ed9571899fc2127",
         "title": "Chelsea tipped to make shock Bruno Fernandes transfer if Man Utd are relegated and squad falls apart",
@@ -405814,7 +405814,12 @@
         "https://www.thesun.co.uk/sport/41525619/chelsea-bruno-fernandes-man-utd-relegation-frank-sinclair"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7689862601307124659",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/sinclair-says-chelsea-could-pounce-on.html",
+      "scheduled_for_utc": "2026-12-27T13:46:18Z",
+      "last_blogger_status_updated_at": "2026-12-27T13:44:22.702429+00:00"
     },
     "f84328c4e9a40be326e8c75b": {
       "event_id": "f84328c4e9a40be326e8c75b",
