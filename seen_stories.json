@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T18:27:56.378893+00:00",
+  "updated_at": "2026-12-27T18:28:50.184209+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -413153,7 +413153,7 @@
         "thesun.co.uk",
         "thesun.ie"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "2bb9df10f8147d89e247b3c5",
         "title": "Chelsea ratings: Joao Pedro and Cole Palmer sizzle as star parntership revived but woeful Wes Fofana can’t escape heat",
@@ -413195,11 +413195,15 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-27T18:28:50.184209+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Chelsea ratings: Joao Pedro and Cole Palmer sizzle as star parntership revived but woeful Wes Fofana can’t escape heat",
+      "last_editorial_source_domains": [
+        "thesun.co.uk"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.thesun.co.uk/sport/41526069/chelsea-ratings-coventry-joao-pedro-hat-trick-wesley-fofana"
+      ],
       "last_quality_failures": [],
       "force_evidence_refresh": false
     },
@@ -415152,7 +415156,7 @@
         "msn.com",
         "usatoday.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "0a053edcf7a1daca78c756d1",
         "title": "João Pedro suffers injury scare after Chelsea striker scores hat-trick in Coventry win",
@@ -415262,13 +415266,17 @@
         "observation_count": 5,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T18:28:50.184209+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same injury story about Pedro",
+        "matched": "João Pedro’s hat‑trick return cut short by injury scare at Coventry"
+      }
     },
     "94aee55e8c69b098713cd504": {
       "event_id": "94aee55e8c69b098713cd504",
@@ -418452,7 +418460,7 @@
         "msn.com",
         "punchng.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "4371ead645582982c7749cd3",
         "title": "Premier League: Joao Pedro goes from joy of hat trick to pain of injury in Chelsea’s win at Coventry",
@@ -418626,13 +418634,17 @@
         "observation_count": 9,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T18:28:50.184209+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Premier League: Joao Pedro goes from joy of hat trick to pain of injury in Chelsea’s win at Coventry",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same injury story about Pedro",
+        "matched": "João Pedro’s hat‑trick return cut short by injury scare at Coventry"
+      }
     },
     "16cba9c94a0233d54e70f8d6": {
       "event_id": "16cba9c94a0233d54e70f8d6",
