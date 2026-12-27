@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T16:08:32.234534+00:00",
+  "updated_at": "2026-12-27T16:09:18.648444+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -408066,7 +408066,7 @@
         "thesun.co.uk",
         "tribuna.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "2ffcc05b6dce06c6d091f79a",
         "title": "Chelsea get huge injury scare as Joao Pedro forced off after sealing hat-trick",
@@ -408144,11 +408144,22 @@
         "observation_count": 3,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-27T16:09:18.648444+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Chelsea star Joao Pedro forced off injured moments after hat-trick and declaring ‘I’m back’ on first start in two months",
+      "last_editorial_source_domains": [
+        "football.london",
+        "sports.yahoo.com",
+        "standard.co.uk",
+        "thesun.co.uk"
+      ],
+      "last_editorial_source_urls": [
+        "https://sports.yahoo.com/soccer/articles/joao-pedro-injury-news-latest-154136971.html",
+        "https://www.football.london/chelsea-fc/news/joao-pedro-injury-coventry-city-35109542",
+        "https://www.standard.co.uk/sport/football/chelsea-get-huge-injury-scare-as-joao-pedro-forced-off-after-sealing-hattrick-b1310341.html",
+        "https://www.standard.co.uk/sport/football/coventry-chelsea-fc-result-joao-pedro-hat-trick-b1310345.html",
+        "https://www.thesun.co.uk/sport/41526686/coventry-chelsea-match-report-joao-pedro-hat-trick"
+      ],
       "last_quality_failures": [],
       "force_evidence_refresh": false
     },
@@ -410455,7 +410466,7 @@
         "standard.co.uk",
         "thesun.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "9fe6b3f7379073ec0e05182b",
         "title": "Chelsea star Joao Pedro forced off injured moments after hat-trick and declaring ‘I’m back’ on first start in two months",
@@ -410599,13 +410610,17 @@
         "observation_count": 7,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T16:09:18.648444+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Joao Pedro scores a hat trick then goes off injured for Chelsea",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same injury story about Pedro",
+        "matched": "Chelsea star Joao Pedro forced off injured moments after hat-trick and declaring ‘I’m back’ on first start in two months"
+      }
     },
     "fd3a60b24b2fd4216589fde8": {
       "event_id": "fd3a60b24b2fd4216589fde8",
