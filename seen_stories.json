@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T02:53:54.188793+00:00",
+  "updated_at": "2026-12-27T02:54:24.546245+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -394629,7 +394629,7 @@
         "thesun.co.uk",
         "x.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "31eb308c264a4f8ce5dfb7e4",
         "title": "Chelsea do not count on Alejandro Garnacho for present and future; no plans",
@@ -394720,7 +394720,12 @@
         "https://www.thesun.co.uk/sport/41521443/alejandro-garnacho-demands-aston-villa-transfer-chelsea"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5264785078544219173",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-confirm-no-immediate-role-for.html",
+      "scheduled_for_utc": "2026-12-27T02:56:18Z",
+      "last_blogger_status_updated_at": "2026-12-27T02:54:24.546188+00:00"
     },
     "0b9aae4ebb55215c07ae137e": {
       "event_id": "0b9aae4ebb55215c07ae137e",
