@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T21:49:20.879044+00:00",
+  "updated_at": "2026-12-27T21:49:50.260398+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -419425,7 +419425,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "8608304b2b57e8f5e6a8dc42",
         "title": "Lampard admits the bitter truth as Chelsea star reveals the secret behind João Pedro's form",
@@ -419477,7 +419477,12 @@
         "https://www.goal.com/en/news/lampard-admits-the-bitter-truth-as-chelsea-star-reveals-the-secret-behind-joao-pedro-s-form/bltf8cd2dec68d48b61"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8899659431571824574",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/lampards-candid-take-on-chelseas.html",
+      "scheduled_for_utc": "2026-12-27T21:51:45Z",
+      "last_blogger_status_updated_at": "2026-12-27T21:49:50.260375+00:00"
     },
     "2c739f35d914810db569c5ac": {
       "event_id": "2c739f35d914810db569c5ac",
