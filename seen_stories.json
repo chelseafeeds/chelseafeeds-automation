@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T07:33:03.711830+00:00",
+  "updated_at": "2026-12-27T07:34:03.499338+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -392039,7 +392039,7 @@
       "publisher_domains": [
         "msn.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "faddc4a5913c514472612b14",
         "title": "Alejandro Garnacho transfer bombshell as Unai Emery confirms stance of Chelsea star",
@@ -392081,13 +392081,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T07:34:03.499338+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Alejandro Garnacho transfer bombshell as Unai Emery confirms stance of Chelsea star",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same transfer story about Garnacho",
+        "matched": "Chelsea Confirm No Immediate Role for Alejandro Garnacho as Loan Situation Stalls"
+      }
     },
     "a07df096b4f1a3b5780885b9": {
       "event_id": "a07df096b4f1a3b5780885b9",
@@ -392645,7 +392649,7 @@
       "publisher_domains": [
         "yardbarker.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "be459357e5c7f94991504ea9",
         "title": "Morocco star rejects Chelsea renewal amid widespread European interest",
@@ -392687,13 +392691,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T07:34:03.499338+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Morocco star rejects Chelsea renewal amid widespread European interest",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same headline",
+        "matched": "Morocco star rejects Chelsea renewal amid widespread European interest"
+      }
     },
     "c3aed574699f8d4875870b20": {
       "event_id": "c3aed574699f8d4875870b20",
@@ -394095,7 +394103,7 @@
         "msn.com",
         "yardbarker.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "285ba222f9e78227b4850bc6",
         "title": "'He wants to go' – Chelsea on red alert for January transfer after major manager announcement",
@@ -394137,13 +394145,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T07:34:03.499338+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Joao Pedro dilemma, Xabi Alonso drops Estevao - Predicted Chelsea XI vs Coventry City",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same lineup article for Coventry",
+        "matched": "Welbeck’s Future in the Starting XI Questioned Ahead of Coventry Clash"
+      }
     },
     "69630a45f209692e1c84bb87": {
       "event_id": "69630a45f209692e1c84bb87",
@@ -397032,7 +397044,7 @@
       "publisher_domains": [
         "squawka.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "5a993216ddc1f6d3f2bdc584",
         "title": "Coventry City vs Chelsea predictions today (2pm KO): Chelsea To Edge A High-Scoring Coventry Clash",
@@ -397074,13 +397086,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T07:34:03.499338+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Coventry City vs Chelsea predictions today (2pm KO): Chelsea To Edge A High-Scoring Coventry Clash",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same preview article for Coventry",
+        "matched": "Chelsea vs Coventry: Preview and Prediction as Returning Stars Boost Visitor’s Chances"
+      }
     },
     "3e95cbab77abfe238fb0064c": {
       "event_id": "3e95cbab77abfe238fb0064c",
@@ -398120,7 +398136,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "95fc200efec4000e8652ca58",
         "title": "Chelsea guaranteed to be without seven players for Coventry City as squad decided",
@@ -398162,11 +398178,15 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-27T07:34:03.499338+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Chelsea guaranteed to be without seven players for Coventry City as squad decided",
+      "last_editorial_source_domains": [
+        "football.london"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.football.london/chelsea-fc/news/chelsea-injury-news-coventry-city-35101059"
+      ],
       "last_quality_failures": [],
       "force_evidence_refresh": false
     },
@@ -398180,7 +398200,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "f28f821c934b782467629e29",
         "title": "How to watch Coventry vs Chelsea: TV channel and live stream for Premier League today",
@@ -398222,13 +398242,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T07:34:03.499338+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "How to watch Coventry vs Chelsea: TV channel and live stream for Premier League today",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same how to watch article for Coventry",
+        "matched": "How to Watch Coventry City vs Chelsea – Sky Sports TV, Live Stream and Kick‑off Details"
+      }
     },
     "e25b111b705902c614810665": {
       "event_id": "e25b111b705902c614810665",
@@ -398300,7 +398324,7 @@
       "publisher_domains": [
         "msn.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "c410ac5bb5c51aa34f9d91e5",
         "title": "Chelsea guaranteed to be without seven players for Coventry City as squad decided",
@@ -398342,13 +398366,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T07:34:03.499338+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Chelsea guaranteed to be without seven players for Coventry City as squad decided",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same headline",
+        "matched": "Chelsea guaranteed to be without seven players for Coventry City as squad decided"
+      }
     },
     "988358f64c002afec581adf0": {
       "event_id": "988358f64c002afec581adf0",
@@ -398420,7 +398448,7 @@
       "publisher_domains": [
         "msn.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "4f459260c89fec21ff76c11b",
         "title": "How to watch Coventry vs Chelsea: TV channel and live stream",
@@ -398462,13 +398490,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T07:34:03.499338+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "How to watch Coventry vs Chelsea: TV channel and live stream",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same how to watch article for Coventry",
+        "matched": "How to Watch Coventry City vs Chelsea – Sky Sports TV, Live Stream and Kick‑off Details"
+      }
     },
     "b91de544cb3366efe1cc5b88": {
       "event_id": "b91de544cb3366efe1cc5b88",
@@ -398979,7 +399011,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "5aa845a34d13dbed597c6a6d",
         "title": "Coventry vs Chelsea | Premier League predictions, preview and free bets",
@@ -399021,13 +399053,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T07:34:03.499338+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Coventry vs Chelsea | Premier League predictions, preview and free bets",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same preview article for Coventry",
+        "matched": "Chelsea vs Coventry: Preview and Prediction as Returning Stars Boost Visitor’s Chances"
+      }
     },
     "7ab793cd89214f49d4ef21f7": {
       "event_id": "7ab793cd89214f49d4ef21f7",
@@ -399039,7 +399075,7 @@
       "publisher_domains": [
         "bolavip.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "7ab793cd89214f49d4ef21f7",
         "title": "Coventry City vs Chelsea: How to watch, Live Stream, TV Channel and Time for a Premier League game on December 27, 2026",
@@ -399081,13 +399117,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T07:34:03.499338+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Coventry City vs Chelsea: How to watch, Live Stream, TV Channel and Time for a Premier League game on December 27, 2026",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same how to watch article for Coventry",
+        "matched": "How to Watch Coventry City vs Chelsea – Sky Sports TV, Live Stream and Kick‑off Details"
+      }
     },
     "5a6e652e40e0e05095239b62": {
       "event_id": "5a6e652e40e0e05095239b62",
@@ -399099,7 +399139,7 @@
       "publisher_domains": [
         "sportstar.thehindu.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "5a6e652e40e0e05095239b62",
         "title": "Coventry City vs Chelsea LIVE streaming info: When, where to watch COV v CHE Premier League match?",
@@ -399141,13 +399181,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T07:34:03.499338+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Coventry City vs Chelsea LIVE streaming info: When, where to watch COV v CHE Premier League match?",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same how to watch article for Coventry",
+        "matched": "How to Watch Coventry City vs Chelsea – Sky Sports TV, Live Stream and Kick‑off Details"
+      }
     },
     "eff17f19df4d5d187de69e40": {
       "event_id": "eff17f19df4d5d187de69e40",
@@ -399219,7 +399263,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "e248b74e0516f9639986ffc4",
         "title": "Joao Pedro dilemma, Xabi Alonso drops Estevao - Predicted Chelsea XI vs Coventry City",
@@ -399261,13 +399305,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T07:34:03.499338+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Joao Pedro dilemma, Xabi Alonso drops Estevao - Predicted Chelsea XI vs Coventry City",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same lineup article for Coventry",
+        "matched": "Welbeck’s Future in the Starting XI Questioned Ahead of Coventry Clash"
+      }
     },
     "299d2c75fc11dc42ac4c8419": {
       "event_id": "299d2c75fc11dc42ac4c8419",
