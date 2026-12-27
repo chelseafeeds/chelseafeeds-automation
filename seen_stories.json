@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T15:44:13.481999+00:00",
+  "updated_at": "2026-12-27T15:44:43.065555+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -408860,7 +408860,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "c32e64582996ac404bb35f53",
         "title": "Chelsea legend’s daughter sends Instagram wild as she flaunts incredible figure in bikini while poolside",
@@ -408912,7 +408912,12 @@
         "https://www.thesun.co.uk/sport/41525620/chelsea-legend-frank-leboeuf-daughter-jade-bikini-poolside"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4109916358113698886",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/jade-leboeufs-poolside-instagram-post.html",
+      "scheduled_for_utc": "2026-12-27T15:46:38Z",
+      "last_blogger_status_updated_at": "2026-12-27T15:44:43.065525+00:00"
     },
     "42c70784966be25dca2ea28d": {
       "event_id": "42c70784966be25dca2ea28d",
