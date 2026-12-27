@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T14:02:09.782791+00:00",
+  "updated_at": "2026-12-27T14:02:56.292840+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -404479,7 +404479,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "b7950e3e67aa015752f40e0d",
         "title": "History made! First Nigerian and African manager in Premier League gets '100 +234 messages' after Ipswich Town draw before Chelsea",
@@ -404521,11 +404521,15 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-27T14:02:56.292840+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "History made! First Nigerian and African manager in Premier League gets '100 +234 messages' after Ipswich Town draw before Chelsea",
+      "last_editorial_source_domains": [
+        "goal.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.goal.com/en/news/sone-aluko-first-nigerian-african-manager-premier-league-ipswich/blt2b228c985929c687"
+      ],
       "last_quality_failures": [],
       "force_evidence_refresh": false
     },
