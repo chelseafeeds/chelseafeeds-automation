@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T10:33:53.025783+00:00",
+  "updated_at": "2026-12-27T10:34:43.086072+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -401923,7 +401923,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "e20362be5c3fa34c0f602ae4",
         "title": "'When you're at Chelsea, they demand you win trophies!' - Moises Caicedo issues blunt warning after Aston Villa setback",
@@ -401965,11 +401965,15 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-27T10:34:43.086072+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "'When you're at Chelsea, they demand you win trophies!' - Moises Caicedo issues blunt warning after Aston Villa setback",
+      "last_editorial_source_domains": [
+        "goal.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.goal.com/en-us/news/moises-caicedo-chelsea-consistency-xabi-alonso/blte2b81b117190264a"
+      ],
       "last_quality_failures": [],
       "force_evidence_refresh": false
     },
