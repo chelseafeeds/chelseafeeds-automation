@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T10:07:51.312502+00:00",
+  "updated_at": "2026-12-27T10:08:35.274338+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -402080,7 +402080,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "73c4ce992e011f975c86e5d9",
         "title": "Wieke Kaptein: 'We want to inspire women and girls to have big dreams' | News | Official Site - Chelsea Football Club",
@@ -402123,11 +402123,15 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-27T10:08:35.274338+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Wieke Kaptein: 'We want to inspire women and girls to have big dreams' | News | Official Site - Chelsea Football Club",
+      "last_editorial_source_domains": [
+        "chelseafc.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.chelseafc.com/en/news/article/wieke-kaptein-we-want-to-inspire-women-and-girls-to-have-big-dreams"
+      ],
       "last_quality_failures": [],
       "force_evidence_refresh": false
     }
