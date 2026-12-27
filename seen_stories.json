@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T06:23:10.586078+00:00",
+  "updated_at": "2026-12-27T06:23:48.757289+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -398418,7 +398418,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "b91de544cb3366efe1cc5b88",
         "title": "Alonso excited to come up against Blues legend Lampard once more | News | Official Site - Chelsea Football Club",
@@ -398461,13 +398461,21 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-27T06:23:48.757289+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Alonso excited to come up against Blues legend Lampard once more | News | Official Site - Chelsea Football Club",
+      "last_editorial_source_domains": [
+        "chelseafc.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.chelseafc.com/en/news/article/alonso-excited-to-come-up-against-blues-legend-lampard-once-more"
+      ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "near-identical headline",
+        "matched": "Lampard backs Alonso ahead of Coventry showdown"
+      }
     },
     "bc8e8d58de53b30cb06c51d8": {
       "event_id": "bc8e8d58de53b30cb06c51d8",
