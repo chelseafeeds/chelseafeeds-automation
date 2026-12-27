@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T09:13:58.709230+00:00",
+  "updated_at": "2026-12-27T09:14:30.197492+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -400295,7 +400295,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "3e2c9b74c4bea1ce6a19c323",
         "title": "Chelsea XI vs Coventry: Predicted lineup, confirmed team news, injury latest for Premier League today",
@@ -400347,7 +400347,12 @@
         "https://www.standard.co.uk/sport/football/chelsea-fc-xi-vs-coventry-predicted-lineup-confirmed-team-news-injury-latest-premier-league-2026-today-b1310084.html"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7183270186186762327",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-vs-coventry-predicted-lineup.html",
+      "scheduled_for_utc": "2026-12-27T09:16:25Z",
+      "last_blogger_status_updated_at": "2026-12-27T09:14:30.197469+00:00"
     },
     "6aa1bc6d1819b552d5d5067e": {
       "event_id": "6aa1bc6d1819b552d5d5067e",
