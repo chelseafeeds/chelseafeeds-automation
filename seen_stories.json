@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T23:34:19.025536+00:00",
+  "updated_at": "2026-12-27T23:35:02.720792+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -413856,7 +413856,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "bc987e6acc11bb4bdb3b2446",
         "title": "Ref Watch: VAR snub among four Farai Hallam blunders in Coventry vs Chelsea",
@@ -413908,7 +413908,12 @@
         "https://www.footballinsider247.com/chelsea/ref-watch-var-snub-among-four-farai-hallam-blunders-in-coventry-vs-chelsea"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5589558066878529050",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/four-controversial-decisions-by-referee.html",
+      "scheduled_for_utc": "2026-12-27T23:36:58Z",
+      "last_blogger_status_updated_at": "2026-12-27T23:35:02.720768+00:00"
     },
     "a54b1a1ecd4ef4f7f4216e2f": {
       "event_id": "a54b1a1ecd4ef4f7f4216e2f",
