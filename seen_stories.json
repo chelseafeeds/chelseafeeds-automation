@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T02:52:54.696678+00:00",
+  "updated_at": "2026-12-27T02:53:54.188793+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -386020,7 +386020,7 @@
       "publisher_domains": [
         "thefalse9.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "4db0fc4c84d44ad950399735",
         "title": "Coventry City vs Chelsea Lineups and Team News: Colwill Banned, Rudoni Doubt",
@@ -386062,13 +386062,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T02:53:54.188793+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Coventry City vs Chelsea Lineups and Team News: Colwill Banned, Rudoni Doubt",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same lineup article for Coventry",
+        "matched": "Welbeck’s Future in the Starting XI Questioned Ahead of Coventry Clash"
+      }
     },
     "da4e2732f51eceeed59202aa": {
       "event_id": "da4e2732f51eceeed59202aa",
@@ -390271,7 +390275,7 @@
       "publisher_domains": [
         "yardbarker.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "392fa34bc60c11b15acfc992",
         "title": "Agent Moises! Chelsea star Caicedo reveals his secret role in Romeo Lavia transfer as midfield partnership blossoms",
@@ -390313,13 +390317,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T02:53:54.188793+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Agent Moises! Chelsea star Caicedo reveals his secret role in Romeo Lavia transfer as midfield partnership blossoms",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same transfer story about Caicedo",
+        "matched": "Caicedo’s quotes about his best midfield partner should affect Chelsea’s major January transfer plans"
+      }
     },
     "6e03a73e7a9c1d63dd2cc5b4": {
       "event_id": "6e03a73e7a9c1d63dd2cc5b4",
@@ -390331,7 +390339,7 @@
       "publisher_domains": [
         "msn.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "6e03a73e7a9c1d63dd2cc5b4",
         "title": "Agent Moises! Chelsea star Caicedo reveals his secret role in Romeo Lavia transfer as midfield partnership blossoms",
@@ -390373,13 +390381,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T02:53:54.188793+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Agent Moises! Chelsea star Caicedo reveals his secret role in Romeo Lavia transfer as midfield partnership blossoms",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same transfer story about Caicedo",
+        "matched": "Caicedo’s quotes about his best midfield partner should affect Chelsea’s major January transfer plans"
+      }
     },
     "51a954ab7aab6afded4b9213": {
       "event_id": "51a954ab7aab6afded4b9213",
@@ -390391,7 +390403,7 @@
       "publisher_domains": [
         "yardbarker.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "51a954ab7aab6afded4b9213",
         "title": "Sky Blues vs Blues! Lampard says Chelsea fame cuts both ways as dugout toll hits",
@@ -390433,13 +390445,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T02:53:54.188793+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Sky Blues vs Blues! Lampard says Chelsea fame cuts both ways as dugout toll hits",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same headline",
+        "matched": "Sky Blues vs Blues! Lampard says Chelsea fame cuts both ways as dugout toll hits"
+      }
     },
     "ee71af79f91d443c6e843cd7": {
       "event_id": "ee71af79f91d443c6e843cd7",
@@ -390704,7 +390720,7 @@
       "publisher_domains": [
         "msn.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "4270683d5ca10c74520fad6d",
         "title": "Agent Moises! Chelsea star Caicedo reveals his secret role in Romeo Lavia transfer as midfield partnership blossoms",
@@ -390746,13 +390762,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T02:53:54.188793+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Agent Moises! Chelsea star Caicedo reveals his secret role in Romeo Lavia transfer as midfield partnership blossoms",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same transfer story about Caicedo",
+        "matched": "Caicedo’s quotes about his best midfield partner should affect Chelsea’s major January transfer plans"
+      }
     },
     "c67374c51cd4624cbd595366": {
       "event_id": "c67374c51cd4624cbd595366",
@@ -394609,7 +394629,7 @@
         "thesun.co.uk",
         "x.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "31eb308c264a4f8ce5dfb7e4",
         "title": "Chelsea do not count on Alejandro Garnacho for present and future; no plans",
@@ -394688,11 +394708,17 @@
         "observation_count": 3,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-27T02:53:54.188793+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Chelsea do not count on Alejandro Garnacho for present and future; no plans",
+      "last_editorial_source_domains": [
+        "sports.yahoo.com",
+        "thesun.co.uk"
+      ],
+      "last_editorial_source_urls": [
+        "https://sports.yahoo.com/soccer/articles/chelsea-difficult-spot-unai-emerys-193032322.html",
+        "https://www.thesun.co.uk/sport/41521443/alejandro-garnacho-demands-aston-villa-transfer-chelsea"
+      ],
       "last_quality_failures": [],
       "force_evidence_refresh": false
     },
@@ -397414,7 +397440,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "340a22340277923441bf6e5c",
         "title": "Coventry City vs Chelsea Premier League: How to watch and live stream for FREE and without cable",
@@ -397456,13 +397482,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T02:53:54.188793+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Coventry City vs Chelsea Premier League: How to watch and live stream for FREE and without cable",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same how to watch article for Coventry",
+        "matched": "How to Watch Coventry City vs Chelsea – Sky Sports TV, Live Stream and Kick‑off Details"
+      }
     },
     "412ebd4e9b1e0754ae8d60cb": {
       "event_id": "412ebd4e9b1e0754ae8d60cb",
@@ -397474,7 +397504,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "412ebd4e9b1e0754ae8d60cb",
         "title": "Transfer news LIVE: Vinicius Jr to Arsenal boost, Fernandez twist; Man Utd deal; Chelsea, Liverpool latest",
@@ -397516,13 +397546,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T02:53:54.188793+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Transfer news LIVE: Vinicius Jr to Arsenal boost, Fernandez twist; Man Utd deal; Chelsea, Liverpool latest",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "near-identical headline",
+        "matched": "Transfer news LIVE: Arsenal get Nusa boost; Vinicius Jr loan; £60m Man Utd bid; Chelsea, Liverpool latest"
+      }
     }
   }
 }
