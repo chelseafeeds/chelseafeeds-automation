@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T05:59:40.697768+00:00",
+  "updated_at": "2026-12-27T06:00:11.536067+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -395215,7 +395215,7 @@
       "publisher_domains": [
         "irishnews.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "7e6f5fd55f964396a7954c2a",
         "title": "Made In Chelsea star Maeva D’Ascanio discloses cancer diagnosis",
@@ -395267,7 +395267,12 @@
         "https://www.irishnews.com/entertainment/made-in-chelsea-star-maeva-dascanio-discloses-cancer-diagnosis-S5VCFOMTSZONNA453GDY4MIEOA"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8503385925205938442",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/maeva-dascanio-reveals-thyroid-cancer.html",
+      "scheduled_for_utc": "2026-12-27T06:02:06Z",
+      "last_blogger_status_updated_at": "2026-12-27T06:00:11.536043+00:00"
     },
     "d23847b58e7b0b6c55d82c02": {
       "event_id": "d23847b58e7b0b6c55d82c02",
