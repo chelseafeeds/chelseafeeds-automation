@@ -24,6 +24,7 @@ import requests
 
 import collect_news as c
 import publisher_sources as p
+from x_sharing_guard import RESET_HOUR_UTC
 from story_dedupe import NOT_PEOPLE, people, plain, title_terms
 
 ACCOUNTS = {"FabrizioRomano": "Fabrizio Romano on X"}
@@ -40,6 +41,11 @@ HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; ChelseaFeedsSourceDiscovery/2
 
 def cursor_id(account):
     return "x-source-" + account.lower()
+
+
+def limit_day(when):
+    """The daily limit restarts at 6am in Lagos, like the X sharing limit."""
+    return (when - timedelta(hours=RESET_HOUR_UTC)).date().isoformat()
 
 
 def is_x(url):
@@ -93,7 +99,7 @@ def read_account(account, history, client):
     events = history.setdefault("events", {})
     state = events.get(cursor_id(account)) or {}
     stamp = c.now()
-    today = stamp.date().isoformat()
+    today = limit_day(stamp)
     used = int(state.get("reads_today") or 0) if state.get("reads_day") == today else 0
     row = {"source": "X @" + account, "url": "https://x.com/" + account, "status": "skipped", "entries_received": 0,
            "observations_collected": 0, "posts_read_today": used, "error": None}
@@ -286,7 +292,7 @@ def self_test():
         assert client.calls[-1]["since_id"] == "1002" and "start_time" not in client.calls[-1]
         # Daily cap stops paid reads.
         state = history["events"][cursor_id("FabrizioRomano")]
-        state.update(last_poll_at=(stamp - timedelta(hours=1)).isoformat(), reads_today=DAILY_READS, reads_day=c.now().date().isoformat())
+        state.update(last_poll_at=(stamp - timedelta(hours=1)).isoformat(), reads_today=DAILY_READS, reads_day=limit_day(c.now()))
         before = len(client.calls)
         discover(history, client)
         assert len(client.calls) == before

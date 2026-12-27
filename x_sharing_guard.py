@@ -10,6 +10,7 @@ from urllib.parse import quote
 import requests
 
 LIMIT = 15
+RESET_HOUR_UTC = 5  # 6am in Lagos (UTC+1 all year)
 THRESHOLD = 0.85
 LOOKBACK = timedelta(hours=72)
 STATE_BRANCH = "x-sharing-state"
@@ -20,7 +21,7 @@ def now_utc():
 
 def reset_window(now):
     now = now.astimezone(timezone.utc)
-    boundary = now.replace(hour=12, minute=0, second=0, microsecond=0)
+    boundary = now.replace(hour=RESET_HOUR_UTC, minute=0, second=0, microsecond=0)
     if now < boundary:
         boundary -= timedelta(days=1)
     return boundary, boundary + timedelta(days=1)
@@ -96,7 +97,8 @@ class Ledger:
             data, sha = self.read()
             matches = [r for r in data["records"] if r.get("post_id") == post_id and r.get("status") == "reserved"]
             if len(matches) != 1:
-                raise RuntimeError("X reservation missing or already finalized")
+                time.sleep(2)  # GitHub can briefly return the file as it was before the reservation
+                continue
             matches[0]["status"] = status
             matches[0]["tweet_id"] = tweet_id
             matches[0]["finished_at"] = now_utc().isoformat()
@@ -110,15 +112,23 @@ class Ledger:
 
 def self_test():
     from datetime import datetime
-    n = datetime(2026, 12, 25, 12, tzinfo=timezone.utc)
+    n = datetime(2026, 12, 25, 5, tzinfo=timezone.utc)
     assert reset_window(n)[0] == n
     assert reset_window(n - timedelta(seconds=1))[0] == n - timedelta(days=1)
     assert similarity("Chelsea prepare Osimhen offer", "Chelsea prepare Osimhen offer") == 1
     assert decision([], "1", "Chelsea confirm lineup", n)[0] == "APPROVED"
-    n += timedelta(hours=2)  # keep all 15 sample posts after the 12:00 UTC daily reset
+    n += timedelta(hours=2)  # keep all 15 sample posts after the 05:00 UTC daily reset
     rows = [{"post_id":str(i),"title":"Story "+str(i),"at":(n-timedelta(minutes=3*i)).isoformat(),"status":"published"} for i in range(15)]
     assert decision(rows, "0", "different", n)[0] == "SKIPPED_DUPLICATE"
     assert decision(rows, "16", "completely unrelated topic", n)[0] == "SKIPPED_DAILY_LIMIT"
+    assert decision(rows, "16", "completely unrelated topic", reset_window(n)[1])[0] == "APPROVED"  # 6am Lagos frees the limit
+    # A stale first read must not lose the result of a post that was already sent.
+    ledger, writes = Ledger.__new__(Ledger), []
+    reads = [({"records": []}, "old"), ({"records": [{"post_id": "9", "status": "reserved"}]}, "new")]
+    ledger.read = lambda: reads.pop(0)
+    ledger.write = lambda data, sha: writes.append(data) or type("Reply", (), {"status_code": 200, "raise_for_status": lambda self: None})()
+    ledger.finish("9", "published", "77")
+    assert writes[0]["records"][0]["status"] == "published" and writes[0]["records"][0]["tweet_id"] == "77"
     # Distinct articles may share immediately, including in the same second.
     assert decision(rows[:1], "16", "completely unrelated topic", n)[0] == "APPROVED"
     assert decision(rows[:1], "17", "completely unrelated topic", n+timedelta(seconds=1))[0] == "APPROVED"
