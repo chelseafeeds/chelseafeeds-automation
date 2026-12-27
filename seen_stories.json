@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T07:34:03.499338+00:00",
+  "updated_at": "2026-12-27T07:34:31.254177+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -398136,7 +398136,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "95fc200efec4000e8652ca58",
         "title": "Chelsea guaranteed to be without seven players for Coventry City as squad decided",
@@ -398188,7 +398188,12 @@
         "https://www.football.london/chelsea-fc/news/chelsea-injury-news-coventry-city-35101059"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8005551403742947510",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-face-coventry-with-seven_01264170823.html",
+      "scheduled_for_utc": "2026-12-27T07:36:26Z",
+      "last_blogger_status_updated_at": "2026-12-27T07:34:31.254154+00:00"
     },
     "f28f821c934b782467629e29": {
       "event_id": "f28f821c934b782467629e29",
