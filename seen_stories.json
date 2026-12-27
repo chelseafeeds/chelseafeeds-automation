@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T08:48:02.349255+00:00",
+  "updated_at": "2026-12-27T08:48:43.073769+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -399606,7 +399606,7 @@
       "publisher_domains": [
         "msn.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "7cbe8c3e304a0f8427d45ce0",
         "title": "Premier League GW17 predictions, including Chelsea, Man Utd, and Arsenal",
@@ -399648,13 +399648,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T08:48:43.073769+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Transfer news LIVE: Vinicius Jr to Arsenal boost, Fernandez twist; Man Utd deal; Chelsea, Liverpool latest",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "near-identical headline",
+        "matched": "Transfer news LIVE: Arsenal get Nusa boost; Vinicius Jr loan; £60m Man Utd bid; Chelsea, Liverpool latest"
+      }
     },
     "052df9c7a0e74c3bb718146a": {
       "event_id": "052df9c7a0e74c3bb718146a",
@@ -400314,7 +400318,26 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "unfinished_draft": {
+        "title": "Chelsea vs Coventry: Predicted lineup, injuries and Lampard reunion ahead of Sunday clash",
+        "search_description": "Chelsea's Sunday squad against Coventry is shaped by injuries, a possible Joao Pedro start and a Frank Lampard reunion, with Colwill suspended and key absentees.",
+        "focus_keyword": "Chelsea Coventry lineup",
+        "labels": [
+          "Chelsea",
+          "Coventry",
+          "Premier League",
+          "injury update",
+          "team news"
+        ],
+        "article_html": "<h2>Frank Lampard’s return to the touchline</h2>\n<p>The Evening Standard notes that Sunday’s trip to the CBS Arena will be marked by the rare sight of former Chelsea manager Frank Lampard on the opposite bench.  Lampard, now in charge of Coventry City, adds a narrative twist to a fixture that already carries weight for the Blues, who are juggling a congested schedule and a spate of injuries.</p>\n<p>While the match itself offers an opportunity for Chelsea to consolidate points, the symbolic element of a Lampard‑Chelsea showdown may influence tactical choices, particularly in midfield where both sides have historically placed a premium on physicality and transitional play.</p>\n<p>For the Blues, manager Xabi Alonso is expected to keep a pragmatic approach, trusting the midfield pairing of Romeo Lavia and Moisés Caicedo as the standard engine for the game, a decision highlighted in the Standard’s team‑news roundup.</p>\n\n<h2>Injury list and suspension reshaping the back line</h2>\n<p>Three senior figures are ruled out: striker Emmanuel Emegha, captain Reece James and midfielder Jorrel Hato.  The Standard reports James is back on the training ground doing running drills, but his return to full match fitness remains pending, with earlier expectations pointing to a mid‑January comeback after knee surgery.  Emegha’s hamstring injury, sustained in a recent 3‑3 draw with Manchester City, sidelines him for “weeks”, while Hato’s back issue leaves his timeline uncertain.</p>\n<p>Levi Colwill, who collected a fifth yellow card against Aston Villa, will sit out due to a one‑match suspension.  His absence opens a slot in the centre‑back line, prompting Alonso to consider Maxence Lacroix, who has just returned from a thigh injury that kept him out since October.  The Standard explicitly mentions Lacroix’s fitness and his potential deployment alongside either Acheampong or the newly mentioned Marco Palestra.</p>\n<p>Wesley Fofana remains available but has “fallen out of favour in recent weeks after a succession of disappointing individual performances”, according to the source.  This suggests Alonso may opt for a more reliable defensive pairing, possibly pairing Lacroix with a seasoned defender rather than risking Fofana’s recent form.</p>\n\n<h2>Attacking options: João Pedro, Palmer and the right‑back dilemma</h2>\n<p>Brazilian forward João Pedro is highlighted as a candidate for the starting eleven after his substitute appearance against Aston Villa, where a goal was disallowed for a marginal offside.  The Standard notes his thigh injury has healed, putting him in contention for a start against Coventry.</p>\n<p>Mid‑fielder Cole Palmer, whose house was burgled on Monday night, is also expected to start despite missing training sessions due to illness.  The report indicates his off‑field disruption will not affect his inclusion, underscoring Alonso’s confidence in the young attacker.</p>\n<p>At right‑back, Malo Gusto started the previous game but could be replaced by Marco Palestra if Alonso seeks a more attacking outlet.  The Standard’s phrasing – “if Alonso wants to field a more attacking side” – hints at a tactical flexibility that may be employed to exploit Coventry’s defensive vulnerabilities.</p>\n\n<h2>Predicted 4‑2‑3‑1 formation and tactical balance</h2>\n<p>The Standard provides a concrete prediction: a 4‑2‑3‑1 with Martinez in goal; a back four of Palestra, Acheampong, Lacroix and Chavarria; a double pivot of Caicedo and Lavia; a three‑man midfield of Rogers, Palmer and Neto; and João Pedro leading the line.  This structure reflects a blend of defensive solidity and attacking intent, accommodating the absences while preserving the core of Alonso’s preferred system.</p>\n<p>Key to this set‑up is the partnership of Caicedo and Lavia, who are described as the midfield duo that Alonso will likely retain.  Their ability to shield the defence and feed the creative trio behind Pedro will be decisive, especially against a Coventry side that may press high under Lampard’s guidance.</p>\n<p>The inclusion of Neto on the left wing adds a pace element, while Rogers provides a work‑rate in the central channel.  If Palmer can recover fully from his recent illness, his creativity could be the spark needed to break down a potentially compact Coventry defence.</p>\n\n<h2>Broader squad considerations and future outlook</h2>\n<p>Beyond the immediate match, the Standard’s coverage signals longer‑term questions for Chelsea.  The return of Lacroix after a prolonged thigh problem offers depth at centre‑back, yet the lingering uncertainty around Fofana’s form may force Alonso to re‑evaluate his defensive hierarchy.</p>\n<p>The injury list also exposes a reliance on younger players – Palmer, Neto, Rogers and the emerging Joao Pedro – to fill gaps left by senior figures.  Their performances against Coventry could accelerate their integration into the first‑team rotation, an outcome that aligns with Alonso’s reported desire to blend experience with youthful energy.</p>\n<p>Furthermore, the suspension of Colwill highlights the importance of squad rotation to mitigate disciplinary risks.  If Chelsea can secure a win while navigating these constraints, it will bolster confidence ahead of the busy run‑in to the season’s climax.</p>\n\n<h2>Match logistics and broadcast information</h2>\n<p>The Standard confirms the fixture is set for 2 pm GMT on Sunday, 27 December 2026, at the CBS Arena.  Sky Sports will provide live coverage, ensuring a wide audience for a match that combines on‑field stakes with the off‑field narrative of Lampard’s return.</p>\n<p>For supporters tracking the evolving squad news, the Standard’s article aggregates the latest updates on injuries, suspensions and probable starters, serving as a concise reference point ahead of kickoff.</p>\n<p>In summary, Chelsea face a multi‑layered challenge: integrating returning players, compensating for key absences, and navigating the psychological dimension of a Lampard reunion.  The predicted 4‑2‑3‑1 offers a balanced approach, but the final outcome will hinge on how well Alonso’s adjustments translate into performance on the pitch.</p>",
+        "excerpt": "Chelsea’s Sunday squad against Coventry is shaped by injuries, a possible Joao Pedro start and a Frank Lampard reunion, with Colwill suspended and key absentees.",
+        "image_prompt": "Illustration of a Chelsea football kit in blue, navy and gold, with a stylised stadium backdrop and subtle icons representing injuries, suspension and a tactical board, editorial style.",
+        "image_alt_text": "Chelsea kit and tactical icons representing lineup and injuries for the Coventry match.",
+        "editorial_notes": "All information derived from the Evening Standard article; no external data added.",
+        "unsupported_or_unverified_points": [],
+        "ai_provider_used": "groq"
+      }
     },
     "6aa1bc6d1819b552d5d5067e": {
       "event_id": "6aa1bc6d1819b552d5d5067e",
