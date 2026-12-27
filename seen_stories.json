@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T00:43:35.460309+00:00",
+  "updated_at": "2026-12-27T00:44:02.660411+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -391823,7 +391823,7 @@
       "publisher_domains": [
         "caughtoffside.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "a0a28b3c60afeb3ef6c9a073",
         "title": "Fabrizio Romano issues “confident” update on rumoured Chelsea transfer target’s January situation",
@@ -391875,7 +391875,12 @@
         "https://www.caughtoffside.com/2026/12/26/trent-alexander-arnold-transfer-update-from-fabrizio-romano"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5211596596926825571",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/romanos-confident-take-on.html",
+      "scheduled_for_utc": "2026-12-27T00:45:57Z",
+      "last_blogger_status_updated_at": "2026-12-27T00:44:02.660387+00:00"
     },
     "67fbc66ae2b57c07681ef65a": {
       "event_id": "67fbc66ae2b57c07681ef65a",
