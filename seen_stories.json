@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T23:08:32.257211+00:00",
+  "updated_at": "2026-12-27T23:09:15.280931+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -411683,7 +411683,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "49db197797e349af33dfd89a",
         "title": "Gustavo Hamer shines, 2/10 horrible, quintet get 4/10: Coventry City player ratings vs Chelsea",
@@ -411725,13 +411725,21 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-27T23:09:15.280931+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Gustavo Hamer shines, 2/10 horrible, quintet get 4/10: Coventry City player ratings vs Chelsea",
+      "last_editorial_source_domains": [
+        "footballinsider247.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.footballinsider247.com/premier-league-news/gustavo-hamer-shines-210-horrible-quintet-get-410-coventry-city-player-ratings-vs-chelsea"
+      ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "near-identical headline",
+        "matched": "João Pedro’s hat‑trick ignites Chelsea’s comeback win over Coventry"
+      }
     },
     "d42239e05a67a1b3420a3f5d": {
       "event_id": "d42239e05a67a1b3420a3f5d",
@@ -411743,7 +411751,7 @@
       "publisher_domains": [
         "mirror.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "d42239e05a67a1b3420a3f5d",
         "title": "Chelsea get approval to sign Bruno Fernandes if Man Utd relegated",
@@ -411785,13 +411793,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T23:09:15.280931+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Chelsea get approval to sign Bruno Fernandes if Man Utd relegated",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same transfer story about Fernandes",
+        "matched": "Chelsea tipped to make shock Bruno Fernandes transfer if Man Utd are relegated and squad falls apart"
+      }
     },
     "0481e77e5fca3937fe652683": {
       "event_id": "0481e77e5fca3937fe652683",
@@ -413812,7 +413824,7 @@
       "publisher_domains": [
         "skysports.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "d1db1c5d700dc7f090ad3163",
         "title": "Joao Pedro scores hat-trick as Chelsea see off Coventry",
@@ -413854,13 +413866,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T23:09:15.280931+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Joao Pedro scores hat-trick as Chelsea see off Coventry",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "near-identical headline",
+        "matched": "João Pedro’s hat‑trick ignites Chelsea’s comeback win over Coventry"
+      }
     },
     "bc987e6acc11bb4bdb3b2446": {
       "event_id": "bc987e6acc11bb4bdb3b2446",
@@ -413920,7 +413936,26 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "unfinished_draft": {
+        "title": "Four Controversial Decisions by Referee Farai Hallam Shaped Chelsea’s 3-1 Victory Over Coventry",
+        "search_description": "Within moments of kickoff, referee Farai Hallam found himself at the centre of a puzzling decision that left Chelsea players surrounding the official in disbelief.",
+        "focus_keyword": "Chelsea vs Coventry referee decisions",
+        "labels": [
+          "Chelsea",
+          "Coventry City",
+          "Match Report",
+          "VAR",
+          "Refereeing"
+        ],
+        "article_html": "<h2>Early Disruption: Hallam’s First Call Sparks Immediate Confusion</h2>\n<p>Within moments of kickoff, referee Farai Hallam found himself at the centre of a puzzling decision that left Chelsea players surrounding the official in disbelief. Cole Palmer’s incisive pass was deflected and struck Hallam before reaching its intended recipient. Rather than awarding a throw‑in to the attacking side, Hallam seized the ball and signalled a turnover in favour of Coventry. The swift reaction prompted visible frustration from Palmer, Morgan Rogers and others, who questioned why possession had been taken despite the ball never reaching a Chelsea player. This early incident set a tone of tension, with the officiating crew appearing to struggle to keep pace with the match’s tempo.</p>\n<p>While the incident did not directly affect the scoreboard, it underscored the importance of clear communication between officials and players. In a high‑intensity Premier League fixture, even a momentary misinterpretation can ripple through team morale, especially when the home side feels disadvantaged by a decision that seems to ignore the flow of play.</p>\n\n<h2>Moises Caicedo’s Free‑Kick Controversy</h2>\n<p>Midway through the first half, Victor Torp broke through Coventry’s defence and was brought down in the box. Hallam immediately awarded a free‑kick to the visitors, a call that prompted an animated protest from Moises Caicedo. Replays, as highlighted by Football Insider, showed Caicedo had actually brushed the ball away before any contact was made with the Coventry midfielder. The subsequent free‑kick nearly resulted in a goal, but Caicedo’s intervention on the ensuing set‑piece helped preserve Chelsea’s lead.</p>\n<p>The incident raises a broader question about the consistency of foul assessments inside the penalty area. When a player appears to have cleared the ball before contact, awarding a free‑kick can appear overly punitive, especially if the same player later contributes to the defending side’s resilience. For Chelsea, Caicedo’s quick reaction prevented a potential equaliser, but the decision also highlighted a possible over‑reliance on visual cues without the benefit of VAR review.</p>\n\n<h2>Rogers’ Confrontation and the Assistant Referee’s Role</h2>\n<p>Just after the interval, Coventry were granted a free‑kick for a foul on Tatsuhiro Sakamoto at the touchline. The assistant referee’s flag prompted a furious reaction from Morgan Rogers, who confronted Hallam so directly that the referee had to intervene physically to separate them. Notably, Rogers escaped any disciplinary sanction for his dissent, an outcome that sparked debate among commentators and Chelsea players alike.</p>\n<p>This episode illustrates how player‑official interactions can influence the enforcement of disciplinary standards. While Hallam chose not to issue a booking, the incident may have emboldened him later in the game, as he allowed a Chelsea player to commit a foul in the closing stages without immediate repercussion. The asymmetry in disciplinary action could have subtle effects on the match’s physicality, potentially benefiting the side that feels less threatened by official warnings.</p>\n\n<h2>Late Offside Controversy and VAR’s Absence</h2>\n<p>The most consequential decision came in the dying minutes when Coventry thought they had equalised through Mason‑Clark. The assistant’s flag indicated an offside, and Hallam immediately blew for a free‑kick. Replays suggest the call was marginal, with the player arguably onside. Crucially, Hallam did not refer the incident to VAR, despite the opportunity for a review, and the decision stood.</p>\n<p>The refusal to engage VAR on a tight offside call has broader implications for the league’s effort to minimise clear errors. By allowing the match to finish without a VAR intervention, Hallam effectively sealed Chelsea’s victory, denying Coventry a potentially game‑changing moment. This decision underscores ongoing concerns about consistency in VAR deployment, especially when an assistant’s flag is the sole arbiter of a critical, high‑stakes situation.</p>\n\n<h2>Overall Impact on Chelsea’s Performance and Tactical Outlook</h2>\n<p>Beyond the referee’s influence, the match itself was dominated by Joao Pedro’s hat‑trick, which secured the three points for Chelsea. However, the four contentious decisions highlighted by Football Insider created intermittent disruptions that could have altered the rhythm of play. The early turnover, the free‑kick awarded to Coventry, and the late offside call each presented moments where Chelsea’s attacking momentum was halted or where they were forced to defend more intensively.</p>\n<p>From a tactical perspective, manager‑level staff will likely review the game footage not only for player performance but also for how the team responded to officiating pressures. The ability of players like Caicedo to recover quickly from questionable calls demonstrates composure, while the collective reaction to Hallam’s early decision indicates a need for better in‑game communication with officials.</p>\n\n<h2>Looking Ahead: Refereeing Standards and Chelsea’s Upcoming Fixtures</h2>\n<p>The four incidents involving Farai Hallam will inevitably become part of the post‑match analysis for both clubs and the Professional Game Match Officials Limited (PGMOL). For Chelsea, the experience may serve as a reminder to maintain focus regardless of external variables. The team’s ability to secure a win despite officiating controversy suggests resilience, yet the club will likely monitor Hallam’s future appointments, particularly if similar patterns emerge.</p>\n<p>As the Blues prepare for their next Premier League challenge, the lessons from this match could inform how they approach games where refereeing decisions are expected to be tight. Maintaining discipline, especially when dissent is not punished, will be crucial. Moreover, the ongoing dialogue about VAR utilisation may prompt clubs to advocate for clearer protocols, ensuring that marginal calls receive the appropriate level of scrutiny.</p>",
+        "excerpt": "Chelsea’s 3-1 win over Coventry was punctuated by four contentious decisions from referee Farai Hallam, including a VAR snub and a disputed offside, highlighting the impact of officiating on Premier League outcomes.",
+        "image_prompt": "Illustrate an editorial scene of a Premier League referee amid a chaotic match moment, with Chelsea and Coventry players surrounding him, using Chelsea blue #034694, navy #071426, white and gold accents.",
+        "image_alt_text": "Illustration of referee Farai Hallam surrounded by Chelsea and Coventry players during a contentious moment at the CBS Arena.",
+        "editorial_notes": "All facts are drawn from the supplied Football Insider article; no external data or speculation beyond the reported incidents has been added.",
+        "unsupported_or_unverified_points": "None – every statement is attributable to the provided source material.",
+        "ai_provider_used": "groq"
+      }
     },
     "a54b1a1ecd4ef4f7f4216e2f": {
       "event_id": "a54b1a1ecd4ef4f7f4216e2f",
@@ -421003,7 +421038,7 @@
         "msn.com",
         "punchng.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "9b88b6512ac9a042b16f74d5",
         "title": "Alonso issues Joao Pedro injury update as Chelsea star forced off",
@@ -421045,13 +421080,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T23:09:15.280931+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Xabi Alonso on Joao Pedro fitness after hat-trick heroics at Coventry | News | Official Site - Chelsea Football Club",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same injury story about Pedro",
+        "matched": "João Pedro’s hat‑trick return cut short by injury scare at Coventry"
+      }
     },
     "a2069b3d1d00c1c384e0c5db": {
       "event_id": "a2069b3d1d00c1c384e0c5db",
