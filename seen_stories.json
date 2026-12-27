@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T16:09:18.648444+00:00",
+  "updated_at": "2026-12-27T16:09:47.140689+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -408066,7 +408066,7 @@
         "thesun.co.uk",
         "tribuna.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "2ffcc05b6dce06c6d091f79a",
         "title": "Chelsea get huge injury scare as Joao Pedro forced off after sealing hat-trick",
@@ -408161,7 +408161,12 @@
         "https://www.thesun.co.uk/sport/41526686/coventry-chelsea-match-report-joao-pedro-hat-trick"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6893073499354924846",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/joao-pedros-hattrick-return-cut-short.html",
+      "scheduled_for_utc": "2026-12-27T16:11:42Z",
+      "last_blogger_status_updated_at": "2026-12-27T16:09:47.140656+00:00"
     },
     "e7b1fb66574d4552ee13e69f": {
       "event_id": "e7b1fb66574d4552ee13e69f",
