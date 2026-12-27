@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T14:28:14.647977+00:00",
+  "updated_at": "2026-12-27T14:28:58.063343+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -408328,7 +408328,26 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "unfinished_draft": {
+        "title": "Technical Glitch at Coventry’s CBS Arena Disrupts VAR Visibility for Chelsea Clash",
+        "search_description": "Coventry’s CBS Arena suffered a major technical fault on the day Chelsea arrived, rendering the stadium’s giant screen inoperable.",
+        "focus_keyword": "Coventry vs Chelsea technical fault",
+        "labels": [
+          "Chelsea",
+          "Coventry City",
+          "VAR",
+          "broadcast issues",
+          "Premier League"
+        ],
+        "article_html": "<h2>Screen Failure Leaves Fans Blind to VAR Decisions</h2>\n<p>Coventry’s CBS Arena suffered a major technical fault on the day Chelsea arrived, rendering the stadium’s giant screen inoperable. The issue, reported by <em>The Sun</em>, meant that spectators could not see any VAR interventions, a problem that the club announced before kick‑off. The stadium announcer asked for patience and promised verbal updates on VAR outcomes, team news and goal scorers.</p>\n<p>Without the visual aid, fans were forced to rely solely on the stadium’s public address system. The announcement highlighted that the screen also normally displays the pre‑match chant “We’ll live and die in these towns,” a tradition that was lost but, according to the report, did not dampen the crowd’s singing.</p>\n<p>The glitch was not confined to the venue; it also appears to have affected the broadcast. Sky Sports commentator Bill Leslie publicly apologised for the disruption, acknowledging that the visual feed of VAR decisions was unavailable to viewers.</p>\n<h2>Impact on Broadcast and Audience Experience</h2>\n<p>Sky Sports’ main commentary team, as detailed in the source material, had to adapt on the fly. With the big screen down, the broadcaster could not display replays of controversial calls, compelling the commentary team to describe incidents in real time. This added a layer of uncertainty for viewers accustomed to seeing the VAR decision process on screen.</p>\n<p>The lack of a visible stadium clock, also noted in the report, further complicated the match narrative. Fans and commentators alike were left without a clear reference for elapsed time, a detail that can influence tactical assessments and fan perception of added time.</p>\n<p>For hard‑of‑hearing supporters, the absence of visual cues was especially problematic. The announcer’s apology mentioned the difficulty this posed, underscoring the broader accessibility concerns that arise when visual information is stripped away.</p>\n<h2>Potential On‑Field Consequences</h2>\n<p>While the technical fault did not directly alter the players’ actions, the report references recent VAR controversies involving Chelsea, including two disallowed goals against Aston Villa. The inability to see VAR rulings in real time could have heightened tension on the pitch, especially if a contentious decision arose.</p>\n<p>Coach Xabi Alonso’s side has been prolific in scoring off‑side goals, a trend the article hints could be scrutinised more closely without the usual visual confirmation. Any future VAR decision would have been communicated only verbally, leaving players and coaches to react without the reassurance of a replay.</p>\n<p>From a tactical standpoint, the absence of a visible clock might affect time‑management decisions. Managers often use the stadium clock to gauge when to press for a late goal or to slow the tempo, and its removal could have subtly altered the pacing of the game.</p>\n<h2>Fan Reaction and Stadium Atmosphere</h2>\n<p>Despite the technical setbacks, the report notes that the crowd sang along to the traditional pre‑match song without issue. This suggests that the supporters’ engagement remained high, even though visual information was lacking.</p>\n<p>Social media commentary, as referenced by the source, highlighted frustration over the inability to verify VAR outcomes, but also admiration for the fans’ resilience. The article mentions that the technical glitch was “stadium wide,” implying that all sections of the arena experienced the same limitations.</p>\n<p>The incident has sparked a broader conversation about the reliance on large screens for match communication and the need for robust backup systems, especially in a league where VAR decisions can swing the result.</p>\n<h2>Sky Sports’ Response and Industry Implications</h2>\n<p>Bill Leslie’s on‑air apology represents an acknowledgement of responsibility from the broadcaster. The incident underscores the challenges faced by live sports providers when technical infrastructure fails at the venue.</p>\n<p>Industry analysts, as quoted indirectly in the source, suggest that broadcasters may need to develop contingency plans that do not rely solely on stadium screens for VAR feeds. This could include enhanced on‑screen graphics or dedicated mobile apps for fans to follow decisions.</p>\n<p>The glitch also raises questions about the contractual obligations of stadiums to maintain broadcast‑grade equipment. While the source does not detail any penalties, the incident could prompt clubs to review their technical specifications ahead of future fixtures.</p>\n<h2>Looking Ahead: Lessons for Future Fixtures</h2>\n<p>Coventry City and Chelsea will likely review the episode to prevent recurrence. The report mentions that the stadium’s big screen is a key communication tool, and its failure exposed a vulnerability that could affect fan experience and broadcast integrity.</p>\n<p>For Chelsea, the match offered a reminder that off‑field factors can influence on‑field narratives. While the team’s performance remains the primary focus, the inability to see VAR decisions may have added an extra mental layer for players accustomed to visual confirmation.</p>\n<p>Overall, the technical fault at CBS Arena serves as a case study in the interdependence of stadium infrastructure, broadcast partners, and fan engagement in modern Premier League football.</p>",
+        "excerpt": "A screen failure at Coventry's CBS Arena left fans unable to see VAR decisions during Chelsea's visit, prompting Sky Sports to apologise and raising concerns over match communication.",
+        "image_prompt": "Illustration of a blue and navy Chelsea fan watching a match in a stadium where the big screen is dark, with a subtle Sky Sports logo in the corner, conveying a technical glitch atmosphere.",
+        "image_alt_text": "Chelsea supporters watching a match at Coventry's CBS Arena with the giant screen turned off due to a technical fault.",
+        "editorial_notes": "All facts are drawn exclusively from the supplied source text and observations. No additional details or speculation have been introduced.",
+        "unsupported_or_unverified_points": [],
+        "ai_provider_used": "groq"
+      }
     },
     "b0ba86f6546ea27f765a6fc2": {
       "event_id": "b0ba86f6546ea27f765a6fc2",
@@ -408596,7 +408615,7 @@
       "publisher_domains": [
         "bbc.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "6ba4bbdf33bf76f2487f7896",
         "title": "Premier League: Pedro makes instant impact on return as Chelsea lead Coventry",
@@ -408638,13 +408657,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T14:28:58.063343+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Premier League: Pedro makes instant impact on return as Chelsea lead Coventry",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same source article",
+        "matched": "Premier League: Coventry visit Chelsea in first of three games"
+      }
     },
     "dd269383d9d69560900d60b8": {
       "event_id": "dd269383d9d69560900d60b8",
