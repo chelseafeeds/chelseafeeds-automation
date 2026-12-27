@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T09:42:51.250608+00:00",
+  "updated_at": "2026-12-27T09:43:49.360503+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -399758,7 +399758,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "47c9d8a4cc59592df04a8707",
         "title": "Frank Lampard makes honest Xabi Alonso admission ahead of Coventry vs Chelsea and reveals private text to Blues boss",
@@ -399800,11 +399800,15 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-27T09:43:49.360503+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Frank Lampard makes honest Xabi Alonso admission ahead of Coventry vs Chelsea and reveals private text to Blues boss",
+      "last_editorial_source_domains": [
+        "thesun.co.uk"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.thesun.co.uk/sport/41524613/frank-lampard-xabi-alonso-coventry-chelsea"
+      ],
       "last_quality_failures": [],
       "force_evidence_refresh": false
     },
@@ -400847,7 +400851,7 @@
       "publisher_domains": [
         "msn.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "0c4a9f6957fe2d534009e790",
         "title": "Premier League GW17 predictions, including Chelsea, Man Utd, and Arsenal",
@@ -400889,13 +400893,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T09:43:49.360503+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Transfer news LIVE: Vinicius Jr to Arsenal boost, Fernandez twist; Man Utd deal; Chelsea, Liverpool latest",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "near-identical headline",
+        "matched": "Transfer news LIVE: Arsenal get Nusa boost; Vinicius Jr loan; £60m Man Utd bid; Chelsea, Liverpool latest"
+      }
     },
     "b8a037964fa6931e8b66370e": {
       "event_id": "b8a037964fa6931e8b66370e",
@@ -401044,7 +401052,7 @@
         "football.london",
         "thefootballfaithful.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "018ae6ff08ab7135c4148b9c",
         "title": "Alejandro Garnacho transfer bombshell as Unai Emery confirms stance of Chelsea star",
@@ -401086,13 +401094,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T09:43:49.360503+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Alejandro Garnacho transfer bombshell as Unai Emery confirms stance of Chelsea star",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same transfer story about Garnacho",
+        "matched": "Chelsea Confirm No Immediate Role for Alejandro Garnacho as Loan Situation Stalls"
+      }
     },
     "bb5f238f460c62420f9b56e3": {
       "event_id": "bb5f238f460c62420f9b56e3",
@@ -401424,7 +401436,7 @@
       "publisher_domains": [
         "football365.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "2572c63ab05017300e19e9d8",
         "title": "Will Arsenal, Liverpool or Chelsea sign Alex Scott in January? Romano reveals all",
@@ -401466,13 +401478,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T09:43:49.360503+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Will Arsenal, Liverpool or Chelsea sign Alex Scott in January? Romano reveals all",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same transfer story about Scott",
+        "matched": "Seminyo Hails Alex Scott as Underrated Midfield Target Amid £80‑100m Chelsea Rumour"
+      }
     },
     "d2934a7ac9ee0dc1c844bd07": {
       "event_id": "d2934a7ac9ee0dc1c844bd07",
