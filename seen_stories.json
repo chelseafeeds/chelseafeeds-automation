@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T01:10:22.806562+00:00",
+  "updated_at": "2026-12-27T01:11:09.388235+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -388742,7 +388742,25 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "unfinished_draft": {
+        "title": "Alonso’s Clear‑Cut List: Five Chelsea Players Who May Never Wear the Blue Again",
+        "search_description": "Xabi Alonso signals that five players, including Robert Sanchez, Axel Disasi and Benoit Badiashile, are unlikely to feature for Chelsea again as he reshapes the squad.",
+        "focus_keyword": "Chelsea transfer rumours",
+        "labels": [
+          "Chelsea",
+          "Transfers",
+          "Xabi Alonso",
+          "Squad overhaul"
+        ],
+        "article_html": "<h2>Alonso’s Summer Overhaul Sets the Tone</h2>\n<p>In his first full window, Xabi Alonso oversaw a massive reshuffle: eleven permanent signings arrived while ten left the club, not counting the ten senior players dispatched on loan. The Express notes that the new manager has already marked his favourites on the pitch, leaving a handful of squad members on the outside looking unlikely to return.</p>\n<p>Alonso’s side sat mid‑table at 10th on Christmas Day, a position that demands decisive action in the January market. The manager has not shied away from sanctioning exits, whether permanent deals or loan moves, and the Express suggests that several of those on loan may never find a route back to Stamford Bridge.</p>\n<p>Against a backdrop of a prolific attack but a defence ranked among the league’s worst, the coach’s choices hint at a strategic pivot: prune the peripheral and reinforce the back line that has leaked goals.\n</p>\n<h2>Goalkeeper Conundrum: Robert Sánchez’s Loan to Como</h2>\n<p>The Express points out that Sánchez, once the first‑choice stopper, has been loaned to Italian side Como after falling out of favour under Alonso. The Spanish keeper managed just three league starts and two in Europe, a stark reduction from his earlier role.</p>\n<p>Having been sidelined for two years from international duty, Sánchez’s prospects of reigniting his England career appear dim, especially if he remains on loan. The article stresses that a return to Chelsea’s starting XI looks increasingly improbable.</p>\n<p>Should the Blues retain Sánchez beyond the loan, he would likely serve as a backup rather than a contender for the No.1 shirt, a scenario that could force the club to consider a permanent departure to free up wages and a squad spot.\n</p>\n<h2>Centre‑Back Axle: Axel Disasi’s Uncertain Future</h2>\n<p>Disasi arrived at Chelsea with high expectations after a hard‑working spell in the club’s training ground, earning a move to West Ham that turned into a permanent deal before the Hammers’ relegation. The Express notes that Crystal Palace have now taken a chance on the French defender.</p>\n<p>Alonso’s system demands ball‑playing centre‑backs capable of initiating attacks, and the article suggests there is “little to suggest” Disasi possesses the qualities required. Even if Palace avoid a bottom‑three finish, the player’s profile may not align with the manager’s tactical blueprint.</p>\n<p>Given the manager’s willingness to clear out peripheral figures, Disasi’s loan could become a de‑facto exit, leaving him without a realistic path back to the Chelsea first team.\n</p>\n<h2>French Defensive Option: Benoît Badiashile’s Italian Sojourn</h2>\n<p>Badiashile, another French international recruited from Monaco, has featured in just 13 league matches across two seasons. The Express reports that he is currently on loan at Napoli.</p>\n<p>His limited playing time at Chelsea and the club’s ongoing defensive frailties raise doubts about his long‑term role. The article does not detail any recent involvement from Alonso, implying the French centre‑back is not in the manager’s immediate plans.</p>\n<p>If Napoli decide against a permanent transfer, Chelsea may need to either sell the player to recoup some investment or release him to free a squad slot for a defender more suited to Alonso’s style.\n</p>\n<h2>Other Peripheral Figures Likely to Exit</h2>\n<p>The Express mentions that, beyond the three players detailed above, ten senior stars have already been sent out on loan, with academy prospects like Jesse Derry and Reggie Walsh among them. While the article does not name the remaining two members of the “five players may never play again” list, it underscores Alonso’s clear stance on squad pruning.</p>\n<p>These loan moves, combined with the summer’s ten permanent departures, illustrate a broader strategy: trim the roster to a core that aligns with the manager’s tactical vision. Players who have not featured prominently this season are at risk of being sold or released.\n</p>\n<h2>Implications for Chelsea’s January Transfer Window</h2>\n<p>Alonso’s decisive approach signals a busy January market. With the Blues sitting in 10th place and a defence that ranks near the bottom, the manager will likely target defenders who can contribute to a higher‑line, possession‑based system.</p>\n<p>The potential permanent exits of Sánchez, Disasi and Badiashile free up both wages and squad spots, creating room for targeted acquisitions. The Express’s analysis implies that any incoming players will need to adapt quickly, as the window closes shortly after the Christmas break.\n</p>\n<p>Overall, the article paints a picture of a club in transition, where five players—highlighted by the Express—are poised to become the latest chapter in Chelsea’s post‑BlueCo overhaul.\n</p>",
+        "excerpt": "Xabi Alonso signals that five players, including Robert Sánchez, Axel Disasi and Benoît Badiashile, are unlikely to feature for Chelsea again as he reshapes the squad.",
+        "image_prompt": "Illustrate an editorial scene of Chelsea's Stamford Bridge with silhouettes of five players walking away, set against a backdrop of blue and navy tones, with subtle gold accents representing the club's badge.",
+        "image_alt_text": "Editorial illustration showing five Chelsea players walking away from Stamford Bridge, symbolising potential exits under Xabi Alonso.",
+        "editorial_notes": "The article relies exclusively on the supplied Express source text and summary. No additional facts, quotes, or speculation were introduced beyond what the source provides.",
+        "unsupported_or_unverified_points": [],
+        "ai_provider_used": "groq"
+      }
     },
     "347fc2c2d940941c52c3c0fe": {
       "event_id": "347fc2c2d940941c52c3c0fe",
@@ -389501,7 +389519,7 @@
       "publisher_domains": [
         "yardbarker.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "8e4c4edae97735a8ee96e6ea",
         "title": "Man United rival Chelsea for transfer of former Premier League star",
@@ -389543,13 +389561,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T01:11:09.388235+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Man United rival Chelsea for transfer of former Premier League star",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same headline",
+        "matched": "Man United rival Chelsea for transfer of former Premier League star"
+      }
     },
     "e7a5b174d17ba799ab2a3771": {
       "event_id": "e7a5b174d17ba799ab2a3771",
