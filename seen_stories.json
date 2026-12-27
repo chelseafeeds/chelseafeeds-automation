@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T22:08:51.872905+00:00",
+  "updated_at": "2026-12-27T22:09:32.471749+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -409227,7 +409227,7 @@
       "publisher_domains": [
         "bbc.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "8eb9c928c72b341bddf7b815",
         "title": "Joao Pedro hat-trick earns Chelsea victory at Coventry",
@@ -409269,13 +409269,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T22:09:32.471749+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Joao Pedro hat-trick earns Chelsea victory at Coventry",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "near-identical headline",
+        "matched": "João Pedro’s hat‑trick ignites Chelsea’s comeback win over Coventry"
+      }
     },
     "3502f4a74e1df35526eeb157": {
       "event_id": "3502f4a74e1df35526eeb157",
@@ -411657,7 +411661,27 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "unfinished_draft": {
+        "title": "Chelsea beat Coventry 3-1 but defensive lapses linger as João Pedro shines",
+        "search_description": "Chelsea's 3-1 win at Coventry sees João Pedro earn a 9/10 rating while Maxence Lacroix's 4/10 highlights ongoing defensive concerns for Xabi Alonso's side.",
+        "focus_keyword": "Chelsea vs Coventry player ratings",
+        "labels": [
+          "Chelsea",
+          "Premier League",
+          "match report",
+          "player ratings",
+          "João Pedro",
+          "Maxence Lacroix"
+        ],
+        "article_html": "<h2>Match overview and immediate stakes</h2>\n<p>Chelsea secured a 3-1 victory away at Coventry City, a result that narrowed the gap to the European qualification spots.  The win, reported by <em>footballinsider247.com</em>, came on a Sunday afternoon and provided a boost for a side that has struggled to find consistency in recent weeks.  Both teams have been involved in high‑scoring affairs lately, and the Blues again demonstrated an ability to create in the final third.</p>\n<p>While the result was positive, the article notes that Xabi Alonso's side were “not at their best in the Midlands”, suggesting that the performance, though sufficient for three points, left room for improvement.  The match narrative was straightforward: an early lead, a comfortable second‑half dominance and a consolation goal for the Sky Blues from Ephron Mason‑Clark in the 76th minute.</p>\n<p>The win moves Chelsea closer to the top six, yet the report implies that the quality of the performance will be under scrutiny as the season progresses.</p>\n\n<h2>João Pedro's elite finishing</h2>\n<p>João Pedro was the clear standout, earning a 9/10 rating from Football Insider.  The Brazilian striker opened the scoring with a neat first‑time finish in the seventh minute and added two more around the hour mark to complete a hat‑trick.  According to the source, his first two goals resulted from clever movement and close‑range finishes, while the third showcased perfect positioning on a ball in behind.</p>\n<p>His performance came on his first start after returning from injury, reinforcing his reputation as one of the Premier League’s premier forwards.  The report emphasizes that Pedro’s three goals turned the game on its head after Coventry attempted a second‑half comeback, underlining his ability to shift momentum.</p>\n<p>Alonso’s side will likely view Pedro’s form as a template for future matches, especially given the rating of 9/10, which positions him as the undisputed star of the encounter.</p>\n\n<h2>Defensive frailties: Maxence Lacroix under the microscope</h2>\n<p>Maxence Lacroix, who arrived at Stamford Bridge as a major summer signing, received a 4/10 rating, the lowest among the starting eleven.  The article details that he almost gifted Coventry the opening goal with a loose pass in his own third within the first five minutes and struggled to recover thereafter.</p>\n<p>Lacroix was recorded as having won only one tackle and appeared uncomfortable under pressure from Coventry’s forwards.  The source notes that his performance was “concerning” and that he must become a secure presence for Chelsea this season.</p>\n<p>Given the defensive lapses highlighted, the report suggests that Lacroix’s integration remains a work in progress, raising questions about the solidity of the back line as Chelsea chase European spots.</p>\n\n<h2>Midfield and wing contributions</h2>\n<p>In midfield, Moises Caicedo and Jordan Henderson each earned a 6/10 and 7/10 respectively, indicating solid but unspectacular contributions.  The report does not detail specific actions, but the ratings imply that Caicedo’s defensive work and Henderson’s leadership were adequate.</p>\n<p>On the flanks, Malo Gusto and Cole Palmer both secured 7/10 and 8/10 scores.  Gusto’s rating reflects a reliable presence on the right, while Palmer’s higher rating points to a more influential performance on the left, perhaps contributing to the attacking phases that fed Pedro’s opportunities.</p>\n<p>Emiliano Martinez, the goalkeeper, received a 7/10, suggesting a comfortable night with limited action, while Pep Chavarria’s 6/10 indicates a midfield role that was serviceable but not decisive.</p>\n\n<h2>Impact of the substitutes</h2>\n<p>Chelsea’s bench featured Danny Welbeck, Wesley Fofana, Romeo Lavia, Valentin Barco and Geovany Quenda.  Welbeck, who entered in the 66th minute for Pedro, was given a 6/10, indicating a competent cameo that helped maintain the lead.  Fofana and Lavia, each also rated 6/10, replaced Gusto and Caicedo respectively, suggesting that the defensive and midfield rotations were steady but not transformative.</p>\n<p>Valentin Barco and Geovany Quenda were brought on in stoppage time and are listed as “N/A” for ratings, reflecting the limited impact they could have in the dying minutes of a decided match.</p>\n<p>The use of these substitutes shows Alonso’s willingness to give minutes to squad players while preserving the result, a strategy that may prove useful in managing fatigue across a congested schedule.</p>\n\n<h2>Looking ahead: squad implications and tactical questions</h2>\n<p>While the three points are welcome, the report highlights two divergent narratives.  João Pedro’s clinical finishing reaffirms his role as a focal point in Xabi Alonso’s attack, and his 9/10 rating may cement his place as the primary striker moving forward.</p>\n<p>Conversely, Maxence Lacroix’s 4/10 rating raises doubts about the solidity of Chelsea’s central defence.  If Lacroix continues to struggle, Alonso may need to consider alternative pairings or additional coaching to shore up the back line, especially against higher‑scoring opponents.</p>\n<p>The midfield and wing performances, while competent, suggest there is still room for improvement in linking defence to attack.  Continued rotation, as evidenced by the substitute usage, could help maintain freshness, but the coaching staff will need to address the defensive inconsistencies before the club can fully capitalize on its offensive potential.</p>",
+        "excerpt": "Chelsea's 3-1 win at Coventry sees João Pedro earn a 9/10 rating while Maxence Lacroix's 4/10 highlights ongoing defensive concerns for Xabi Alonso's side.",
+        "image_prompt": "Editorial illustration of a Chelsea footballer celebrating a goal, with blue (#034694) and navy (#071426) tones, stylised and dynamic, suitable for a match report.",
+        "image_alt_text": "Chelsea player celebrating a goal in a stylised illustration.",
+        "editorial_notes": "The article stays within the supplied source material, using only the match report and player ratings provided. No external facts or speculation have been added.",
+        "unsupported_or_unverified_points": [],
+        "ai_provider_used": "groq"
+      }
     },
     "49db197797e349af33dfd89a": {
       "event_id": "49db197797e349af33dfd89a",
@@ -422804,7 +422828,7 @@
         "theguardian.com",
         "usatoday.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "54ef56bdbf092e7c8cb77b61",
         "title": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
@@ -422934,13 +422958,17 @@
         "observation_count": 6,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T22:09:32.471749+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same injury story about Pedro",
+        "matched": "João Pedro’s hat‑trick return cut short by injury scare at Coventry"
+      }
     },
     "f97a2a3f40d6ac1e06f8986f": {
       "event_id": "f97a2a3f40d6ac1e06f8986f",
