@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T12:52:38.596854+00:00",
+  "updated_at": "2026-12-27T12:53:27.308477+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -404381,7 +404381,7 @@
         "msn.com",
         "sports.yahoo.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "af6c8ed9d97d31256af43086",
         "title": "PSG plot sensational €100m Kenan Yıldız raid! French giants open talks with cash-strapped Juventus as Arsenal and Chelsea lurk",
@@ -404423,13 +404423,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T12:53:27.308477+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Transfer news LIVE: Vinicius Jr to Arsenal boost, Fernandez twist; Man Utd deal; Chelsea, Liverpool latest",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same source article",
+        "matched": "Transfer news LIVE: Arsenal step up £84m Nusa talks; Man Utd triple deal; Chelsea, Liverpool latest"
+      }
     },
     "78fafec7d8d5232e6bb67683": {
       "event_id": "78fafec7d8d5232e6bb67683",
@@ -404701,7 +404705,7 @@
       "publisher_domains": [
         "skysports.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "d7ed184acf3fc36340e32049",
         "title": "Coventry vs Chelsea team news as Joao Pedro and Palmer start LIVE!",
@@ -404759,13 +404763,17 @@
         "observation_count": 2,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T12:53:27.308477+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Coventry vs Chelsea team news as Joao Pedro and Palmer start LIVE!",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same lineup article for Coventry",
+        "matched": "Chelsea vs Coventry: Predicted lineup, injuries and Lampard reunion ahead of Sunday clash"
+      }
     },
     "817f571f4b5daa67b3946883": {
       "event_id": "817f571f4b5daa67b3946883",
@@ -404972,7 +404980,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "a798e842f972a0cf28d3a18c",
         "title": "Coventry City vs Chelsea LIVE: Huge Joao Pedro decision and four Blues changes made",
@@ -405014,11 +405022,15 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-27T12:53:27.308477+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Coventry City vs Chelsea LIVE: Huge Joao Pedro decision and four Blues changes made",
+      "last_editorial_source_domains": [
+        "football.london"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.football.london/chelsea-fc/news/coventry-chelsea-live-joao-pedro-35084043"
+      ],
       "last_quality_failures": [],
       "force_evidence_refresh": false
     },
@@ -405032,7 +405044,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "307ffde426acd45dbecffd47",
         "title": "Chelsea XI vs Coventry: Starting lineup, confirmed team news, injury latest for Premier League today",
@@ -405074,13 +405086,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T12:53:27.308477+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Chelsea XI vs Coventry: Starting lineup, confirmed team news, injury latest for Premier League today",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same lineup article for Coventry",
+        "matched": "Chelsea vs Coventry: Predicted lineup, injuries and Lampard reunion ahead of Sunday clash"
+      }
     },
     "216f2082c1d0351c96dee7f5": {
       "event_id": "216f2082c1d0351c96dee7f5",
