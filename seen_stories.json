@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T14:53:46.018482+00:00",
+  "updated_at": "2026-12-27T14:54:15.921688+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -408246,7 +408246,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "76ca9999508d7fbefaee68a7",
         "title": "Coventry vs Chelsea hit by technical fault as Sky Sports forced to apologise for series of issues",
@@ -408298,7 +408298,12 @@
         "https://www.thesun.co.uk/sport/41526172/coventry-chelsea-technical-fault-var-premier-league"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2774524184925507110",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/technical-glitch-at-coventrys-cbs-arena.html",
+      "scheduled_for_utc": "2026-12-27T14:56:11Z",
+      "last_blogger_status_updated_at": "2026-12-27T14:54:15.921665+00:00"
     },
     "b0ba86f6546ea27f765a6fc2": {
       "event_id": "b0ba86f6546ea27f765a6fc2",
