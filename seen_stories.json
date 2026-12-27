@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T17:48:19.994947+00:00",
+  "updated_at": "2026-12-27T17:49:02.129946+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -416101,7 +416101,7 @@
         "sfgate.com",
         "sports.yahoo.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "99bfff8bb39160075eea8fca",
         "title": "Xabi Alonso on Joao Pedro fitness after hat-trick heroics at Coventry | News | Official Site - Chelsea Football Club",
@@ -416298,13 +416298,17 @@
         "observation_count": 10,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T17:49:02.129946+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Xabi Alonso on Joao Pedro fitness after hat-trick heroics at Coventry | News | Official Site - Chelsea Football Club",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same injury story about Pedro",
+        "matched": "João Pedro’s hat‑trick return cut short by injury scare at Coventry"
+      }
     },
     "f91fd86f67c2039736c9ea33": {
       "event_id": "f91fd86f67c2039736c9ea33",
@@ -417396,7 +417400,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "784a5d9ad6b138bbebc6f16c",
         "title": "Xabi Alonso on a 'solid, serious and very professional' win at Coventry | News | Official Site - Chelsea Football Club",
@@ -417439,32 +417443,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-27T17:49:02.129946+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Xabi Alonso on a 'solid, serious and very professional' win at Coventry | News | Official Site - Chelsea Football Club",
+      "last_editorial_source_domains": [
+        "chelseafc.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.chelseafc.com/en/news/article/xabi-alonso-on-a-solid-serious-and-very-professional-win-at-coventry"
+      ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false,
-      "unfinished_draft": {
-        "title": "Alonso hails ‘solid, serious and very professional’ 3‑1 win over Coventry",
-        "search_description": "Alonso praises Chelsea’s 3‑1 victory at Coventry, highlighting Joao Pedro’s hat‑trick, a knee concern and Caicedo’s minutes management as key points for the festive run‑in.",
-        "focus_keyword": "Chelsea Coventry win",
-        "labels": [
-          "Chelsea",
-          "Premier League",
-          "Match Report",
-          "Xabi Alonso",
-          "Joao Pedro"
-        ],
-        "article_html": "<h2>Alonso frames Coventry win as a turning point after Villa disappointment</h2>\n<p>After a “disappointing” loss to Aston Villa, Xabi Alonso’s side travelled to the CBS Arena and delivered a 3‑1 victory over Coventry City, a result the manager described as “solid, serious and very professional”. The win, according to the official Chelsea FC communication, helped erase the “bad feeling” from the previous weekend and gave the squad a “good feeling” to start a busy festive schedule.</p>\n<p>Alonso stressed the importance of a swift reaction, noting that the players showed “the right reaction after Monday’s loss”. He highlighted the collective concentration and connection on the pitch, suggesting that the performance set a benchmark for the upcoming fixtures, particularly the next test against Ipswich Town.</p>\n<p>The manager’s remarks, sourced from Chelsea Football Club’s own news feed, underscored a narrative of redemption and professionalism that he expects the team to sustain as the season intensifies.</p>\n<h2>João Pedro’s hat‑trick provides the cutting edge</h2>\n<p>Brazilian forward João Pedro returned to the starting XI and delivered a decisive hat‑trick, opening the scoring after just seven minutes with a finish from a Malo Gusto cross. He added two further goals in the second half, putting Chelsea firmly in control of the match.\n</p>\n<p>His impact was described by the club as the “biggest impact on the contest”. The early lead and subsequent goals gave the Blues a commanding position, allowing them to dictate the tempo and limit Coventry’s chances.\n</p>\n<p>While the hat‑trick secured the win, João Pedro was forced off in the second period with a knee issue. Alonso confirmed the injury will be examined in the coming days, leaving the forward’s availability for future matches uncertain.</p>\n<h2>Injury updates: João Pedro’s knee and Caicedo’s minutes</h2>\n<p>The official club statement noted João Pedro’s premature exit due to a knee problem, a development that will be monitored closely. No further detail was provided, but the phrasing suggests a precautionary approach rather than an acute injury.\n</p>\n<p>Conversely, Ecuadorian midfielder Moisés Caicedo was withdrawn late in the game, with Alonso stating the decision was purely to manage his minutes. The manager affirmed that Caicedo “was fine, not in pain”, indicating no injury concern.\n</p>\n<p>These two contrasting situations illustrate Alonso’s nuanced squad management: proactive care for a returning attacker and strategic load‑management for a key midfielder ahead of a congested schedule.</p>\n<h2>Coventry’s consolation and the broader tactical picture</h2>\n<p>Coventry’s sole goal came from Ephron Mason‑Clark with 15 minutes remaining, offering little more than a consolation in a match already decided. The club’s statement did not elaborate on the quality of the goal or Coventry’s overall performance.\n</p>\n<p>Alonso’s comments emphasized the Blues’ “good connection and concentration” throughout the 90 minutes, implying that the team executed a clear game plan, likely built around quick transitions to exploit João Pedro’s movement and finishing ability.\n</p>\n<p>The manager’s praise for professionalism suggests a disciplined structure, perhaps a reflection of his tactical philosophy that values organization as a foundation for attacking freedom.\n</p>\n<h2>Implications for the festive fixture list</h2>\n<p>With the win, Chelsea secured three points and a “good feeling” heading into the next league encounter against Ipswich Town. Alonso warned that the upcoming game will be “hard”, hinting at a potentially tougher opposition or a test of the team’s resilience after the brief high.\n</p>\n<p>The manager’s focus on “solid performance” and “professionalism” sets expectations for consistency. The squad’s ability to replicate the Coventry intensity could be crucial as the festive period often brings fixture congestion and limited recovery time.\n</p>\n<p>Given the knee concern for João Pedro and the minute‑management for Caicedo, squad rotation may become a key factor. Maintaining the high standards Alonso highlighted will likely require depth and tactical flexibility.\n</p>\n<h2>Looking ahead: squad health and strategic priorities</h2>\n<p>Alonso’s post‑match comments placed a clear emphasis on the team’s mental reset after Villa, and the immediate priority of translating the Coventry performance into future results. Monitoring João Pedro’s knee will be essential, as his goal‑scoring influence could be pivotal in the run‑in.\n</p>\n<p>Caicedu’s managed minutes suggest a long‑term plan to keep key players fresh for the season’s latter stages. This approach aligns with the manager’s broader narrative of professionalism and preparation.\n</p>\n<p>Overall, the 3‑1 victory offers a platform for Chelsea to build momentum, but the upcoming challenges – both tactical and physical – will test whether the “solid, serious and very professional” display was a one‑off or the start of a sustained upswing.\n</p>",
-        "excerpt": "Alonso praises Chelsea’s 3‑1 win at Coventry, highlighting João Pedro’s hat‑trick, a knee issue and Caicedu’s minutes management as key points for the festive run‑in.",
-        "image_prompt": "Illustrate a dynamic editorial scene of Chelsea players celebrating a 3-1 victory, with a focus on João Pedro scoring, Xabi Alonso on the sidelines, and subtle references to Coventry’s stadium backdrop. Use Chelsea blue #034694, navy #071426, white and gold accents.",
-        "image_alt_text": "Chelsea players celebrating a 3‑1 win over Coventry, featuring João Pedro and manager Xabi Alonso.",
-        "editorial_notes": "All facts are drawn exclusively from the supplied Chelsea FC source text; no additional statistics or background have been introduced.",
-        "unsupported_or_unverified_points": [],
-        "ai_provider_used": "groq"
-      }
+      "force_evidence_refresh": false
     },
     "081dee79dba6b087d022b8aa": {
       "event_id": "081dee79dba6b087d022b8aa",
