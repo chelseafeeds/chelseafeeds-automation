@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T09:43:49.360503+00:00",
+  "updated_at": "2026-12-27T09:44:32.173768+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -399758,7 +399758,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "47c9d8a4cc59592df04a8707",
         "title": "Frank Lampard makes honest Xabi Alonso admission ahead of Coventry vs Chelsea and reveals private text to Blues boss",
@@ -399810,7 +399810,12 @@
         "https://www.thesun.co.uk/sport/41524613/frank-lampard-xabi-alonso-coventry-chelsea"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7548789718492525827",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/lampards-candid-take-on-xabi-alonso.html",
+      "scheduled_for_utc": "2026-12-27T09:46:28Z",
+      "last_blogger_status_updated_at": "2026-12-27T09:44:32.173742+00:00"
     },
     "81ed1296685d043cbb4d70aa": {
       "event_id": "81ed1296685d043cbb4d70aa",
