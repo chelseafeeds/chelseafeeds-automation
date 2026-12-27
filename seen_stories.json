@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T07:08:56.506728+00:00",
+  "updated_at": "2026-12-27T07:09:47.490727+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -398499,7 +398499,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "bc8e8d58de53b30cb06c51d8",
         "title": "Caicedo on fighting for consistency and learning from Alonso | News | Official Site - Chelsea Football Club",
@@ -398552,7 +398552,12 @@
         "https://www.chelseafc.com/en/news/article/caicedo-on-fighting-for-consistency-and-learning-from-alonso"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2826313855287618275",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/caicedo-calls-for-consistency-as.html",
+      "scheduled_for_utc": "2026-12-27T07:11:41Z",
+      "last_blogger_status_updated_at": "2026-12-27T07:09:47.490702+00:00"
     },
     "b5937443b91f14f71722397e": {
       "event_id": "b5937443b91f14f71722397e",
