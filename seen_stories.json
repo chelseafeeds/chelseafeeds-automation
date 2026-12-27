@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T01:38:55.799624+00:00",
+  "updated_at": "2026-12-27T01:39:28.265589+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -388694,7 +388694,7 @@
       "publisher_domains": [
         "express.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "8766adb1b7752053ff90143f",
         "title": "5 players may never play for Chelsea again as Xabi Alonso makes stance clear",
@@ -388746,7 +388746,12 @@
         "https://www.express.co.uk/sport/football/2276833/chelsea-january-transfer-window-xabi-alonso"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "9030855949731448124",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonsos-clearcut-list-five-chelsea.html",
+      "scheduled_for_utc": "2026-12-27T01:41:21Z",
+      "last_blogger_status_updated_at": "2026-12-27T01:39:28.265558+00:00"
     },
     "347fc2c2d940941c52c3c0fe": {
       "event_id": "347fc2c2d940941c52c3c0fe",
