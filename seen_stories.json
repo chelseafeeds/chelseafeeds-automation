@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-26T23:59:01.823128+00:00",
+  "updated_at": "2026-12-27T00:00:05.656350+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -395587,7 +395587,7 @@
       "publisher_domains": [
         "onefootball.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "40425be1fbf856bf5c3a9b3f",
         "title": "Xabi Alonso cools on Jacobo Ramón: Chelsea may need another centre-back | OneFootball",
@@ -395629,13 +395629,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T00:00:05.656350+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Xabi Alonso cools on Jacobo Ramón: Chelsea may need another centre-back | OneFootball",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "near-identical headline",
+        "matched": "Xabi Alonso backs off Jacobo Ramón: Chelsea may need a new centre-back | OneFootball"
+      }
     },
     "d791d797997d9749c77b8fd7": {
       "event_id": "d791d797997d9749c77b8fd7",
@@ -396525,7 +396529,7 @@
       "publisher_domains": [
         "onefootball.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "ba86b6c1ab28051464a18322",
         "title": "Xabi Alonso backs off Jacobo Ramón: Chelsea may need a new centre-back | OneFootball",
@@ -396567,11 +396571,15 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-27T00:00:05.656350+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Xabi Alonso backs off Jacobo Ramón: Chelsea may need a new centre-back | OneFootball",
+      "last_editorial_source_domains": [
+        "onefootball.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://onefootball.com/en/news/xabi-alonso-backs-off-jacobo-ramon-chelsea-may-need-a-new-centre-back-44028369"
+      ],
       "last_quality_failures": [],
       "force_evidence_refresh": false
     },
@@ -396585,7 +396593,7 @@
       "publisher_domains": [
         "onefootball.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "7589e82bf16d14dbc929732a",
         "title": "Xabi Alonso cools on Jacobo Ramón: Chelsea would need another centre-back | OneFootball",
@@ -396627,13 +396635,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T00:00:05.656350+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Xabi Alonso cools on Jacobo Ramón: Chelsea would need another centre-back | OneFootball",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "near-identical headline",
+        "matched": "Xabi Alonso backs off Jacobo Ramón: Chelsea may need a new centre-back | OneFootball"
+      }
     },
     "8ff05a6fa407c1f1e4d9d75c": {
       "event_id": "8ff05a6fa407c1f1e4d9d75c",
