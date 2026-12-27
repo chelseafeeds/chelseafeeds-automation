@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T02:29:05.798703+00:00",
+  "updated_at": "2026-12-27T02:29:32.764468+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -389082,7 +389082,7 @@
       "publisher_domains": [
         "caughtoffside.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "b60406c4568799d78a3436f1",
         "title": "New Chelsea update hands potentially huge transfer boost to Arsenal",
@@ -389134,7 +389134,12 @@
         "https://www.caughtoffside.com/2026/12/26/chelsea-not-rivalling-arsenal-for-antonio-nusa-transfer"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6975300029213582874",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-deny-interest-in-rb-leipzig.html",
+      "scheduled_for_utc": "2026-12-27T02:31:28Z",
+      "last_blogger_status_updated_at": "2026-12-27T02:29:32.764446+00:00"
     },
     "173c92ffdac8d5379eb90eca": {
       "event_id": "173c92ffdac8d5379eb90eca",
