@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T11:23:25.006552+00:00",
+  "updated_at": "2026-12-27T11:23:54.235498+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -400566,7 +400566,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "72958210771ef694f118c198",
         "title": "Transfer news LIVE: Arsenal step up £84m Nusa talks; Man Utd triple deal; Chelsea, Liverpool latest",
@@ -400618,7 +400618,12 @@
         "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-nusa-balde-rashford-b1310010.html?page=3"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "166580430481347996",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/transfer-news-live-arsenal-step-up-84m.html",
+      "scheduled_for_utc": "2026-12-27T11:25:49Z",
+      "last_blogger_status_updated_at": "2026-12-27T11:23:54.235478+00:00"
     },
     "68324d3aa01452e6f8b6b1ca": {
       "event_id": "68324d3aa01452e6f8b6b1ca",
