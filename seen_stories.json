@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T12:28:55.774532+00:00",
+  "updated_at": "2026-12-27T12:29:26.087038+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -400741,7 +400741,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "64b2423fba97a9d0e3cc725e",
         "title": "Coventry vs Chelsea: Get 3/1 on Chelsea to win, Palmer 1+ shot on target & Rushworth 3+ saves",
@@ -400793,7 +400793,12 @@
         "https://www.thesun.co.uk/sport/41498506/chelsea-coventry-palmer-rushworth-football-betting-betrfred"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "315728450422334110",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-face-lampards-coventry-in.html",
+      "scheduled_for_utc": "2026-12-27T12:31:21Z",
+      "last_blogger_status_updated_at": "2026-12-27T12:29:26.087015+00:00"
     },
     "42244aec3aa837311d061725": {
       "event_id": "42244aec3aa837311d061725",
