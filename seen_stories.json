@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T03:43:13.244060+00:00",
+  "updated_at": "2026-12-27T03:44:01.156637+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -379608,7 +379608,7 @@
       "publisher_domains": [
         "racingpost.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "3f9d2b1fba5473a509e9d482",
         "title": "Coventry vs Chelsea predictions: 11-2 Bet Builder tip, team news and odds",
@@ -379650,13 +379650,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T03:44:01.156637+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Coventry vs Chelsea predictions: 11-2 Bet Builder tip, team news and odds",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same preview article for Coventry",
+        "matched": "Chelsea vs Coventry: Preview and Prediction as Returning Stars Boost Visitor’s Chances"
+      }
     },
     "089cffa37d8d55b8b30c407f": {
       "event_id": "089cffa37d8d55b8b30c407f",
@@ -385600,7 +385604,7 @@
       "publisher_domains": [
         "squawka.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "3f81472945cfd24a320c7d4f",
         "title": "Coventry City vs Chelsea Prediction: Stats & Lineups",
@@ -385642,13 +385646,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T03:44:01.156637+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Coventry City vs Chelsea Prediction: Stats & Lineups",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same preview article for Coventry",
+        "matched": "Chelsea vs Coventry: Preview and Prediction as Returning Stars Boost Visitor’s Chances"
+      }
     },
     "2819ff4f7de564f5c6880bbb": {
       "event_id": "2819ff4f7de564f5c6880bbb",
@@ -390964,7 +390972,7 @@
       "publisher_domains": [
         "sportsmole.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "727cba23aade4dec0e5d25bd",
         "title": "Team News: Coventry City vs. Chelsea injury, suspension list, predicted XIs",
@@ -391006,13 +391014,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T03:44:01.156637+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Team News: Coventry City vs. Chelsea injury, suspension list, predicted XIs",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same lineup article for Coventry",
+        "matched": "Welbeck’s Future in the Starting XI Questioned Ahead of Coventry Clash"
+      }
     },
     "ae10f9d1ce25bb79efbe1e52": {
       "event_id": "ae10f9d1ce25bb79efbe1e52",
@@ -391084,7 +391096,7 @@
       "publisher_domains": [
         "theprideoflondon.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "d817239c7e2a392fe66b541d",
         "title": "Emmanuel Emegha's latest injury update has just changed Chelsea's transfer plans",
@@ -391126,13 +391138,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T03:44:01.156637+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Emmanuel Emegha's latest injury update has just changed Chelsea's transfer plans",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same injury story about Emegha",
+        "matched": "Emmanuel Emegha injury latest: Xabi Alonso reveals new timeline for Chelsea striker return"
+      }
     },
     "fa30f25584367e068871a58e": {
       "event_id": "fa30f25584367e068871a58e",
