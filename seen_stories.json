@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T18:28:50.184209+00:00",
+  "updated_at": "2026-12-27T18:29:19.984752+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -413153,7 +413153,7 @@
         "thesun.co.uk",
         "thesun.ie"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "2bb9df10f8147d89e247b3c5",
         "title": "Chelsea ratings: Joao Pedro and Cole Palmer sizzle as star parntership revived but woeful Wes Fofana can’t escape heat",
@@ -413205,7 +413205,12 @@
         "https://www.thesun.co.uk/sport/41526069/chelsea-ratings-coventry-joao-pedro-hat-trick-wesley-fofana"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8871932754894139749",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-ratings-joao-pedro-and-cole.html",
+      "scheduled_for_utc": "2026-12-27T18:31:15Z",
+      "last_blogger_status_updated_at": "2026-12-27T18:29:19.984728+00:00"
     },
     "95f57548dd55cc58d2f35b93": {
       "event_id": "95f57548dd55cc58d2f35b93",
