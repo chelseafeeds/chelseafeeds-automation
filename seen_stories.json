@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T10:34:43.086072+00:00",
+  "updated_at": "2026-12-27T10:35:12.615421+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -401923,7 +401923,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "e20362be5c3fa34c0f602ae4",
         "title": "'When you're at Chelsea, they demand you win trophies!' - Moises Caicedo issues blunt warning after Aston Villa setback",
@@ -401975,7 +401975,12 @@
         "https://www.goal.com/en-us/news/moises-caicedo-chelsea-consistency-xabi-alonso/blte2b81b117190264a"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3723924051026002238",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/caicedos-candid-callout-highlights.html",
+      "scheduled_for_utc": "2026-12-27T10:37:08Z",
+      "last_blogger_status_updated_at": "2026-12-27T10:35:12.615392+00:00"
     },
     "86107e1644ed10985a9ddf77": {
       "event_id": "86107e1644ed10985a9ddf77",
