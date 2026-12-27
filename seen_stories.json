@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T08:24:02.406033+00:00",
+  "updated_at": "2026-12-27T08:24:30.357856+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -392731,7 +392731,7 @@
       "publisher_domains": [
         "teamtalk.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "c3aed574699f8d4875870b20",
         "title": "Liverpool working on signing star Chelsea view as mere ‘squad player’",
@@ -392783,7 +392783,12 @@
         "https://www.teamtalk.com/news/liverpool-lamine-camara-chelsea-squad-player"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7674414298864643393",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/liverpool-target-lamine-camara-while.html",
+      "scheduled_for_utc": "2026-12-27T08:26:25Z",
+      "last_blogger_status_updated_at": "2026-12-27T08:24:30.357829+00:00"
     },
     "a473a9eb03a18e96b115e949": {
       "event_id": "a473a9eb03a18e96b115e949",
