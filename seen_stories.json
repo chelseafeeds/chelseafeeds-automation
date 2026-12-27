@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T12:53:27.308477+00:00",
+  "updated_at": "2026-12-27T12:53:55.645421+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -404980,7 +404980,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "a798e842f972a0cf28d3a18c",
         "title": "Coventry City vs Chelsea LIVE: Huge Joao Pedro decision and four Blues changes made",
@@ -405032,7 +405032,12 @@
         "https://www.football.london/chelsea-fc/news/coventry-chelsea-live-joao-pedro-35084043"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4071570963305613602",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-travel-to-coventry-amid.html",
+      "scheduled_for_utc": "2026-12-27T12:55:50Z",
+      "last_blogger_status_updated_at": "2026-12-27T12:53:55.645380+00:00"
     },
     "307ffde426acd45dbecffd47": {
       "event_id": "307ffde426acd45dbecffd47",
