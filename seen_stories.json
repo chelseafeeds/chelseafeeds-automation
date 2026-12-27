@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T20:58:59.860481+00:00",
+  "updated_at": "2026-12-27T20:59:43.462325+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -419404,7 +419404,7 @@
       "publisher_domains": [
         "skysports.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "dd8b5cf86e9e532a0c931ff5",
         "title": "Coventry 1-3 Chelsea: Joao Pedro marked his return with a hat-trick as Cole Palmer also starred for the Blues",
@@ -419446,13 +419446,21 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-27T20:59:43.462325+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Coventry 1-3 Chelsea: Joao Pedro marked his return with a hat-trick as Cole Palmer also starred for the Blues",
+      "last_editorial_source_domains": [
+        "skysports.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.skysports.com/football/news/13626808/coventry-1"
+      ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "near-identical headline",
+        "matched": "João Pedro’s hat‑trick ignites Chelsea’s comeback win over Coventry"
+      }
     },
     "8608304b2b57e8f5e6a8dc42": {
       "event_id": "8608304b2b57e8f5e6a8dc42",
