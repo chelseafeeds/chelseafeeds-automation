@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T20:08:23.729557+00:00",
+  "updated_at": "2026-12-27T20:09:00.941400+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -402945,7 +402945,7 @@
         "msn.com",
         "sports.yahoo.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "b8c47a92a79aada98b7f516c",
         "title": "João Pedro produces hat-trick as Chelsea sweep aside Coventry",
@@ -402987,13 +402987,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T20:09:00.941400+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same injury story about Pedro",
+        "matched": "João Pedro’s hat‑trick return cut short by injury scare at Coventry"
+      }
     },
     "ff576cb6acdf6f6f12353d53": {
       "event_id": "ff576cb6acdf6f6f12353d53",
@@ -416845,7 +416849,7 @@
       "publisher_domains": [
         "skysports.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "241cdece356722a65bd521de",
         "title": "Coventry 1-3 Chelsea: Joao Pedro marked his return with a hat-trick as Cole Palmer also starred for the Blues",
@@ -416887,13 +416891,21 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-27T20:09:00.941400+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Coventry 1-3 Chelsea: Joao Pedro marked his return with a hat-trick as Cole Palmer also starred for the Blues",
+      "last_editorial_source_domains": [
+        "skysports.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.skysports.com/football/news/13626808/coventry-1-3-chelsea-joao-pedro-marked-his-return-with-a-hat-trick-as-cole-palmer-also-starred-for-the-blues"
+      ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "near-identical headline",
+        "matched": "João Pedro’s hat‑trick ignites Chelsea’s comeback win over Coventry"
+      }
     },
     "79b19b215ca4537e03190edc": {
       "event_id": "79b19b215ca4537e03190edc",
@@ -420817,7 +420829,7 @@
         "pulse.ng",
         "sports.yahoo.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "f8b7b9f962ad16a6780fda4a",
         "title": "Xabi Alonso on Joao Pedro fitness after hat-trick heroics at Coventry | News | Official Site - Chelsea Football Club",
@@ -420950,13 +420962,17 @@
         "observation_count": 6,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T20:09:00.941400+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Xabi Alonso on Joao Pedro fitness after hat-trick heroics at Coventry | News | Official Site - Chelsea Football Club",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same injury story about Pedro",
+        "matched": "João Pedro’s hat‑trick return cut short by injury scare at Coventry"
+      }
     },
     "9b88b6512ac9a042b16f74d5": {
       "event_id": "9b88b6512ac9a042b16f74d5",
