@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T19:43:22.644645+00:00",
+  "updated_at": "2026-12-27T19:44:07.802692+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -420260,7 +420260,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "da1969fc569b9eff6f89d55d",
         "title": "Jordan Henderson delighted with three points and ‘outstanding’ Joao Pedro | News | Official Site - Chelsea Football Club",
@@ -420313,7 +420313,12 @@
         "https://www.chelseafc.com/en/news/article/jordan-henderson-delighted-with-three-points-and-outstanding-joao-pedro"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7772851349304100584",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/henderson-hails-joaopedros-impact-as.html",
+      "scheduled_for_utc": "2026-12-27T19:46:01Z",
+      "last_blogger_status_updated_at": "2026-12-27T19:44:07.802663+00:00"
     },
     "9f48ff6892bc8d435c25a7e0": {
       "event_id": "9f48ff6892bc8d435c25a7e0",
