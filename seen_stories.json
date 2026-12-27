@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T11:49:11.200996+00:00",
+  "updated_at": "2026-12-27T11:49:42.162013+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -403405,7 +403405,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "dd5f64d2fb81f9866deb938e",
         "title": "Frank Lampard backs under-pressure Xabi Alonso as Coventry City prepare to host Chelsea",
@@ -403457,7 +403457,12 @@
         "https://www.goal.com/en-us/news/frank-lampard-backs-under-pressure-xabi-alonso-as-coventry-city-prepare-to-host-chelsea/blt5381293ee383b886"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "190996287394447473",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/lampard-defends-alonso-ahead-of.html",
+      "scheduled_for_utc": "2026-12-27T11:51:37Z",
+      "last_blogger_status_updated_at": "2026-12-27T11:49:42.161989+00:00"
     },
     "15eeed2376b656a71b23a2e2": {
       "event_id": "15eeed2376b656a71b23a2e2",
