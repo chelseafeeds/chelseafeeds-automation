@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T18:51:22.238256+00:00",
+  "updated_at": "2026-12-27T18:51:57.396147+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -410930,7 +410930,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "c03ce68a395447faede4405b",
         "title": "Chelsea ratings: Joao Pedro and Cole Palmer sizzle as star parntership revived but woeful Wes Fofana can’t escape heat",
@@ -410972,13 +410972,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T18:51:57.396147+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Chelsea ratings: Joao Pedro and Cole Palmer sizzle as star parntership revived but woeful Wes Fofana can’t escape heat",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same source article",
+        "matched": "Chelsea ratings: Joao Pedro and Cole Palmer sizzle as star parntership revived but woeful Wes Fofana can’t escape heat"
+      }
     },
     "edb9e63508c568e142cced69": {
       "event_id": "edb9e63508c568e142cced69",
@@ -412603,7 +412607,7 @@
         "sports.yahoo.com",
         "theguardian.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "190d4b2ea1a4a959cbb1e2aa",
         "title": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
@@ -412679,13 +412683,17 @@
         "observation_count": 3,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T18:51:57.396147+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same injury story about Pedro",
+        "matched": "João Pedro’s hat‑trick return cut short by injury scare at Coventry"
+      }
     },
     "314b411dedb2ecd4508eafce": {
       "event_id": "314b411dedb2ecd4508eafce",
@@ -414494,7 +414502,7 @@
         "msn.com",
         "usatoday.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "0648b5f237e9a66c051b1b8d",
         "title": "Premier League live updates: Struggling Man United host Forest after Chelsea win",
@@ -414588,13 +414596,17 @@
         "observation_count": 4,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T18:51:57.396147+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same injury story about Pedro",
+        "matched": "João Pedro’s hat‑trick return cut short by injury scare at Coventry"
+      }
     },
     "472f0348228451d371c6d25c": {
       "event_id": "472f0348228451d371c6d25c",
@@ -418998,7 +419010,7 @@
         "msn.com",
         "pulse.ng"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "4ce679a6167b6e3753ee8199",
         "title": "Xabi Alonso on Joao Pedro fitness after hat-trick heroics at Coventry | News | Official Site - Chelsea Football Club",
@@ -419145,13 +419157,17 @@
         "observation_count": 7,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T18:51:57.396147+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Xabi Alonso on Joao Pedro fitness after hat-trick heroics at Coventry | News | Official Site - Chelsea Football Club",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same injury story about Pedro",
+        "matched": "João Pedro’s hat‑trick return cut short by injury scare at Coventry"
+      }
     },
     "5a967bbca14ad78894c0a5ed": {
       "event_id": "5a967bbca14ad78894c0a5ed",
