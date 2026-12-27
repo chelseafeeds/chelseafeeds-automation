@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T22:33:46.686134+00:00",
+  "updated_at": "2026-12-27T22:34:17.812753+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -411631,7 +411631,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "e292c41b0ac83237fefefe21",
         "title": "Joao Pedro outstanding, 4/10 stinks, duo get 8/10: Chelsea player ratings vs Coventry",
@@ -411683,7 +411683,12 @@
         "https://www.footballinsider247.com/chelsea/match/joao-pedro-outstanding-410-stinks-duo-get-810-chelsea-player-ratings-vs-coventry"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5887427014381610363",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-beat-coventry-3-1-but-defensive.html",
+      "scheduled_for_utc": "2026-12-27T22:36:10Z",
+      "last_blogger_status_updated_at": "2026-12-27T22:34:17.812728+00:00"
     },
     "49db197797e349af33dfd89a": {
       "event_id": "49db197797e349af33dfd89a",
