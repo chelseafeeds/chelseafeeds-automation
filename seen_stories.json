@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T14:02:56.292840+00:00",
+  "updated_at": "2026-12-27T14:03:29.123065+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -404479,7 +404479,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "b7950e3e67aa015752f40e0d",
         "title": "History made! First Nigerian and African manager in Premier League gets '100 +234 messages' after Ipswich Town draw before Chelsea",
@@ -404531,7 +404531,12 @@
         "https://www.goal.com/en/news/sone-aluko-first-nigerian-african-manager-premier-league-ipswich/blt2b228c985929c687"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4764366045615017464",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/sone-alukos-historic-debut-caps.html",
+      "scheduled_for_utc": "2026-12-27T14:05:23Z",
+      "last_blogger_status_updated_at": "2026-12-27T14:03:29.123042+00:00"
     },
     "3660843528f13a23f440ab45": {
       "event_id": "3660843528f13a23f440ab45",
