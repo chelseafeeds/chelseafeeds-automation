@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T11:48:26.131411+00:00",
+  "updated_at": "2026-12-27T11:49:11.200996+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -400585,7 +400585,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "68324d3aa01452e6f8b6b1ca",
         "title": "Transfer news LIVE: Arsenal step up £84m Nusa talks; Man Utd triple deal; Chelsea, Liverpool latest",
@@ -400627,13 +400627,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T11:49:11.200996+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Transfer news LIVE: Arsenal step up £84m Nusa talks; Man Utd triple deal; Chelsea, Liverpool latest",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same headline",
+        "matched": "Transfer news LIVE: Arsenal step up £84m Nusa talks; Man Utd triple deal; Chelsea, Liverpool latest"
+      }
     },
     "58d814cd39e4c9c3a872611f": {
       "event_id": "58d814cd39e4c9c3a872611f",
@@ -403401,7 +403405,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "dd5f64d2fb81f9866deb938e",
         "title": "Frank Lampard backs under-pressure Xabi Alonso as Coventry City prepare to host Chelsea",
@@ -403443,11 +403447,15 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-27T11:49:11.200996+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Frank Lampard backs under-pressure Xabi Alonso as Coventry City prepare to host Chelsea",
+      "last_editorial_source_domains": [
+        "goal.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.goal.com/en-us/news/frank-lampard-backs-under-pressure-xabi-alonso-as-coventry-city-prepare-to-host-chelsea/blt5381293ee383b886"
+      ],
       "last_quality_failures": [],
       "force_evidence_refresh": false
     },
