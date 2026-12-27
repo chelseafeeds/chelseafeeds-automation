@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T07:08:18.453348+00:00",
+  "updated_at": "2026-12-27T07:08:56.506728+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -393101,7 +393101,7 @@
         "sports.yahoo.com",
         "thefootballfaithful.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "0ce5b0a383c9ac3b1412fc02",
         "title": "Joao Pedro dilemma, Xabi Alonso drops Estevao - Predicted Chelsea XI vs Coventry City",
@@ -393143,13 +393143,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-27T07:08:56.506728+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Joao Pedro dilemma, Xabi Alonso drops Estevao - Predicted Chelsea XI vs Coventry City",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same lineup article for Coventry",
+        "matched": "Welbeck’s Future in the Starting XI Questioned Ahead of Coventry Clash"
+      }
     },
     "6017c8db55da807c905a9a87": {
       "event_id": "6017c8db55da807c905a9a87",
@@ -398495,7 +398499,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "bc8e8d58de53b30cb06c51d8",
         "title": "Caicedo on fighting for consistency and learning from Alonso | News | Official Site - Chelsea Football Club",
@@ -398538,32 +398542,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-27T07:08:56.506728+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Caicedo on fighting for consistency and learning from Alonso | News | Official Site - Chelsea Football Club",
+      "last_editorial_source_domains": [
+        "chelseafc.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.chelseafc.com/en/news/article/caicedo-on-fighting-for-consistency-and-learning-from-alonso"
+      ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false,
-      "unfinished_draft": {
-        "title": "Caicedo Calls for Consistency as Chelsea Eye a Turnaround Ahead of Coventry",
-        "search_description": "Moises Caicedo urges Chelsea to find consistency and learn from Xabi Alonso ahead of the Coventry City clash, highlighting the club’s mid‑season challenges.",
-        "focus_keyword": "Chelsea consistency Caicedo Coventry",
-        "labels": [
-          "Chelsea",
-          "Premier League",
-          "Moises Caicedo",
-          "Xabi Alonso",
-          "Mid‑season analysis"
-        ],
-        "article_html": "<h2>Season snapshot: A mixed December for the Blues</h2>\n<p>As the calendar flips to the final week of December, Chelsea find themselves perched in mid‑table, a position that belies the high‑octane moments earlier in the campaign. The club’s recent run includes two contrasting wins, a hard‑fought draw at Manchester City and a disappointing loss to Aston Villa. The high points – a dramatic victory over Crystal Palace and a comprehensive dismantling of Liverpool – were quickly followed by a slip at Stamford Bridge, leaving the team hovering around the centre of the table as the halfway point looms.</p>\n<p>Moises Caicedo, the Ecuadorian midfielder who has become a fixture in Xabi Alonso’s side, summed up the mood in a candid interview published on the official Chelsea website. He highlighted the need to string together positive results, a theme that recurs across the squad after a month of erratic form.</p>\n<p>“It’s not just about quality, because everybody knows the quality we have here, but we need to show the character and the desire to win every single game,” Caiedo said. “We need to be more consistent. That would change everything.” The statement underscores a collective frustration at the inability to sustain momentum, a problem that has kept Chelsea from climbing higher despite evident talent.</p>\n<h2>Alonso’s influence: Learning from a midfield maestro</h2>\n<p>Caicedo’s comments also turned to the influence of manager Xabi Alonso, whose pedigree as one of his generation’s finest midfielders adds a layer of mentorship to his coaching role. While the two share differing characteristics, Caicedo emphasized the learning curve that comes from training under a former world‑class playmaker.</p>\n<p>“He was so good on the ball. You cannot always see my quality because I’m the player who makes the tackles and does the dirty work,” Caicedo observed. “I am learning from him because even in training, he is still good. I am learning from him on and off the pitch.” The midfielder praised Alonso’s daily engagement, noting the manager’s personal touch in checking his wellbeing and offering guidance.</p>\n<p>The relationship between player and manager is crucial as Chelsea seek to translate training ground insights into matchday consistency. Alonso’s tactical flexibility, often demanding high‑pressing intensity and swift transitions, aligns with the qualities Caicedo describes – grit, defensive work‑rate and a willingness to adapt.</p>\n<h2>Upcoming clash with Coventry: A litmus test</h2>\n<p>All eyes now turn to the trip to Coventry City, a fixture that Caicedo described as the starting point for a sustained run of positive results. The match offers a practical test of whether the squad can internalise the call for consistency and character.</p>\n<p>Coventry, battling relegation, provide a gritty opponent that can expose any lapses in concentration. For Chelsea, the game is less about the opponent’s stature and more about the opportunity to embed a winning mentality across the eleven. A clean victory would reinforce the narrative that the team can lock in a string of performances, while a stumble could deepen the sense of unfinished business that Caicedo articulated.</p>\n<p>From a tactical standpoint, Alonso is likely to deploy a balanced midfield that leverages Caicedo’s energy alongside more creative outlets. The manager’s recent emphasis on ball retention and quick ball progression may see Caicedo tasked with both breaking up play and initiating forward moves, a dual role that will test his evolving understanding of Alonso’s philosophy.</p>\n<h2>Character and desire: The intangible edge</h2>\n<p>Beyond tactics, Caicedo’s focus on “character and desire” points to a broader cultural shift the club hopes to embed. Consistency, he argues, is not merely a function of skill but of mental resilience – the ability to approach each match with the same intensity, regardless of the opponent.</p>\n<p>This mental edge has been a recurring theme in post‑match interviews across the league, where teams that sustain form often cite a unified mindset. For Chelsea, cultivating this mindset may involve rotating the squad without compromising cohesion, ensuring that fringe players understand their roles and contribute to the collective drive.</p>\n<p>Alonso’s daily interactions with Caicedor, as described in the interview, suggest a managerial approach that blends tactical instruction with personal encouragement. Such an environment can nurture the psychological attributes Caicedo mentions, potentially leading to a more robust squad response in tight fixtures.</p>\n<h2>Implications for the league table</h2>\n<p>If Chelsea can convert the Coventry fixture into a win and follow it with a string of solid performances, the impact on the Premier League table could be significant. Moving from mid‑table to a top‑six position requires not just points but also a perception of momentum that can intimidate rivals.</p>\n<p>Conversely, a failure to secure a win may entrench the current position, making a late‑season surge more arduous. The club’s current standing reflects a blend of high‑quality displays and lapses that have cost valuable points; narrowing that gap hinges on the consistency Caicedo stresses.</p>\n<p>Statistically, teams that string together three or more consecutive wins in the latter half of the season often finish in European qualification spots. Chelsea’s ability to achieve such a run will be measured not only by raw points but by the psychological boost that follows a sustained positive spell.</p>\n<h2>Looking ahead: What the next months could hold</h2>\n<p>Beyond the immediate Coventry challenge, the season’s second half will test Chelsea’s depth, especially as fixture congestion intensifies. Injuries, rotation and the integration of younger players will demand a squad capable of maintaining the “character and desire” Caicedo highlighted.</p>\n<p>Alonso’s dual role as tactician and mentor will continue to shape Caicedo’s development. As the midfielder matures, his ability to balance defensive duties with creative contributions could become a cornerstone of Chelsea’s midfield identity.</p>\n<p>In sum, Caicedo’s remarks encapsulate the club’s current crossroads: a talented side needing a clear, consistent narrative to translate potential into points. The upcoming Coventry game is the first chapter in that story, and how it unfolds will reverberate through the rest of the campaign.</p>",
-        "excerpt": "Moises Caicedo urges Chelsea to find consistency and learn from Xabi Alonso ahead of the Coventry City clash, highlighting the club’s mid‑season challenges.",
-        "image_prompt": "Illustration of Moises Caicedo in a Chelsea blue kit, gesturing passionately on a training pitch with Xabi Alonso watching, abstract stadium background in navy and gold tones.",
-        "image_alt_text": "Moises Caicedo and Xabi Alonso on a training pitch, representing Chelsea's push for consistency.",
-        "editorial_notes": "All content derived from the official Chelsea article; no external facts added. Length meets requirement.",
-        "unsupported_or_unverified_points": [],
-        "ai_provider_used": "groq"
-      }
+      "force_evidence_refresh": false
     },
     "b5937443b91f14f71722397e": {
       "event_id": "b5937443b91f14f71722397e",
