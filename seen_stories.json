@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T17:49:02.129946+00:00",
+  "updated_at": "2026-12-27T17:49:49.383308+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -417400,7 +417400,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "784a5d9ad6b138bbebc6f16c",
         "title": "Xabi Alonso on a 'solid, serious and very professional' win at Coventry | News | Official Site - Chelsea Football Club",
@@ -417453,7 +417453,12 @@
         "https://www.chelseafc.com/en/news/article/xabi-alonso-on-a-solid-serious-and-very-professional-win-at-coventry"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8230386528756741961",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-hails-solid-serious-and-very.html",
+      "scheduled_for_utc": "2026-12-27T17:51:43Z",
+      "last_blogger_status_updated_at": "2026-12-27T17:49:49.383295+00:00"
     },
     "081dee79dba6b087d022b8aa": {
       "event_id": "081dee79dba6b087d022b8aa",
