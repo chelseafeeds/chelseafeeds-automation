@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-27T00:00:05.656350+00:00",
+  "updated_at": "2026-12-27T00:00:49.612450+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -396529,7 +396529,7 @@
       "publisher_domains": [
         "onefootball.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "ba86b6c1ab28051464a18322",
         "title": "Xabi Alonso backs off Jacobo Ramón: Chelsea may need a new centre-back | OneFootball",
@@ -396581,7 +396581,12 @@
         "https://onefootball.com/en/news/xabi-alonso-backs-off-jacobo-ramon-chelsea-may-need-a-new-centre-back-44028369"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5430924872112230703",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonsos-shift-on-jacobo-ramon.html",
+      "scheduled_for_utc": "2026-12-27T00:02:44Z",
+      "last_blogger_status_updated_at": "2026-12-27T00:00:49.612428+00:00"
     },
     "7589e82bf16d14dbc929732a": {
       "event_id": "7589e82bf16d14dbc929732a",
