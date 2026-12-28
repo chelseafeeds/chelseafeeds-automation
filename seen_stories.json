@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-28T01:39:13.207003+00:00",
+  "updated_at": "2026-12-28T01:39:48.383605+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -410098,7 +410098,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "c5cfe40c8fab763e57445dcc",
         "title": "Technical faults hit Chelsea's Premier League clash with Coventry, with the video screen worst affected",
@@ -410150,7 +410150,12 @@
         "https://www.goal.com/en/news/technical-faults-hit-chelsea-s-premier-league-clash-with-coventry-with-the-video-screen-worst-affected/blt54cd92d2874a7e9d"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4730099370023125861",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/technical-glitches-disrupt.html",
+      "scheduled_for_utc": "2026-12-28T01:41:40Z",
+      "last_blogger_status_updated_at": "2026-12-28T01:39:48.383583+00:00"
     },
     "8d367ecbd69e5295b0af79c4": {
       "event_id": "8d367ecbd69e5295b0af79c4",
