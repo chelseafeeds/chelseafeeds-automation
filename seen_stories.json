@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-28T08:54:13.589795+00:00",
+  "updated_at": "2026-12-28T08:54:42.864907+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -417468,7 +417468,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "a285709a103a4453f2376760",
         "title": "One of the top strikers in the world' - Xabi Alonso hails 'special' Joao Pedro hat-trick as Chelsea down Coventry",
@@ -417520,7 +417520,12 @@
         "https://www.goal.com/en/news/joao-pedro-hat-trick-chelsea-coventry-city-xabi-alonso/blt8fbb5b01ba3651f0"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2140722591176326574",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-crowns-joao-pedros-return-with.html",
+      "scheduled_for_utc": "2026-12-28T08:56:38Z",
+      "last_blogger_status_updated_at": "2026-12-28T08:54:42.864886+00:00"
     },
     "784a5d9ad6b138bbebc6f16c": {
       "event_id": "784a5d9ad6b138bbebc6f16c",
