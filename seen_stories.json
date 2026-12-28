@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-28T13:14:28.912247+00:00",
+  "updated_at": "2026-12-28T13:15:18.009458+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -431726,7 +431726,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "b6b0765c4aeaf2e53831a9df",
         "title": "Maxence Lacroix on the ‘best Christmas gift’ and finishing 2026 on a high | News | Official Site - Chelsea Football Club",
@@ -431779,7 +431779,12 @@
         "https://www.chelseafc.com/en/news/article/maxence-lacroix-on-the-best-christmas-gift-and-finishing-2026-on-a-high"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5146972944686889806",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/lacroix-returns-to-starting-xi-as.html",
+      "scheduled_for_utc": "2026-12-28T13:17:11Z",
+      "last_blogger_status_updated_at": "2026-12-28T13:15:18.009425+00:00"
     },
     "078cbbd13c74dc96a18aa916": {
       "event_id": "078cbbd13c74dc96a18aa916",
