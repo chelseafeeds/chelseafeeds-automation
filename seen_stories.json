@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-28T15:44:13.731217+00:00",
+  "updated_at": "2026-12-28T15:45:01.179986+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -431121,7 +431121,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "b8f18600659b7aafb40e1760",
         "title": "'They're Champions League-level players!' - Frank Lampard names the Chelsea trio that tore Coventry apart",
@@ -431173,7 +431173,12 @@
         "https://www.goal.com/en-us/news/frank-lampard-chelsea-players-joao-pedro-morgan-rogers-cole-palmer-coventry-city/blt99ebc6decd08cbd9"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "576737902822701436",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/lampard-lauds-chelseas-attacking-trio.html",
+      "scheduled_for_utc": "2026-12-28T15:46:54Z",
+      "last_blogger_status_updated_at": "2026-12-28T15:45:01.179961+00:00"
     },
     "651e7e2173cbbd1f2434147d": {
       "event_id": "651e7e2173cbbd1f2434147d",
