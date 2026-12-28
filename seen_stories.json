@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-28T20:19:09.968444+00:00",
+  "updated_at": "2026-12-28T20:19:40.256655+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -428278,7 +428278,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "60d8ea69a9e945db1541b66a",
         "title": "Xabi Alonso issues blunt apology demand to Chelsea star Wesley Fofana after boos in Coventry win",
@@ -428330,7 +428330,12 @@
         "https://www.goal.com/en-us/news/xabi-alonso-wesley-fofana-apologise-chelsea-fans-coventry/blt819ad550a585c5c5"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8006732034120670441",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-demands-fofana-apologise-after.html",
+      "scheduled_for_utc": "2026-12-28T20:21:35Z",
+      "last_blogger_status_updated_at": "2026-12-28T20:19:40.256630+00:00"
     },
     "b1a80505e29b4870137285ab": {
       "event_id": "b1a80505e29b4870137285ab",
