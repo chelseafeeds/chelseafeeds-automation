@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-28T21:18:20.694045+00:00",
+  "updated_at": "2026-12-28T21:19:13.609765+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -435598,7 +435598,7 @@
       "publisher_domains": [
         "bbc.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "aabc2adedeb3f6718deb5b02",
         "title": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
@@ -435650,7 +435650,12 @@
         "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&at_campaign=rss"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "931971149689015292",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-and-liverpool-join-chase-for.html",
+      "scheduled_for_utc": "2026-12-28T21:21:07Z",
+      "last_blogger_status_updated_at": "2026-12-28T21:19:13.609744+00:00"
     },
     "10e1d70bd67d6402fb2cd632": {
       "event_id": "10e1d70bd67d6402fb2cd632",
