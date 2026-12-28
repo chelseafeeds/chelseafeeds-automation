@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-28T03:24:10.382428+00:00",
+  "updated_at": "2026-12-28T03:24:52.789746+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -412100,7 +412100,7 @@
       "publisher_domains": [
         "football365.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "8a49bb56c560118f64daf5a5",
         "title": "Joao Pedro is (briefly?) back but Cole Palmer might be too to give iffy Chelsea new hope",
@@ -412152,7 +412152,12 @@
         "https://www.football365.com/news/joao-pedro-back-cole-palmer-chelsea-hope-coventry"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4261407185388152453",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/joao-pedros-brief-return-sparks-hope-as.html",
+      "scheduled_for_utc": "2026-12-28T03:26:39Z",
+      "last_blogger_status_updated_at": "2026-12-28T03:24:52.789723+00:00"
     },
     "a033ce1ccfb03289dd8449be": {
       "event_id": "a033ce1ccfb03289dd8449be",
