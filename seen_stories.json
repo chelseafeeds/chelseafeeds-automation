@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-28T00:24:05.771930+00:00",
+  "updated_at": "2026-12-28T00:24:37.199178+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -419000,7 +419000,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "10007dde72b24e5425aeaf31",
         "title": "Chelsea have no choice but to offer Josh Acheampong mega new deal",
@@ -419052,7 +419052,12 @@
         "https://www.footballinsider247.com/chelsea/chelsea-have-no-choice-but-to-offer-josh-acheampong-mega-new-deal"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7855217584451069694",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-must-lock-up-20yearold-defender.html",
+      "scheduled_for_utc": "2026-12-28T00:26:32Z",
+      "last_blogger_status_updated_at": "2026-12-28T00:24:37.199152+00:00"
     },
     "4ce679a6167b6e3753ee8199": {
       "event_id": "4ce679a6167b6e3753ee8199",
