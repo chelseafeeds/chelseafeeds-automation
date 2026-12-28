@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-28T02:59:16.266142+00:00",
+  "updated_at": "2026-12-28T02:59:45.835453+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -417187,7 +417187,7 @@
       "publisher_domains": [
         "bbc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "f6d68d94895d7e4ba4d63cd1",
         "title": "Coventry 1-3 Chelsea: What Lampard said",
@@ -417239,7 +417239,12 @@
         "https://www.bbc.com/sport/football/articles/ckqxx9e4g74do"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2296517566355340759",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/lampard-reflects-on-chelseas-3-1-win-at.html",
+      "scheduled_for_utc": "2026-12-28T03:01:41Z",
+      "last_blogger_status_updated_at": "2026-12-28T02:59:45.835428+00:00"
     },
     "dbcbcfef086495870cd56ac9": {
       "event_id": "dbcbcfef086495870cd56ac9",
