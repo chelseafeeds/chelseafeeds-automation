@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-28T14:53:12.276795+00:00",
+  "updated_at": "2026-12-28T14:54:01.421147+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -412307,7 +412307,7 @@
         "thesun.ie",
         "westlondonsport.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "87c84d3d72a5e9e4c81492e7",
         "title": "Joao Pedro hat-trick inspires Chelsea's win over Coventry",
@@ -412525,13 +412525,17 @@
         "observation_count": 11,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-28T14:54:01.421147+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Joao Pedro injury update given by Chelsea boss Xabi Alonso after another setback",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same injury story about Pedro",
+        "matched": "João Pedro’s hat‑trick return cut short by injury scare at Coventry"
+      }
     },
     "2e6fcf75c4d69dfbeb0d85e1": {
       "event_id": "2e6fcf75c4d69dfbeb0d85e1",
@@ -427201,7 +427205,7 @@
         "sportstar.thehindu.com",
         "teamtalk.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "430200dd611a7bd67b5d7d5b",
         "title": "Joao Pedro injury update given by Chelsea boss Xabi Alonso after another setback",
@@ -427243,13 +427247,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-28T14:54:01.421147+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Joao Pedro injury update given by Chelsea boss Xabi Alonso after another setback",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same injury story about Pedro",
+        "matched": "João Pedro’s hat‑trick return cut short by injury scare at Coventry"
+      }
     },
     "dceaa9cc82c30ceb4f7cdcfe": {
       "event_id": "dceaa9cc82c30ceb4f7cdcfe",
@@ -432900,7 +432908,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "92a31fc827660672d70577ff",
         "title": "Joao Pedro breaks new ground: Chelsea’s Premier League away hat-tricks | News | Official Site - Chelsea Football Club",
@@ -432943,11 +432951,15 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-28T14:54:01.421147+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Joao Pedro breaks new ground: Chelsea’s Premier League away hat-tricks | News | Official Site - Chelsea Football Club",
+      "last_editorial_source_domains": [
+        "chelseafc.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.chelseafc.com/en/news/article/joao-pedro-breaks-new-ground-chelseas-premier-league-away-hat-tricks"
+      ],
       "last_quality_failures": [],
       "force_evidence_refresh": false
     }
