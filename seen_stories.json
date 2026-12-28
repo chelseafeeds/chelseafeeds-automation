@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-28T14:29:13.979580+00:00",
+  "updated_at": "2026-12-28T14:53:12.276795+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -632,7 +632,7 @@
       "event_id": "5f596cb901f438b5057f6780",
       "title": "Chelsea latest: Alonso calls on Fofana to 'explain himself' after more boos",
       "first_seen_at": "2026-11-11T12:51:34.962528+00:00",
-      "last_seen_at": "2026-12-28T14:26:06.886388+00:00",
+      "last_seen_at": "2026-12-28T14:51:09.784476+00:00",
       "last_published_at": "2026-12-27T17:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -13419,10 +13419,10 @@
     },
     "f624ce674540d0601d2c171a": {
       "event_id": "f624ce674540d0601d2c171a",
-      "title": "Chelsea latest: Penders signs contract extension",
+      "title": "Chelsea latest: Alonso calls on Fofana to 'explain himself' after more boos",
       "first_seen_at": "2026-11-17T12:26:08.616179+00:00",
-      "last_seen_at": "2026-12-25T11:23:25.496633+00:00",
-      "last_published_at": "2026-12-24T11:38:00+00:00",
+      "last_seen_at": "2026-12-28T14:51:09.784476+00:00",
+      "last_published_at": "2026-12-27T17:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
         "skysports.com"
@@ -13430,24 +13430,24 @@
       "status": "rejected_quality_gate",
       "candidate_snapshot": {
         "event_id": "f624ce674540d0601d2c171a",
-        "title": "Chelsea latest: Penders signs contract extension",
+        "title": "Chelsea latest: Alonso calls on Fofana to 'explain himself' after more boos",
         "story_type": "general_news",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-24T11:38:00+00:00",
+        "published": "2026-12-27T17:00:00+00:00",
         "best_summary": "",
-        "representative_title": "Chelsea latest: Penders signs contract extension",
+        "representative_title": "Chelsea latest: Alonso calls on Fofana to 'explain himself' after more boos",
         "representative_url": "https://www.skysports.com/football/live-blog/11661/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
         "representative_publisher": "skysports.com",
         "representative_publisher_type": "established_domain",
         "source_observations": [
           {
-            "title": "Chelsea latest: Penders signs contract extension",
+            "title": "Chelsea latest: Alonso calls on Fofana to 'explain himself' after more boos",
             "summary": "",
             "url": "https://www.skysports.com/football/live-blog/11661/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
             "publisher_domain": "skysports.com",
-            "publisher_name_hint": "Sky Sports Premier League",
+            "publisher_name_hint": null,
             "source_feed": "Sky Sports Premier League",
-            "published": "2026-12-24T11:38:00+00:00",
+            "published": "2026-12-27T17:00:00+00:00",
             "publisher_type": "established_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "general_news",
@@ -22882,7 +22882,7 @@
       "event_id": "64a0e9499a79e18d610953f0",
       "title": "Chelsea tickets and VIP hospitality deals for Premier League matches at Stamford Bridge from just £155pp",
       "first_seen_at": "2026-11-18T15:06:01.202164+00:00",
-      "last_seen_at": "2026-12-28T14:26:06.886388+00:00",
+      "last_seen_at": "2026-12-28T14:51:09.784476+00:00",
       "last_published_at": "2026-12-28T09:02:45+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -354146,7 +354146,7 @@
       "event_id": "a249da18156c596cb3aa6997",
       "title": "Chelsea FC, all the broadcast information at a glance: Who is showing the Blues’ matches live on TV and via live stream?",
       "first_seen_at": "2026-12-22T13:27:50.787753+00:00",
-      "last_seen_at": "2026-12-28T14:28:20.771639+00:00",
+      "last_seen_at": "2026-12-28T14:53:12.276795+00:00",
       "last_published_at": "2026-12-28T00:38:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -354171,6 +354171,21 @@
             "url": "https://www.goal.com/en-us/news/chelsea-fc-all-the-broadcast-information-at-a-glance-who-is-showing-the-blues-matches-live-on-tv-and-via-live-stream/blt7e644f24e58b688d",
             "publisher_domain": "goal.com",
             "publisher_name_hint": "goal.com",
+            "source_feed": "Publisher search: goal.com",
+            "published": "2026-12-28T00:38:00+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          },
+          {
+            "title": "Chelsea FC, all the broadcast information at a glance: Who is showing the Blues’ matches live on TV and via live stream?",
+            "summary": "We provide all the information on broadcasts of Chelsea’s matches in the Premier League, Champions League and domestic cup competitions. Chelsea rarely stay out of the spotlight for long, even during ...",
+            "url": "https://www.goal.com/en-us/news/chelsea-fc-all-the-broadcast-information-at-a-glance-who-is-showing-the-blues-matches-live-on-tv-and-via-live-stream/blt7e644f24e58b688d",
+            "publisher_domain": "goal.com",
+            "publisher_name_hint": "goal.com",
             "source_feed": "Bing News discovery: \"Chelsea FC\" latest",
             "published": "2026-12-28T00:38:00+00:00",
             "publisher_type": "established_domain",
@@ -354188,10 +354203,11 @@
           "goal.com"
         ],
         "source_feeds": [
-          "Bing News discovery: \"Chelsea FC\" latest"
+          "Bing News discovery: \"Chelsea FC\" latest",
+          "Publisher search: goal.com"
         ],
         "publisher_count": 1,
-        "observation_count": 1,
+        "observation_count": 2,
         "corroboration_status": "single_publisher_observation"
       },
       "last_processed_at": "2026-12-28T11:34:16.798575+00:00",
@@ -391511,7 +391527,7 @@
       "event_id": "67ca0a60263c8b956a7d4c19",
       "title": "Joao Pedro magic downs Coventry to show Chelsea’s true potential",
       "first_seen_at": "2026-12-26T15:43:27.227162+00:00",
-      "last_seen_at": "2026-12-28T14:26:06.886388+00:00",
+      "last_seen_at": "2026-12-28T14:51:09.784476+00:00",
       "last_published_at": "2026-12-27T16:36:42+00:00",
       "last_observation_count": 4,
       "publisher_domains": [
@@ -394264,8 +394280,8 @@
       "title": "",
       "status": "source_cursor",
       "first_seen_at": "2026-12-26T19:22:35.379365+00:00",
-      "last_seen_at": "2026-12-28T14:28:19.935695+00:00",
-      "last_poll_at": "2026-12-28T14:28:19.935695+00:00",
+      "last_seen_at": "2026-12-28T14:53:10.934361+00:00",
+      "last_poll_at": "2026-12-28T14:53:10.934361+00:00",
       "since_id": "2137215763404685539",
       "reads_day": "2026-12-28",
       "reads_today": 0,
@@ -404964,7 +404980,7 @@
       "event_id": "a798e842f972a0cf28d3a18c",
       "title": "Coventry City vs Chelsea LIVE: Joao Pedro back with a bang as Cole Palmer also impresses",
       "first_seen_at": "2026-12-27T12:51:11.557767+00:00",
-      "last_seen_at": "2026-12-28T14:26:06.886388+00:00",
+      "last_seen_at": "2026-12-28T14:51:09.784476+00:00",
       "last_published_at": "2026-12-27T15:18:18+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -407970,7 +407986,7 @@
       "event_id": "2ffcc05b6dce06c6d091f79a",
       "title": "Every word Xabi Alonso said on Joao Pedro injury, Chelsea win and Fofana needing to apologise",
       "first_seen_at": "2026-12-27T14:02:09.782791+00:00",
-      "last_seen_at": "2026-12-28T14:26:06.886388+00:00",
+      "last_seen_at": "2026-12-28T14:51:09.784476+00:00",
       "last_published_at": "2026-12-27T16:38:51+00:00",
       "last_observation_count": 10,
       "publisher_domains": [
@@ -409277,7 +409293,7 @@
       "event_id": "f5f1e2ab13a3ec4cfdc9a7e6",
       "title": "(Video): What Joao Pedro did in goal celebration shows something about Chelsea’s squad",
       "first_seen_at": "2026-12-27T15:16:13.022142+00:00",
-      "last_seen_at": "2026-12-28T14:26:06.886388+00:00",
+      "last_seen_at": "2026-12-28T14:51:09.784476+00:00",
       "last_published_at": "2026-12-27T15:09:28+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -409757,7 +409773,7 @@
       "event_id": "944ab692c9fe9c550a51ecde",
       "title": "Xabi Alonso rules out January transfers for two Chelsea stars",
       "first_seen_at": "2026-12-27T15:41:11.079582+00:00",
-      "last_seen_at": "2026-12-28T14:26:06.886388+00:00",
+      "last_seen_at": "2026-12-28T14:51:09.784476+00:00",
       "last_published_at": "2026-12-27T15:16:49+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -410612,7 +410628,7 @@
       "event_id": "3b4b2e0a2f25a60114372750",
       "title": "Chelsea player ratings vs Coventry as Joao Pedro dazzles, Cole Palmer shines but 3/10 poor",
       "first_seen_at": "2026-12-27T16:06:16.022850+00:00",
-      "last_seen_at": "2026-12-28T14:26:06.886388+00:00",
+      "last_seen_at": "2026-12-28T14:51:09.784476+00:00",
       "last_published_at": "2026-12-27T15:54:40+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -410865,7 +410881,7 @@
       "event_id": "edb9e63508c568e142cced69",
       "title": "Coventry 1-3 Chelsea: Joao Pedro hat-trick on return inspires Blues to big away win",
       "first_seen_at": "2026-12-27T16:06:16.022850+00:00",
-      "last_seen_at": "2026-12-28T14:26:06.886388+00:00",
+      "last_seen_at": "2026-12-28T14:51:09.784476+00:00",
       "last_published_at": "2026-12-27T16:03:19+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -410925,7 +410941,7 @@
       "event_id": "dc7f315e1048a0546f9c396f",
       "title": "Chelsea boo their new favourite enemy – and he responds with a mistake",
       "first_seen_at": "2026-12-27T16:06:16.022850+00:00",
-      "last_seen_at": "2026-12-28T14:26:06.886388+00:00",
+      "last_seen_at": "2026-12-28T14:51:09.784476+00:00",
       "last_published_at": "2026-12-27T16:03:50+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -411701,7 +411717,7 @@
       "event_id": "d42239e05a67a1b3420a3f5d",
       "title": "Chelsea get approval to sign Bruno Fernandes if Man Utd relegated",
       "first_seen_at": "2026-12-27T16:31:08.894136+00:00",
-      "last_seen_at": "2026-12-28T14:26:06.886388+00:00",
+      "last_seen_at": "2026-12-28T14:51:09.784476+00:00",
       "last_published_at": "2026-12-27T15:58:52+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -411765,7 +411781,7 @@
       "event_id": "0481e77e5fca3937fe652683",
       "title": "Chelsea player ratings vs Coventry: 9/10 striker magnificent on return as 7/10 star shows improvement",
       "first_seen_at": "2026-12-27T16:31:08.894136+00:00",
-      "last_seen_at": "2026-12-28T14:26:06.886388+00:00",
+      "last_seen_at": "2026-12-28T14:51:09.784476+00:00",
       "last_published_at": "2026-12-27T18:10:53+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -412073,7 +412089,7 @@
       "event_id": "8a49bb56c560118f64daf5a5",
       "title": "Joao Pedro is (briefly?) back but Cole Palmer might be too to give iffy Chelsea new hope",
       "first_seen_at": "2026-12-27T16:31:08.894136+00:00",
-      "last_seen_at": "2026-12-28T14:26:06.886388+00:00",
+      "last_seen_at": "2026-12-28T14:51:09.784476+00:00",
       "last_published_at": "2026-12-27T16:15:08+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -412202,7 +412218,7 @@
       "event_id": "dc248c6cb9256178162edf91",
       "title": "Chelsea's hopes of Champions League football rest on hat-trick hero Joao Pedro, writes KIERAN GILL - and the moment that made it clear Wesley Fofana's time is up as Xabi Alonso tells him to say sorry",
       "first_seen_at": "2026-12-27T16:31:08.894136+00:00",
-      "last_seen_at": "2026-12-28T14:26:06.886388+00:00",
+      "last_seen_at": "2026-12-28T14:51:09.784476+00:00",
       "last_published_at": "2026-12-27T17:35:29+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -413463,7 +413479,7 @@
       "event_id": "42d1ac806a4baada29871da0",
       "title": "Coventry City 1-3 Chelsea, Premier League: Post-match reaction, ratings",
       "first_seen_at": "2026-12-27T16:33:03.885444+00:00",
-      "last_seen_at": "2026-12-28T14:28:20.771639+00:00",
+      "last_seen_at": "2026-12-28T14:53:12.276795+00:00",
       "last_published_at": "2026-12-27T15:55:33+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -413523,7 +413539,7 @@
       "event_id": "d8038ea3e3df64169e844173",
       "title": "Match report: Coventry City 1-3 Chelsea | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-27T16:33:03.885444+00:00",
-      "last_seen_at": "2026-12-28T14:28:20.771639+00:00",
+      "last_seen_at": "2026-12-28T14:53:12.276795+00:00",
       "last_published_at": "2026-12-27T16:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -413970,7 +413986,7 @@
       "event_id": "133c022e3bd750fc168366c0",
       "title": "Joao Pedro proves importance to Chelsea - but issues are highlighted ahead of pivotal run",
       "first_seen_at": "2026-12-27T16:56:22.344588+00:00",
-      "last_seen_at": "2026-12-28T14:26:06.886388+00:00",
+      "last_seen_at": "2026-12-28T14:51:09.784476+00:00",
       "last_published_at": "2026-12-27T18:10:18+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -414039,7 +414055,7 @@
       "event_id": "abdb6fc52089d46a9e3b7687",
       "title": "Frank Lampard post-match interview - Coventry v Chelsea",
       "first_seen_at": "2026-12-27T16:56:22.344588+00:00",
-      "last_seen_at": "2026-12-28T14:26:06.886388+00:00",
+      "last_seen_at": "2026-12-28T14:51:09.784476+00:00",
       "last_published_at": "2026-12-27T16:45:54+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -414108,7 +414124,7 @@
       "event_id": "3ff502bbd1a4d26200c2575b",
       "title": "Xabi Alonso post-match interview - Coventry 1-3 Chelsea",
       "first_seen_at": "2026-12-27T16:56:22.344588+00:00",
-      "last_seen_at": "2026-12-28T14:26:06.886388+00:00",
+      "last_seen_at": "2026-12-28T14:51:09.784476+00:00",
       "last_published_at": "2026-12-27T16:45:56+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -415587,7 +415603,7 @@
       "event_id": "e5e79293cbe16a2898e7ff60",
       "title": "Xabi Alonso reacts to Wesley Fofana cameo in Chelsea win with scathing verdict",
       "first_seen_at": "2026-12-27T17:21:15.867235+00:00",
-      "last_seen_at": "2026-12-28T14:26:06.886388+00:00",
+      "last_seen_at": "2026-12-28T14:51:09.784476+00:00",
       "last_published_at": "2026-12-27T18:08:24+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -415767,7 +415783,7 @@
       "event_id": "6a74932feca7d006f8222f65",
       "title": "Chelsea's Wesley Fofana should apologise to supporters for controversial interview - Xabi Alonso",
       "first_seen_at": "2026-12-27T17:21:15.867235+00:00",
-      "last_seen_at": "2026-12-28T14:26:06.886388+00:00",
+      "last_seen_at": "2026-12-28T14:51:09.784476+00:00",
       "last_published_at": "2026-12-27T17:15:36+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -417345,7 +417361,7 @@
       "event_id": "784a5d9ad6b138bbebc6f16c",
       "title": "Xabi Alonso on a 'solid, serious and very professional' win at Coventry | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-27T17:22:51.691417+00:00",
-      "last_seen_at": "2026-12-28T14:28:20.771639+00:00",
+      "last_seen_at": "2026-12-28T14:53:12.276795+00:00",
       "last_published_at": "2026-12-27T17:13:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -420325,7 +420341,7 @@
       "event_id": "da1969fc569b9eff6f89d55d",
       "title": "Jordan Henderson delighted with three points and ‘outstanding’ Joao Pedro | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-27T19:18:05.786092+00:00",
-      "last_seen_at": "2026-12-28T14:28:20.771639+00:00",
+      "last_seen_at": "2026-12-28T14:53:12.276795+00:00",
       "last_published_at": "2026-12-27T19:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -420395,7 +420411,7 @@
       "event_id": "9f48ff6892bc8d435c25a7e0",
       "title": "Chelsea star ordered by Xabi Alonso to apologise amid boos from fans",
       "first_seen_at": "2026-12-27T19:41:15.851517+00:00",
-      "last_seen_at": "2026-12-28T14:26:06.886388+00:00",
+      "last_seen_at": "2026-12-28T14:51:09.784476+00:00",
       "last_published_at": "2026-12-27T19:31:36+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -420455,7 +420471,7 @@
       "event_id": "7726e0dc9d2e1b6ffec88024",
       "title": "Report: Roma renew interest in Chelsea winger Garnacho",
       "first_seen_at": "2026-12-27T19:41:15.851517+00:00",
-      "last_seen_at": "2026-12-28T14:26:06.886388+00:00",
+      "last_seen_at": "2026-12-28T14:51:09.784476+00:00",
       "last_published_at": "2026-12-27T19:35:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -421994,7 +422010,7 @@
       "event_id": "01bde2ada427d76e3e7255c4",
       "title": "Frank Lampard's WhatsApp message about Chelsea leaked immediately after Coventry clash",
       "first_seen_at": "2026-12-27T20:31:07.385540+00:00",
-      "last_seen_at": "2026-12-28T14:26:06.886388+00:00",
+      "last_seen_at": "2026-12-28T14:51:09.784476+00:00",
       "last_published_at": "2026-12-27T20:24:45+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -422867,7 +422883,7 @@
       "event_id": "9ec29a3dcfb9cab1e17a4e50",
       "title": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
       "first_seen_at": "2026-12-27T21:46:16.881526+00:00",
-      "last_seen_at": "2026-12-28T14:26:06.886388+00:00",
+      "last_seen_at": "2026-12-28T14:51:09.784476+00:00",
       "last_published_at": "2026-12-27T21:32:14+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -425142,7 +425158,7 @@
       "event_id": "e2b2197540d8386ee2f0909d",
       "title": "Xabi Alonso says Wesley Fofana should apologise for Chelsea issues",
       "first_seen_at": "2026-12-28T03:21:16.120249+00:00",
-      "last_seen_at": "2026-12-28T14:26:06.886388+00:00",
+      "last_seen_at": "2026-12-28T14:51:09.784476+00:00",
       "last_published_at": "2026-12-28T02:57:09+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -425706,7 +425722,7 @@
       "event_id": "3c2a444c2ff5e59734db6c0f",
       "title": "Xabi Alonso wants apology from Wesley Fofana after boos from Chelsea fans",
       "first_seen_at": "2026-12-28T05:26:03.932488+00:00",
-      "last_seen_at": "2026-12-28T14:26:06.886388+00:00",
+      "last_seen_at": "2026-12-28T14:51:09.784476+00:00",
       "last_published_at": "2026-12-28T05:24:05+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -426498,7 +426514,7 @@
       "event_id": "ea98228e4f776b688afd9564",
       "title": "Chelsea Diary: 2027 awaits! | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-28T06:18:45.871560+00:00",
-      "last_seen_at": "2026-12-28T14:28:20.771639+00:00",
+      "last_seen_at": "2026-12-28T14:53:12.276795+00:00",
       "last_published_at": "2026-12-28T06:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -427048,7 +427064,7 @@
       "event_id": "4bd8b13d3a3430cf02d6fd37",
       "title": "Chelsea’s dream transfer window revealed as two top targets join in January",
       "first_seen_at": "2026-12-28T07:56:06.757606+00:00",
-      "last_seen_at": "2026-12-28T14:26:06.886388+00:00",
+      "last_seen_at": "2026-12-28T14:51:09.784476+00:00",
       "last_published_at": "2026-12-28T07:30:41+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -427168,7 +427184,7 @@
       "event_id": "430200dd611a7bd67b5d7d5b",
       "title": "Joao Pedro injury update given by Chelsea boss Xabi Alonso after another setback",
       "first_seen_at": "2026-12-28T07:58:18.454469+00:00",
-      "last_seen_at": "2026-12-28T14:26:06.886388+00:00",
+      "last_seen_at": "2026-12-28T14:51:09.784476+00:00",
       "last_published_at": "2026-12-27T16:35:07+00:00",
       "last_observation_count": 14,
       "publisher_domains": [
@@ -427380,7 +427396,7 @@
       "event_id": "f2f3e7c98422b8eb9e196fff",
       "title": "Ex-Premier League Referee Baffled By Coventry City vs Chelsea VAR Incident",
       "first_seen_at": "2026-12-28T07:58:18.454469+00:00",
-      "last_seen_at": "2026-12-28T13:38:29.884197+00:00",
+      "last_seen_at": "2026-12-28T14:53:12.276795+00:00",
       "last_published_at": "2026-12-27T23:16:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -427560,7 +427576,7 @@
       "event_id": "c8788873fb045852d7f5d1c2",
       "title": "“One of the best in the world” – Chelsea manager picks out season-changing star for praise",
       "first_seen_at": "2026-12-28T08:21:20.322503+00:00",
-      "last_seen_at": "2026-12-28T14:26:06.886388+00:00",
+      "last_seen_at": "2026-12-28T14:51:09.784476+00:00",
       "last_published_at": "2026-12-28T08:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -428018,7 +428034,7 @@
       "event_id": "0b94b01f935a1ff1c604227b",
       "title": "Xabi Alonso praises ‘serious, very professional’ Chelsea performance against Coventry City",
       "first_seen_at": "2026-12-28T08:24:58.110615+00:00",
-      "last_seen_at": "2026-12-28T14:28:20.771639+00:00",
+      "last_seen_at": "2026-12-28T14:53:12.276795+00:00",
       "last_published_at": "2026-12-28T07:49:47+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -428078,7 +428094,7 @@
       "event_id": "3c12847f8141f5e972c9bf16",
       "title": "João Pedro hat-trick fires Chelsea to 3-1 win over Lampard’s Coventry",
       "first_seen_at": "2026-12-28T08:51:15.259219+00:00",
-      "last_seen_at": "2026-12-28T14:26:06.886388+00:00",
+      "last_seen_at": "2026-12-28T14:51:09.784476+00:00",
       "last_published_at": "2026-12-28T07:12:04+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -428198,7 +428214,7 @@
       "event_id": "60d8ea69a9e945db1541b66a",
       "title": "Xabi Alonso issues blunt apology demand to Chelsea star Wesley Fofana after boos in Coventry win",
       "first_seen_at": "2026-12-28T08:53:20.530118+00:00",
-      "last_seen_at": "2026-12-28T13:38:29.884197+00:00",
+      "last_seen_at": "2026-12-28T14:53:12.276795+00:00",
       "last_published_at": "2026-12-27T23:26:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -428258,7 +428274,7 @@
       "event_id": "b1a80505e29b4870137285ab",
       "title": "'He gives us something totally different!' - Jordan Henderson breaks down why Joao Pedro makes Chelsea 'devastating'",
       "first_seen_at": "2026-12-28T08:53:20.530118+00:00",
-      "last_seen_at": "2026-12-28T13:38:29.884197+00:00",
+      "last_seen_at": "2026-12-28T14:53:12.276795+00:00",
       "last_published_at": "2026-12-27T23:32:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -428327,7 +428343,7 @@
       "event_id": "88fa47aa08ce983209992999",
       "title": "EPL: Apologise for your mistakes - Alonso tells Chelsea star after Coventry City win",
       "first_seen_at": "2026-12-28T08:53:20.530118+00:00",
-      "last_seen_at": "2026-12-28T13:38:29.884197+00:00",
+      "last_seen_at": "2026-12-28T14:53:12.276795+00:00",
       "last_published_at": "2026-12-28T00:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -428387,7 +428403,7 @@
       "event_id": "a1e1c274d9f2fb15d08b3cbe",
       "title": "Ellie Carpenter on her 'home away from home' at Chelsea | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-28T08:53:20.530118+00:00",
-      "last_seen_at": "2026-12-28T14:28:20.771639+00:00",
+      "last_seen_at": "2026-12-28T14:53:12.276795+00:00",
       "last_published_at": "2026-12-28T08:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -428456,7 +428472,7 @@
       "event_id": "15a5c4035c202793b27eb1c8",
       "title": "Transfer news LIVE: Arsenal target Yildiz, Nusa boost; Man Utd striker deal; Chelsea, Liverpool latest",
       "first_seen_at": "2026-12-28T09:16:03.465229+00:00",
-      "last_seen_at": "2026-12-28T14:26:06.886388+00:00",
+      "last_seen_at": "2026-12-28T14:51:09.784476+00:00",
       "last_published_at": "2026-12-28T14:02:56+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -428516,7 +428532,7 @@
       "event_id": "cd730e3308dc67e4743b8e3c",
       "title": "Malo Gusto is impossible to ignore after 25-sprint Chelsea display",
       "first_seen_at": "2026-12-28T09:16:03.465229+00:00",
-      "last_seen_at": "2026-12-28T14:28:20.771639+00:00",
+      "last_seen_at": "2026-12-28T14:53:12.276795+00:00",
       "last_published_at": "2026-12-28T09:05:14+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -428830,7 +428846,7 @@
       "event_id": "d4521a3010cf9e88ff57cc92",
       "title": "Revealed: Your Player of the Match against Coventry! | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-28T09:17:48.441119+00:00",
-      "last_seen_at": "2026-12-28T14:28:20.771639+00:00",
+      "last_seen_at": "2026-12-28T14:53:12.276795+00:00",
       "last_published_at": "2026-12-28T09:10:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -429220,8 +429236,8 @@
       "event_id": "36dc3400cf7294333981447c",
       "title": "Chelsea Green Shares New Details About Her Complicated Surgery",
       "first_seen_at": "2026-12-28T09:50:06.764655+00:00",
-      "last_seen_at": "2026-12-28T13:38:29.884197+00:00",
-      "last_published_at": "2026-12-28T00:57:00+00:00",
+      "last_seen_at": "2026-12-28T14:53:12.276795+00:00",
+      "last_published_at": "2026-12-28T06:29:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
         "sports.ndtv.com"
@@ -429232,7 +429248,7 @@
         "title": "Chelsea Green Shares New Details About Her Complicated Surgery",
         "story_type": "injury_update",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-28T00:57:00+00:00",
+        "published": "2026-12-28T06:29:00+00:00",
         "best_summary": "Chelsea Green has revealed the shocking extent of her recent ankle surgery, listing multiple repairs, stem cell injections and other procedures. The WWE star also opened up about months of wrestling ...",
         "representative_title": "Chelsea Green Shares New Details About Her Complicated Surgery",
         "representative_url": "https://sports.ndtv.com/us/wwe/chelsea-green-shares-new-details-about-her-complicated-surgery-12520924",
@@ -429246,7 +429262,7 @@
             "publisher_domain": "sports.ndtv.com",
             "publisher_name_hint": "sports.ndtv.com",
             "source_feed": "Publisher search: sports.ndtv.com",
-            "published": "2026-12-28T00:57:00+00:00",
+            "published": "2026-12-28T06:29:00+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "injury_update",
@@ -429280,7 +429296,7 @@
       "event_id": "0321c43f21df3f63eb3cba80",
       "title": "\"He needs to explain himself\" Xabi Alonso critical of Wesley Fofana",
       "first_seen_at": "2026-12-28T09:50:06.764655+00:00",
-      "last_seen_at": "2026-12-28T13:38:29.884197+00:00",
+      "last_seen_at": "2026-12-28T14:53:12.276795+00:00",
       "last_published_at": "2026-12-28T01:33:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -429400,7 +429416,7 @@
       "event_id": "47eb2a835a501e5e6907f627",
       "title": "Chelsea XI vs Ipswich: Confirmed team news, predicted lineup, injury latest for Premier League",
       "first_seen_at": "2026-12-28T10:15:44.078204+00:00",
-      "last_seen_at": "2026-12-28T14:26:06.886388+00:00",
+      "last_seen_at": "2026-12-28T14:51:09.784476+00:00",
       "last_published_at": "2026-12-28T10:04:55+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -429730,7 +429746,7 @@
       "event_id": "6552b60dfdbf780d2bad6051",
       "title": "How Joao Pedro treated Chelsea star speaks volumes with Xabi Alonso set January transfer dilemma",
       "first_seen_at": "2026-12-28T10:41:05.285456+00:00",
-      "last_seen_at": "2026-12-28T14:26:06.886388+00:00",
+      "last_seen_at": "2026-12-28T14:51:09.784476+00:00",
       "last_published_at": "2026-12-28T10:12:39+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -429790,7 +429806,7 @@
       "event_id": "129c212c203c95fbecd3fde8",
       "title": "Chelsea XI vs Ipswich: Confirmed team news and predicted lineup",
       "first_seen_at": "2026-12-28T10:42:59.822391+00:00",
-      "last_seen_at": "2026-12-28T14:28:20.771639+00:00",
+      "last_seen_at": "2026-12-28T14:53:12.276795+00:00",
       "last_published_at": "2026-12-28T02:04:55+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -429850,7 +429866,7 @@
       "event_id": "499c3f1e3ead12701eb4b902",
       "title": "Chelsea Women's Constant Contact December Goal of the Month revealed! | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-28T10:42:59.822391+00:00",
-      "last_seen_at": "2026-12-28T14:28:20.771639+00:00",
+      "last_seen_at": "2026-12-28T14:53:12.276795+00:00",
       "last_published_at": "2026-12-28T10:35:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -429979,7 +429995,7 @@
       "event_id": "62c31d1ad0accb402b0bc4a2",
       "title": "Henderson: Hat-trick hero Joao Pedro is what Chelsea have been missing",
       "first_seen_at": "2026-12-28T11:07:51.566152+00:00",
-      "last_seen_at": "2026-12-28T13:38:29.884197+00:00",
+      "last_seen_at": "2026-12-28T14:53:12.276795+00:00",
       "last_published_at": "2026-12-27T17:35:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -430039,7 +430055,7 @@
       "event_id": "63f2c198e6bfc97c6b4ea11e",
       "title": "'That relationship will never change!' - Frank Lampard opens up on emotional Chelsea chants after Coventry loss",
       "first_seen_at": "2026-12-28T11:07:51.566152+00:00",
-      "last_seen_at": "2026-12-28T13:38:29.884197+00:00",
+      "last_seen_at": "2026-12-28T14:53:12.276795+00:00",
       "last_published_at": "2026-12-28T01:53:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -430168,7 +430184,7 @@
       "event_id": "85c408a3ac8dc88fb6ce6f47",
       "title": "Frank Lampard’s Text Message to Chelsea Fan After Coventry’s Loss Has Been Leaked",
       "first_seen_at": "2026-12-28T11:07:51.566152+00:00",
-      "last_seen_at": "2026-12-28T13:38:29.884197+00:00",
+      "last_seen_at": "2026-12-28T14:53:12.276795+00:00",
       "last_published_at": "2026-12-28T02:42:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -430228,7 +430244,7 @@
       "event_id": "ca0cd190ac4c70ded2ed6dbe",
       "title": "How Gary Neville and Wayne Rooney strayed from their Man United values on TV, Chelsea fans lack class on talented player and who Oliver Glasner really targeted: IAN LADYMAN on My Football Weekend",
       "first_seen_at": "2026-12-28T11:31:12.825358+00:00",
-      "last_seen_at": "2026-12-28T14:26:06.886388+00:00",
+      "last_seen_at": "2026-12-28T14:51:09.784476+00:00",
       "last_published_at": "2026-12-28T12:52:07+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -430483,7 +430499,7 @@
       "event_id": "a8c98fc21a1d680d7facedc3",
       "title": "Chelsea would be ABOVE Arsenal in Prem table on current form when Pedro starts – but face relegation battle without him",
       "first_seen_at": "2026-12-28T11:33:36.968132+00:00",
-      "last_seen_at": "2026-12-28T14:26:06.886388+00:00",
+      "last_seen_at": "2026-12-28T14:51:09.784476+00:00",
       "last_published_at": "2026-12-28T11:22:35+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -430544,7 +430560,7 @@
       "event_id": "3b75206538b817088af9c304",
       "title": "Roma’s January transfer plans hinge on Chelsea decisions",
       "first_seen_at": "2026-12-28T11:56:35.002280+00:00",
-      "last_seen_at": "2026-12-28T14:26:06.886388+00:00",
+      "last_seen_at": "2026-12-28T14:51:09.784476+00:00",
       "last_published_at": "2026-12-28T11:32:46+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -430722,37 +430738,101 @@
     },
     "e6d7c8f0e5cd22cfcd99bd6d": {
       "event_id": "e6d7c8f0e5cd22cfcd99bd6d",
-      "title": "Joao Pedro injury update given by Chelsea boss Xabi Alonso after another setback",
+      "title": "Xabi Alonso on Joao Pedro fitness after hat-trick heroics at Coventry | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-28T12:23:12.772167+00:00",
-      "last_seen_at": "2026-12-28T14:01:09.787665+00:00",
+      "last_seen_at": "2026-12-28T14:53:12.276795+00:00",
       "last_published_at": "2026-12-27T16:35:07+00:00",
-      "last_observation_count": 1,
+      "last_observation_count": 5,
       "publisher_domains": [
+        "chelseafc.com",
         "football.london",
+        "goal.com",
+        "msn.com",
         "sportsmole.co.uk"
       ],
       "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "e6d7c8f0e5cd22cfcd99bd6d",
-        "title": "Joao Pedro injury update given by Chelsea boss Xabi Alonso after another setback",
+        "title": "Xabi Alonso on Joao Pedro fitness after hat-trick heroics at Coventry | News | Official Site - Chelsea Football Club",
         "story_type": "injury_update",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-27T16:35:07+00:00",
-        "best_summary": "Joao Pedro was forced off the pitch an hour into Chelsea's 3-1 win over Coventry City on Sunday, with Xabi Alonso providing an update at full-time",
-        "representative_title": "Joao Pedro injury update given by Chelsea boss Xabi Alonso after another setback",
-        "representative_url": "https://www.football.london/chelsea-fc/news/joao-pedro-injury-chelsea-coventry-35109739",
-        "representative_publisher": "football.london",
-        "representative_publisher_type": "established_domain",
+        "published": "2026-12-27T16:26:00+00:00",
+        "best_summary": "Xabi Alonso has revealed that Chelsea hat-trick hero Joao Pedro \"felt something on the knee\" during Sunday's 3-1 Premier League victory at Coventry City, leaving the Blues facing an anxious wait ahead ...",
+        "representative_title": "Xabi Alonso on Joao Pedro fitness after hat-trick heroics at Coventry | News | Official Site - Chelsea Football Club",
+        "representative_url": "https://www.chelseafc.com/en/news/article/xabi-alonso-on-joao-pedro-fitness-after-hat-trick-heroics-at-coventry",
+        "representative_publisher": "chelseafc.com",
+        "representative_publisher_type": "official_domain",
         "source_observations": [
           {
-            "title": "Joao Pedro injury update given by Chelsea boss Xabi Alonso after another setback",
-            "summary": "Joao Pedro was forced off the pitch an hour into Chelsea's 3-1 win over Coventry City on Sunday, with Xabi Alonso providing an update at full-time",
-            "url": "https://www.football.london/chelsea-fc/news/joao-pedro-injury-chelsea-coventry-35109739",
-            "publisher_domain": "football.london",
-            "publisher_name_hint": null,
-            "source_feed": "Football London Chelsea",
-            "published": "2026-12-27T16:35:07+00:00",
+            "title": "Xabi Alonso on Joao Pedro fitness after hat-trick heroics at Coventry | News | Official Site - Chelsea Football Club",
+            "summary": "Xabi Alonso on Joao Pedro fitness after hat-trick heroics at Coventry | News | Official Site Chelsea Football Club",
+            "url": "https://www.chelseafc.com/en/news/article/xabi-alonso-on-joao-pedro-fitness-after-hat-trick-heroics-at-coventry",
+            "publisher_domain": "chelseafc.com",
+            "publisher_name_hint": "Chelsea Football Club",
+            "source_feed": "Google News official-source discovery",
+            "published": "2026-12-27T16:50:00+00:00",
+            "publisher_type": "official_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "injury_update",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "joao_pedro",
+            "discovery_timestamp_source": "Google News RSS; discovery only"
+          },
+          {
+            "title": "'We were injured together!' - Maxence Lacroix reveals secret comeback pact with Chelsea hat-trick hero Joao Pedro",
+            "summary": "Chelsea defender Maxence Lacroix reflects on his 90-minute injury comeback against Coventry City and his recovery pact with hat-trick hero Joao Pedro.",
+            "url": "https://www.goal.com/en-us/news/maxence-lacroix-chelsea-comeback-joao-pedro-pact-coventry/blt128b388273857870",
+            "publisher_domain": "goal.com",
+            "publisher_name_hint": "goal.com",
+            "source_feed": "Publisher search: goal.com",
+            "published": "2026-12-27T23:00:00+00:00",
             "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "injury_update",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "joao_pedro"
+          },
+          {
+            "title": "Chelsea injury update: Joao Pedro, James, Emegha latest return dates",
+            "summary": "Chelsea injury update: Joao Pedro, Reece James, Emmanuel Emegha latest news and return dates - Joao Pedro scored a hat-trick on his first start since injury, and was then forced off ...",
+            "url": "https://www.msn.com/en-us/sports/soccer/chelsea-injury-update-joao-pedro-james-emegha-latest-return-dates/ar-AA2k5JFR",
+            "publisher_domain": "msn.com",
+            "publisher_name_hint": "msn.com",
+            "source_feed": "Bing News discovery: Chelsea injury team news",
+            "published": "2026-12-27T22:15:32+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "injury_update",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "joao_pedro"
+          },
+          {
+            "title": "Chelsea injury news: Joao Pedro's treble sparks joy before a troubling knee scare",
+            "summary": "Xabi Alonso has revealed that Chelsea hat-trick hero Joao Pedro \"felt something on the knee\" during Sunday's 3-1 Premier League victory at Coventry City, leaving the Blues facing an anxious wait ahead ...",
+            "url": "https://www.sportsmole.co.uk/football/chelsea/injury-news/news/joao-pedro-injury-festive-blow-looms-for-alonso_611930.html",
+            "publisher_domain": "sportsmole.co.uk",
+            "publisher_name_hint": "sportsmole.co.uk",
+            "source_feed": "Publisher search: sportsmole.co.uk",
+            "published": "2026-12-27T16:26:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "injury_update",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "joao_pedro"
+          },
+          {
+            "title": "Brazilian media rave over Chelsea star Joao Pedro after \"stellar\" performance on injury return",
+            "summary": "Joao Pedro earned rave reviews in Brazil after his hat-trick for Chelsea against Coventry City, with the striker hailed for his stunning return.",
+            "url": "https://www.sportsmole.co.uk/football/chelsea/feature/brazilian-media-rave-over-chelsea-star-joao-pedro-after-stellar-coventry-display_611937.html",
+            "publisher_domain": "sportsmole.co.uk",
+            "publisher_name_hint": "sportsmole.co.uk",
+            "source_feed": "Publisher search: sportsmole.co.uk",
+            "published": "2026-12-27T23:15:00+00:00",
+            "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "injury_update",
             "opponent_key": "",
@@ -430761,17 +430841,27 @@
           }
         ],
         "source_urls": [
-          "https://www.football.london/chelsea-fc/news/joao-pedro-injury-chelsea-coventry-35109739"
+          "https://www.chelseafc.com/en/news/article/xabi-alonso-on-joao-pedro-fitness-after-hat-trick-heroics-at-coventry",
+          "https://www.goal.com/en-us/news/maxence-lacroix-chelsea-comeback-joao-pedro-pact-coventry/blt128b388273857870",
+          "https://www.msn.com/en-us/sports/soccer/chelsea-injury-update-joao-pedro-james-emegha-latest-return-dates/ar-AA2k5JFR",
+          "https://www.sportsmole.co.uk/football/chelsea/feature/brazilian-media-rave-over-chelsea-star-joao-pedro-after-stellar-coventry-display_611937.html",
+          "https://www.sportsmole.co.uk/football/chelsea/injury-news/news/joao-pedro-injury-festive-blow-looms-for-alonso_611930.html"
         ],
         "publisher_domains": [
-          "football.london"
+          "chelseafc.com",
+          "goal.com",
+          "msn.com",
+          "sportsmole.co.uk"
         ],
         "source_feeds": [
-          "Football London Chelsea"
+          "Bing News discovery: Chelsea injury team news",
+          "Google News official-source discovery",
+          "Publisher search: goal.com",
+          "Publisher search: sportsmole.co.uk"
         ],
-        "publisher_count": 1,
-        "observation_count": 1,
-        "corroboration_status": "single_publisher_observation"
+        "publisher_count": 4,
+        "observation_count": 5,
+        "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
       "last_processed_at": "2026-12-28T14:04:33.920938+00:00",
       "last_editorial_outcome": "duplicate_story",
@@ -430853,7 +430943,7 @@
       "event_id": "5b81e505f1161df974b81c7a",
       "title": "EPL: Chelsea legend slams Xabi Alonso over decision on star player in Coventry City win",
       "first_seen_at": "2026-12-28T12:23:12.772167+00:00",
-      "last_seen_at": "2026-12-28T13:38:29.884197+00:00",
+      "last_seen_at": "2026-12-28T14:53:12.276795+00:00",
       "last_published_at": "2026-12-28T02:12:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -430913,7 +431003,7 @@
       "event_id": "8faa3259c7820227eb1232a7",
       "title": "'You need to explain yourself, apologise' - Xabi Alonso calls out Chelsea star",
       "first_seen_at": "2026-12-28T12:23:12.772167+00:00",
-      "last_seen_at": "2026-12-28T13:38:29.884197+00:00",
+      "last_seen_at": "2026-12-28T14:53:12.276795+00:00",
       "last_published_at": "2026-12-28T03:04:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -430973,7 +431063,7 @@
       "event_id": "133f71fb853783c9a13f715f",
       "title": "Jimmy Floyd Hasselbaink just said what every Chelsea fan already knew about Joao Pedro",
       "first_seen_at": "2026-12-28T12:23:12.772167+00:00",
-      "last_seen_at": "2026-12-28T13:38:29.884197+00:00",
+      "last_seen_at": "2026-12-28T14:53:12.276795+00:00",
       "last_published_at": "2026-12-28T03:45:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -431033,7 +431123,7 @@
       "event_id": "b8f18600659b7aafb40e1760",
       "title": "'They're Champions League-level players!' - Frank Lampard names the Chelsea trio that tore Coventry apart",
       "first_seen_at": "2026-12-28T12:23:12.772167+00:00",
-      "last_seen_at": "2026-12-28T13:38:29.884197+00:00",
+      "last_seen_at": "2026-12-28T14:53:12.276795+00:00",
       "last_published_at": "2026-12-28T04:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -431093,7 +431183,7 @@
       "event_id": "651e7e2173cbbd1f2434147d",
       "title": "Title push: Lazio eye a raid on Chelsea | OneFootball",
       "first_seen_at": "2026-12-28T12:23:12.772167+00:00",
-      "last_seen_at": "2026-12-28T13:38:29.884197+00:00",
+      "last_seen_at": "2026-12-28T14:53:12.276795+00:00",
       "last_published_at": "2026-12-28T04:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -431213,7 +431303,7 @@
       "event_id": "0f387074fb664af6752d8c66",
       "title": "'They're Champions League-level players!' - Frank Lampard names the Chelsea trio that tore Coventry apart",
       "first_seen_at": "2026-12-28T12:23:12.772167+00:00",
-      "last_seen_at": "2026-12-28T14:28:20.771639+00:00",
+      "last_seen_at": "2026-12-28T14:53:12.276795+00:00",
       "last_published_at": "2026-12-28T04:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -431513,7 +431603,7 @@
       "event_id": "b6b0765c4aeaf2e53831a9df",
       "title": "Maxence Lacroix on the ‘best Christmas gift’ and finishing 2026 on a high | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-28T12:48:30.849551+00:00",
-      "last_seen_at": "2026-12-28T14:28:20.771639+00:00",
+      "last_seen_at": "2026-12-28T14:53:12.276795+00:00",
       "last_published_at": "2026-12-28T12:33:15+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -431643,7 +431733,7 @@
       "event_id": "a8a95709d27b62fd1e2414f8",
       "title": "Roma’s January transfer plans hinge on Chelsea decisions",
       "first_seen_at": "2026-12-28T13:13:21.414899+00:00",
-      "last_seen_at": "2026-12-28T14:28:20.771639+00:00",
+      "last_seen_at": "2026-12-28T14:53:12.276795+00:00",
       "last_published_at": "2026-12-28T03:32:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -431686,7 +431776,7 @@
             "url": "https://sports.yahoo.com/soccer/articles/roma-january-transfer-plans-hinge-113200067.html",
             "publisher_domain": "sports.yahoo.com",
             "publisher_name_hint": "sports.yahoo.com",
-            "source_feed": "Bing News discovery: \"Chelsea FC\" latest",
+            "source_feed": "Bing News discovery: Chelsea transfer news",
             "published": "2026-12-28T03:32:00+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
@@ -431705,7 +431795,6 @@
           "sports.yahoo.com"
         ],
         "source_feeds": [
-          "Bing News discovery: \"Chelsea FC\" latest",
           "Bing News discovery: Chelsea transfer news"
         ],
         "publisher_count": 2,
@@ -431722,10 +431811,10 @@
     },
     "0bfea35a0a3121f70cfb90d2": {
       "event_id": "0bfea35a0a3121f70cfb90d2",
-      "title": "Transfer news LIVE: Arsenal target Yildiz, Vini Jr update; Man Utd striker deal; Chelsea, Liverpool latest",
+      "title": "Transfer news LIVE: Arsenal target Yildiz, Nusa boost; Man Utd striker deal; Chelsea, Liverpool latest",
       "first_seen_at": "2026-12-28T13:13:21.414899+00:00",
-      "last_seen_at": "2026-12-28T13:13:21.414899+00:00",
-      "last_published_at": "2026-12-28T03:32:00+00:00",
+      "last_seen_at": "2026-12-28T14:53:12.276795+00:00",
+      "last_published_at": "2026-12-28T06:31:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
         "standard.co.uk"
@@ -431733,24 +431822,24 @@
       "status": "observed_not_processed",
       "candidate_snapshot": {
         "event_id": "0bfea35a0a3121f70cfb90d2",
-        "title": "Transfer news LIVE: Arsenal target Yildiz, Vini Jr update; Man Utd striker deal; Chelsea, Liverpool latest",
+        "title": "Transfer news LIVE: Arsenal target Yildiz, Nusa boost; Man Utd striker deal; Chelsea, Liverpool latest",
         "story_type": "transfer_rumour",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-28T03:32:00+00:00",
+        "published": "2026-12-28T06:31:00+00:00",
         "best_summary": "Man Utd have not yet admitted defeat in their pursuit of Crystal Palace forward Jean-Philippe Mateta, who is said to be keen on a move to Old Trafford. Ivan Toney is also on Mauricio Pochettino’s ...",
-        "representative_title": "Transfer news LIVE: Arsenal target Yildiz, Vini Jr update; Man Utd striker deal; Chelsea, Liverpool latest",
+        "representative_title": "Transfer news LIVE: Arsenal target Yildiz, Nusa boost; Man Utd striker deal; Chelsea, Liverpool latest",
         "representative_url": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-yildiz-vini-jr-rashford-b1310010.html?page=3",
         "representative_publisher": "standard.co.uk",
         "representative_publisher_type": "established_domain",
         "source_observations": [
           {
-            "title": "Transfer news LIVE: Arsenal target Yildiz, Vini Jr update; Man Utd striker deal; Chelsea, Liverpool latest",
+            "title": "Transfer news LIVE: Arsenal target Yildiz, Nusa boost; Man Utd striker deal; Chelsea, Liverpool latest",
             "summary": "Man Utd have not yet admitted defeat in their pursuit of Crystal Palace forward Jean-Philippe Mateta, who is said to be keen on a move to Old Trafford. Ivan Toney is also on Mauricio Pochettino’s ...",
             "url": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-yildiz-vini-jr-rashford-b1310010.html?page=3",
             "publisher_domain": "standard.co.uk",
             "publisher_name_hint": "standard.co.uk",
             "source_feed": "Bing News discovery: Chelsea transfer news",
-            "published": "2026-12-28T03:32:00+00:00",
+            "published": "2026-12-28T06:31:00+00:00",
             "publisher_type": "established_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "transfer_rumour",
@@ -431904,7 +431993,7 @@
       "event_id": "352a9dfc6035aefbdc43fbd9",
       "title": "Vote for Joao Pedro as Premier League Player of the Matchweek! | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-28T13:13:21.414899+00:00",
-      "last_seen_at": "2026-12-28T14:28:20.771639+00:00",
+      "last_seen_at": "2026-12-28T14:53:12.276795+00:00",
       "last_published_at": "2026-12-28T13:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -431965,7 +432054,7 @@
       "event_id": "fb9bbff38f21a2f6b7a1785f",
       "title": "From Drogba to Hazard, when Chelsea fans BOOED their own players after Wesley Fofana treatment",
       "first_seen_at": "2026-12-28T13:36:29.191242+00:00",
-      "last_seen_at": "2026-12-28T14:26:06.886388+00:00",
+      "last_seen_at": "2026-12-28T14:51:09.784476+00:00",
       "last_published_at": "2026-12-28T13:31:08+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -432025,7 +432114,7 @@
       "event_id": "73b3510a121be4ac1dd3a4f5",
       "title": "Chelsea news: Xabi Alonso makes Wesley Fofana request after latest frosty reception",
       "first_seen_at": "2026-12-28T13:38:29.884197+00:00",
-      "last_seen_at": "2026-12-28T13:38:29.884197+00:00",
+      "last_seen_at": "2026-12-28T14:53:12.276795+00:00",
       "last_published_at": "2026-12-28T02:57:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -432085,7 +432174,7 @@
       "event_id": "98b8268fee118ae094510a23",
       "title": "Xabi Alonso tells Chelsea star to 'apologise for mistakes' following Coventry win",
       "first_seen_at": "2026-12-28T13:38:29.884197+00:00",
-      "last_seen_at": "2026-12-28T13:38:29.884197+00:00",
+      "last_seen_at": "2026-12-28T14:53:12.276795+00:00",
       "last_published_at": "2026-12-28T05:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -432145,7 +432234,7 @@
       "event_id": "fe5e48c67d9579967fc9e379",
       "title": "Chelsea star open to January transfer due to lack of game time under Xabi Alonso",
       "first_seen_at": "2026-12-28T14:01:09.787665+00:00",
-      "last_seen_at": "2026-12-28T14:26:06.886388+00:00",
+      "last_seen_at": "2026-12-28T14:51:09.784476+00:00",
       "last_published_at": "2026-12-28T13:43:36+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -432205,7 +432294,7 @@
       "event_id": "bf43b0e125c8176decd8527c",
       "title": "Who will take charge of Ipswich against Chelsea after new talks appoint head coach?",
       "first_seen_at": "2026-12-28T14:01:09.787665+00:00",
-      "last_seen_at": "2026-12-28T14:26:06.886388+00:00",
+      "last_seen_at": "2026-12-28T14:51:09.784476+00:00",
       "last_published_at": "2026-12-28T13:46:44+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -432505,7 +432594,7 @@
       "event_id": "7baf9526bf60c4f518553730",
       "title": "Chelsea star open to January transfer due to lack of game time under Xabi Alonso",
       "first_seen_at": "2026-12-28T14:03:44.810266+00:00",
-      "last_seen_at": "2026-12-28T14:28:20.771639+00:00",
+      "last_seen_at": "2026-12-28T14:53:12.276795+00:00",
       "last_published_at": "2026-12-28T05:43:36+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -432668,6 +432757,187 @@
         ],
         "source_feeds": [
           "Yahoo Sports"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "ce673a46f72b16e68cbb4715": {
+      "event_id": "ce673a46f72b16e68cbb4715",
+      "title": "Transfer news LIVE: Arsenal target Yildiz, Vini Jr update; Man Utd striker deal; Chelsea, Liverpool latest",
+      "first_seen_at": "2026-12-28T14:53:12.276795+00:00",
+      "last_seen_at": "2026-12-28T14:53:12.276795+00:00",
+      "last_published_at": "2026-12-28T02:01:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "standard.co.uk"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "ce673a46f72b16e68cbb4715",
+        "title": "Transfer news LIVE: Arsenal target Yildiz, Vini Jr update; Man Utd striker deal; Chelsea, Liverpool latest",
+        "story_type": "transfer_rumour",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-28T02:01:00+00:00",
+        "best_summary": "Man Utd have not yet admitted defeat in their pursuit of Crystal Palace forward Jean-Philippe Mateta, who is said to be keen on a move to Old Trafford. Ivan Toney is also on Mauricio Pochettino’s ...",
+        "representative_title": "Transfer news LIVE: Arsenal target Yildiz, Vini Jr update; Man Utd striker deal; Chelsea, Liverpool latest",
+        "representative_url": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-yildiz-vini-jr-rashford-b1310010.html?page=5",
+        "representative_publisher": "standard.co.uk",
+        "representative_publisher_type": "established_domain",
+        "source_observations": [
+          {
+            "title": "Transfer news LIVE: Arsenal target Yildiz, Vini Jr update; Man Utd striker deal; Chelsea, Liverpool latest",
+            "summary": "Man Utd have not yet admitted defeat in their pursuit of Crystal Palace forward Jean-Philippe Mateta, who is said to be keen on a move to Old Trafford. Ivan Toney is also on Mauricio Pochettino’s ...",
+            "url": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-yildiz-vini-jr-rashford-b1310010.html?page=5",
+            "publisher_domain": "standard.co.uk",
+            "publisher_name_hint": "standard.co.uk",
+            "source_feed": "Bing News discovery: Chelsea transfer news",
+            "published": "2026-12-28T02:01:00+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "transfer_rumour",
+            "opponent_key": "arsenal",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-yildiz-vini-jr-rashford-b1310010.html?page=5"
+        ],
+        "publisher_domains": [
+          "standard.co.uk"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Chelsea transfer news"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "5bb5ec4d48e8a03886973619": {
+      "event_id": "5bb5ec4d48e8a03886973619",
+      "title": "Xabi Alonso hails 'exceptional' Emi Martinez after pivotal double stop inspires Chelsea victory over Coventry City",
+      "first_seen_at": "2026-12-28T14:53:12.276795+00:00",
+      "last_seen_at": "2026-12-28T14:53:12.276795+00:00",
+      "last_published_at": "2026-12-28T06:10:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "goal.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "5bb5ec4d48e8a03886973619",
+        "title": "Xabi Alonso hails 'exceptional' Emi Martinez after pivotal double stop inspires Chelsea victory over Coventry City",
+        "story_type": "match_reaction",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-28T06:10:00+00:00",
+        "best_summary": "Xabi Alonso praised Emi Martinez for an exceptional double save during Chelsea's 3-1 Premier League win against Frank Lampard's Coventry City.",
+        "representative_title": "Xabi Alonso hails 'exceptional' Emi Martinez after pivotal double stop inspires Chelsea victory over Coventry City",
+        "representative_url": "https://www.goal.com/en-us/news/xabi-alonso-emi-martinez-chelsea-coventry-city/blt8c247feee93fce0d",
+        "representative_publisher": "goal.com",
+        "representative_publisher_type": "established_domain",
+        "source_observations": [
+          {
+            "title": "Xabi Alonso hails 'exceptional' Emi Martinez after pivotal double stop inspires Chelsea victory over Coventry City",
+            "summary": "Xabi Alonso praised Emi Martinez for an exceptional double save during Chelsea's 3-1 Premier League win against Frank Lampard's Coventry City.",
+            "url": "https://www.goal.com/en-us/news/xabi-alonso-emi-martinez-chelsea-coventry-city/blt8c247feee93fce0d",
+            "publisher_domain": "goal.com",
+            "publisher_name_hint": "goal.com",
+            "source_feed": "Publisher search: goal.com",
+            "published": "2026-12-28T06:10:00+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_reaction",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.goal.com/en-us/news/xabi-alonso-emi-martinez-chelsea-coventry-city/blt8c247feee93fce0d"
+        ],
+        "publisher_domains": [
+          "goal.com"
+        ],
+        "source_feeds": [
+          "Publisher search: goal.com"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "92a31fc827660672d70577ff": {
+      "event_id": "92a31fc827660672d70577ff",
+      "title": "Joao Pedro breaks new ground: Chelsea’s Premier League away hat-tricks | News | Official Site - Chelsea Football Club",
+      "first_seen_at": "2026-12-28T14:53:12.276795+00:00",
+      "last_seen_at": "2026-12-28T14:53:12.276795+00:00",
+      "last_published_at": "2026-12-28T14:30:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "chelseafc.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "92a31fc827660672d70577ff",
+        "title": "Joao Pedro breaks new ground: Chelsea’s Premier League away hat-tricks | News | Official Site - Chelsea Football Club",
+        "story_type": "match_report",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-28T14:30:00+00:00",
+        "best_summary": "Joao Pedro breaks new ground: Chelsea’s Premier League away hat-tricks | News | Official Site Chelsea Football Club",
+        "representative_title": "Joao Pedro breaks new ground: Chelsea’s Premier League away hat-tricks | News | Official Site - Chelsea Football Club",
+        "representative_url": "https://www.chelseafc.com/en/news/article/joao-pedro-breaks-new-ground-chelseas-premier-league-away-hat-tricks",
+        "representative_publisher": "chelseafc.com",
+        "representative_publisher_type": "official_domain",
+        "source_observations": [
+          {
+            "title": "Joao Pedro breaks new ground: Chelsea’s Premier League away hat-tricks | News | Official Site - Chelsea Football Club",
+            "summary": "Joao Pedro breaks new ground: Chelsea’s Premier League away hat-tricks | News | Official Site Chelsea Football Club",
+            "url": "https://www.chelseafc.com/en/news/article/joao-pedro-breaks-new-ground-chelseas-premier-league-away-hat-tricks",
+            "publisher_domain": "chelseafc.com",
+            "publisher_name_hint": "Chelsea Football Club",
+            "source_feed": "Google News official-source discovery",
+            "published": "2026-12-28T14:30:00+00:00",
+            "publisher_type": "official_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "joao_pedro",
+            "discovery_timestamp_source": "Google News RSS; discovery only"
+          }
+        ],
+        "source_urls": [
+          "https://www.chelseafc.com/en/news/article/joao-pedro-breaks-new-ground-chelseas-premier-league-away-hat-tricks"
+        ],
+        "publisher_domains": [
+          "chelseafc.com"
+        ],
+        "source_feeds": [
+          "Google News official-source discovery"
         ],
         "publisher_count": 1,
         "observation_count": 1,
