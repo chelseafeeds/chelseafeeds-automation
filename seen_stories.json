@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-28T22:08:57.241586+00:00",
+  "updated_at": "2026-12-28T22:09:39.031057+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -431368,7 +431368,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "57b0b8419913afdd1bfb5675",
         "title": "'They're Champions League-level players!' - Frank Lampard names the Chelsea trio that tore Coventry apart",
@@ -431410,13 +431410,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-28T22:09:39.031057+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "'They're Champions League-level players!' - Frank Lampard names the Chelsea trio that tore Coventry apart",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same headline",
+        "matched": "'They're Champions League-level players!' - Frank Lampard names the Chelsea trio that tore Coventry apart"
+      }
     },
     "0f387074fb664af6752d8c66": {
       "event_id": "0f387074fb664af6752d8c66",
@@ -431428,7 +431432,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "0f387074fb664af6752d8c66",
         "title": "'They're Champions League-level players!' - Frank Lampard names the Chelsea trio that tore Coventry apart",
@@ -431470,13 +431474,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-28T22:09:39.031057+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "'They're Champions League-level players!' - Frank Lampard names the Chelsea trio that tore Coventry apart",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same headline",
+        "matched": "'They're Champions League-level players!' - Frank Lampard names the Chelsea trio that tore Coventry apart"
+      }
     },
     "1813371c076d9ee87c10bb2d": {
       "event_id": "1813371c076d9ee87c10bb2d",
@@ -435756,7 +435764,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "10e1d70bd67d6402fb2cd632",
         "title": "'They're Champions League-level players!' - Frank Lampard names the Chelsea trio that tore Coventry apart",
@@ -435798,13 +435806,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-28T22:09:39.031057+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "'They're Champions League-level players!' - Frank Lampard names the Chelsea trio that tore Coventry apart",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same headline",
+        "matched": "'They're Champions League-level players!' - Frank Lampard names the Chelsea trio that tore Coventry apart"
+      }
     },
     "bea7b2858bd219d21cf7a9c7": {
       "event_id": "bea7b2858bd219d21cf7a9c7",
@@ -436246,7 +436258,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "1040ad65e05239e6c06fd285",
         "title": "Chelsea star makes emphatic Joao Pedro admission after hat-trick heroics - 'Of course not'",
@@ -436288,32 +436300,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-28T22:09:39.031057+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Chelsea star makes emphatic Joao Pedro admission after hat-trick heroics - 'Of course not'",
+      "last_editorial_source_domains": [
+        "football.london"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.football.london/chelsea-fc/news/chelsea-star-makes-emphatic-joao-35110442"
+      ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false,
-      "unfinished_draft": {
-        "title": "Pedro Neto hails João Pedro after hat‑trick, but questions linger over fitness ahead of Ipswich",
-        "search_description": "Pedro Neto declares João Pedro the best striker at Chelsea after his hat‑trick versus Coventry, while the Brazilian's knee knock raises fitness concerns for the Ipswich clash.",
-        "focus_keyword": "João Pedro Chelsea hat-trick",
-        "labels": [
-          "Chelsea",
-          "Premier League",
-          "Pedro Neto",
-          "João Pedro",
-          "Injury"
-        ],
-        "article_html": "<h2>Hat‑trick sparks unreserved praise from Pedro Neto</h2>\n<p>Pedro Neto made it clear who he would choose to partner with in the Chelsea front line after João Pedro's three‑goal performance at Coventry. In an interview with <em>football.london</em>, the Portugal international called the Brazilian \"the best\" and said there was \"nobody he would rather play alongside\" than the hat‑trick hero.</p>\n<p>Pedro's comments came after João Pedro added his sixth, seventh and eighth Premier League goals of the season, moving him into a small elite group. Only Erling Haaland (16), Dominic Calvert‑Lewin (10) and Nicolas Jackson (10) have scored more, according to the same source. Neto highlighted the striker's minutes‑per‑goal ratio – 77 minutes per goal – as the best in the division for players with a minimum of 450 minutes.</p>\n<p>The Brazilian's return from a thigh injury and immediate impact underline the significance of his contribution. Neto's endorsement adds weight to the narrative that Chelsea have unearthed a genuine strike‑partner for the season, a point that will shape tactical discussions under Xabi Alonso.</p>\n<h2>Fitness concerns loom over Joãa Pedro</h2>\n<p>Despite the glowing remarks, João Pedro's availability for the upcoming clash with Ipswich Town is not guaranteed. The source notes that the forward was forced off in the Coventry game with a knee injury, just weeks after returning from a thigh problem that kept him out for more than two months.</p>\n<p>Alonso's staff will assess the striker's condition before Wednesday's departure, a decision that could influence the Blues' attacking setup. If Pedro is unavailable, Neto hinted the team would need to adapt, given his own versatility – he featured as a left wing‑back on Sunday and contributed both defensively and in the final third.</p>\n<p>The timing is crucial. Chelsea sit in a competitive mid‑table position and a fit João Pedro would provide a genuine goal threat against a Ipswich side eager to climb the table. Conversely, a prolonged absence could force the manager to lean more heavily on the midfield‑driven approach that has characterised much of the season.</p>\n<h2>Pedro Neto's own resurgence</h2>\n<p>Neto's form has been a bright spot since his arrival from Wolves in 2024. The 26‑year‑old winger has earned improved contract terms as of September, reflecting his growing importance to Xabi Alonso's side. In the Coventry fixture, Neto operated primarily as a left wing‑back, showcasing his defensive work‑rate while still linking effectively with João Pedro, Cole Palmer and Morgan Rogers.</p>\n<p>Speaking after the match, Neto said he was \"really happy\" with his performances and eager to continue improving. He laughed about his wing‑back role, yet emphasized his desire to contribute goals, noting he had a chance he missed and hoped to score in the next game.</p>\n<p>His adaptability offers Alonso tactical flexibility. Whether deployed higher up the flank or deeper as a wing‑back, Neto's ability to combine with the forward line adds an extra dimension to Chelsea's attacking patterns, especially when the front‑two are both in form.</p>\n<h2>Statistical context of João Pedro's output</h2>\n<p>The source places João Pedro's minutes‑per‑goal ratio at 77, outpacing Aston Villa's Alysson (84) and Haaland (95). This efficiency, achieved despite limited minutes due to injury, underscores his potency when on the pitch. The hat‑trick against Coventry not only boosted his tally but also reaffirmed his status as a high‑impact striker.\n</p>\n<p>However, the data also highlights the fragility of his contribution: a lengthy thigh injury and now a knee knock have curtailed his total minutes. The contrast between his per‑minute output and total goal count raises questions about squad depth and rotation.\n</p>\n<p>Alonso may need to balance Pedro's usage, preserving his fitness while ensuring the team retains a reliable goal source. The manager's experience with squad rotation will be tested as the season progresses and fixture congestion intensifies.\n</p>\n<h2>Implications for Chelsea's attacking hierarchy</h2>\n<p>Pedro's endorsement of João Pedro adds a player‑driven perspective to the ongoing debate about Chelsea's forward line. With the Brazilian now back after injury, the hierarchy appears to be shifting towards a dual‑striker model centred on Pedro and João Pedro.\n</p>\n<p>If both remain fit, Alonso can deploy a front two that combines pace, movement and finishing, alleviating pressure on midfielders like Mateo Kovacic to supply goals. The recent performances suggest a partnership that could challenge the league’s top scoring duos.\n</p>\n<p>Should João Pedro miss the Ipswich game, the manager may revert to a lone striker system, perhaps with the Brazilian playing a deeper role or Neto offering more attacking support from the wing‑back slot. The tactical flexibility afforded by the squad will be crucial in navigating such scenarios.\n</p>\n<h2>Looking ahead: Ipswich and beyond</h2>\n<p>Wednesday’s trip to Ipswich Town will be the first real test of Chelsea’s attacking options after the Coventry win. The match offers a chance to gauge João Pedro's fitness and to see whether Neto’s wing‑back duties will continue.\n</p>\n<p>Alonso’s side will also be keen to maintain momentum in the league, as a win could solidify a push for European qualification spots. The performance of the forward line, especially in light of Pedro’s praise, will likely be a focal point for both the manager and the supporters.\n</p>\n<p>In summary, João Pedro’s hat‑trick has ignited optimism, but his knee injury introduces a note of caution. Pedro Neto’s form and versatility provide a valuable safety net, ensuring Chelsea retain attacking options regardless of the Brazilian’s status.\n</p>",
-        "excerpt": "Pedro Neto declares João Pedro the best striker at Chelsea after his hat‑trick, yet a knee knock raises fitness doubts ahead of the Ipswich clash.",
-        "image_prompt": "Illustrate a dynamic Chelsea scene in blue, navy and gold: a stylised silhouette of João Pedro celebrating a hat‑trick, with Pedro Neto watching admiringly, set against a stylised Stamford Bridge backdrop.",
-        "image_alt_text": "Illustrated celebration of João Pedro's hat‑trick with Pedro Neto observing, in Chelsea colours.",
-        "editorial_notes": "The supplied source material provides limited quantitative detail; the article expands on context while staying within the facts reported by football.london. No unsupported statistics or speculative quotes have been added.",
-        "unsupported_or_unverified_points": [],
-        "ai_provider_used": "groq"
-      }
+      "force_evidence_refresh": false
     },
     "d84bb2e1d037fa43cecbf3ef": {
       "event_id": "d84bb2e1d037fa43cecbf3ef",
