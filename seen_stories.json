@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-28T01:38:24.191513+00:00",
+  "updated_at": "2026-12-28T01:39:13.207003+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -410098,7 +410098,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "c5cfe40c8fab763e57445dcc",
         "title": "Technical faults hit Chelsea's Premier League clash with Coventry, with the video screen worst affected",
@@ -410140,31 +410140,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-28T01:39:13.207003+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Technical faults hit Chelsea's Premier League clash with Coventry, with the video screen worst affected",
+      "last_editorial_source_domains": [
+        "goal.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.goal.com/en/news/technical-faults-hit-chelsea-s-premier-league-clash-with-coventry-with-the-video-screen-worst-affected/blt54cd92d2874a7e9d"
+      ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false,
-      "unfinished_draft": {
-        "title": "Technical Glitches Disrupt Chelsea‑Coventry Premier League Showdown",
-        "search_description": "Chelsea's Premier League visit to Coventry was marred by stadium screen and VAR display failures, complicating fans' ability to follow the match and its key moments.",
-        "focus_keyword": "Chelsea Coventry technical faults",
-        "labels": [
-          "Chelsea",
-          "Premier League",
-          "Match Report",
-          "Technical Issues"
-        ],
-        "article_html": "<h2>Screen Failure Leaves Fans in the Dark</h2>\n<p>Coventry City's CBS Arena suffered a major technical failure on Sunday as the big screen went offline before kickoff in the Premier League clash with Chelsea. According to goal.com, the stadium announcer warned supporters that the video assistant referee (VAR) information would not be visible on the screen, meaning fans could not see any VAR reviews, line‑up graphics or goal confirmations.</p>\n<p>The loss of the visual feed was particularly problematic for supporters with hearing impairments, for whom the screen normally provides a crucial supplement to the public address system. The announcer apologised for the inconvenience, noting that the fault would make it harder for those fans to follow the game’s flow.</p>\n<p>In addition to the missing video, the arena’s official clock was also unavailable on the screen, leaving the crowd without a clear time reference. The Sun, as cited by goal.com, reported that home supporters simply sang the pre‑match anthem without the on‑screen lyrics, but the broader impact on matchday experience was evident.</p>\n<h2>Broadcast Complications Echo Stadium Issues</h2>\n<p>The technical woes were not confined to the ground. Goal.com noted that the TV broadcast experienced sound problems at the start of the match, and the official match clock displayed timing errors just as Chelsea’s João Pedro found the net in the seventh minute. Sky Sports lead commentator Bill Leslie publicly apologised to viewers, acknowledging that the audio and timing glitches hindered the audience’s ability to follow the action.</p>\n<p>Such dual‑sided failures—both in‑stadium and on television—highlight the reliance modern football places on digital infrastructure. When a single point of failure occurs, it reverberates across all viewing platforms, affecting both the live crowd and the millions watching at home.</p>\n<p>While the match proceeded, the absence of a visible clock meant that the usual reference points for tactical adjustments, such as managing the tempo in the final ten minutes, were lost for those in the stands. Coaches and players retain their own timekeeping devices, but the shared visual cue that unites fans and commentators was missing.</p>\n<h2>Impact on Match Narrative and Fan Experience</h2>\n<p>The early goal by João Pedro, coming in the seventh minute, coincided with a timing error on the official clock. This created confusion among spectators trying to gauge the exact minute of the strike, a detail that often shapes post‑match analysis and the perception of a team's early intent.</p>\n<p>Without the VAR screen, any potential review—whether a handball, off‑side or foul—would have been communicated only verbally. The lack of visual confirmation can fuel speculation, especially in high‑stakes Premier League encounters where every decision carries weight in the title race and relegation battle.</p>\n<p>For Chelsea supporters, the disruption may have diminished the immediacy of the match’s narrative. The club’s fans are accustomed to real‑time updates, and the inability to see VAR outcomes or the precise match clock could affect the emotional rhythm of watching their team pull ahead or respond to setbacks.</p>\n<h2>Operational Response and Future Safeguards</h2>\n<p>Goal.com reports that the stadium announcer promised updates on any VAR interventions, line‑ups and goal‑scorers via the PA system. While this verbal approach provided a stop‑gap, it underscored the need for robust contingency plans at Premier League venues.</p>\n<p>Clubs and the league’s governing bodies typically conduct pre‑match technical checks, but the incident suggests that redundancy measures—such as backup screens or alternative timing displays—may need reinforcement. Ensuring that fans with hearing impairments have reliable visual cues is a regulatory consideration that could prompt revisions to stadium standards.</p>\n<p>In the aftermath, Coventry City’s technical staff will likely conduct a thorough post‑mortem to identify the root cause of the screen and clock failures. Whether the issue stemmed from hardware malfunction, software glitches, or power supply problems, addressing it swiftly will be essential ahead of the next home fixture.</p>\n<h2>Broader Implications for Premier League Broadcasts</h2>\n<p>The sound glitch experienced by the TV broadcast raises questions about the resilience of production pipelines during live events. Broadcasters rely on multiple audio feeds and redundancy, yet the problem persisted long enough for the lead commentator to apologise publicly.</p>\n<p>Given the Premier League’s global audience, any technical lapse can affect commercial partners and viewer satisfaction metrics. Broadcasters may now review their on‑site equipment checks, especially in smaller venues where infrastructure may not match the standards of larger stadiums.</p>\n<p>For the league, the incident serves as a reminder that consistency in fan experience—whether in the stadium or at home—is a key component of its brand. Ensuring that all venues meet a baseline of technological reliability will be increasingly important as the league pushes for immersive viewing experiences, including augmented reality overlays that depend on precise timing and visual data.</p>\n<h2>Conclusion: A Match Remembered for Its Glitches</h2>\n<p>While Chelsea secured an early lead through João Pedro, the match will be remembered more for the technical disruptions than for the football itself. The combined effect of a dead screen, missing clock and broadcast audio issues created an environment where fans, commentators and possibly even players had to rely on verbal cues alone.</p>\n<p>For Chelsea, the experience underscores the importance of mental focus when external factors threaten to distract. For Coventry, the episode is a cautionary tale about the necessity of reliable stadium technology, especially when hosting top‑flight opposition.</p>\n<p>Both clubs, the Premier League and its broadcast partners will be keen to learn from the incident, ensuring that future fixtures proceed without similar hindrances and that the beautiful game can be enjoyed as intended—clear, uninterrupted, and fully visible to all.</p>",
-        "excerpt": "Coventry's CBS Arena screen and clock failures left Chelsea fans without visual VAR cues, complicating the match experience and prompting calls for improved stadium tech.",
-        "image_prompt": "Create an editorial illustration showing a split view of a football stadium: on one side the big screen is dark and a confused crowd looks up, while on the other side a TV broadcast booth shows a commentator with a headset apologising. Use Chelsea blue #034694, navy #071426, white and gold accents.",
-        "image_alt_text": "Illustration of technical failures at Coventry's stadium during Chelsea match, with a dark screen and confused fans.",
-        "editorial_notes": "The source material only covers the technical faults at Coventry's stadium and the associated broadcast issues during the Chelsea match. There is insufficient detail to expand the article to the target 1200‑word length without introducing unsupported speculation. The piece respects the word‑count guideline by focusing on the available facts and analysis derived from them.",
-        "unsupported_or_unverified_points": [],
-        "ai_provider_used": "groq"
-      }
+      "force_evidence_refresh": false
     },
     "8d367ecbd69e5295b0af79c4": {
       "event_id": "8d367ecbd69e5295b0af79c4",
@@ -420799,7 +420785,7 @@
       "publisher_domains": [
         "espn.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "80b0c1fc1ac43d554e750d56",
         "title": "Coventry City 1-3 Chelsea: João Pedro hat trick seals 3-1 Blues win - as it happened",
@@ -420841,13 +420827,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-28T01:39:13.207003+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Coventry City 1-3 Chelsea: João Pedro hat trick seals 3-1 Blues win - as it happened",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "near-identical headline",
+        "matched": "João Pedro’s hat‑trick ignites Chelsea’s comeback win over Coventry"
+      }
     },
     "f8b7b9f962ad16a6780fda4a": {
       "event_id": "f8b7b9f962ad16a6780fda4a",
