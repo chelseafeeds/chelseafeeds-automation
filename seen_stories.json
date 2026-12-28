@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-28T04:14:04.624777+00:00",
+  "updated_at": "2026-12-28T04:14:34.538791+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -410791,7 +410791,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "3b4b2e0a2f25a60114372750",
         "title": "Chelsea player ratings vs Coventry as Joao Pedro dazzles, Cole Palmer shines but 3/10 poor",
@@ -410843,7 +410843,12 @@
         "https://www.football.london/chelsea-fc/news/chelsea-player-ratings-vs-coventry-35108887"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7328525648212178202",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/joaopedros-hattrick-lifts-chelsea-past.html",
+      "scheduled_for_utc": "2026-12-28T04:16:29Z",
+      "last_blogger_status_updated_at": "2026-12-28T04:14:34.538761+00:00"
     },
     "31bfc6cbb6b018b4b6011ae8": {
       "event_id": "31bfc6cbb6b018b4b6011ae8",
