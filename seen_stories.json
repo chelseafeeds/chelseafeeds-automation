@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-28T14:54:01.421147+00:00",
+  "updated_at": "2026-12-28T14:54:36.980106+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -432908,7 +432908,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "92a31fc827660672d70577ff",
         "title": "Joao Pedro breaks new ground: Chelsea’s Premier League away hat-tricks | News | Official Site - Chelsea Football Club",
@@ -432961,7 +432961,12 @@
         "https://www.chelseafc.com/en/news/article/joao-pedro-breaks-new-ground-chelseas-premier-league-away-hat-tricks"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6237932852356508536",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/joao-pedros-historic-double-awayday.html",
+      "scheduled_for_utc": "2026-12-28T14:56:31Z",
+      "last_blogger_status_updated_at": "2026-12-28T14:54:36.980082+00:00"
     }
   }
 }
