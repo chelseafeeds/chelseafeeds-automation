@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-28T12:23:56.466029+00:00",
+  "updated_at": "2026-12-28T12:24:30.565073+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -430307,7 +430307,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "63f2c198e6bfc97c6b4ea11e",
         "title": "'That relationship will never change!' - Frank Lampard opens up on emotional Chelsea chants after Coventry loss",
@@ -430359,7 +430359,12 @@
         "https://www.goal.com/en-us/news/frank-lampard-chelsea-bond-coventry-city-defeat/blt48018323adaf848e"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3385989380575345501",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/lampards-emotional-tie-to-chelsea.html",
+      "scheduled_for_utc": "2026-12-28T12:26:23Z",
+      "last_blogger_status_updated_at": "2026-12-28T12:24:30.565045+00:00"
     },
     "f7913e8f09779a99708fd05a": {
       "event_id": "f7913e8f09779a99708fd05a",
