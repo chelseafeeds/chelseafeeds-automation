@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-28T02:58:29.072182+00:00",
+  "updated_at": "2026-12-28T02:59:16.266142+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -417187,7 +417187,7 @@
       "publisher_domains": [
         "bbc.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "f6d68d94895d7e4ba4d63cd1",
         "title": "Coventry 1-3 Chelsea: What Lampard said",
@@ -417229,11 +417229,15 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-28T02:59:16.266142+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Coventry 1-3 Chelsea: What Lampard said",
+      "last_editorial_source_domains": [
+        "bbc.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.bbc.com/sport/football/articles/ckqxx9e4g74do"
+      ],
       "last_quality_failures": [],
       "force_evidence_refresh": false
     },
@@ -425034,7 +425038,7 @@
         "sports.yahoo.com",
         "sportsmole.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "8a662d20c4fed96fc744e47c",
         "title": "Xabi Alonso on Joao Pedro fitness after hat-trick heroics at Coventry | News | Official Site - Chelsea Football Club",
@@ -425232,13 +425236,17 @@
         "observation_count": 10,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-28T02:59:16.266142+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Xabi Alonso on Joao Pedro fitness after hat-trick heroics at Coventry | News | Official Site - Chelsea Football Club",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same injury story about Pedro",
+        "matched": "João Pedro’s hat‑trick return cut short by injury scare at Coventry"
+      }
     }
   }
 }
