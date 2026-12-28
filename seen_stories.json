@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-28T14:04:33.920938+00:00",
+  "updated_at": "2026-12-28T14:05:07.618407+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -429630,7 +429630,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "47eb2a835a501e5e6907f627",
         "title": "Chelsea XI vs Ipswich: Confirmed team news, predicted lineup, injury latest for Premier League",
@@ -429682,7 +429682,12 @@
         "https://www.standard.co.uk/sport/football/chelsea-fc-xi-vs-ipswich-confirmed-team-news-predicted-lineup-injury-latest-premier-league-2026-b1310394.html"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "196197786125467807",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-faces-tough-choices-ahead-of.html",
+      "scheduled_for_utc": "2026-12-28T14:07:01Z",
+      "last_blogger_status_updated_at": "2026-12-28T14:05:07.618380+00:00"
     },
     "b09032ade64f8400f4f385a7": {
       "event_id": "b09032ade64f8400f4f385a7",
