@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-28T02:09:48.209741+00:00",
+  "updated_at": "2026-12-28T02:10:32.671525+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -417653,7 +417653,7 @@
         "thesun.ie",
         "westlondonsport.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "dd792adcfcf6b89820006e16",
         "title": "Xabi Alonso on Joao Pedro fitness after hat-trick heroics at Coventry | News | Official Site - Chelsea Football Club",
@@ -417960,13 +417960,17 @@
         "observation_count": 16,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-28T02:10:32.671525+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Xabi Alonso on Joao Pedro fitness after hat-trick heroics at Coventry | News | Official Site - Chelsea Football Club",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same injury story about Pedro",
+        "matched": "João Pedro’s hat‑trick return cut short by injury scare at Coventry"
+      }
     },
     "808e8e688ad71a047fe002dc": {
       "event_id": "808e8e688ad71a047fe002dc",
