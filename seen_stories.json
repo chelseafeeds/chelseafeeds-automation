@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-28T20:54:12.260107+00:00",
+  "updated_at": "2026-12-28T20:54:49.480178+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -436204,7 +436204,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "a5c7f2f0a261449548d78adf",
         "title": "Ipswich Town vs Chelsea: Sky Sports TV channel, live stream and kick-off time",
@@ -436256,7 +436256,12 @@
         "https://www.goal.com/en-gb/news/ipswich-town-chelsea-watch-live-tv/bltb52f979a57b416ea"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5405796245010575868",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/ipswich-town-vs-chelsea-when-where-and.html",
+      "scheduled_for_utc": "2026-12-28T20:56:39Z",
+      "last_blogger_status_updated_at": "2026-12-28T20:54:49.480147+00:00"
     }
   }
 }
