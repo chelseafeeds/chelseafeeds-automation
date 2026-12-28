@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-28T11:34:16.798575+00:00",
+  "updated_at": "2026-12-28T11:34:55.507909+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -354152,7 +354152,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "a249da18156c596cb3aa6997",
         "title": "Chelsea FC, all the broadcast information at a glance: Who is showing the Blues’ matches live on TV and via live stream?",
@@ -354204,7 +354204,12 @@
         "https://www.goal.com/en-us/news/chelsea-fc-all-the-broadcast-information-at-a-glance-who-is-showing-the-blues-matches-live-on-tv-and-via-live-stream/blt7e644f24e58b688d"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5578802547082613642",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/where-to-watch-chelseas-matches-tv-and.html",
+      "scheduled_for_utc": "2026-12-28T11:36:48Z",
+      "last_blogger_status_updated_at": "2026-12-28T11:34:55.507888+00:00"
     },
     "6d13888786e961a8be8fdaab": {
       "event_id": "6d13888786e961a8be8fdaab",
