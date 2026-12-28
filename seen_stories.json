@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-28T05:04:17.153070+00:00",
+  "updated_at": "2026-12-28T05:04:47.339793+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -414062,7 +414062,7 @@
       "publisher_domains": [
         "bbc.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "abdb6fc52089d46a9e3b7687",
         "title": "Frank Lampard post-match interview - Coventry v Chelsea",
@@ -414114,7 +414114,12 @@
         "https://www.bbc.co.uk/sport/football/videos/cr3wwp8v9nd0o?at_medium=RSS&at_campaign=rss"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5696345138678937720",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/lampards-postmatch-reaction-after.html",
+      "scheduled_for_utc": "2026-12-28T05:06:42Z",
+      "last_blogger_status_updated_at": "2026-12-28T05:04:47.339770+00:00"
     },
     "3ff502bbd1a4d26200c2575b": {
       "event_id": "3ff502bbd1a4d26200c2575b",
