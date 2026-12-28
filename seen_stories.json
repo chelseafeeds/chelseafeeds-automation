@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-28T19:29:59.459780+00:00",
+  "updated_at": "2026-12-28T19:30:33.582009+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -433665,7 +433665,7 @@
       "publisher_domains": [
         "football365.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "2e01b5904079d4847cacafe7",
         "title": "Alonso orders Chelsea pariah to ‘apologise’ after Coventry win but there’s only one solution",
@@ -433717,7 +433717,12 @@
         "https://www.football365.com/news/opinion-alonso-orders-chelsea-paraiah-apoligise-coventry-solution-more-simple"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8153650138614574430",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonsos-demand-for-fofana-to-apologise.html",
+      "scheduled_for_utc": "2026-12-28T19:32:28Z",
+      "last_blogger_status_updated_at": "2026-12-28T19:30:33.581989+00:00"
     },
     "47ecbda62087ea0a160aa62a": {
       "event_id": "47ecbda62087ea0a160aa62a",
