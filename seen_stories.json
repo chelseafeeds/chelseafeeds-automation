@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-28T14:03:44.810266+00:00",
+  "updated_at": "2026-12-28T14:04:33.920938+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -413719,7 +413719,7 @@
       "publisher_domains": [
         "espn.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "69966c393c236cacc8dfa2d0",
         "title": "João Pedro nets sublime hat trick on return to sink Coventry",
@@ -413761,13 +413761,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-28T14:04:33.920938+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "João Pedro nets sublime hat trick on return to sink Coventry",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "near-identical headline",
+        "matched": "Alonso crowns Joao Pedro’s return with hat‑trick as Chelsea surge to 3‑1 win over Coventry"
+      }
     },
     "d1db1c5d700dc7f090ad3163": {
       "event_id": "d1db1c5d700dc7f090ad3163",
@@ -428792,7 +428796,7 @@
         "sportsmole.co.uk",
         "teamtalk.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "655108f338b74677c0432a96",
         "title": "Joao Pedro injury update given by Chelsea boss Xabi Alonso after another setback",
@@ -428834,13 +428838,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-28T14:04:33.920938+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Joao Pedro injury update given by Chelsea boss Xabi Alonso after another setback",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same injury story about Pedro",
+        "matched": "Alonso Faces Tough Choices Ahead of Ipswich Trip as Key Injuries Loom"
+      }
     },
     "26a62aabcacecb44532e4c8c": {
       "event_id": "26a62aabcacecb44532e4c8c",
@@ -429378,7 +429386,7 @@
         "msn.com",
         "sportsmole.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "d8f06e55727e69582b3bb2a6",
         "title": "Joao Pedro injury update given by Chelsea boss Xabi Alonso after another setback",
@@ -429420,13 +429428,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-28T14:04:33.920938+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Joao Pedro injury update given by Chelsea boss Xabi Alonso after another setback",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same injury story about Pedro",
+        "matched": "Alonso Faces Tough Choices Ahead of Ipswich Trip as Key Injuries Loom"
+      }
     },
     "36dc3400cf7294333981447c": {
       "event_id": "36dc3400cf7294333981447c",
@@ -429618,7 +429630,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "47eb2a835a501e5e6907f627",
         "title": "Chelsea XI vs Ipswich: Confirmed team news, predicted lineup, injury latest for Premier League",
@@ -429660,32 +429672,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-28T14:04:33.920938+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Chelsea XI vs Ipswich: Confirmed team news, predicted lineup, injury latest for Premier League",
+      "last_editorial_source_domains": [
+        "standard.co.uk"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.standard.co.uk/sport/football/chelsea-fc-xi-vs-ipswich-confirmed-team-news-predicted-lineup-injury-latest-premier-league-2026-b1310394.html"
+      ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false,
-      "unfinished_draft": {
-        "title": "Alonso Faces Tough Choices Ahead of Ipswich Trip as Key Injuries Loom",
-        "search_description": "Chelsea manager Xabi Alonso must decide on Joao Pedro, Levi Colwill and midfield options for the Ipswich clash amid injuries to Reece James, Emmanuel Emegha and Jorrel Hato.",
-        "focus_keyword": "Chelsea vs Ipswich injury update",
-        "labels": [
-          "Chelsea",
-          "Injury Update",
-          "Team News",
-          "Premier League",
-          "Xabi Alonso"
-        ],
-        "article_html": "<h2>João Pedro’s fitness dominates the pre‑match talk</h2>\n<p>The Brazilian striker who netted a hat‑trick against Coventry has left the training ground with a knee knock after being subbed off on 66 minutes.  As the Evening Standard reports, Xabi Alonso received no update on his condition following the match and the medical team now faces a tight deadline before the Wednesday fixture at Portman Road.  Pedro’s three‑goal performance underlined his importance in a side still searching for a reliable goal‑scoring outlet, and his possible absence forces Alonso to weigh the risk of fielding a partially‑fit forward against the need to preserve the player for the coming weeks.</p>\n<p>Should Pedro be ruled out, Danny Welbeck – who replaced him at Coventry – could be recalled, but the replacement would lack the pace and finishing instinct that defined the hat‑trick.  The decision will also ripple through the attacking midfield slot, where the likes of João Palhinha or a younger academy prospect may be asked to stretch the centre‑forward line.</p>\n<p>In the meantime, the club’s medical staff are under pressure to provide a clear timetable, as the fans and the coaching team alike hope for a swift return to full training for the Brazilian.</p>\n<h2>Levi Colwill back after suspension – a defensive dilemma</h2>\n<p>Levi Colwill served a one‑match suspension in the Coventry win and is now available for selection, according to the Standard’s coverage.  His return adds depth to the back four, yet it creates a selection conundrum: whether to slot him in at centre‑back or retain the partnership that featured Maxence Lacroix and a yet‑to‑be‑named partner at Coventry.</p>\n<p>Alonso must decide if Colwill will replace either Lacroix or the younger defender Josh Acheampong, both of whom have featured regularly in recent weeks.  The decision hinges on Colwill’s recent form in training, his ability to partner with the experienced centre‑back, and the tactical set‑up intended for the Ipswich encounter – a team that traditionally attacks with width and will test Chelsea’s aerial resilience.</p>\n<p>Choosing Colwill also impacts the full‑back positions, as the manager may reshuffle Gusto, Chavarria and Lacroix to accommodate a more balanced defensive line, especially if he opts for a back‑three to counter Ipswich’s wing play.</p>\n<h2>Midfield options: Lavia, Henderson or a fresh face?</h2>\n<p>The Standard notes that Jordan Henderson started in place of Romeo Lavia at Coventry, suggesting that Alonso may revert to his preferred midfield shape for the Ipswich game.  Lavia’s fitness is not in question, but his recent benching raises questions about his role in the manager’s tactical blueprint.</p>\n<p>If Alonso reinstates Lavia, the midfield trio of Caicedo, Lavia and an attacking partner such as Rogers could retain the 4‑2‑3‑1 shape outlined in the predicted XI.  Alternatively, bringing Henderson back would inject experience and a more box‑to‑box presence, potentially allowing the young Caicedo greater freedom to roam forward.</p>\n<p>The decision may also be influenced by the availability of Marco Palestra, who was omitted from the Coventry squad.  Should Palestra be deemed fit, he could provide a different dynamic on the right side of midfield, offering defensive cover while still contributing to the attack.</p>\n<h2>Key absences: James, Emegha and Hato further thin the squad</h2>\n<p>Reece James, Emmanuel Emegha and Jorrel Hato are all listed as unavailable for the Ipswich fixture, as per the Evening Standard report.  James, the club captain, remains sidelined following knee surgery that initially projected a mid‑January return, leaving the right‑back slot open to Gusto or a potential emergency recall of a youth player.</p>\n<p>Emegha’s injury continues to keep the versatile forward out of contention, reducing the options for a second striker or a wide attacking role.  Hato’s status remains uncertain, though the report mentions no specific timetable for his comeback, compounding the midfield depth concerns.</p>\n<p>These absences force Alonso to rely on a blend of youth and experience, with players like Maxence Lacroix and Josh Acheampong stepping up.  The defensive unit will need to maintain concentration, as Ipswich’s wingers are likely to target the less‑experienced full‑backs.</p>\n<h2>Predicted starting XI and tactical outlook</h2>\n<p>Based on the Standard’s projected 4‑2‑3‑1 formation, the likely lineup for Portman Road would be: Martinez; Gusto, Lacroix, Colwill, Chavarria; Caicedo, Lavia; Rogers, Palmer, Neto; Joao Pedro.  This set‑up preserves a back‑four while allowing Colwill to slot in at centre‑back, providing a balance of youth and composure.\n</p>\n<p>The midfield pairing of Caicedo and Lavia offers a blend of ball‑winning and transitional play, with the three attacking midfielders – Rogers, Palmer and Neto – expected to support a lone striker.  If João Pedro is ruled out, the manager may promote Neto or a youth prospect to a more advanced role, potentially reshaping the attack into a two‑striker system.</p>\n<p>Defensively, the inclusion of Gusto and Chavarria on the flanks should help contain Ipswich’s wide players, while the central duo of Lacroix and Colwill will need to dominate aerial duels and maintain shape against a team that favours crossing from the by‑line.</p>\n<h2>Implications for the next fortnight</h2>\n<p>Alonso’s choices this week will set a template for the upcoming fixtures, as the club navigates a congested schedule with three games in ten days.  The handling of Joao Pedro’s injury will be particularly telling – a swift return could restore a clear attacking focal point, while a cautious approach may signal a longer‑term plan for squad rotation.</p>\n<p>Defensive decisions, especially regarding Colwill’s integration, could influence the team’s solidity in the run‑in to the New Year.  A settled back line may allow the midfield to press higher, creating chances against lower‑table opponents.</p>\n<p>Overall, the injury list highlights the depth challenges Chelsea face, but also presents an opportunity for younger players to stake a claim.  How Alonso balances risk, form and fitness this week will likely dictate the club’s trajectory in the crucial closing stages of the season.</p>",
-        "excerpt": "Chelsea manager Xabi Alonso must juggle Joao Pedro’s knee knock, Levi Colwill’s return from suspension and several midfield options as the club prepares for a decisive Ipswich clash.",
-        "image_prompt": "Illustrate a Chelsea blue tactical board at Portman Road showing the predicted 4-2-3-1 lineup, with highlighted injured players and the manager Xabi Alonso pondering selections. Use club colours #034694, navy #071426, white and gold accents.",
-        "image_alt_text": "Chelsea tactical board showing predicted lineup and injury list for the Ipswich match.",
-        "editorial_notes": "All information sourced from Evening Standard Sport article; no unverified facts added.",
-        "unsupported_or_unverified_points": [],
-        "ai_provider_used": "groq"
-      }
+      "force_evidence_refresh": false
     },
     "b09032ade64f8400f4f385a7": {
       "event_id": "b09032ade64f8400f4f385a7",
@@ -429703,7 +429700,7 @@
         "naijanews.com",
         "sportsmole.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "b09032ade64f8400f4f385a7",
         "title": "Xabi Alonso on Joao Pedro fitness after hat-trick heroics at Coventry | News | Official Site - Chelsea Football Club",
@@ -429798,13 +429795,17 @@
         "observation_count": 4,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-28T14:04:33.920938+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Joao Pedro injury update given by Chelsea boss Xabi Alonso after another setback",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same injury story about Pedro",
+        "matched": "Alonso Faces Tough Choices Ahead of Ipswich Trip as Key Injuries Loom"
+      }
     },
     "99ab62d85a4c544150e569e5": {
       "event_id": "99ab62d85a4c544150e569e5",
@@ -430121,7 +430122,7 @@
         "msn.com",
         "sportsmole.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "a7ee89e36924bb5d2dc94684",
         "title": "Joao Pedro injury update given by Chelsea boss Xabi Alonso after another setback",
@@ -430163,13 +430164,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-28T14:04:33.920938+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Joao Pedro injury update given by Chelsea boss Xabi Alonso after another setback",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same injury story about Pedro",
+        "matched": "Alonso Faces Tough Choices Ahead of Ipswich Trip as Key Injuries Loom"
+      }
     },
     "62c31d1ad0accb402b0bc4a2": {
       "event_id": "62c31d1ad0accb402b0bc4a2",
@@ -430927,7 +430932,7 @@
         "football.london",
         "sportsmole.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "e6d7c8f0e5cd22cfcd99bd6d",
         "title": "Joao Pedro injury update given by Chelsea boss Xabi Alonso after another setback",
@@ -430969,13 +430974,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-28T14:04:33.920938+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Joao Pedro injury update given by Chelsea boss Xabi Alonso after another setback",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same injury story about Pedro",
+        "matched": "Alonso Faces Tough Choices Ahead of Ipswich Trip as Key Injuries Loom"
+      }
     },
     "f614ad5570b4b114a6015bb3": {
       "event_id": "f614ad5570b4b114a6015bb3",
