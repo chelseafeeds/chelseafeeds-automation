@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-28T02:03:41.430786+00:00",
+  "updated_at": "2026-12-28T02:04:22.523220+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -417019,7 +417019,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "observed_not_processed",
+      "status": "rejected_quality_gate",
       "candidate_snapshot": {
         "event_id": "79b19b215ca4537e03190edc",
         "title": "Chelsea player ratings vs Coventry City: Joao Pedro hat-trick masterclass destroys the Sky Blues as Xabi Alonso outwits Frank Lampard",
@@ -417061,12 +417061,19 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
-      "last_quality_failures": [],
+      "last_processed_at": "2026-12-28T02:04:22.523220+00:00",
+      "last_editorial_outcome": "rejected_quality_gate",
+      "last_processed_headline": "Chelsea player ratings vs Coventry City: Joao Pedro hat-trick masterclass destroys the Sky Blues as Xabi Alonso outwits Frank Lampard",
+      "last_editorial_source_domains": [
+        "goal.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.goal.com/en-za/news/player-ratings-chelsea-vs-coventry-city-joao-pedro-hat-trick-xabi-alonso-frank-lampard/blt953da9ac458096ac"
+      ],
+      "last_quality_failures": [
+        "title_present_and_reasonable",
+        "substantive_article_body_minimum_words"
+      ],
       "force_evidence_refresh": false
     },
     "c9b9f50b694b2e50d8fb1dc5": {
