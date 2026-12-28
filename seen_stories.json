@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-28T10:15:50.427385+00:00",
+  "updated_at": "2026-12-28T10:16:22.317111+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -428643,7 +428643,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "a1e1c274d9f2fb15d08b3cbe",
         "title": "Ellie Carpenter on her 'home away from home' at Chelsea | News | Official Site - Chelsea Football Club",
@@ -428696,7 +428696,12 @@
         "https://www.chelseafc.com/en/news/article/ellie-carpenter-on-her-home-away-from-home-at-chelsea"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "18172683644287685",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/ellie-carpenters-impact-and-chelsea.html",
+      "scheduled_for_utc": "2026-12-28T10:18:17Z",
+      "last_blogger_status_updated_at": "2026-12-28T10:16:22.317086+00:00"
     },
     "15a5c4035c202793b27eb1c8": {
       "event_id": "15a5c4035c202793b27eb1c8",
