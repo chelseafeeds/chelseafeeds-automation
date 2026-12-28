@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-28T10:43:44.876355+00:00",
+  "updated_at": "2026-12-28T10:44:17.262548+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -428488,7 +428488,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "b1a80505e29b4870137285ab",
         "title": "'He gives us something totally different!' - Jordan Henderson breaks down why Joao Pedro makes Chelsea 'devastating'",
@@ -428540,7 +428540,12 @@
         "https://www.goal.com/en-us/news/jordan-henderson-chelsea-joao-pedro-coventry-city-consistency/blt28349b4c1c515349"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5713361044919492200",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/henderson-lauds-joao-pedros-hattrick-as.html",
+      "scheduled_for_utc": "2026-12-28T10:46:12Z",
+      "last_blogger_status_updated_at": "2026-12-28T10:44:17.262525+00:00"
     },
     "88fa47aa08ce983209992999": {
       "event_id": "88fa47aa08ce983209992999",
