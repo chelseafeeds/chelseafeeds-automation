@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-28T06:44:38.250264+00:00",
+  "updated_at": "2026-12-28T06:45:12.027745+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -426502,7 +426502,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "ea98228e4f776b688afd9564",
         "title": "Chelsea Diary: 2027 awaits! | News | Official Site - Chelsea Football Club",
@@ -426555,7 +426555,12 @@
         "https://www.chelseafc.com/en/news/article/chelsea-diary-2027-awaits"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7712569844655647428",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-diary-what-to-expect-from.html",
+      "scheduled_for_utc": "2026-12-28T06:47:04Z",
+      "last_blogger_status_updated_at": "2026-12-28T06:45:12.027715+00:00"
     },
     "e09d40b4e855e0f175619b07": {
       "event_id": "e09d40b4e855e0f175619b07",
