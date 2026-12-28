@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-28T23:24:02.750214+00:00",
+  "updated_at": "2026-12-28T23:24:33.164455+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -432246,7 +432246,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "fb9bbff38f21a2f6b7a1785f",
         "title": "From Drogba to Hazard, when Chelsea fans BOOED their own players after Wesley Fofana treatment",
@@ -432298,7 +432298,12 @@
         "https://www.thesun.co.uk/sport/41532316/chelsea-fans-wesley-fofana-stamford-bridge-drogba-cucurella"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4267808568728644194",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-fans-boo-fofana-as-frustration.html",
+      "scheduled_for_utc": "2026-12-28T23:26:28Z",
+      "last_blogger_status_updated_at": "2026-12-28T23:24:33.164429+00:00"
     },
     "73b3510a121be4ac1dd3a4f5": {
       "event_id": "73b3510a121be4ac1dd3a4f5",
