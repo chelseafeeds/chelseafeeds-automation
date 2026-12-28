@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-28T16:09:52.649747+00:00",
+  "updated_at": "2026-12-28T16:10:23.101486+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -433290,7 +433290,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "318739bce30b30a5bb945f58",
         "title": "Xabi Alonso suddenly has £58m Chelsea headache to contend with in next few days",
@@ -433342,7 +433342,12 @@
         "https://www.football.london/chelsea-fc/news/xabi-alonso-suddenly-58m-chelsea-35111618"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3524521553541230713",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonsos-midweek-dilemma-joaopedros-knee.html",
+      "scheduled_for_utc": "2026-12-28T16:12:17Z",
+      "last_blogger_status_updated_at": "2026-12-28T16:10:23.101470+00:00"
     },
     "add73161f0d6964379f965af": {
       "event_id": "add73161f0d6964379f965af",
