@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-28T17:49:12.261501+00:00",
+  "updated_at": "2026-12-28T17:49:43.841713+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -432825,7 +432825,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "5bb5ec4d48e8a03886973619",
         "title": "Xabi Alonso hails 'exceptional' Emi Martinez after pivotal double stop inspires Chelsea victory over Coventry City",
@@ -432877,7 +432877,12 @@
         "https://www.goal.com/en-us/news/xabi-alonso-emi-martinez-chelsea-coventry-city/blt8c247feee93fce0d"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3404343195390486938",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-lauds-martinezs-doublesave-as.html",
+      "scheduled_for_utc": "2026-12-28T17:51:38Z",
+      "last_blogger_status_updated_at": "2026-12-28T17:49:43.841678+00:00"
     },
     "92a31fc827660672d70577ff": {
       "event_id": "92a31fc827660672d70577ff",
