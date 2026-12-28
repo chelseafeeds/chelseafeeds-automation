@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-28T22:09:39.031057+00:00",
+  "updated_at": "2026-12-28T22:10:14.687975+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -436258,7 +436258,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "1040ad65e05239e6c06fd285",
         "title": "Chelsea star makes emphatic Joao Pedro admission after hat-trick heroics - 'Of course not'",
@@ -436310,7 +436310,12 @@
         "https://www.football.london/chelsea-fc/news/chelsea-star-makes-emphatic-joao-35110442"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2665805256974751050",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/pedro-neto-hails-joao-pedro-after.html",
+      "scheduled_for_utc": "2026-12-28T22:12:08Z",
+      "last_blogger_status_updated_at": "2026-12-28T22:10:14.687949+00:00"
     },
     "d84bb2e1d037fa43cecbf3ef": {
       "event_id": "d84bb2e1d037fa43cecbf3ef",
