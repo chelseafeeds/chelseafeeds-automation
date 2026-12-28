@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-28T18:39:21.085851+00:00",
+  "updated_at": "2026-12-28T18:39:52.205477+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -404926,7 +404926,7 @@
         "dailymail.com",
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "faaf25895027d84b93f6a696",
         "title": "Chelsea would be ABOVE Arsenal in Prem table on current form when Pedro starts – but face relegation battle without him",
@@ -404978,7 +404978,12 @@
         "https://www.thesun.co.uk/sport/41531982/chelsea-form-with-joao-pedro"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1012689616832750122",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/pedros-influence-on-chelseas-form.html",
+      "scheduled_for_utc": "2026-12-28T18:41:47Z",
+      "last_blogger_status_updated_at": "2026-12-28T18:39:52.205448+00:00"
     },
     "a798e842f972a0cf28d3a18c": {
       "event_id": "a798e842f972a0cf28d3a18c",
