@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-28T16:59:31.526965+00:00",
+  "updated_at": "2026-12-28T17:00:06.649513+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -433802,7 +433802,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "ab1e1874008117ee066dc1f6",
         "title": "Ex-PGMOL chief wants Pro Ref announcement after 'painfully obvious' Coventry vs Chelsea controversy",
@@ -433854,7 +433854,12 @@
         "https://www.footballinsider247.com/chelsea/ex-pgmol-chief-wants-pro-ref-announcement-after-painfully-obvious-coventry-vs-chelsea-controversy"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5985844205096841633",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/keith-hackett-calls-for-pro-ref.html",
+      "scheduled_for_utc": "2026-12-28T17:01:59Z",
+      "last_blogger_status_updated_at": "2026-12-28T17:00:06.649490+00:00"
     },
     "1c2f2e374f609ef4a943706e": {
       "event_id": "1c2f2e374f609ef4a943706e",
