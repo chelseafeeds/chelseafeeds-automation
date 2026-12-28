@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-28T07:33:46.308613+00:00",
+  "updated_at": "2026-12-28T07:34:15.372570+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -422173,7 +422173,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "01bde2ada427d76e3e7255c4",
         "title": "Frank Lampard's WhatsApp message about Chelsea leaked immediately after Coventry clash",
@@ -422225,7 +422225,12 @@
         "https://www.football.london/chelsea-fc/news/chelsea-lampard-coventry-texts-leaked-35110048"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "9014675226860883217",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/lampards-heartfelt-whatsapp-to-fan.html",
+      "scheduled_for_utc": "2026-12-28T07:36:11Z",
+      "last_blogger_status_updated_at": "2026-12-28T07:34:15.372539+00:00"
     },
     "fb5bffb5c0a3c19859f56a10": {
       "event_id": "fb5bffb5c0a3c19859f56a10",
