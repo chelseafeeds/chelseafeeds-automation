@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-29T12:09:01.562940+00:00",
+  "updated_at": "2026-12-29T12:09:32.061374+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -442111,7 +442111,7 @@
       "publisher_domains": [
         "eplindex.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "562438cfc82a883f4e509741",
         "title": "Liverpool and Chelsea interested in move for Real Madrid star",
@@ -442163,7 +442163,12 @@
         "https://eplindex.com/154486/liverpool-and-chelsea-interested-in-move-for-real-madrid-star.html"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1582209899452492204",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/liverpool-and-chelsea-eye-real-madrids.html",
+      "scheduled_for_utc": "2026-12-29T12:11:27Z",
+      "last_blogger_status_updated_at": "2026-12-29T12:09:32.061352+00:00"
     }
   }
 }
