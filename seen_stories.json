@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-29T16:18:50.275116+00:00",
+  "updated_at": "2026-12-29T16:19:54.230271+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -447665,7 +447665,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "0bbcced4d901791f39fac1b2",
         "title": "Chelsea handed Joao Pedro knee boost as Xabi Alonso confirms Marco Palestra setback",
@@ -447707,13 +447707,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-29T16:19:54.230271+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Chelsea handed Joao Pedro knee boost as Xabi Alonso confirms Marco Palestra setback",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same injury story about Palestra",
+        "matched": "Alonso confirms Marco Palestra injury and outlines defensive return schedule"
+      }
     },
     "f691bf2fee4ee344618b81ff": {
       "event_id": "f691bf2fee4ee344618b81ff",
@@ -447785,7 +447789,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "60e1892f18e550369c0499a4",
         "title": "Vote for Chelsea Women's best goal of 2026! | News | Official Site - Chelsea Football Club",
@@ -447828,11 +447832,15 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-29T16:19:54.230271+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Vote for Chelsea Women's best goal of 2026! | News | Official Site - Chelsea Football Club",
+      "last_editorial_source_domains": [
+        "chelseafc.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.chelseafc.com/en/news/article/vote-for-chelsea-womens-best-goal-of-2026"
+      ],
       "last_quality_failures": [],
       "force_evidence_refresh": false
     }
