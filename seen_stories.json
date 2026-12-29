@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-29T08:38:58.966065+00:00",
+  "updated_at": "2026-12-29T08:39:31.002829+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -435834,7 +435834,7 @@
       "publisher_domains": [
         "sportwitness.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "293810919c244be5a928329c",
         "title": "“Every kid dreams” – City, Arsenal and Chelsea target opens up on future, asking price clearer",
@@ -435886,7 +435886,12 @@
         "https://sportwitness.co.uk/every-kid-dreams-city-arsenal-and-chelsea-target-opens-up-on-future-asking-price-clearer"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "202055554785130274",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/breno-bidons-european-ambition-what.html",
+      "scheduled_for_utc": "2026-12-29T08:41:24Z",
+      "last_blogger_status_updated_at": "2026-12-29T08:39:31.002804+00:00"
     },
     "aabc2adedeb3f6718deb5b02": {
       "event_id": "aabc2adedeb3f6718deb5b02",
