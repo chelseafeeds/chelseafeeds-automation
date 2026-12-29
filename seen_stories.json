@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-29T20:53:59.226158+00:00",
+  "updated_at": "2026-12-29T20:54:31.406482+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -445632,7 +445632,7 @@
       "publisher_domains": [
         "independent.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "8227657ed7f08878ef27e452",
         "title": "Wesley Fofana apologises to Chelsea fans after hostile reception following ‘disrespectful’ interview",
@@ -445684,7 +445684,12 @@
         "https://www.independent.co.uk/sport/football/wesley-fofana-apology-chelsea-interview-b3109630.html"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2902929056765593487",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/wesley-fofana-issues-public-apology_01865188266.html",
+      "scheduled_for_utc": "2026-12-29T20:56:25Z",
+      "last_blogger_status_updated_at": "2026-12-29T20:54:31.406454+00:00"
     },
     "1a3cd57fd1574d49ca864020": {
       "event_id": "1a3cd57fd1574d49ca864020",
