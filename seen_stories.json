@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-29T10:19:14.815941+00:00",
+  "updated_at": "2026-12-29T10:19:48.084356+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -440703,7 +440703,7 @@
       "publisher_domains": [
         "sportsmole.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "812cf1c19495474b4a3f3d66",
         "title": "Chelsea, Liverpool 'show interest' in out-of-favour £42m Real Madrid full-back - but there's a catch",
@@ -440755,7 +440755,12 @@
         "https://www.sportsmole.co.uk/football/chelsea/transfer-talk/news/chelsea-liverpool-show-interest-in-real-madrid-full-back-but-theres-a-catch_612005.html"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "829558419406961264",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-and-liverpool-eye-real-madrid.html",
+      "scheduled_for_utc": "2026-12-29T10:21:43Z",
+      "last_blogger_status_updated_at": "2026-12-29T10:19:48.084326+00:00"
     },
     "f113319cc64831c9e6a40426": {
       "event_id": "f113319cc64831c9e6a40426",
