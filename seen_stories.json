@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-29T00:13:49.582141+00:00",
+  "updated_at": "2026-12-29T00:14:29.302181+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -432547,7 +432547,25 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "unfinished_draft": {
+        "title": "Ipswich’s Managerial Uncertainty Ahead of Chelsea Clash",
+        "search_description": "Ipswich face Chelsea without a confirmed manager as talks with former Valencia boss Carlos Corberan continue, leaving interim Sone Aluko to prepare the side.",
+        "focus_keyword": "Ipswich manager Chelsea match",
+        "labels": [
+          "Chelsea",
+          "Ipswich Town",
+          "Premier League",
+          "Managerial news"
+        ],
+        "article_html": "<h2>Interim Coach Sone Aluko Remains in Charge</h2>\n<p>Sone Aluko, who stepped in as Ipswich Town’s interim manager after Gary O’Neil’s departure, confirmed he will continue to lead the side against Chelsea unless the club tells him otherwise. Aluko said he is \"day to day\" in his preparations, focusing on the upcoming fixture rather than the ongoing recruitment process. His recent experience includes a goalless draw with Brentford on Boxing Day, a result that halted a string of defeats but did not break the club’s winless run that has stretched beyond two months.</p>\n<p>The interim tenure has placed Aluko in the Portman Road dugout for a crucial match that could determine whether Ipswich can climb out of the Premier League relegation zone. While he expressed personal satisfaction with the club’s support, the uncertainty surrounding the permanent appointment adds an extra layer of pressure to the Chelsea encounter.</p>\n<h2>Potential Appointment of Carlos Corberán</h2>\n<p>Sky Sports reported that Ipswich are in advanced talks with Carlos Corberán, a free‑agent manager who was dismissed by Valencia in September. Corberán, who has experience in LaLiga’s lower tiers, is being considered to replace O’Neil permanently. The report suggests that a decision could be reached before the Chelsea game, though no official confirmation has been issued by the club.</p>\n<p>If Corberán were to be appointed, he would inherit a squad that has struggled to convert points, despite a notable victory over Chelsea at Portman Road on 30 December 2024, when Liam Delap and Omari Hutchinson scored. The timing of any appointment could influence the tactical setup against the Blues, but without a formal announcement, Aluko remains the acting manager for the immediate fixture.</p>\n<h2>Impact on the Chelsea Fixture</h2>\n<p>Chelsea arrive for their final 2026 match against a Ipswich side that may still be operating under interim leadership. The lack of a settled managerial figure could affect Ipswich’s organization, particularly in defensive transitions and set‑piece routines that often reflect a manager’s philosophy. Chelsea’s preparation will likely focus on exploiting any tactical disarray while maintaining discipline against a team that has shown moments of resilience.</p>\n<p>For Ipswich, the match offers a chance to secure a vital point against a historically strong opponent. Aluko’s familiarity with the squad could provide continuity, yet the looming possibility of a new manager may distract players who are eager to impress a prospective boss.</p>\n<h2>Historical Context of the Fixture</h2>\n<p>The last meeting between the two clubs at Portman Road in December 2024 ended in a 2‑0 win for Ipswich, with goals from Delap and Hutchinson. That result remains a benchmark for supporters hoping to repeat the performance under the current circumstances. However, the team’s recent form—four straight defeats before the Brentford draw—highlights the challenge of replicating that success without a permanent managerial framework.</p>\n<p>Ipswich’s position near the bottom of the Premier League table underscores the stakes. A positive result could provide momentum heading into the final weeks of the season, while a defeat might deepen the club’s relegation worries.</p>\n<h2>Broader Implications for Ipswich’s Season</h2>\n<p>Should the Corberán talks materialise into an appointment, Ipswich would embark on a new tactical direction at a critical juncture. Corberán’s experience in Spanish football could introduce different training methodologies and playing styles, potentially influencing transfer targets and youth integration for the next campaign.</p>\n<p>In the short term, the club’s priority remains stabilising results. Aluko’s interim role, therefore, is pivotal not only for the Chelsea game but also for maintaining morale among players who have endured a prolonged winless spell.</p>\n<h2>Looking Ahead</h2>\n<p>Fans and analysts will be watching the Portman Road dugout closely on Wednesday evening to see whether a new name appears on the team sheet. Until an official statement is released by Ipswich Town, the managerial situation remains fluid, and the Blues must prepare for a contest that could be decided by the uncertainty surrounding their opponents’ leadership.\n</p>",
+        "excerpt": "Ipswich face Chelsea without a confirmed manager as talks with former Valencia boss Carlos Corberán continue, leaving interim Sone Aluko to prepare the side.",
+        "image_prompt": "Illustrate a stylised football scene showing the Portman Road stadium under a twilight sky, with a Chelsea crest and an ambiguous Ipswich manager figure in a blue blazer, using Chelsea blue #034694, navy #071426, white and gold accents.",
+        "image_alt_text": "Artistic depiction of Portman Road awaiting the Chelsea match, highlighting managerial uncertainty for Ipswich.",
+        "editorial_notes": "Source material provides limited details; unable to reach 1000‑word target without adding unsupported content. Article stays within the supplied facts.",
+        "unsupported_or_unverified_points": [],
+        "ai_provider_used": "groq"
+      }
     },
     "a7347f62c22afb66592c4464": {
       "event_id": "a7347f62c22afb66592c4464",
@@ -437784,7 +437802,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "a1b79d68fd28f9561162e918",
         "title": "'They're Champions League-level players!' - Frank Lampard names the Chelsea trio that tore Coventry apart",
@@ -437826,13 +437844,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-29T00:14:29.302181+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "'They're Champions League-level players!' - Frank Lampard names the Chelsea trio that tore Coventry apart",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same headline",
+        "matched": "'They're Champions League-level players!' - Frank Lampard names the Chelsea trio that tore Coventry apart"
+      }
     },
     "98d1366775d21d20eb030ff3": {
       "event_id": "98d1366775d21d20eb030ff3",
