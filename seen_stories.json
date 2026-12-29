@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-29T06:09:27.906861+00:00",
+  "updated_at": "2026-12-29T06:09:59.198164+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -428320,7 +428320,7 @@
       "publisher_domains": [
         "caughtoffside.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "9319a941247090e61bd2623e",
         "title": "Just in: Man United and Chelsea dealt blow in pursuit of 21-year-old striker",
@@ -428372,7 +428372,12 @@
         "https://www.caughtoffside.com/2026/12/28/just-in-man-united-chelsea-dealt-blow-21-year-old-striker"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8166822608610487791",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/palmeiras-vitor-roque-remains-out-of.html",
+      "scheduled_for_utc": "2026-12-29T06:11:54Z",
+      "last_blogger_status_updated_at": "2026-12-29T06:09:59.198137+00:00"
     },
     "60d8ea69a9e945db1541b66a": {
       "event_id": "60d8ea69a9e945db1541b66a",
