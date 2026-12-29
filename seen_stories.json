@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-29T04:02:54.728611+00:00",
+  "updated_at": "2026-12-29T04:03:48.941884+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -434028,7 +434028,7 @@
         "sports.yahoo.com",
         "talkchelsea.net"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "cf60aae8742eedb9a86e622b",
         "title": "Exclusive claims Chelsea ready to loan out attacker just 6 months after signing him",
@@ -434070,13 +434070,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-29T04:03:48.941884+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Exclusive claims Chelsea ready to loan out attacker just 6 months after signing him",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same source article",
+        "matched": "Exclusive claims Chelsea ready to loan out attacker just 6 months after signing him"
+      }
     },
     "ab1e1874008117ee066dc1f6": {
       "event_id": "ab1e1874008117ee066dc1f6",
@@ -434398,7 +434402,7 @@
         "sports.yahoo.com",
         "talkchelsea.net"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "d945711edcf3c648504f3a09",
         "title": "Exclusive claims Chelsea ready to loan out attacker just 6 months after signing him",
@@ -434440,13 +434444,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-29T04:03:48.941884+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Exclusive claims Chelsea ready to loan out attacker just 6 months after signing him",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same source article",
+        "matched": "Exclusive claims Chelsea ready to loan out attacker just 6 months after signing him"
+      }
     },
     "1d105919e1654046b88f85e0": {
       "event_id": "1d105919e1654046b88f85e0",
@@ -434888,7 +434896,7 @@
         "sports.yahoo.com",
         "talkchelsea.net"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "f939b0c077f1e4f41832dc67",
         "title": "Chelsea winger Geovany Quenda reportedly open to January loan exit after just one Premier League start since £40m Sporting move",
@@ -434966,11 +434974,15 @@
         "observation_count": 3,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-29T04:03:48.941884+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Exclusive claims Chelsea ready to loan out attacker just 6 months after signing him",
+      "last_editorial_source_domains": [
+        "talkchelsea.net"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.talkchelsea.net/transfers/exclusive-chelsea-ready-to-loan-out-attacker"
+      ],
       "last_quality_failures": [],
       "force_evidence_refresh": false
     },
@@ -435046,7 +435058,7 @@
         "sports.yahoo.com",
         "talkchelsea.net"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "d8e174b41a304fd64a2bc7ae",
         "title": "Exclusive claims Chelsea ready to loan out attacker just 6 months after signing him",
@@ -435088,13 +435100,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-29T04:03:48.941884+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Chelsea winger Geovany Quenda reportedly open to January loan exit after just one Premier League start since £40m Sporting move",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same transfer story about Quenda",
+        "matched": "Geovany Quenda’s January Loan Prospects Amid Limited Minutes Under Xabi Alonso"
+      }
     },
     "c7752bfb245cea2c03e7436a": {
       "event_id": "c7752bfb245cea2c03e7436a",
@@ -436145,7 +436161,7 @@
         "sports.yahoo.com",
         "talkchelsea.net"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "2b7d2e343f239c06e86a10f0",
         "title": "Exclusive claims Chelsea ready to loan out attacker just 6 months after signing him",
@@ -436187,13 +436203,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-29T04:03:48.941884+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Exclusive claims Chelsea ready to loan out attacker just 6 months after signing him",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same source article",
+        "matched": "Exclusive claims Chelsea ready to loan out attacker just 6 months after signing him"
+      }
     },
     "41231489d15a213ec2f0c456": {
       "event_id": "41231489d15a213ec2f0c456",
@@ -437777,7 +437797,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "123aeb00f02c1af5fd141874",
         "title": "Wesley Fofana reportedly refuses to apologise to Chelsea fans as Blues explore January loan exit after Xabi Alonso demand",
@@ -437819,11 +437839,15 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-29T04:03:48.941884+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Wesley Fofana reportedly refuses to apologise to Chelsea fans as Blues explore January loan exit after Xabi Alonso demand",
+      "last_editorial_source_domains": [
+        "goal.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.goal.com/en-us/news/wesley-fofana-reportedly-refuses-apologise-chelsea-fans-blues-explore-january-loan-exit-xabi-alonso-demand/blt66878c3e8480186d"
+      ],
       "last_quality_failures": [],
       "force_evidence_refresh": false
     },
