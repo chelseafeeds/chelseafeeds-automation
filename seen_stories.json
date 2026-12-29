@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-29T15:04:11.587407+00:00",
+  "updated_at": "2026-12-29T15:04:47.591481+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -444263,7 +444263,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "734e4d2e597c69c15237b56e",
         "title": "Why Marco Palestra missed Chelsea win as Xabi Alonso reveals return timeline",
@@ -444315,7 +444315,12 @@
         "https://www.standard.co.uk/sport/football/chelsea-fc-injury-latest-palestra-alonso-b1310523.html"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2156053881987243734",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-confirms-marco-palestra-injury.html",
+      "scheduled_for_utc": "2026-12-29T15:06:42Z",
+      "last_blogger_status_updated_at": "2026-12-29T15:04:47.591456+00:00"
     },
     "e89eb8588a2d22c1c8c736b8": {
       "event_id": "e89eb8588a2d22c1c8c736b8",
