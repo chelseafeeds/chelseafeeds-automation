@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-29T17:09:15.827826+00:00",
+  "updated_at": "2026-12-29T17:10:05.361825+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -444151,7 +444151,7 @@
         "football.london",
         "msn.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "c3a964f62078a16313d4fdbb",
         "title": "Every word Xabi Alonso said on fresh Chelsea injury blow, 2027 wishes and Rogers criticism",
@@ -444203,7 +444203,12 @@
         "https://www.football.london/chelsea-fc/news/every-word-xabi-alonso-said-35110739"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5563437575254646",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonsos-ipswich-press-conference-injury.html",
+      "scheduled_for_utc": "2026-12-29T17:11:58Z",
+      "last_blogger_status_updated_at": "2026-12-29T17:10:05.361802+00:00"
     },
     "d56dc981c65697c57969f22a": {
       "event_id": "d56dc981c65697c57969f22a",
