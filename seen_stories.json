@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-29T11:49:47.600774+00:00",
+  "updated_at": "2026-12-29T11:50:37.587630+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -441074,7 +441074,7 @@
       "publisher_domains": [
         "teamtalk.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "22c2bb196ea8f8866175bf9a",
         "title": "PSG ramp up talks with record-breaking star amid Arsenal, Chelsea, Liverpool interest",
@@ -441126,7 +441126,12 @@
         "https://www.teamtalk.com/news/psg-push-warren-zaire-emery-contract-talks-arsenal-chelsea-liverpool-monitor-midfielder"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1883548923029426744",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-monitor-psg-star-warren.html",
+      "scheduled_for_utc": "2026-12-29T11:52:31Z",
+      "last_blogger_status_updated_at": "2026-12-29T11:50:37.587607+00:00"
     },
     "043e5b15c737f0c1596aff7c": {
       "event_id": "043e5b15c737f0c1596aff7c",
