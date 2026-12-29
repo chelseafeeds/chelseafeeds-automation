@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-29T14:14:00.596279+00:00",
+  "updated_at": "2026-12-29T14:14:36.202710+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -442266,7 +442266,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "9d12f28de93a938b92621472",
         "title": "Celtic given encouragement over Kendry Paez as Chelsea ready to 'terminate' deal",
@@ -442318,7 +442318,12 @@
         "https://www.footballinsider247.com/celtic/transfers/celtic-given-encouragement-over-kendry-paez-as-chelsea-ready-to-terminate-deal"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3560513001410480402",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-paez-loan-prospects-rise-as.html",
+      "scheduled_for_utc": "2026-12-29T14:16:28Z",
+      "last_blogger_status_updated_at": "2026-12-29T14:14:36.202678+00:00"
     },
     "b7c425830dc4f66cbb73c9cb": {
       "event_id": "b7c425830dc4f66cbb73c9cb",
