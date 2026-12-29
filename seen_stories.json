@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-29T01:04:37.553366+00:00",
+  "updated_at": "2026-12-29T01:05:07.265489+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -432507,7 +432507,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "bf43b0e125c8176decd8527c",
         "title": "Who will take charge of Ipswich against Chelsea after new talks appoint head coach?",
@@ -432559,7 +432559,12 @@
         "https://www.standard.co.uk/sport/football/chelsea-fc-ipswich-manager-talks-carlos-corberan-b1310417.html"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5426471215155796858",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/ipswichs-managerial-uncertainty-ahead.html",
+      "scheduled_for_utc": "2026-12-29T01:07:02Z",
+      "last_blogger_status_updated_at": "2026-12-29T01:05:07.265465+00:00"
     },
     "a7347f62c22afb66592c4464": {
       "event_id": "a7347f62c22afb66592c4464",
