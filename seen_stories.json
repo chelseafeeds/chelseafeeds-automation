@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-29T02:44:18.273696+00:00",
+  "updated_at": "2026-12-29T02:45:04.259367+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -429225,7 +429225,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "7e09bcb3d31143bd0165c7b7",
         "title": "Transfer news LIVE: Arsenal target Yildiz, Nusa boost; Man Utd striker deal; Chelsea, Liverpool latest",
@@ -429277,7 +429277,12 @@
         "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-yildiz-vini-jr-rashford-b1310010.html?page=2"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1588899593689167166",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-transfer-radar-alvaro-carreras.html",
+      "scheduled_for_utc": "2026-12-29T02:46:58Z",
+      "last_blogger_status_updated_at": "2026-12-29T02:45:04.259339+00:00"
     },
     "a915904bb969a8d2a26a4dae": {
       "event_id": "a915904bb969a8d2a26a4dae",
