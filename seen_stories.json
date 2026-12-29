@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-29T08:13:49.801362+00:00",
+  "updated_at": "2026-12-29T08:14:33.138015+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -439327,7 +439327,7 @@
       "publisher_domains": [
         "telegraph.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "3586a0be6894484d23152c30",
         "title": "Trevoh Chalobah interview: I thought I would retire at Chelsea",
@@ -439379,7 +439379,12 @@
         "https://www.telegraph.co.uk/football/2026/12/29/trevoh-chalobah-interview-i-learnt-spanish-at-chelsea"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6283004677978181584",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/trevok-chalobah-on-leaving-chelsea-como.html",
+      "scheduled_for_utc": "2026-12-29T08:16:27Z",
+      "last_blogger_status_updated_at": "2026-12-29T08:14:33.137991+00:00"
     },
     "c60eb4a683ab09c00c93c99e": {
       "event_id": "c60eb4a683ab09c00c93c99e",
