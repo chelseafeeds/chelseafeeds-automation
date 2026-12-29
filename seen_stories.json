@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-29T17:33:31.522142+00:00",
+  "updated_at": "2026-12-29T17:34:17.099145+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -448943,7 +448943,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "20763b4f497a4cbfc9f35ad7",
         "title": "'It was a mistake' - Wesley Fofana breaks silence to issue public apology after Xabi Alonso's Chelsea ultimatum",
@@ -448985,11 +448985,15 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-29T17:34:17.099145+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "'It was a mistake' - Wesley Fofana breaks silence to issue public apology after Xabi Alonso's Chelsea ultimatum",
+      "last_editorial_source_domains": [
+        "goal.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.goal.com/en-us/news/wesley-fofana-apologises-chelsea-fans-interview-mistake-xabi-alonso/bltfad2a7482dc34758"
+      ],
       "last_quality_failures": [],
       "force_evidence_refresh": false
     },
