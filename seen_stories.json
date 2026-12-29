@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-29T05:18:42.136161+00:00",
+  "updated_at": "2026-12-29T05:19:11.261084+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -434355,7 +434355,7 @@
       "publisher_domains": [
         "metro.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "818bd33e462fb983f985ec7f",
         "title": "‘Unhappy’ Chelsea star makes transfer decision after latest Xabi Alonso snub",
@@ -434407,7 +434407,12 @@
         "https://metro.co.uk/2026/12/28/unhappy-chelsea-star-makes-transfer-decision-latest-xabi-alonso-snub-29864955"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3427247153408938255",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/unhappy-chelsea-star-makes-transfer.html",
+      "scheduled_for_utc": "2026-12-29T05:21:05Z",
+      "last_blogger_status_updated_at": "2026-12-29T05:19:11.261060+00:00"
     },
     "d945711edcf3c648504f3a09": {
       "event_id": "d945711edcf3c648504f3a09",
