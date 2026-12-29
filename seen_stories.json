@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-29T13:48:58.491568+00:00",
+  "updated_at": "2026-12-29T14:13:13.928449+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -394286,8 +394286,8 @@
       "title": "",
       "status": "source_cursor",
       "first_seen_at": "2026-12-26T19:22:35.379365+00:00",
-      "last_seen_at": "2026-12-29T13:48:17.215650+00:00",
-      "last_poll_at": "2026-12-29T13:48:17.215650+00:00",
+      "last_seen_at": "2026-12-29T14:13:13.049990+00:00",
+      "last_poll_at": "2026-12-29T14:13:13.049990+00:00",
       "since_id": "2137215763404685539",
       "reads_day": "2026-12-29",
       "reads_today": 0,
@@ -408003,10 +408003,10 @@
     },
     "2ffcc05b6dce06c6d091f79a": {
       "event_id": "2ffcc05b6dce06c6d091f79a",
-      "title": "Joao Pedro a doubt for Ipswich game as Chelsea star forced to undergo scan on injury shortly after comeback hat-trick",
+      "title": "Chelsea get Joao Pedro injury update as Xabi Alonso learns severity of knee setback",
       "first_seen_at": "2026-12-27T14:02:09.782791+00:00",
-      "last_seen_at": "2026-12-29T13:46:07.015556+00:00",
-      "last_published_at": "2026-12-28T20:20:37+00:00",
+      "last_seen_at": "2026-12-29T14:11:05.967718+00:00",
+      "last_published_at": "2026-12-28T22:51:06+00:00",
       "last_observation_count": 10,
       "publisher_domains": [
         "chelsea.news",
@@ -408022,14 +408022,14 @@
       "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "2ffcc05b6dce06c6d091f79a",
-        "title": "Joao Pedro a doubt for Ipswich game as Chelsea star forced to undergo scan on injury shortly after comeback hat-trick",
+        "title": "Chelsea get Joao Pedro injury update as Xabi Alonso learns severity of knee setback",
         "story_type": "injury_update",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-28T20:20:37+00:00",
-        "best_summary": "CHELSEA have been handed a boost after Joao Pedro avoided serious injury on Sunday. Pedro, 25, hobbled off with a knee problem having bagged a hat-trick on his first start following two months out with a thigh injury. The Brazil international spoke with boss Xabi Alonso after the win over Coventry. But the Blues manager...",
-        "representative_title": "Joao Pedro a doubt for Ipswich game as Chelsea star forced to undergo scan on injury shortly after comeback hat-trick",
-        "representative_url": "https://www.thesun.co.uk/sport/41535501/joao-pedro-chelsea-injury-scan-xabi-alonso-coventry-ipswich",
-        "representative_publisher": "thesun.co.uk",
+        "published": "2026-12-28T22:51:06+00:00",
+        "best_summary": "The latest Chelsea injury news as Xabi Alonso provided an update on the fitness of defender Marco Palestra in his pre-match press conference",
+        "representative_title": "Chelsea get Joao Pedro injury update as Xabi Alonso learns severity of knee setback",
+        "representative_url": "https://www.football.london/chelsea-fc/news/chelsea-joao-pedro-injury-update-35112496",
+        "representative_publisher": "football.london",
         "representative_publisher_type": "established_domain",
         "source_observations": [
           {
@@ -408151,21 +408151,6 @@
             "opponent_key": "",
             "fixture_key": "",
             "subject_key": "joao_pedro"
-          },
-          {
-            "title": "Joao Pedro a doubt for Ipswich game as Chelsea star forced to undergo scan on injury shortly after comeback hat-trick",
-            "summary": "CHELSEA have been handed a boost after Joao Pedro avoided serious injury on Sunday. Pedro, 25, hobbled off with a knee problem having bagged a hat-trick on his first start following two months out with a thigh injury. The Brazil international spoke with boss Xabi Alonso after the win over Coventry. But the Blues manager...",
-            "url": "https://www.thesun.co.uk/sport/41535501/joao-pedro-chelsea-injury-scan-xabi-alonso-coventry-ipswich",
-            "publisher_domain": "thesun.co.uk",
-            "publisher_name_hint": null,
-            "source_feed": "The Sun Football",
-            "published": "2026-12-28T20:20:37+00:00",
-            "publisher_type": "established_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "injury_update",
-            "opponent_key": "",
-            "fixture_key": "",
-            "subject_key": "joao_pedro"
           }
         ],
         "source_urls": [
@@ -408176,15 +408161,13 @@
           "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
           "https://www.skysports.com/football/live-blog/11661/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
           "https://www.skysports.com/football/live-blog/12040/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "https://www.standard.co.uk/sport/football/joao-pedro-injury-update-chelsea-fc-b1310486.html",
-          "https://www.thesun.co.uk/sport/41535501/joao-pedro-chelsea-injury-scan-xabi-alonso-coventry-ipswich"
+          "https://www.standard.co.uk/sport/football/joao-pedro-injury-update-chelsea-fc-b1310486.html"
         ],
         "publisher_domains": [
           "football.london",
           "si.com",
           "skysports.com",
-          "standard.co.uk",
-          "thesun.co.uk"
+          "standard.co.uk"
         ],
         "source_feeds": [
           "Evening Standard Sport",
@@ -408192,11 +408175,10 @@
           "Sky Sports",
           "Sky Sports Football",
           "Sky Sports Premier League",
-          "Sports Illustrated",
-          "The Sun Football"
+          "Sports Illustrated"
         ],
-        "publisher_count": 5,
-        "observation_count": 9,
+        "publisher_count": 4,
+        "observation_count": 8,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
       "last_processed_at": "2026-12-27T16:09:18.648444+00:00",
@@ -430541,7 +430523,7 @@
       "event_id": "ca0cd190ac4c70ded2ed6dbe",
       "title": "How Gary Neville and Wayne Rooney strayed from their Man United values on TV, Chelsea fans lack class on talented player and who Oliver Glasner really targeted: IAN LADYMAN on My Football Weekend",
       "first_seen_at": "2026-12-28T11:31:12.825358+00:00",
-      "last_seen_at": "2026-12-29T13:46:07.015556+00:00",
+      "last_seen_at": "2026-12-29T14:11:05.967718+00:00",
       "last_published_at": "2026-12-28T18:23:23+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -433267,7 +433249,7 @@
       "event_id": "92a31fc827660672d70577ff",
       "title": "Joao Pedro breaks new ground: Chelsea’s Premier League away hat-tricks | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-28T14:53:12.276795+00:00",
-      "last_seen_at": "2026-12-29T13:48:18.248108+00:00",
+      "last_seen_at": "2026-12-29T14:13:13.928449+00:00",
       "last_published_at": "2026-12-28T14:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -433639,7 +433621,7 @@
       "event_id": "318739bce30b30a5bb945f58",
       "title": "Xabi Alonso suddenly has £58m Chelsea headache to contend with in next few days",
       "first_seen_at": "2026-12-28T15:41:16.880732+00:00",
-      "last_seen_at": "2026-12-29T13:46:07.015556+00:00",
+      "last_seen_at": "2026-12-29T14:11:05.967718+00:00",
       "last_published_at": "2026-12-28T15:32:03+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -433996,7 +433978,7 @@
       "event_id": "2e01b5904079d4847cacafe7",
       "title": "Alonso orders Chelsea pariah to ‘apologise’ after Coventry win but there’s only one solution",
       "first_seen_at": "2026-12-28T16:06:11.083617+00:00",
-      "last_seen_at": "2026-12-29T13:46:07.015556+00:00",
+      "last_seen_at": "2026-12-29T14:11:05.967718+00:00",
       "last_published_at": "2026-12-28T16:03:26+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -435013,7 +434995,7 @@
       "event_id": "f939b0c077f1e4f41832dc67",
       "title": "Chelsea outcast ‘unhappy’ and considering transfer having played just 135 mins after £40m move nearly two years ago",
       "first_seen_at": "2026-12-28T17:23:21.830021+00:00",
-      "last_seen_at": "2026-12-29T13:46:07.015556+00:00",
+      "last_seen_at": "2026-12-29T14:11:05.967718+00:00",
       "last_published_at": "2026-12-28T16:30:00+00:00",
       "last_observation_count": 5,
       "publisher_domains": [
@@ -435350,7 +435332,7 @@
       "event_id": "5ca1846a54d4a55f4474a529",
       "title": "Chelsea consider two January loan moves to help talented teenagers get minutes",
       "first_seen_at": "2026-12-28T18:36:13.915384+00:00",
-      "last_seen_at": "2026-12-29T13:46:07.015556+00:00",
+      "last_seen_at": "2026-12-29T14:11:05.967718+00:00",
       "last_published_at": "2026-12-28T18:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -435710,7 +435692,7 @@
       "event_id": "ebf94425f23d2ce1f620ff5d",
       "title": "Ipswich vs Chelsea preview: TV channel, kick-off time and how to watch | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-28T19:28:59.613457+00:00",
-      "last_seen_at": "2026-12-29T13:48:18.248108+00:00",
+      "last_seen_at": "2026-12-29T14:13:13.928449+00:00",
       "last_published_at": "2026-12-28T19:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -436024,7 +436006,7 @@
       "event_id": "aabc2adedeb3f6718deb5b02",
       "title": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
       "first_seen_at": "2026-12-28T20:16:23.714936+00:00",
-      "last_seen_at": "2026-12-29T13:46:07.015556+00:00",
+      "last_seen_at": "2026-12-29T14:11:05.967718+00:00",
       "last_published_at": "2026-12-28T20:08:37+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -436591,7 +436573,7 @@
       "event_id": "1040ad65e05239e6c06fd285",
       "title": "Chelsea star makes emphatic Joao Pedro admission after hat-trick heroics - 'Of course not'",
       "first_seen_at": "2026-12-28T21:16:06.408629+00:00",
-      "last_seen_at": "2026-12-29T13:46:07.015556+00:00",
+      "last_seen_at": "2026-12-29T14:11:05.967718+00:00",
       "last_published_at": "2026-12-28T21:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -436780,7 +436762,7 @@
       "event_id": "3cec3d5f02571099e75fda11",
       "title": "Pedro Neto analyses his role at Chelsea this season | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-28T21:17:41.316736+00:00",
-      "last_seen_at": "2026-12-29T13:48:18.248108+00:00",
+      "last_seen_at": "2026-12-29T14:13:13.928449+00:00",
       "last_published_at": "2026-12-28T21:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -437149,7 +437131,7 @@
       "event_id": "924e394d18c13c0964be4773",
       "title": "Coventry City 1-3 Chelsea, Player Ratings: One-man team",
       "first_seen_at": "2026-12-28T22:33:50.520747+00:00",
-      "last_seen_at": "2026-12-29T13:48:18.248108+00:00",
+      "last_seen_at": "2026-12-29T14:13:13.928449+00:00",
       "last_published_at": "2026-12-28T21:59:43+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -438450,7 +438432,7 @@
       "event_id": "8931bcbfb5a51666acb8ca74",
       "title": "Premier League Predictions: Man Utd Take a Step Back; Chelsea Build Momentum",
       "first_seen_at": "2026-12-29T01:26:06.025962+00:00",
-      "last_seen_at": "2026-12-29T13:48:18.248108+00:00",
+      "last_seen_at": "2026-12-29T14:13:13.928449+00:00",
       "last_published_at": "2026-12-29T02:31:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -438993,7 +438975,7 @@
       "event_id": "d33211ec601a2a9cee201a48",
       "title": "Chelsea review of 2026: From Estevao excitement to ‘respecting the ball’ and Alonso’s fresh start",
       "first_seen_at": "2026-12-29T05:41:16.062272+00:00",
-      "last_seen_at": "2026-12-29T13:48:18.248108+00:00",
+      "last_seen_at": "2026-12-29T14:13:13.928449+00:00",
       "last_published_at": "2026-12-28T15:59:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -439173,7 +439155,7 @@
       "event_id": "606cf455b7cbf3f3101813c3",
       "title": "Ipswich Town vs Chelsea Lineups and Team News: João Pedro Knee, Colwill Back",
       "first_seen_at": "2026-12-29T06:08:41.669652+00:00",
-      "last_seen_at": "2026-12-29T13:48:18.248108+00:00",
+      "last_seen_at": "2026-12-29T14:13:13.928449+00:00",
       "last_published_at": "2026-12-29T05:42:30+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -439233,7 +439215,7 @@
       "event_id": "b0ef995367c3f25d8a82d806",
       "title": "What kit are Chelsea wearing against Ipswich Town? | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-29T06:08:41.669652+00:00",
-      "last_seen_at": "2026-12-29T13:48:18.248108+00:00",
+      "last_seen_at": "2026-12-29T14:13:13.928449+00:00",
       "last_published_at": "2026-12-29T06:04:46+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -439294,7 +439276,7 @@
       "event_id": "7b965f9cfadfe1e43e6d8003",
       "title": "Chelsea want to sign Como star Jacobo Ramon this January transfer window",
       "first_seen_at": "2026-12-29T06:31:08.839734+00:00",
-      "last_seen_at": "2026-12-29T13:46:07.015556+00:00",
+      "last_seen_at": "2026-12-29T14:11:05.967718+00:00",
       "last_published_at": "2026-12-29T06:08:06+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -439363,7 +439345,7 @@
       "event_id": "8126aab4c0e1bcc64055bfa2",
       "title": "Estevao decision made and Joao Pedro disagreement - Chelsea line-ups for Ipswich",
       "first_seen_at": "2026-12-29T07:21:08.566244+00:00",
-      "last_seen_at": "2026-12-29T13:46:07.015556+00:00",
+      "last_seen_at": "2026-12-29T14:11:05.967718+00:00",
       "last_published_at": "2026-12-29T07:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -439579,7 +439561,7 @@
       "event_id": "c60eb4a683ab09c00c93c99e",
       "title": "Transfer news LIVE: Arsenal set for Nusa breakthrough; Haaland clause; Man Utd deal; Chelsea, Liverpool latest",
       "first_seen_at": "2026-12-29T07:46:05.923066+00:00",
-      "last_seen_at": "2026-12-29T13:46:07.015556+00:00",
+      "last_seen_at": "2026-12-29T14:11:05.967718+00:00",
       "last_published_at": "2026-12-29T11:57:36+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -439821,7 +439803,7 @@
       "event_id": "c1f6809ae3de9ccd2239ba03",
       "title": "Pedro Neto hints he’s set to remain on left wing this season at Chelsea",
       "first_seen_at": "2026-12-29T08:13:08.660126+00:00",
-      "last_seen_at": "2026-12-29T12:57:59.750847+00:00",
+      "last_seen_at": "2026-12-29T14:13:13.928449+00:00",
       "last_published_at": "2026-12-28T15:59:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -439945,7 +439927,7 @@
       "event_id": "1b0824d4235d5dc855f1c8ac",
       "title": "New Wesley Fofana update emerges overnight amid reports he could leave Chelsea",
       "first_seen_at": "2026-12-29T08:13:08.660126+00:00",
-      "last_seen_at": "2026-12-29T12:57:59.750847+00:00",
+      "last_seen_at": "2026-12-29T14:13:13.928449+00:00",
       "last_published_at": "2026-12-29T00:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -440005,7 +439987,7 @@
       "event_id": "9d95b958eeba6f7f1b2feefe",
       "title": "Chelsea weigh up Wesley Fofana transfer decision amid apology stance",
       "first_seen_at": "2026-12-29T08:13:08.660126+00:00",
-      "last_seen_at": "2026-12-29T12:57:59.750847+00:00",
+      "last_seen_at": "2026-12-29T14:13:13.928449+00:00",
       "last_published_at": "2026-12-29T00:05:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -440065,7 +440047,7 @@
       "event_id": "bcd4306bbd4cea8b0458a1cc",
       "title": "FPL 2026/27: Chelsea Gameweek 18 | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-29T08:13:08.660126+00:00",
-      "last_seen_at": "2026-12-29T13:48:18.248108+00:00",
+      "last_seen_at": "2026-12-29T14:13:13.928449+00:00",
       "last_published_at": "2026-12-29T08:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -440135,7 +440117,7 @@
       "event_id": "a88f34a1aba634e1281a4086",
       "title": "Alonso reopens Fofana row, asking defender to apologise to Chelsea fans after Coventry boos",
       "first_seen_at": "2026-12-29T08:36:09.850391+00:00",
-      "last_seen_at": "2026-12-29T13:46:07.015556+00:00",
+      "last_seen_at": "2026-12-29T14:11:05.967718+00:00",
       "last_published_at": "2026-12-29T07:18:45+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -440255,7 +440237,7 @@
       "event_id": "6c6dbec1106f96802f6ed8de",
       "title": "How should Chelsea line up against Ipswich Town?",
       "first_seen_at": "2026-12-29T08:38:19.975518+00:00",
-      "last_seen_at": "2026-12-29T13:48:18.248108+00:00",
+      "last_seen_at": "2026-12-29T14:13:13.928449+00:00",
       "last_published_at": "2026-12-29T08:13:14+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -440582,7 +440564,7 @@
       "event_id": "dd348a78d798322d7409fed7",
       "title": "Chelsea outcast ‘unhappy’ and considering transfer having played just 135 mins after £40m move nearly two years ago",
       "first_seen_at": "2026-12-29T09:28:07.567360+00:00",
-      "last_seen_at": "2026-12-29T12:57:59.750847+00:00",
+      "last_seen_at": "2026-12-29T14:13:13.928449+00:00",
       "last_published_at": "2026-12-29T00:58:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -440707,7 +440689,7 @@
       "event_id": "e85e4245162e536ac1eb497d",
       "title": "Chelsea news: Phil McNulty's Premier League half-term report",
       "first_seen_at": "2026-12-29T09:28:07.567360+00:00",
-      "last_seen_at": "2026-12-29T13:48:18.248108+00:00",
+      "last_seen_at": "2026-12-29T14:13:13.928449+00:00",
       "last_published_at": "2026-12-29T01:03:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -440919,7 +440901,7 @@
       "event_id": "45374f9fcc06cdb5f0e1635e",
       "title": "Chelsea set conditions for Wesley Fofana deal in January transfer window",
       "first_seen_at": "2026-12-29T10:16:11.971144+00:00",
-      "last_seen_at": "2026-12-29T13:46:07.015556+00:00",
+      "last_seen_at": "2026-12-29T14:11:05.967718+00:00",
       "last_published_at": "2026-12-29T10:01:38+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -441062,7 +441044,7 @@
       "event_id": "564372fb4308763fddecd0ee",
       "title": "Henderson: We must keep working hard to find consistency | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-29T10:18:18.368106+00:00",
-      "last_seen_at": "2026-12-29T13:48:18.248108+00:00",
+      "last_seen_at": "2026-12-29T14:13:13.928449+00:00",
       "last_published_at": "2026-12-29T10:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -441123,7 +441105,7 @@
       "event_id": "0236baba57e6ca2447aa473b",
       "title": "Chelsea have got Wesley Fofana decision all wrong after journalist's update",
       "first_seen_at": "2026-12-29T10:40:59.867859+00:00",
-      "last_seen_at": "2026-12-29T13:46:07.015556+00:00",
+      "last_seen_at": "2026-12-29T14:11:05.967718+00:00",
       "last_published_at": "2026-12-29T10:19:18+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -441192,7 +441174,7 @@
       "event_id": "22c2bb196ea8f8866175bf9a",
       "title": "PSG ramp up talks with record-breaking star amid Arsenal, Chelsea, Liverpool interest",
       "first_seen_at": "2026-12-29T10:43:06.874442+00:00",
-      "last_seen_at": "2026-12-29T12:57:59.750847+00:00",
+      "last_seen_at": "2026-12-29T14:13:13.928449+00:00",
       "last_published_at": "2026-12-29T01:43:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -441383,7 +441365,7 @@
       "event_id": "3099d8de7098898e712ac683",
       "title": "Peter Schmeichel thinks player Chelsea sold in the summer has been better than Moises Caicedo",
       "first_seen_at": "2026-12-29T10:43:06.874442+00:00",
-      "last_seen_at": "2026-12-29T12:57:59.750847+00:00",
+      "last_seen_at": "2026-12-29T14:13:13.928449+00:00",
       "last_published_at": "2026-12-29T02:05:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -441443,7 +441425,7 @@
       "event_id": "1d026b0ec1c77d8565773999",
       "title": "Chelsea reportedly ready to open talks ‘very soon’ to sign Alex Scott",
       "first_seen_at": "2026-12-29T10:43:06.874442+00:00",
-      "last_seen_at": "2026-12-29T12:57:59.750847+00:00",
+      "last_seen_at": "2026-12-29T14:13:13.928449+00:00",
       "last_published_at": "2026-12-29T02:31:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -441571,7 +441553,7 @@
       "event_id": "992ca7e845f432173cef5e1a",
       "title": "Ipswich Town vs Chelsea Preview, prediction, injury news & lineups | Premier League 2026-27",
       "first_seen_at": "2026-12-29T11:04:47.255561+00:00",
-      "last_seen_at": "2026-12-29T13:48:18.248108+00:00",
+      "last_seen_at": "2026-12-29T14:13:13.928449+00:00",
       "last_published_at": "2026-12-28T17:10:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -441596,6 +441578,21 @@
             "url": "https://khelnow.com/football/ipswich-town-vs-chelsea-preview-premier-league-202612",
             "publisher_domain": "khelnow.com",
             "publisher_name_hint": "khelnow.com",
+            "source_feed": "Publisher search: khelnow.com",
+            "published": "2026-12-28T17:10:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "injury_update",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          },
+          {
+            "title": "Ipswich Town vs Chelsea Preview, prediction, injury news & lineups | Premier League 2026-27",
+            "summary": "Know all about the Ipswich Town vs Chelsea match in the English Premier League 2026-27, including preview, team news, lineups and more.",
+            "url": "https://khelnow.com/football/ipswich-town-vs-chelsea-preview-premier-league-202612",
+            "publisher_domain": "khelnow.com",
+            "publisher_name_hint": "khelnow.com",
             "source_feed": "Bing News discovery: Chelsea injury team news",
             "published": "2026-12-28T17:10:00+00:00",
             "publisher_type": "other_direct_domain",
@@ -441613,10 +441610,11 @@
           "khelnow.com"
         ],
         "source_feeds": [
-          "Bing News discovery: Chelsea injury team news"
+          "Bing News discovery: Chelsea injury team news",
+          "Publisher search: khelnow.com"
         ],
         "publisher_count": 1,
-        "observation_count": 1,
+        "observation_count": 2,
         "corroboration_status": "single_publisher_observation"
       },
       "last_processed_at": null,
@@ -441695,7 +441693,7 @@
       "event_id": "22357a4b7e033442e6d1c025",
       "title": "Report: Kone could help Roma land Garnacho deal with Chelsea",
       "first_seen_at": "2026-12-29T11:31:06.827102+00:00",
-      "last_seen_at": "2026-12-29T13:46:07.015556+00:00",
+      "last_seen_at": "2026-12-29T14:11:05.967718+00:00",
       "last_published_at": "2026-12-29T10:53:48+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -441884,7 +441882,7 @@
       "event_id": "a46e0d053feff6ef41d67dd4",
       "title": "Is Joao Pedro fit for Ipswich vs Chelsea? FPL latest as injury update given",
       "first_seen_at": "2026-12-29T11:39:37.685696+00:00",
-      "last_seen_at": "2026-12-29T13:46:07.015556+00:00",
+      "last_seen_at": "2026-12-29T14:11:05.967718+00:00",
       "last_published_at": "2026-12-29T11:23:45+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -441948,7 +441946,7 @@
       "event_id": "43a6a95b7a5df32b97415829",
       "title": "Hat-trick hero Joao Pedro becomes top transfer target but is Chelsea star injured again?",
       "first_seen_at": "2026-12-29T11:41:49.731256+00:00",
-      "last_seen_at": "2026-12-29T13:46:07.015556+00:00",
+      "last_seen_at": "2026-12-29T14:13:13.928449+00:00",
       "last_published_at": "2026-12-29T10:59:52+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -441961,22 +441959,22 @@
         "title": "Hat-trick hero Joao Pedro becomes top transfer target but is Chelsea star injured again?",
         "story_type": "transfer_rumour",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-29T10:59:52+00:00",
-        "best_summary": "JOAO PEDRO (£5.4m) has changed the Dream Team landscape dramatically. Chelsea's No9 made his first start in almost two and a half months when he lined up against Coventry on Sunday and proceeded to score a match-winning hat-trick. The Brazilian striker exhibited a sharpness in the box that the Blues have lacked in his absence....",
+        "published": "2026-12-29T02:59:00+00:00",
+        "best_summary": "JOAO PEDRO (£5.4m) has changed the Dream Team landscape dramatically. Chelsea’s No9 made his first start in almost two and a half months when he lined up against Coventry on Sunday and ...",
         "representative_title": "Hat-trick hero Joao Pedro becomes top transfer target but is Chelsea star injured again?",
-        "representative_url": "https://www.thesun.co.uk/sport/41538006/joao-pedro-fantasy-transfers-injury-news-chelsea",
-        "representative_publisher": "thesun.co.uk",
-        "representative_publisher_type": "established_domain",
+        "representative_url": "https://www.thesun.ie/dream-team/18129397/joao-pedro-fantasy-transfers-injury-news-chelsea",
+        "representative_publisher": "thesun.ie",
+        "representative_publisher_type": "other_direct_domain",
         "source_observations": [
           {
             "title": "Hat-trick hero Joao Pedro becomes top transfer target but is Chelsea star injured again?",
-            "summary": "JOAO PEDRO (£5.4m) has changed the Dream Team landscape dramatically. Chelsea's No9 made his first start in almost two and a half months when he lined up against Coventry on Sunday and proceeded to score a match-winning hat-trick. The Brazilian striker exhibited a sharpness in the box that the Blues have lacked in his absence....",
-            "url": "https://www.thesun.co.uk/sport/41538006/joao-pedro-fantasy-transfers-injury-news-chelsea",
-            "publisher_domain": "thesun.co.uk",
-            "publisher_name_hint": null,
-            "source_feed": "The Sun Football",
-            "published": "2026-12-29T10:59:52+00:00",
-            "publisher_type": "established_domain",
+            "summary": "JOAO PEDRO (£5.4m) has changed the Dream Team landscape dramatically. Chelsea’s No9 made his first start in almost two and a half months when he lined up against Coventry on Sunday and ...",
+            "url": "https://www.thesun.ie/dream-team/18129397/joao-pedro-fantasy-transfers-injury-news-chelsea",
+            "publisher_domain": "thesun.ie",
+            "publisher_name_hint": "thesun.ie",
+            "source_feed": "Publisher search: thesun.ie",
+            "published": "2026-12-29T02:59:00+00:00",
+            "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "transfer_rumour",
             "opponent_key": "",
@@ -441985,13 +441983,13 @@
           }
         ],
         "source_urls": [
-          "https://www.thesun.co.uk/sport/41538006/joao-pedro-fantasy-transfers-injury-news-chelsea"
+          "https://www.thesun.ie/dream-team/18129397/joao-pedro-fantasy-transfers-injury-news-chelsea"
         ],
         "publisher_domains": [
-          "thesun.co.uk"
+          "thesun.ie"
         ],
         "source_feeds": [
-          "The Sun Football"
+          "Publisher search: thesun.ie"
         ],
         "publisher_count": 1,
         "observation_count": 1,
@@ -442013,7 +442011,7 @@
       "event_id": "6ba926918e1e49f9c15f347a",
       "title": "Chelsea Transfer News Today: Wonderkid ready to push for January move",
       "first_seen_at": "2026-12-29T11:41:49.731256+00:00",
-      "last_seen_at": "2026-12-29T12:57:59.750847+00:00",
+      "last_seen_at": "2026-12-29T14:13:13.928449+00:00",
       "last_published_at": "2026-12-29T03:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -442133,7 +442131,7 @@
       "event_id": "aca9908d53209e8de78748d5",
       "title": "Is Joao Pedro fit for Ipswich vs Chelsea? FPL latest as injury update given",
       "first_seen_at": "2026-12-29T12:08:11.490111+00:00",
-      "last_seen_at": "2026-12-29T13:23:55.007476+00:00",
+      "last_seen_at": "2026-12-29T14:13:13.928449+00:00",
       "last_published_at": "2026-12-29T03:23:45+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -442262,7 +442260,7 @@
       "event_id": "9d12f28de93a938b92621472",
       "title": "Celtic given encouragement over Kendry Paez as Chelsea ready to 'terminate' deal",
       "first_seen_at": "2026-12-29T12:31:06.131175+00:00",
-      "last_seen_at": "2026-12-29T13:46:07.015556+00:00",
+      "last_seen_at": "2026-12-29T14:11:05.967718+00:00",
       "last_published_at": "2026-12-29T12:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -442521,7 +442519,7 @@
       "event_id": "89d93ad788c49fb20986209c",
       "title": "Ipswich vs Chelsea: Key statistics and facts | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-29T12:33:12.671458+00:00",
-      "last_seen_at": "2026-12-29T13:48:18.248108+00:00",
+      "last_seen_at": "2026-12-29T14:13:13.928449+00:00",
       "last_published_at": "2026-12-29T12:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -442591,7 +442589,7 @@
       "event_id": "0399ea7aa068f8c8c5093fe5",
       "title": "Ipswich v Chelsea: Preview, expected line-ups and where to watch",
       "first_seen_at": "2026-12-29T12:56:06.719956+00:00",
-      "last_seen_at": "2026-12-29T13:46:07.015556+00:00",
+      "last_seen_at": "2026-12-29T14:11:05.967718+00:00",
       "last_published_at": "2026-12-29T12:51:54+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -442651,13 +442649,14 @@
       "event_id": "73ac333faf20c1bfed2d4457",
       "title": "Joao Pedro injury news - latest update on Chelsea star ahead of Ipswich Premier League clash",
       "first_seen_at": "2026-12-29T12:57:59.750847+00:00",
-      "last_seen_at": "2026-12-29T12:57:59.750847+00:00",
+      "last_seen_at": "2026-12-29T14:13:13.928449+00:00",
       "last_published_at": "2026-12-28T16:40:00+00:00",
       "last_observation_count": 4,
       "publisher_domains": [
         "aol.co.uk",
         "khelnow.com",
         "metro.co.uk",
+        "msn.com",
         "si.com"
       ],
       "status": "observed_not_processed",
@@ -442667,27 +442666,12 @@
         "story_type": "injury_update",
         "team_scope": "mens_first_team_or_club",
         "published": "2026-12-28T16:40:00+00:00",
-        "best_summary": "Chelsea striker João Pedro is reported to have avoided any real injury after his triumphant return against Coventry City last time out was derailed by a knee scare. Pedro, making his first start since ...",
+        "best_summary": "Pedro, 25, returned to the Blues’ starting XI for the first time since October at the weekend after missing two months of action with a thigh injury. Chelsea managed just three wins from the nine ...",
         "representative_title": "Joao Pedro injury news - latest update on Chelsea star ahead of Ipswich Premier League clash",
         "representative_url": "https://khelnow.com/football/joao-pedro-injury-news-chelsea-ipswich-premier-league-202612",
         "representative_publisher": "khelnow.com",
         "representative_publisher_type": "other_direct_domain",
         "source_observations": [
-          {
-            "title": "Chelsea get Joao Pedro injury update as Xabi Alonso learns severity of knee setback",
-            "summary": "Chelsea are breathing a sigh of relief after the extent of Joao Pedro's latest injury was revealed. At Coventry on Sunday, the Brazilian striker started his first game since October following a thigh ...",
-            "url": "https://www.aol.co.uk/articles/chelsea-joao-pedro-injury-xabi-225106000.html",
-            "publisher_domain": "aol.co.uk",
-            "publisher_name_hint": "aol.co.uk",
-            "source_feed": "Bing News discovery: Chelsea injury team news",
-            "published": "2026-12-28T23:58:00+00:00",
-            "publisher_type": "other_direct_domain",
-            "team_scope": "mens_first_team_or_club",
-            "story_type": "injury_update",
-            "opponent_key": "",
-            "fixture_key": "",
-            "subject_key": "joao_pedro"
-          },
           {
             "title": "Joao Pedro injury news - latest update on Chelsea star ahead of Ipswich Premier League clash",
             "summary": "Here is a fresh injury update on Joao Pedro's fitness after his injury scare against Coventry, last time around in the Premier League.",
@@ -442719,11 +442703,11 @@
             "subject_key": "joao_pedro"
           },
           {
-            "title": "Joao Pedro Injury: Concerns Diminish in Boost for Chelsea, Xabi Alonso",
-            "summary": "Chelsea striker João Pedro is reported to have avoided any real injury after his triumphant return against Coventry City last time out was derailed by a knee scare. Pedro, making his first start since ...",
-            "url": "https://www.si.com/soccer/joao-pedro-injury-concerns-diminish-chelsea-xabi-alonso",
-            "publisher_domain": "si.com",
-            "publisher_name_hint": "si.com",
+            "title": "Joao Pedro injury: Concerns diminish in boost for Chelsea, Xabi Alonso",
+            "summary": "Alonso’s battle against the pressure on his position appears to have been made slightly easier.",
+            "url": "https://www.msn.com/en-us/news/other/joao-pedro-injury-concerns-diminish-in-boost-for-chelsea-xabi-alonso/ar-AA2kxYJn",
+            "publisher_domain": "msn.com",
+            "publisher_name_hint": "msn.com",
             "source_feed": "Bing News discovery: Chelsea injury team news",
             "published": "2026-12-29T04:45:00+00:00",
             "publisher_type": "other_direct_domain",
@@ -442737,22 +442721,20 @@
         "source_urls": [
           "https://khelnow.com/football/joao-pedro-injury-news-chelsea-ipswich-premier-league-202612",
           "https://metro.co.uk/2026/12/29/joao-pedro-injury-update-ahead-ipswich-vs-chelsea-major-scare-29865596",
-          "https://www.aol.co.uk/articles/chelsea-joao-pedro-injury-xabi-225106000.html",
-          "https://www.si.com/soccer/joao-pedro-injury-concerns-diminish-chelsea-xabi-alonso"
+          "https://www.msn.com/en-us/news/other/joao-pedro-injury-concerns-diminish-in-boost-for-chelsea-xabi-alonso/ar-AA2kxYJn"
         ],
         "publisher_domains": [
-          "aol.co.uk",
           "khelnow.com",
           "metro.co.uk",
-          "si.com"
+          "msn.com"
         ],
         "source_feeds": [
           "Bing News discovery: Chelsea injury team news",
           "Publisher search: khelnow.com",
           "Publisher search: metro.co.uk"
         ],
-        "publisher_count": 4,
-        "observation_count": 4,
+        "publisher_count": 3,
+        "observation_count": 3,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
       "last_processed_at": null,
@@ -442765,9 +442747,9 @@
     },
     "44b0480a9e07f41ad73d4b43": {
       "event_id": "44b0480a9e07f41ad73d4b43",
-      "title": "Chelsea and Liverpool said to be keen Real Madrid defender",
+      "title": "Transfer gossip: Chelsea said to be keen on Real Madrid defender",
       "first_seen_at": "2026-12-29T12:57:59.750847+00:00",
-      "last_seen_at": "2026-12-29T12:57:59.750847+00:00",
+      "last_seen_at": "2026-12-29T14:13:13.928449+00:00",
       "last_published_at": "2026-12-29T03:24:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -442776,18 +442758,18 @@
       "status": "observed_not_processed",
       "candidate_snapshot": {
         "event_id": "44b0480a9e07f41ad73d4b43",
-        "title": "Chelsea and Liverpool said to be keen Real Madrid defender",
+        "title": "Transfer gossip: Chelsea said to be keen on Real Madrid defender",
         "story_type": "transfer_rumour",
         "team_scope": "mens_first_team_or_club",
         "published": "2026-12-29T03:24:00+00:00",
         "best_summary": "Chelsea manager Xabi Alonso and Liverpool boss Andoni Iraola are keen to boost their defensive options. Some of the latest transfer speculation involving Chelsea… Embed from Getty Images Chelsea have ...",
-        "representative_title": "Chelsea and Liverpool said to be keen Real Madrid defender",
+        "representative_title": "Transfer gossip: Chelsea said to be keen on Real Madrid defender",
         "representative_url": "https://www.westlondonsport.com/chelsea/chelsea-and-liverpool-said-to-be-keen-real-madrid-defender",
         "representative_publisher": "westlondonsport.com",
         "representative_publisher_type": "other_direct_domain",
         "source_observations": [
           {
-            "title": "Chelsea and Liverpool said to be keen Real Madrid defender",
+            "title": "Transfer gossip: Chelsea said to be keen on Real Madrid defender",
             "summary": "Chelsea manager Xabi Alonso and Liverpool boss Andoni Iraola are keen to boost their defensive options. Some of the latest transfer speculation involving Chelsea… Embed from Getty Images Chelsea have ...",
             "url": "https://www.westlondonsport.com/chelsea/chelsea-and-liverpool-said-to-be-keen-real-madrid-defender",
             "publisher_domain": "westlondonsport.com",
@@ -442827,7 +442809,7 @@
       "event_id": "5997960d530da188ca3586a1",
       "title": "Chelsea may pressure £75m star to leave in January after Xabi Alonso demand",
       "first_seen_at": "2026-12-29T12:57:59.750847+00:00",
-      "last_seen_at": "2026-12-29T12:57:59.750847+00:00",
+      "last_seen_at": "2026-12-29T14:13:13.928449+00:00",
       "last_published_at": "2026-12-29T04:05:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -443244,7 +443226,7 @@
       "event_id": "8af84b5f32da664619e14085",
       "title": "Henderson demands more from Alonso's frail Chelsea",
       "first_seen_at": "2026-12-29T13:23:55.007476+00:00",
-      "last_seen_at": "2026-12-29T13:48:18.248108+00:00",
+      "last_seen_at": "2026-12-29T14:13:13.928449+00:00",
       "last_published_at": "2026-12-29T04:30:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -443365,7 +443347,7 @@
       "event_id": "8145da212eaeffa20a886d5b",
       "title": "Xabi Alonso updates on Marco Palestra, Reece James and Jorrel Hato | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-29T13:23:55.007476+00:00",
-      "last_seen_at": "2026-12-29T13:48:18.248108+00:00",
+      "last_seen_at": "2026-12-29T14:13:13.928449+00:00",
       "last_published_at": "2026-12-29T13:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -443426,7 +443408,7 @@
       "event_id": "9528f9276379f8d66b15c875",
       "title": "'My message was wrong': Fofana apologises to Chelsea fans over interview",
       "first_seen_at": "2026-12-29T13:46:07.015556+00:00",
-      "last_seen_at": "2026-12-29T13:46:07.015556+00:00",
+      "last_seen_at": "2026-12-29T14:11:05.967718+00:00",
       "last_published_at": "2026-12-29T13:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -443486,7 +443468,7 @@
       "event_id": "4d5135b7cb9fef3d93c3c786",
       "title": "'My message was wrong': Fofana apologises to Chelsea fans over interview",
       "first_seen_at": "2026-12-29T13:46:07.015556+00:00",
-      "last_seen_at": "2026-12-29T13:46:07.015556+00:00",
+      "last_seen_at": "2026-12-29T14:11:05.967718+00:00",
       "last_published_at": "2026-12-29T13:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -443546,7 +443528,7 @@
       "event_id": "ee9a47c51748fc5c322b9fd7",
       "title": "Wesley Fofana apologises to Chelsea supporters after bombshell interview and Xabi Alonso request",
       "first_seen_at": "2026-12-29T13:46:07.015556+00:00",
-      "last_seen_at": "2026-12-29T13:46:07.015556+00:00",
+      "last_seen_at": "2026-12-29T14:11:05.967718+00:00",
       "last_published_at": "2026-12-29T13:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -443606,7 +443588,7 @@
       "event_id": "44cdc35c2bd07146c4df45bb",
       "title": "'My message was wrong': Fofana apologises to Chelsea fans over interview",
       "first_seen_at": "2026-12-29T13:46:07.015556+00:00",
-      "last_seen_at": "2026-12-29T13:46:07.015556+00:00",
+      "last_seen_at": "2026-12-29T14:11:05.967718+00:00",
       "last_published_at": "2026-12-29T13:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -443666,7 +443648,7 @@
       "event_id": "f36bce9bfacf7c4083a49dc8",
       "title": "'My message was wrong': Fofana apologises to Chelsea fans over interview",
       "first_seen_at": "2026-12-29T13:46:07.015556+00:00",
-      "last_seen_at": "2026-12-29T13:46:07.015556+00:00",
+      "last_seen_at": "2026-12-29T14:11:05.967718+00:00",
       "last_published_at": "2026-12-29T13:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -443726,7 +443708,7 @@
       "event_id": "838c0316f5e62ae80e460165",
       "title": "Wesley Fofana apologises to Chelsea fans for contract comment: ‘It was a mistake’",
       "first_seen_at": "2026-12-29T13:46:07.015556+00:00",
-      "last_seen_at": "2026-12-29T13:48:18.248108+00:00",
+      "last_seen_at": "2026-12-29T14:13:13.928449+00:00",
       "last_published_at": "2026-12-29T05:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -443751,7 +443733,7 @@
             "url": "https://www.nytimes.com/athletic/7896019/2026/12/29/wesley-fofana-chelsea-apology",
             "publisher_domain": "nytimes.com",
             "publisher_name_hint": "nytimes.com",
-            "source_feed": "Bing News discovery: Chelsea transfer news",
+            "source_feed": "Bing News discovery: Chelsea injury team news",
             "published": "2026-12-29T05:30:00+00:00",
             "publisher_type": "established_domain",
             "team_scope": "mens_first_team_or_club",
@@ -443768,7 +443750,7 @@
           "nytimes.com"
         ],
         "source_feeds": [
-          "Bing News discovery: Chelsea transfer news"
+          "Bing News discovery: Chelsea injury team news"
         ],
         "publisher_count": 1,
         "observation_count": 1,
@@ -443786,7 +443768,7 @@
       "event_id": "7a2ce6358d94026879771366",
       "title": "Wesley Fofana issues apology to Chelsea fans after Liverpool remark and Xabi Alonso demand",
       "first_seen_at": "2026-12-29T13:46:07.015556+00:00",
-      "last_seen_at": "2026-12-29T13:46:07.015556+00:00",
+      "last_seen_at": "2026-12-29T14:11:05.967718+00:00",
       "last_published_at": "2026-12-29T13:30:18+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -443846,7 +443828,7 @@
       "event_id": "47da7b100d27a998afea8130",
       "title": "Wesley Fofana steps out to apologise to Chelsea fans and team-mates - after Xabi Alonso told him to - having been booed and told to 'f*** off' following his 'disrespectful' interview",
       "first_seen_at": "2026-12-29T13:46:07.015556+00:00",
-      "last_seen_at": "2026-12-29T13:46:07.015556+00:00",
+      "last_seen_at": "2026-12-29T14:11:05.967718+00:00",
       "last_published_at": "2026-12-29T13:31:29+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -443906,7 +443888,7 @@
       "event_id": "985ad20f4ff96b9c6d5ca903",
       "title": "Moreira reveals favourite role, Endrick stance and memories of unsuccessful Chelsea spell",
       "first_seen_at": "2026-12-29T13:46:07.015556+00:00",
-      "last_seen_at": "2026-12-29T13:46:07.015556+00:00",
+      "last_seen_at": "2026-12-29T14:11:05.967718+00:00",
       "last_published_at": "2026-12-29T13:34:57+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -443964,9 +443946,9 @@
     },
     "146406885405cdf257994818": {
       "event_id": "146406885405cdf257994818",
-      "title": "BREAKING: Chelsea defender Fofana apologises for YouTube remarks",
+      "title": "Chelsea defender Fofana apologises for YouTube remarks and claims to ‘love the club’",
       "first_seen_at": "2026-12-29T13:46:07.015556+00:00",
-      "last_seen_at": "2026-12-29T13:46:07.015556+00:00",
+      "last_seen_at": "2026-12-29T14:11:05.967718+00:00",
       "last_published_at": "2026-12-29T13:40:14+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -443975,19 +443957,19 @@
       "status": "observed_not_processed",
       "candidate_snapshot": {
         "event_id": "146406885405cdf257994818",
-        "title": "BREAKING: Chelsea defender Fofana apologises for YouTube remarks",
-        "story_type": "match_reaction",
+        "title": "Chelsea defender Fofana apologises for YouTube remarks and claims to ‘love the club’",
+        "story_type": "opinion_analysis",
         "team_scope": "mens_first_team_or_club",
         "published": "2026-12-29T13:40:14+00:00",
-        "best_summary": "Chelsea defender Wesley Fofana has apologised for ill-judged remarks he made in an interview with a French YouTuber and says he “loves the club”. Fofana has come under fire after making light of missing the decisive penalty in Chelsea’s EFL Cup shoot-out defeat against Liverpool earlier this season and admitted his agents had urged him […]",
-        "representative_title": "BREAKING: Chelsea defender Fofana apologises for YouTube remarks",
+        "best_summary": "Chelsea defender Wesley Fofana has apologised for some ill-judged remarks he made in an interview with a French YouTuber and says he “loves the club”. Fofana has come under fire after making light of missing the decisive penalty in Chelsea’s EFL Cup shoot-out defeat against Liverpool earlier this season and admitted his agents had urged […]",
+        "representative_title": "Chelsea defender Fofana apologises for YouTube remarks and claims to ‘love the club’",
         "representative_url": "https://www.101greatgoals.com/football/premier-league/breaking-chelsea-defender-fofana-apologises-for-youtube-remarks",
         "representative_publisher": "101greatgoals.com",
         "representative_publisher_type": "other_direct_domain",
         "source_observations": [
           {
-            "title": "BREAKING: Chelsea defender Fofana apologises for YouTube remarks",
-            "summary": "Chelsea defender Wesley Fofana has apologised for ill-judged remarks he made in an interview with a French YouTuber and says he “loves the club”. Fofana has come under fire after making light of missing the decisive penalty in Chelsea’s EFL Cup shoot-out defeat against Liverpool earlier this season and admitted his agents had urged him […]",
+            "title": "Chelsea defender Fofana apologises for YouTube remarks and claims to ‘love the club’",
+            "summary": "Chelsea defender Wesley Fofana has apologised for some ill-judged remarks he made in an interview with a French YouTuber and says he “loves the club”. Fofana has come under fire after making light of missing the decisive penalty in Chelsea’s EFL Cup shoot-out defeat against Liverpool earlier this season and admitted his agents had urged […]",
             "url": "https://www.101greatgoals.com/football/premier-league/breaking-chelsea-defender-fofana-apologises-for-youtube-remarks",
             "publisher_domain": "101greatgoals.com",
             "publisher_name_hint": null,
@@ -443995,7 +443977,7 @@
             "published": "2026-12-29T13:40:14+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
-            "story_type": "match_reaction",
+            "story_type": "opinion_analysis",
             "opponent_key": "",
             "fixture_key": "",
             "subject_key": ""
@@ -444201,7 +444183,7 @@
       "event_id": "c3a964f62078a16313d4fdbb",
       "title": "Every word Xabi Alonso said on fresh Chelsea injury blow, 2027 wishes and Rogers criticism",
       "first_seen_at": "2026-12-29T13:48:18.248108+00:00",
-      "last_seen_at": "2026-12-29T13:48:18.248108+00:00",
+      "last_seen_at": "2026-12-29T14:13:13.928449+00:00",
       "last_published_at": "2026-12-29T05:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -444244,6 +444226,606 @@
         ],
         "source_feeds": [
           "Bing News discovery: Chelsea injury team news"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "d56dc981c65697c57969f22a": {
+      "event_id": "d56dc981c65697c57969f22a",
+      "title": "‘I need to talk’ – Wesley Fofana issues grovelling apology to Chelsea and fans after being target of ‘f*** off’ chants",
+      "first_seen_at": "2026-12-29T14:11:05.967718+00:00",
+      "last_seen_at": "2026-12-29T14:11:05.967718+00:00",
+      "last_published_at": "2026-12-29T13:59:34+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "thesun.co.uk"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "d56dc981c65697c57969f22a",
+        "title": "‘I need to talk’ – Wesley Fofana issues grovelling apology to Chelsea and fans after being target of ‘f*** off’ chants",
+        "story_type": "transfer_rumour",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-29T13:59:34+00:00",
+        "best_summary": "WESLEY Fofana has issued a grovelling apology to Chelsea and Blues fans. Fofana has been a target for abuse from his own supporters since an interview in which he laughed off missing the decisive penalty in the Carabao Cup shootout defeat by Liverpool in late October. When the Frenchman came on as substitute in Sunday’s...",
+        "representative_title": "‘I need to talk’ – Wesley Fofana issues grovelling apology to Chelsea and fans after being target of ‘f*** off’ chants",
+        "representative_url": "https://www.thesun.co.uk/sport/41540953/wesley-fofana-issues-grovelling-apology-to-chelsea",
+        "representative_publisher": "thesun.co.uk",
+        "representative_publisher_type": "established_domain",
+        "source_observations": [
+          {
+            "title": "‘I need to talk’ – Wesley Fofana issues grovelling apology to Chelsea and fans after being target of ‘f*** off’ chants",
+            "summary": "WESLEY Fofana has issued a grovelling apology to Chelsea and Blues fans. Fofana has been a target for abuse from his own supporters since an interview in which he laughed off missing the decisive penalty in the Carabao Cup shootout defeat by Liverpool in late October. When the Frenchman came on as substitute in Sunday’s...",
+            "url": "https://www.thesun.co.uk/sport/41540953/wesley-fofana-issues-grovelling-apology-to-chelsea",
+            "publisher_domain": "thesun.co.uk",
+            "publisher_name_hint": null,
+            "source_feed": "The Sun Football",
+            "published": "2026-12-29T13:59:34+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "transfer_rumour",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.thesun.co.uk/sport/41540953/wesley-fofana-issues-grovelling-apology-to-chelsea"
+        ],
+        "publisher_domains": [
+          "thesun.co.uk"
+        ],
+        "source_feeds": [
+          "The Sun Football"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "734e4d2e597c69c15237b56e": {
+      "event_id": "734e4d2e597c69c15237b56e",
+      "title": "Why Marco Palestra missed Chelsea win as Xabi Alonso reveals return timeline",
+      "first_seen_at": "2026-12-29T14:11:05.967718+00:00",
+      "last_seen_at": "2026-12-29T14:11:05.967718+00:00",
+      "last_published_at": "2026-12-29T14:04:55+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "standard.co.uk"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "734e4d2e597c69c15237b56e",
+        "title": "Why Marco Palestra missed Chelsea win as Xabi Alonso reveals return timeline",
+        "story_type": "match_report",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-29T14:04:55+00:00",
+        "best_summary": "Xabi Alonso also issues updates on Reece James and Jorrel Hato",
+        "representative_title": "Why Marco Palestra missed Chelsea win as Xabi Alonso reveals return timeline",
+        "representative_url": "https://www.standard.co.uk/sport/football/chelsea-fc-injury-latest-palestra-alonso-b1310523.html",
+        "representative_publisher": "standard.co.uk",
+        "representative_publisher_type": "established_domain",
+        "source_observations": [
+          {
+            "title": "Why Marco Palestra missed Chelsea win as Xabi Alonso reveals return timeline",
+            "summary": "Xabi Alonso also issues updates on Reece James and Jorrel Hato",
+            "url": "https://www.standard.co.uk/sport/football/chelsea-fc-injury-latest-palestra-alonso-b1310523.html",
+            "publisher_domain": "standard.co.uk",
+            "publisher_name_hint": null,
+            "source_feed": "Evening Standard Sport",
+            "published": "2026-12-29T14:04:55+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "reece_james"
+          }
+        ],
+        "source_urls": [
+          "https://www.standard.co.uk/sport/football/chelsea-fc-injury-latest-palestra-alonso-b1310523.html"
+        ],
+        "publisher_domains": [
+          "standard.co.uk"
+        ],
+        "source_feeds": [
+          "Evening Standard Sport"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "e89eb8588a2d22c1c8c736b8": {
+      "event_id": "e89eb8588a2d22c1c8c736b8",
+      "title": "Joe Cole urges Xabi Alonso to sign wantaway Manchester City star for Chelsea",
+      "first_seen_at": "2026-12-29T14:13:13.928449+00:00",
+      "last_seen_at": "2026-12-29T14:13:13.928449+00:00",
+      "last_published_at": "2026-12-29T01:58:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "metro.co.uk"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "e89eb8588a2d22c1c8c736b8",
+        "title": "Joe Cole urges Xabi Alonso to sign wantaway Manchester City star for Chelsea",
+        "story_type": "match_report",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-29T01:58:00+00:00",
+        "best_summary": "Joe Cole has urged two Manchester City stars to leave the club in January amid growing uncertainties surrounding their futures. Regardless of any impending punishments for breaking Premier League ...",
+        "representative_title": "Joe Cole urges Xabi Alonso to sign wantaway Manchester City star for Chelsea",
+        "representative_url": "https://metro.co.uk/2026/12/29/joe-cole-urges-xabi-alonso-sign-wantaway-manchester-city-star-chelsea-29865445",
+        "representative_publisher": "metro.co.uk",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Joe Cole urges Xabi Alonso to sign wantaway Manchester City star for Chelsea",
+            "summary": "Joe Cole has urged two Manchester City stars to leave the club in January amid growing uncertainties surrounding their futures. Regardless of any impending punishments for breaking Premier League ...",
+            "url": "https://metro.co.uk/2026/12/29/joe-cole-urges-xabi-alonso-sign-wantaway-manchester-city-star-chelsea-29865445",
+            "publisher_domain": "metro.co.uk",
+            "publisher_name_hint": "metro.co.uk",
+            "source_feed": "Publisher search: metro.co.uk",
+            "published": "2026-12-29T01:58:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "manchester_city",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://metro.co.uk/2026/12/29/joe-cole-urges-xabi-alonso-sign-wantaway-manchester-city-star-chelsea-29865445"
+        ],
+        "publisher_domains": [
+          "metro.co.uk"
+        ],
+        "source_feeds": [
+          "Publisher search: metro.co.uk"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "a0f7af9975a7f8ee472c5fbb": {
+      "event_id": "a0f7af9975a7f8ee472c5fbb",
+      "title": "Alvaro Carreras’ attacking numbers are eye-catching for a full-back as Chelsea reportedly circle",
+      "first_seen_at": "2026-12-29T14:13:13.928449+00:00",
+      "last_seen_at": "2026-12-29T14:13:13.928449+00:00",
+      "last_published_at": "2026-12-29T04:59:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "thechelseachronicle.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "a0f7af9975a7f8ee472c5fbb",
+        "title": "Alvaro Carreras’ attacking numbers are eye-catching for a full-back as Chelsea reportedly circle",
+        "story_type": "general_news",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-29T04:59:00+00:00",
+        "best_summary": "Carreras may be a defender, but he has still been able to score a goal for Real Madrid this season despite not being their first-choice left-back, while some of his underlying offensive numbers are ...",
+        "representative_title": "Alvaro Carreras’ attacking numbers are eye-catching for a full-back as Chelsea reportedly circle",
+        "representative_url": "https://www.thechelseachronicle.com/transfer-news/alvaro-carreras-attacking-numbers-are-eye-catching-for-a-full-back-as-chelsea-reportedly-circle",
+        "representative_publisher": "thechelseachronicle.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Alvaro Carreras’ attacking numbers are eye-catching for a full-back as Chelsea reportedly circle",
+            "summary": "Carreras may be a defender, but he has still been able to score a goal for Real Madrid this season despite not being their first-choice left-back, while some of his underlying offensive numbers are ...",
+            "url": "https://www.thechelseachronicle.com/transfer-news/alvaro-carreras-attacking-numbers-are-eye-catching-for-a-full-back-as-chelsea-reportedly-circle",
+            "publisher_domain": "thechelseachronicle.com",
+            "publisher_name_hint": "thechelseachronicle.com",
+            "source_feed": "Publisher search: thechelseachronicle.com",
+            "published": "2026-12-29T04:59:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "general_news",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.thechelseachronicle.com/transfer-news/alvaro-carreras-attacking-numbers-are-eye-catching-for-a-full-back-as-chelsea-reportedly-circle"
+        ],
+        "publisher_domains": [
+          "thechelseachronicle.com"
+        ],
+        "source_feeds": [
+          "Publisher search: thechelseachronicle.com"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "a86e297a2578d6182e2f3244": {
+      "event_id": "a86e297a2578d6182e2f3244",
+      "title": "Chelsea star set for ‘a few weeks’ out",
+      "first_seen_at": "2026-12-29T14:13:13.928449+00:00",
+      "last_seen_at": "2026-12-29T14:13:13.928449+00:00",
+      "last_published_at": "2026-12-29T04:59:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "hayters.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "a86e297a2578d6182e2f3244",
+        "title": "Chelsea star set for ‘a few weeks’ out",
+        "story_type": "injury_update",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-29T04:59:00+00:00",
+        "best_summary": "Chelsea boss Xabi Alonso has confirmed Marco Palestra is facing a spell on the sidelines after picking up an injury in training.",
+        "representative_title": "Chelsea star set for ‘a few weeks’ out",
+        "representative_url": "https://hayters.com/chelsea-star-set-for-a-few-weeks-out",
+        "representative_publisher": "hayters.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Chelsea star set for ‘a few weeks’ out",
+            "summary": "Chelsea boss Xabi Alonso has confirmed Marco Palestra is facing a spell on the sidelines after picking up an injury in training.",
+            "url": "https://hayters.com/chelsea-star-set-for-a-few-weeks-out",
+            "publisher_domain": "hayters.com",
+            "publisher_name_hint": "hayters.com",
+            "source_feed": "Publisher search: hayters.com",
+            "published": "2026-12-29T04:59:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "injury_update",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://hayters.com/chelsea-star-set-for-a-few-weeks-out"
+        ],
+        "publisher_domains": [
+          "hayters.com"
+        ],
+        "source_feeds": [
+          "Publisher search: hayters.com"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "abf445bad034817f11359732": {
+      "event_id": "abf445bad034817f11359732",
+      "title": "Chelsea receive 'difficult' transfer admission from sold €30m star",
+      "first_seen_at": "2026-12-29T14:13:13.928449+00:00",
+      "last_seen_at": "2026-12-29T14:13:13.928449+00:00",
+      "last_published_at": "2026-12-29T05:30:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "footballtransfers.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "abf445bad034817f11359732",
+        "title": "Chelsea receive 'difficult' transfer admission from sold €30m star",
+        "story_type": "transfer_rumour",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-29T05:30:00+00:00",
+        "best_summary": "Trevoh Chalobah has opened up about the “very difficult” decision to leave Chelsea in the summer, saying he once thought he would retire at the club.",
+        "representative_title": "Chelsea receive 'difficult' transfer admission from sold €30m star",
+        "representative_url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/chelsea-receive-difficult-transfer-admission-from-sold-eur30m-star",
+        "representative_publisher": "footballtransfers.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Chelsea receive 'difficult' transfer admission from sold €30m star",
+            "summary": "Trevoh Chalobah has opened up about the “very difficult” decision to leave Chelsea in the summer, saying he once thought he would retire at the club.",
+            "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/chelsea-receive-difficult-transfer-admission-from-sold-eur30m-star",
+            "publisher_domain": "footballtransfers.com",
+            "publisher_name_hint": "footballtransfers.com",
+            "source_feed": "Publisher search: footballtransfers.com",
+            "published": "2026-12-29T05:30:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "transfer_rumour",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/chelsea-receive-difficult-transfer-admission-from-sold-eur30m-star"
+        ],
+        "publisher_domains": [
+          "footballtransfers.com"
+        ],
+        "source_feeds": [
+          "Publisher search: footballtransfers.com"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "462c6c2d580602beff242598": {
+      "event_id": "462c6c2d580602beff242598",
+      "title": "Chelsea injury news: Xabi Alonso reveals another Blues blow ahead of Ipswich Town game",
+      "first_seen_at": "2026-12-29T14:13:13.928449+00:00",
+      "last_seen_at": "2026-12-29T14:13:13.928449+00:00",
+      "last_published_at": "2026-12-29T05:46:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "sportsmole.co.uk"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "462c6c2d580602beff242598",
+        "title": "Chelsea injury news: Xabi Alonso reveals another Blues blow ahead of Ipswich Town game",
+        "story_type": "injury_update",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-29T05:46:00+00:00",
+        "best_summary": "Chelsea manager Xabi Alonso reveals that another of his first-team squad have picked up an injury ahead of Wednesday's Premier League fixture at Ipswich Town.",
+        "representative_title": "Chelsea injury news: Xabi Alonso reveals another Blues blow ahead of Ipswich Town game",
+        "representative_url": "https://www.sportsmole.co.uk/football/chelsea/injury-news/news/alonso-reveals-another-chelsea-injury-blow-ahead-of-ipswich-game_612023.html",
+        "representative_publisher": "sportsmole.co.uk",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Chelsea injury news: Xabi Alonso reveals another Blues blow ahead of Ipswich Town game",
+            "summary": "Chelsea manager Xabi Alonso reveals that another of his first-team squad have picked up an injury ahead of Wednesday's Premier League fixture at Ipswich Town.",
+            "url": "https://www.sportsmole.co.uk/football/chelsea/injury-news/news/alonso-reveals-another-chelsea-injury-blow-ahead-of-ipswich-game_612023.html",
+            "publisher_domain": "sportsmole.co.uk",
+            "publisher_name_hint": "sportsmole.co.uk",
+            "source_feed": "Bing News discovery: Malo Gusto Chelsea",
+            "published": "2026-12-29T05:46:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "injury_update",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.sportsmole.co.uk/football/chelsea/injury-news/news/alonso-reveals-another-chelsea-injury-blow-ahead-of-ipswich-game_612023.html"
+        ],
+        "publisher_domains": [
+          "sportsmole.co.uk"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Malo Gusto Chelsea"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "3626328581c38684ab9b7c35": {
+      "event_id": "3626328581c38684ab9b7c35",
+      "title": "‘I need to talk’ – Wesley Fofana issues grovelling apology to Chelsea and fans after being target of ‘f*** off’ chants",
+      "first_seen_at": "2026-12-29T14:13:13.928449+00:00",
+      "last_seen_at": "2026-12-29T14:13:13.928449+00:00",
+      "last_published_at": "2026-12-29T05:59:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "thesun.ie"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "3626328581c38684ab9b7c35",
+        "title": "‘I need to talk’ – Wesley Fofana issues grovelling apology to Chelsea and fans after being target of ‘f*** off’ chants",
+        "story_type": "transfer_rumour",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-29T05:59:00+00:00",
+        "best_summary": "WESLEY Fofana has issued a grovelling apology to Chelsea and Blues fans. Fofana has been a target for abuse from his own supporters since an interview in which he laughed off missing the decisive ...",
+        "representative_title": "‘I need to talk’ – Wesley Fofana issues grovelling apology to Chelsea and fans after being target of ‘f*** off’ chants",
+        "representative_url": "https://www.thesun.ie/sport/18130450/wesley-fofana-issues-grovelling-apology-to-chelsea",
+        "representative_publisher": "thesun.ie",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "‘I need to talk’ – Wesley Fofana issues grovelling apology to Chelsea and fans after being target of ‘f*** off’ chants",
+            "summary": "WESLEY Fofana has issued a grovelling apology to Chelsea and Blues fans. Fofana has been a target for abuse from his own supporters since an interview in which he laughed off missing the decisive ...",
+            "url": "https://www.thesun.ie/sport/18130450/wesley-fofana-issues-grovelling-apology-to-chelsea",
+            "publisher_domain": "thesun.ie",
+            "publisher_name_hint": "thesun.ie",
+            "source_feed": "Publisher search: thesun.ie",
+            "published": "2026-12-29T05:59:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "transfer_rumour",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.thesun.ie/sport/18130450/wesley-fofana-issues-grovelling-apology-to-chelsea"
+        ],
+        "publisher_domains": [
+          "thesun.ie"
+        ],
+        "source_feeds": [
+          "Publisher search: thesun.ie"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "14eac65e697d170014f84475": {
+      "event_id": "14eac65e697d170014f84475",
+      "title": "Why Marco Palestra missed Chelsea win as Xabi Alonso reveals return timeline",
+      "first_seen_at": "2026-12-29T14:13:13.928449+00:00",
+      "last_seen_at": "2026-12-29T14:13:13.928449+00:00",
+      "last_published_at": "2026-12-29T06:04:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "sports.yahoo.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "14eac65e697d170014f84475",
+        "title": "Why Marco Palestra missed Chelsea win as Xabi Alonso reveals return timeline",
+        "story_type": "match_report",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-29T06:04:00+00:00",
+        "best_summary": "The lineups for Chelsea vs Coventry brought with it one surprise absence as right-back and summer signing Marco Palestra was nowhere to be seen on the team sheet, not even the bench. The Italian made ...",
+        "representative_title": "Why Marco Palestra missed Chelsea win as Xabi Alonso reveals return timeline",
+        "representative_url": "https://sports.yahoo.com/articles/why-marco-palestra-missed-chelsea-140455063.html",
+        "representative_publisher": "sports.yahoo.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Why Marco Palestra missed Chelsea win as Xabi Alonso reveals return timeline",
+            "summary": "The lineups for Chelsea vs Coventry brought with it one surprise absence as right-back and summer signing Marco Palestra was nowhere to be seen on the team sheet, not even the bench. The Italian made ...",
+            "url": "https://sports.yahoo.com/articles/why-marco-palestra-missed-chelsea-140455063.html",
+            "publisher_domain": "sports.yahoo.com",
+            "publisher_name_hint": "sports.yahoo.com",
+            "source_feed": "Bing News discovery: Chelsea injury team news",
+            "published": "2026-12-29T06:04:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_report",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://sports.yahoo.com/articles/why-marco-palestra-missed-chelsea-140455063.html"
+        ],
+        "publisher_domains": [
+          "sports.yahoo.com"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Chelsea injury team news"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "2bb36c41f67c9844ce61106f": {
+      "event_id": "2bb36c41f67c9844ce61106f",
+      "title": "Wesley Fofana breaks silence after Xabi Alonso orders Chelsea star to apologise",
+      "first_seen_at": "2026-12-29T14:13:13.928449+00:00",
+      "last_seen_at": "2026-12-29T14:13:13.928449+00:00",
+      "last_published_at": "2026-12-29T06:07:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "metro.co.uk"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "2bb36c41f67c9844ce61106f",
+        "title": "Wesley Fofana breaks silence after Xabi Alonso orders Chelsea star to apologise",
+        "story_type": "match_reaction",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-29T06:07:00+00:00",
+        "best_summary": "Wesley Fofana was booed by Chelsea fans in their game against Coventry City (Picture: Getty) The former Leicester City defender has struggled to win over the Blues’ faithful since his £72million ...",
+        "representative_title": "Wesley Fofana breaks silence after Xabi Alonso orders Chelsea star to apologise",
+        "representative_url": "https://metro.co.uk/2026/12/29/wesley-fofana-breaks-silence-xabi-alonso-orders-chelsea-star-apologise-29865969",
+        "representative_publisher": "metro.co.uk",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Wesley Fofana breaks silence after Xabi Alonso orders Chelsea star to apologise",
+            "summary": "Wesley Fofana was booed by Chelsea fans in their game against Coventry City (Picture: Getty) The former Leicester City defender has struggled to win over the Blues’ faithful since his £72million ...",
+            "url": "https://metro.co.uk/2026/12/29/wesley-fofana-breaks-silence-xabi-alonso-orders-chelsea-star-apologise-29865969",
+            "publisher_domain": "metro.co.uk",
+            "publisher_name_hint": "metro.co.uk",
+            "source_feed": "Publisher search: metro.co.uk",
+            "published": "2026-12-29T06:07:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_reaction",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://metro.co.uk/2026/12/29/wesley-fofana-breaks-silence-xabi-alonso-orders-chelsea-star-apologise-29865969"
+        ],
+        "publisher_domains": [
+          "metro.co.uk"
+        ],
+        "source_feeds": [
+          "Publisher search: metro.co.uk"
         ],
         "publisher_count": 1,
         "observation_count": 1,
