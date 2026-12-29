@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-29T00:39:37.146006+00:00",
+  "updated_at": "2026-12-29T00:40:15.654661+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -432438,7 +432438,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "fe5e48c67d9579967fc9e379",
         "title": "Chelsea star open to January transfer due to lack of game time under Xabi Alonso",
@@ -432490,7 +432490,12 @@
         "https://www.football.london/chelsea-fc/transfer-news/chelsea-star-open-january-transfer-35111222"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4147310091468609461",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/geovany-quendas-january-loan-prospects.html",
+      "scheduled_for_utc": "2026-12-29T00:42:11Z",
+      "last_blogger_status_updated_at": "2026-12-29T00:40:15.654637+00:00"
     },
     "bf43b0e125c8176decd8527c": {
       "event_id": "bf43b0e125c8176decd8527c",
