@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-29T04:28:07.190903+00:00",
+  "updated_at": "2026-12-29T04:28:59.578038+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -430448,7 +430448,7 @@
       "publisher_domains": [
         "dailymail.com"
       ],
-      "status": "observed_not_processed",
+      "status": "rejected_quality_gate",
       "candidate_snapshot": {
         "event_id": "ca0cd190ac4c70ded2ed6dbe",
         "title": "How Gary Neville and Wayne Rooney strayed from their Man United values on TV, Chelsea fans lack class on talented player and who Oliver Glasner really targeted: IAN LADYMAN on My Football Weekend",
@@ -430490,12 +430490,18 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
-      "last_quality_failures": [],
+      "last_processed_at": "2026-12-29T04:28:59.578038+00:00",
+      "last_editorial_outcome": "rejected_quality_gate",
+      "last_processed_headline": "How Gary Neville and Wayne Rooney strayed from their Man United values on TV, Chelsea fans lack class on talented player and who Oliver Glasner really targeted: IAN LADYMAN on My Football Weekend",
+      "last_editorial_source_domains": [
+        "dailymail.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.dailymail.com/sport/article-16397119/gary-neville-wayne-rooney-manchester-united-values.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+      ],
+      "last_quality_failures": [
+        "title_present_and_reasonable"
+      ],
       "force_evidence_refresh": false
     },
     "aee78c02a880733de1d340c6": {
@@ -437359,7 +437365,7 @@
       "publisher_domains": [
         "sports.yahoo.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "2102093ed8ab34acd421709d",
         "title": "Wesley Fofana reportedly refuses to apologise to Chelsea fans as Blues explore January loan exit after Xabi Alonso demand",
@@ -437401,13 +437407,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-29T04:28:59.578038+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Wesley Fofana reportedly refuses to apologise to Chelsea fans as Blues explore January loan exit after Xabi Alonso demand",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same headline",
+        "matched": "Wesley Fofana reportedly refuses to apologise to Chelsea fans as Blues explore January loan exit after Xabi Alonso demand"
+      }
     },
     "c32db031e104e346a7bf105e": {
       "event_id": "c32db031e104e346a7bf105e",
