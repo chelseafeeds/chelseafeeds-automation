@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-29T11:05:38.414616+00:00",
+  "updated_at": "2026-12-29T11:06:16.883079+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -441006,7 +441006,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "0236baba57e6ca2447aa473b",
         "title": "Chelsea have got Wesley Fofana decision all wrong after journalist's update",
@@ -441058,7 +441058,12 @@
         "https://www.footballinsider247.com/chelsea/transfers/chelsea-have-got-wesley-fofana-decision-all-wrong-after-journalists-update"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1067821957955458766",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-fofana-stalemate-fans-club-and.html",
+      "scheduled_for_utc": "2026-12-29T11:08:09Z",
+      "last_blogger_status_updated_at": "2026-12-29T11:06:16.883056+00:00"
     },
     "22c2bb196ea8f8866175bf9a": {
       "event_id": "22c2bb196ea8f8866175bf9a",
