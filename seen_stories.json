@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-29T20:03:30.972072+00:00",
+  "updated_at": "2026-12-29T20:04:07.543516+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -444931,7 +444931,7 @@
       "publisher_domains": [
         "bbc.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "6e8cdcf9ee66972bf051fc0b",
         "title": "'Mistake to stay quiet' - Fofana apologises to Chelsea fans",
@@ -444989,13 +444989,21 @@
         "observation_count": 2,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-29T20:04:07.543516+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "'Mistake to stay quiet' - Fofana apologises to Chelsea fans",
+      "last_editorial_source_domains": [
+        "bbc.co.uk"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o?at_medium=RSS&at_campaign=rss"
+      ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "near-identical headline",
+        "matched": "Fofana’s Apology: A Chance to Reset the Blues’ Defensive Troubles"
+      }
     },
     "9c28fe0be786a002853feb27": {
       "event_id": "9c28fe0be786a002853feb27",
