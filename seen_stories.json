@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-29T22:39:50.755141+00:00",
+  "updated_at": "2026-12-29T22:40:25.324798+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -451276,7 +451276,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "678b30cc643ecd26429f0d65",
         "title": "Chelsea team news leak forces club to act as squad hit with immediate ban",
@@ -451328,7 +451328,12 @@
         "https://www.football.london/chelsea-fc/news/chelsea-team-news-leak-forces-35116433"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6687447573424537930",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-clamp-down-on-internal-leaks.html",
+      "scheduled_for_utc": "2026-12-29T22:42:19Z",
+      "last_blogger_status_updated_at": "2026-12-29T22:40:25.324777+00:00"
     },
     "9fed107dd4dbcdf4839d660b": {
       "event_id": "9fed107dd4dbcdf4839d660b",
