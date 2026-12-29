@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-29T06:59:06.627382+00:00",
+  "updated_at": "2026-12-29T06:59:56.099513+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -439108,7 +439108,7 @@
       "publisher_domains": [
         "chelseafclatestnews.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "7b965f9cfadfe1e43e6d8003",
         "title": "Chelsea want to sign Como star Jacobo Ramon this January transfer window",
@@ -439160,7 +439160,12 @@
         "https://chelseafclatestnews.com/chelsea-want-to-sign-como-star-jacobo-ramon-this-january-transfer-window-204340"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6927676872082665568",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-identify-como-centreback-jacobo.html",
+      "scheduled_for_utc": "2026-12-29T07:01:50Z",
+      "last_blogger_status_updated_at": "2026-12-29T06:59:56.099487+00:00"
     }
   }
 }
