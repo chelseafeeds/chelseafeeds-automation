@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-29T19:39:56.569590+00:00",
+  "updated_at": "2026-12-29T19:40:26.734801+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -444862,7 +444862,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "991a8c768d9d1da502b5e5d1",
         "title": "Chelsea: Wesley Fofana issues apology over interview controversy: ‘I never tried to disrespect the club’",
@@ -444914,7 +444914,12 @@
         "https://www.standard.co.uk/sport/football/wesley-fofana-apology-chelsea-fc-fans-b1310524.html"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1880385154176341928",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/fofanas-apology-chance-to-reset-blues.html",
+      "scheduled_for_utc": "2026-12-29T19:42:22Z",
+      "last_blogger_status_updated_at": "2026-12-29T19:40:26.734783+00:00"
     },
     "6e8cdcf9ee66972bf051fc0b": {
       "event_id": "6e8cdcf9ee66972bf051fc0b",
