@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-29T21:44:04.452641+00:00",
+  "updated_at": "2026-12-29T21:44:40.813647+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -450017,7 +450017,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "dfc6541f4449601b1b0dd1a0",
         "title": "Reece James sends message to booing Chelsea fans after Wesley Fofana apology",
@@ -450069,7 +450069,12 @@
         "https://www.football.london/chelsea-fc/news/reece-james-wesley-fofana-apology-35116340"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8061329632675791221",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/reece-james-calls-for-unity-after.html",
+      "scheduled_for_utc": "2026-12-29T21:46:33Z",
+      "last_blogger_status_updated_at": "2026-12-29T21:44:40.813624+00:00"
     },
     "f7bcd9706db8dc0765b05aaf": {
       "event_id": "f7bcd9706db8dc0765b05aaf",
