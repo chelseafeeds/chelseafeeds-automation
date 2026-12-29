@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-29T23:54:46.118339+00:00",
+  "updated_at": "2026-12-29T23:55:29.357130+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -453456,7 +453456,7 @@
       "publisher_domains": [
         "skysports.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "579083a6edf206788fb3b99f",
         "title": "Wesley Fofana: Chelsea defender apologises to fans and the club and admits his 'message was wrong' in YouTube interview",
@@ -453508,7 +453508,12 @@
         "https://www.skysports.com/football/news/13628325/wesley-fofana-"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3877272325715624219",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/fofanas-apology-crucial-step-for.html",
+      "scheduled_for_utc": "2026-12-29T23:57:22Z",
+      "last_blogger_status_updated_at": "2026-12-29T23:55:29.357112+00:00"
     }
   }
 }
