@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-29T09:28:54.593280+00:00",
+  "updated_at": "2026-12-29T09:29:26.471917+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -439894,7 +439894,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "bcd4306bbd4cea8b0458a1cc",
         "title": "FPL 2026/27: Chelsea Gameweek 18 | News | Official Site - Chelsea Football Club",
@@ -439947,7 +439947,12 @@
         "https://www.chelseafc.com/en/news/article/fpl-2026-27-chelsea-gameweek-18"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1172651407530977206",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/fpl-gameweek-18-which-chelsea-players.html",
+      "scheduled_for_utc": "2026-12-29T09:31:21Z",
+      "last_blogger_status_updated_at": "2026-12-29T09:29:26.471894+00:00"
     },
     "a88f34a1aba634e1281a4086": {
       "event_id": "a88f34a1aba634e1281a4086",
