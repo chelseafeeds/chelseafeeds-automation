@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-29T12:08:11.490111+00:00",
+  "updated_at": "2026-12-29T12:09:01.562940+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -441867,7 +441867,7 @@
         "thesun.co.uk",
         "thesun.ie"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "43a6a95b7a5df32b97415829",
         "title": "Hat-trick hero Joao Pedro becomes top transfer target but is Chelsea star injured again?",
@@ -441909,13 +441909,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-29T12:09:01.562940+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Hat-trick hero Joao Pedro becomes top transfer target but is Chelsea star injured again?",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same injury story about Pedro",
+        "matched": "João Pedro’s Hat‑Trick and Sudden Knee Blow Throw Chelsea’s January Plans into Uncertainty"
+      }
     },
     "6ba926918e1e49f9c15f347a": {
       "event_id": "6ba926918e1e49f9c15f347a",
@@ -442107,7 +442111,7 @@
       "publisher_domains": [
         "eplindex.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "562438cfc82a883f4e509741",
         "title": "Liverpool and Chelsea interested in move for Real Madrid star",
@@ -442149,11 +442153,15 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-29T12:09:01.562940+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Liverpool and Chelsea interested in move for Real Madrid star",
+      "last_editorial_source_domains": [
+        "eplindex.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://eplindex.com/154486/liverpool-and-chelsea-interested-in-move-for-real-madrid-star.html"
+      ],
       "last_quality_failures": [],
       "force_evidence_refresh": false
     }
