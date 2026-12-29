@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-29T23:53:54.902581+00:00",
+  "updated_at": "2026-12-29T23:54:46.118339+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -453374,7 +453374,7 @@
         "goal.com",
         "standard.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "af369458aa440cf1e0abdab3",
         "title": "Sone Aluko to lead bottom-club Ipswich Town against Chelsea and Arsenal as Tractor Boys struggle to replace sacked Gary O'Neil",
@@ -453434,13 +453434,17 @@
         "observation_count": 2,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-29T23:54:46.118339+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Transfer news LIVE: Arsenal set for Nusa breakthrough; Haaland clause; Man Utd deal; Chelsea, Liverpool latest",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "near-identical headline",
+        "matched": "Transfer news LIVE: Arsenal target Yildiz, Nusa boost; Man Utd striker deal; Chelsea, Liverpool latest"
+      }
     },
     "579083a6edf206788fb3b99f": {
       "event_id": "579083a6edf206788fb3b99f",
@@ -453452,7 +453456,7 @@
       "publisher_domains": [
         "skysports.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "579083a6edf206788fb3b99f",
         "title": "Wesley Fofana: Chelsea defender apologises to fans and the club and admits his 'message was wrong' in YouTube interview",
@@ -453494,11 +453498,15 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-29T23:54:46.118339+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Wesley Fofana: Chelsea defender apologises to fans and the club and admits his 'message was wrong' in YouTube interview",
+      "last_editorial_source_domains": [
+        "skysports.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.skysports.com/football/news/13628325/wesley-fofana-"
+      ],
       "last_quality_failures": [],
       "force_evidence_refresh": false
     }
