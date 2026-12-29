@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-29T12:58:37.780748+00:00",
+  "updated_at": "2026-12-29T12:59:15.825582+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -442525,7 +442525,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "89d93ad788c49fb20986209c",
         "title": "Ipswich vs Chelsea: Key statistics and facts | News | Official Site - Chelsea Football Club",
@@ -442578,7 +442578,12 @@
         "https://www.chelseafc.com/en/news/article/ipswich-vs-chelsea-key-statistics-and-facts"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2650012532230012402",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-prepare-for-ipswich-showdown.html",
+      "scheduled_for_utc": "2026-12-29T13:01:10Z",
+      "last_blogger_status_updated_at": "2026-12-29T12:59:15.825562+00:00"
     },
     "0399ea7aa068f8c8c5093fe5": {
       "event_id": "0399ea7aa068f8c8c5093fe5",
