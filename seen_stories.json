@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-29T09:28:07.567360+00:00",
+  "updated_at": "2026-12-29T09:28:54.593280+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -403025,7 +403025,7 @@
         "msn.com",
         "standard.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "ff576cb6acdf6f6f12353d53",
         "title": "Manchester United vs Nottingham Forest: Marcus Rashford STARTS despite loan exit talk - after Joao Pedro hat-trick got Xabi Alonso's Chelsea back on track",
@@ -403082,13 +403082,17 @@
         "observation_count": 2,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-29T09:28:54.593280+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Transfer news LIVE: Arsenal set for Nusa breakthrough; Haaland clause; Man Utd deal; Chelsea, Liverpool latest",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "near-identical headline",
+        "matched": "Transfer news LIVE: Arsenal target Yildiz, Nusa boost; Man Utd striker deal; Chelsea, Liverpool latest"
+      }
     },
     "07963eac98e77c963b459108": {
       "event_id": "07963eac98e77c963b459108",
@@ -439706,7 +439710,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "bca7cc4132bfcc2e726a9e93",
         "title": "Transfer news LIVE: Arsenal set for Nusa breakthrough; Haaland clause; Man Utd deal; Chelsea, Liverpool latest",
@@ -439748,13 +439752,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-29T09:28:54.593280+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Transfer news LIVE: Arsenal set for Nusa breakthrough; Haaland clause; Man Utd deal; Chelsea, Liverpool latest",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "near-identical headline",
+        "matched": "Transfer news LIVE: Arsenal target Yildiz, Nusa boost; Man Utd striker deal; Chelsea, Liverpool latest"
+      }
     },
     "1b0824d4235d5dc855f1c8ac": {
       "event_id": "1b0824d4235d5dc855f1c8ac",
@@ -439886,7 +439894,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "bcd4306bbd4cea8b0458a1cc",
         "title": "FPL 2026/27: Chelsea Gameweek 18 | News | Official Site - Chelsea Football Club",
@@ -439929,32 +439937,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-29T09:28:54.593280+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "FPL 2026/27: Chelsea Gameweek 18 | News | Official Site - Chelsea Football Club",
+      "last_editorial_source_domains": [
+        "chelseafc.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.chelseafc.com/en/news/article/fpl-2026-27-chelsea-gameweek-18"
+      ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false,
-      "unfinished_draft": {
-        "title": "FPL Gameweek 18: Which Chelsea Players Deliver Value, Must‑Have Returns and Captaincy Options",
-        "search_description": "Chelsea’s FPL Gameweek 18 guide outlines value picks, must‑have assets and captaincy advice ahead of the Ipswich Town clash, based on the latest club‑partnered analysis.",
-        "focus_keyword": "Chelsea FPL Gameweek 18",
-        "labels": [
-          "FPL",
-          "Chelsea",
-          "Fantasy Football",
-          "Gameweek 18",
-          "Player Picks"
-        ],
-        "article_html": "<h2>Value‑for‑Money Picks: Who Gives the Most Points per Pound</h2>\n<p>In the latest partnership piece between Chelsea and Fantasy Football Scout, Malo Gusto emerges as the standout budget option. Priced at £4.7m, the French right‑back earned a double‑digit 10‑point haul against Coventry, a return that pushes his ownership differential to a modest 0.7%. Gusto not only contributed an assist and two bonus points, he also benefited from four clean‑sheet points before being subbed off, underscoring his capacity to deliver across multiple scoring categories.</p>\n<p>Gusto’s statistical footprint in that match is notable: he generated three chances, the highest of any Chelsea player, and logged ten successful final‑third passes. His expected assists (xA) of 0.23 placed him second among his teammates, suggesting a growing creative role that fantasy managers can exploit without sacrificing budget.</p>\n<p>For managers hunting the optimal points‑per‑million ratio, Gusto’s blend of defensive solidity and offensive contribution makes him a compelling differential, especially as the season approaches its midpoint and squad depth becomes a premium.</p>\n\n<h2>Must‑Have Assets: Players Who Delivered Across the Board</h2>\n<p>The report highlights João Pedro’s resurgence as a cornerstone of Chelsea’s fantasy returns. After a prolonged absence since Gameweek 7, the £7.7m Brazilian returned to start and netted a hat‑trick in the 3‑1 win over Coventry, earning the maximum three bonus points and a 17‑point haul. His average of over nine points per start now tops the forward chart, confirming his status as a high‑impact pick.</p>\n<p>Pedro’s performance dovetailed with strong showings from fellow attackers Cole Palmer (£9.5m) and Morgan Rogers (£8.1m). Both added assists, and the trio’s combined chemistry is evident: in the seven matches they have started together, they have produced a goal or assist in five. Palmer has added two assists and a goal in the last four gameweeks, while Rogers amassed 17 points across his last three starts, keeping him the top‑scoring Chelsea fantasy player on 81 points.</p>\n<p>These three players form the core of any Chelsea‑focused fantasy squad, delivering not only goals but also assist potential and bonus point upside. Their consistent involvement in decisive moments makes them indispensable for managers aiming to climb the mini‑league tables.</p>\n\n<h2>Captaincy Considerations: Safe Choices and Tactical Angles</h2>\n<p>While the article focuses on Chelsea, it also references the broader FPL landscape, naming Erling Haaland (£15.9m) as the “safe” captain pick for Gameweek 18. The Norwegian forward has delivered six consecutive weeks of double‑digit points, combining goals, assists and bonus points, and currently leads expected goal involvement (xGI). His form makes him a reliable option for managers seeking stability.</p>\n<p>For those willing to diverge from the mainstream, the piece suggests Bruno Fernandes (£11.7m) as a differential for Manchester United’s clash with Sunderland. Fernandes has recorded the highest shot and chance creation numbers among his peers in the last six weeks, translating to two double‑digit fantasy hauls and consistent home performances.</p>\n<p>Although these suggestions extend beyond Chelsea, the underlying principle is clear: prioritize players with sustained involvement in goal‑scoring actions and bonus‑point potential. Chelsea managers can mirror this logic by elevating João Pedro or Morgan Rogers to the captaincy if they anticipate a repeat of the Coventry performance.</p>\n\n<h2>Upcoming Fixture: Ipswich Town’s Defensive Profile</h2>\n<p>The deadline for Gameweek 18 selections is 6 pm GMT on Tuesday 29 December, ahead of Chelsea’s trip to Ipswich Town. Ipswich sit among the bottom five teams for goals scored this season, suggesting a fertile ground for attacking returns from the Blues.</p>\n<p>Given Ipswich’s limited goal output, managers can anticipate that Chelsea’s forwards, especially those with proven scoring form like Pedro, will find space and opportunities. The defensive frailties of the opposition also increase the likelihood of clean‑sheet points for defenders who see extended minutes, such as Gusto, who already demonstrated defensive resilience against Coventry.</p>\n<p>Strategically, pairing a high‑scoring forward with a budget defender who can secure clean‑sheet points offers a balanced approach to maximising points while preserving squad flexibility for later gameweeks.</p>\n\n<h2>Statistical Trends: Who’s Trending and Why It Matters</h2>\n<p>The source material provides concrete metrics that illuminate player form. Pedro’s nine‑point‑per‑start average now tops all forwards, while Gusto’s three created chances and second‑highest xA among teammates highlight his evolving attacking contribution from right‑back. Rogers’ 81 fantasy points keep him ahead of his Chelsea peers, reinforcing his value as a consistent point‑generator.</p>\n<p>These trends underscore a shift in the Chelsea squad’s fantasy dynamics: midfield and defensive players are increasingly contributing to scoring metrics, blurring traditional positional value lines. Managers who adapt to this nuance—by selecting defenders with assist potential and midfielders who can deliver both goals and clean‑sheet points—stand to gain a competitive edge.</p>\n<p>Furthermore, the emphasis on “must‑have” assets reflects a broader FPL strategy of locking in high‑impact players early in the week, especially when they have demonstrated recent form. The data suggests that committing to Pedro, Palmer, Rogers and Gusto before the deadline can secure a solid point base against a defensively vulnerable Ipswich side.</p>\n\n<h2>Practical Takeaways for Fantasy Managers</h2>\n<p>Summarising the club‑partnered advice, the immediate action points for managers are clear: secure João Pedro as a captain or premium forward, retain Morgan Rogers for his consistent point returns, and keep Cole Palmer in the squad for his assist and goal contributions. On the defensive end, Malo Gusto offers a low‑cost avenue to clean‑sheet and assist points, making him a prime differential.</p>\n<p>Beyond individual selections, the upcoming Ipswich fixture presents an opportunity to exploit a weak defensive opponent. Managers should consider fielding a lineup that maximises attacking returns while still protecting the budget, ensuring that any potential rotation or injury risk does not jeopardise the core fantasy assets.</p>\n<p>Finally, while the article mentions external captaincy options like Haaland and Fernandes, Chelsea‑focused managers can safely prioritize their in‑form Blues players, especially given the favorable matchup. By aligning player form, fixture difficulty and budget efficiency, fantasy squads can aim to outscore rivals in Gameweek 18 and sustain momentum into the busy December period.</p>",
-        "excerpt": "Chelsea’s FPL Gameweek 18 guide outlines value picks, must‑have assets and captaincy advice ahead of the Ipswich Town clash, based on the latest club‑partnered analysis.",
-        "image_prompt": "Create an editorial illustration for a fantasy football guide featuring Chelsea’s blue, navy and gold colors, showing a stylised Chelsea crest, a fantasy points chart, and silhouettes of João Pedro, Cole Palmer, Morgan Rogers and Malo Gusto with football icons.",
-        "image_alt_text": "Illustrated Chelsea FPL Gameweek 18 guide highlighting key players and fantasy points.",
-        "editorial_notes": "All content derived from the supplied Chelsea FC article; no unverified facts added.",
-        "unsupported_or_unverified_points": [],
-        "ai_provider_used": "groq"
-      }
+      "force_evidence_refresh": false
     },
     "a88f34a1aba634e1281a4086": {
       "event_id": "a88f34a1aba634e1281a4086",
@@ -440146,7 +440139,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "30a84789abdcf8094ef6e5f7",
         "title": "Transfer news LIVE: Arsenal set for Nusa breakthrough; Haaland clause; Man Utd deal; Chelsea, Liverpool latest",
@@ -440188,13 +440181,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-29T09:28:54.593280+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Transfer news LIVE: Arsenal set for Nusa breakthrough; Haaland clause; Man Utd deal; Chelsea, Liverpool latest",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "near-identical headline",
+        "matched": "Transfer news LIVE: Arsenal target Yildiz, Nusa boost; Man Utd striker deal; Chelsea, Liverpool latest"
+      }
     },
     "3548b1c5ff3f8439e4eb63e1": {
       "event_id": "3548b1c5ff3f8439e4eb63e1",
@@ -440207,7 +440204,7 @@
         "getfootballnewsfrance.com",
         "thesun.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "3548b1c5ff3f8439e4eb63e1",
         "title": "Chelsea outcast ‘unhappy’ and considering transfer having played just 135 mins after £40m move nearly two years ago",
@@ -440267,13 +440264,17 @@
         "observation_count": 2,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-29T09:28:54.593280+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Chelsea outcast ‘unhappy’ and considering transfer having played just 135 mins after £40m move nearly two years ago",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same source article",
+        "matched": "Exclusive claims Chelsea ready to loan out attacker just 6 months after signing him"
+      }
     },
     "4e6d751e5b734cb6a97f21ef": {
       "event_id": "4e6d751e5b734cb6a97f21ef",
