@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-29T19:10:59.785586+00:00",
+  "updated_at": "2026-12-29T19:11:40.638149+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -443729,7 +443729,7 @@
       "publisher_domains": [
         "mirror.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "7a2ce6358d94026879771366",
         "title": "Wesley Fofana issues apology to Chelsea fans after Liverpool remark and Xabi Alonso demand",
@@ -443781,7 +443781,12 @@
         "https://www.mirror.co.uk/sport/football/news/chelsea-wesley-fofana-apology-alonso-38020531"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7973630843571228425",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/wesley-fofanas-apology-chance-to-reset.html",
+      "scheduled_for_utc": "2026-12-29T19:13:35Z",
+      "last_blogger_status_updated_at": "2026-12-29T19:11:40.638127+00:00"
     },
     "47da7b100d27a998afea8130": {
       "event_id": "47da7b100d27a998afea8130",
