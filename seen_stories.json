@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-29T23:29:26.291596+00:00",
+  "updated_at": "2026-12-29T23:29:57.254459+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -447985,7 +447985,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "6c6664c1378ea675f503de8e",
         "title": "Xabi Alonso responds as Chelsea fans criticise Morgan Rogers: ‘No doubt about it’",
@@ -448037,7 +448037,12 @@
         "https://www.standard.co.uk/sport/football/alonso-rogers-chelsea-fc-b1310541.html"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1177341194435179959",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-defends-record-signing-morgan.html",
+      "scheduled_for_utc": "2026-12-29T23:31:52Z",
+      "last_blogger_status_updated_at": "2026-12-29T23:29:57.254433+00:00"
     },
     "08e3b80b24edca053e0fd445": {
       "event_id": "08e3b80b24edca053e0fd445",
