@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-29T16:19:54.230271+00:00",
+  "updated_at": "2026-12-29T16:20:32.516672+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -447789,7 +447789,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "60e1892f18e550369c0499a4",
         "title": "Vote for Chelsea Women's best goal of 2026! | News | Official Site - Chelsea Football Club",
@@ -447842,7 +447842,12 @@
         "https://www.chelseafc.com/en/news/article/vote-for-chelsea-womens-best-goal-of-2026"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1436850352208350438",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-womens-fans-choose-seasons-most.html",
+      "scheduled_for_utc": "2026-12-29T16:22:24Z",
+      "last_blogger_status_updated_at": "2026-12-29T16:20:32.516647+00:00"
     }
   }
 }
