@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-29T18:24:38.202039+00:00",
+  "updated_at": "2026-12-29T18:25:28.642305+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -440676,7 +440676,7 @@
         "bbc.co.uk",
         "weaintgotnohistory.sbnation.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "e85e4245162e536ac1eb497d",
         "title": "Chelsea news: Phil McNulty's Premier League half-term report",
@@ -440748,7 +440748,12 @@
         "https://www.bbc.co.uk/sport/football/articles/cw7vvd4lv34po"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6985144426560366838",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-news-phil-mcnultys-premier.html",
+      "scheduled_for_utc": "2026-12-29T18:27:22Z",
+      "last_blogger_status_updated_at": "2026-12-29T18:25:28.642283+00:00"
     },
     "812cf1c19495474b4a3f3d66": {
       "event_id": "812cf1c19495474b4a3f3d66",
