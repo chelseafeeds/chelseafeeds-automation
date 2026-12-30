@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-30T08:18:23.612897+00:00",
+  "updated_at": "2026-12-30T08:18:57.474707+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -456367,7 +456367,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "b6e126f0feeefc2c5dabd202",
         "title": "'Morgan gives everything!' - Xabi Alonso fires back at critics as Chelsea chase 2027 breakthrough",
@@ -456419,7 +456419,12 @@
         "https://www.goal.com/en/news/chelsea-xabi-alonso-defends-morgan-rogers-2027-goals-ipswich-town/bltb48f75ebf5c7dc25"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3883936906536881958",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-backs-morgan-rogers-as-chelsea.html",
+      "scheduled_for_utc": "2026-12-30T08:20:50Z",
+      "last_blogger_status_updated_at": "2026-12-30T08:18:57.474682+00:00"
     },
     "528b873af8a7ee32fd125a21": {
       "event_id": "528b873af8a7ee32fd125a21",
