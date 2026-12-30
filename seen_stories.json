@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-30T06:28:14.759743+00:00",
+  "updated_at": "2026-12-30T06:28:59.812306+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -444261,7 +444261,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "d56dc981c65697c57969f22a",
         "title": "‘I need to talk’ – Wesley Fofana issues grovelling apology to Chelsea and fans after being target of ‘f*** off’ chants",
@@ -444303,13 +444303,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-30T06:28:59.812306+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "‘I need to talk’ – Wesley Fofana issues grovelling apology to Chelsea and fans after being target of ‘f*** off’ chants",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same transfer story about Fofana",
+        "matched": "Chelsea Signal Willingness to Part with Wesley Fofana Amid Summer Transfer Market Shifts"
+      }
     },
     "734e4d2e597c69c15237b56e": {
       "event_id": "734e4d2e597c69c15237b56e",
@@ -452406,7 +452410,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "899ebcee65ae87f937907965",
         "title": "Ex-Chelsea flop explains why dream transfer failed as new target set",
@@ -452448,11 +452452,15 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-30T06:28:59.812306+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Ex-Chelsea flop explains why dream transfer failed as new target set",
+      "last_editorial_source_domains": [
+        "standard.co.uk"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.standard.co.uk/sport/football/chelsea-fc-transfer-latest-moreira-b1310552.html"
+      ],
       "last_quality_failures": [],
       "force_evidence_refresh": false
     },
@@ -453258,7 +453266,7 @@
       "publisher_domains": [
         "yardbarker.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "06739bc423262ece6b729258",
         "title": "Chelsea enter the race to sign £183,000-a-week PSG star as Alex Scott alternative",
@@ -453300,13 +453308,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-30T06:28:59.812306+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Chelsea enter the race to sign £183,000-a-week PSG star as Alex Scott alternative",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same transfer story about Scott",
+        "matched": "Chelsea’s Transfer Radar: Alvaro Carreras, Alex Scott and Jarell Quansah in the Mix"
+      }
     },
     "2622184c557afd1caa3d6976": {
       "event_id": "2622184c557afd1caa3d6976",
