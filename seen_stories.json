@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-30T15:47:46.288236+00:00",
+  "updated_at": "2026-12-30T15:48:28.728344+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -461759,7 +461759,7 @@
       "publisher_domains": [
         "chelseanews.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "0b3402930e59fba81ee63169",
         "title": "Chelsea Have ‘Submitted More Than One Offer’ For ‘Talented Winger’ Who Is Also Wanted By Arsenal",
@@ -461811,7 +461811,12 @@
         "https://chelseanews.com/blog/chelsea-transfer-news-mo-missanga"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1233100008386175815",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-push-multiple-bids-for-oxford.html",
+      "scheduled_for_utc": "2026-12-30T15:50:22Z",
+      "last_blogger_status_updated_at": "2026-12-30T15:48:28.728326+00:00"
     },
     "a61f2f2f22cf9b0a24fe3d80": {
       "event_id": "a61f2f2f22cf9b0a24fe3d80",
