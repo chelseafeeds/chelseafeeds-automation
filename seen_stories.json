@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-30T22:53:13.700662+00:00",
+  "updated_at": "2026-12-30T22:53:43.379678+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -469883,7 +469883,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "7b51d15d78534abbac7fc028",
         "title": "Match report: Ipswich Town 0-4 Chelsea | News | Official Site - Chelsea Football Club",
@@ -469936,7 +469936,12 @@
         "https://www.chelseafc.com/en/news/article/match-report-ipswich-town-0-4-chelsea"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5418094091094794566",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-four-goal-masterclass-at.html",
+      "scheduled_for_utc": "2026-12-30T22:55:38Z",
+      "last_blogger_status_updated_at": "2026-12-30T22:53:43.379653+00:00"
     },
     "45d96e1f317516704d51b5ce": {
       "event_id": "45d96e1f317516704d51b5ce",
