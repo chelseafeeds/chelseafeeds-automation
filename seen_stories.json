@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-30T05:04:36.278940+00:00",
+  "updated_at": "2026-12-30T05:05:08.017432+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -449156,7 +449156,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "1c82b3d35422eccc3abb487d",
         "title": "Chelsea defender apologises to fans: 'I was wrong to stay silent'",
@@ -449208,7 +449208,12 @@
         "https://www.goal.com/en/news/chelsea-defender-apologises-to-fans-i-was-wrong-to-stay-silent/blt32480f651e5a1b9b"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1523171349500052077",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/wesley-fofanas-public-apology-marks.html",
+      "scheduled_for_utc": "2026-12-30T05:07:03Z",
+      "last_blogger_status_updated_at": "2026-12-30T05:05:08.017409+00:00"
     },
     "d8f81aa4a1388d67be6a1244": {
       "event_id": "d8f81aa4a1388d67be6a1244",
