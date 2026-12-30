@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-30T10:49:26.336665+00:00",
+  "updated_at": "2026-12-30T10:49:57.520743+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -456806,7 +456806,7 @@
       "publisher_domains": [
         "bbc.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "ad80c71c3d9f6508d8de9dc4",
         "title": "The 'next Van Dijk' thriving after Barca and Chelsea setbacks",
@@ -456858,7 +456858,12 @@
         "https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno?at_medium=RSS&at_campaign=rss"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5367868967269492318",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/xavier-mbuyambas-resurgence-from.html",
+      "scheduled_for_utc": "2026-12-30T10:51:52Z",
+      "last_blogger_status_updated_at": "2026-12-30T10:49:57.520721+00:00"
     },
     "3a46a3813c685f3dd72de709": {
       "event_id": "3a46a3813c685f3dd72de709",
