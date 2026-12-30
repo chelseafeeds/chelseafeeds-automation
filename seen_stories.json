@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-30T12:29:38.206293+00:00",
+  "updated_at": "2026-12-30T12:30:14.118751+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -457194,7 +457194,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "dbba1f23e28ee33f9dd63d60",
         "title": "Ipswich vs Chelsea: Bet £10+ on football and get up to £30 in free bets | talkSPORT BET",
@@ -457246,7 +457246,12 @@
         "https://www.thesun.co.uk/sport/41542321/ipswich-chelsea-free-bets-talksport"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2522147239832772135",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-face-ipswich-at-portman-road.html",
+      "scheduled_for_utc": "2026-12-30T12:32:08Z",
+      "last_blogger_status_updated_at": "2026-12-30T12:30:14.118730+00:00"
     },
     "1477f8f4248a91b2de179aa5": {
       "event_id": "1477f8f4248a91b2de179aa5",
