@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-30T15:47:04.474592+00:00",
+  "updated_at": "2026-12-30T15:47:46.288236+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -438597,7 +438597,7 @@
         "sports.yahoo.com",
         "sportskeeda.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "43deb01cd09a9c901d42488f",
         "title": "Joao Pedro, Reece James, Marco Palestra - Chelsea injury news and return dates ahead of Ipswich",
@@ -438639,13 +438639,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-30T15:47:46.288236+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Joao Pedro, Reece James, Marco Palestra - Chelsea injury news and return dates ahead of Ipswich",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same injury story about Palestra",
+        "matched": "Alonso confirms Marco Palestra injury and outlines defensive return schedule"
+      }
     },
     "7d3fb617cf5d71515e65743a": {
       "event_id": "7d3fb617cf5d71515e65743a",
@@ -439431,7 +439435,7 @@
         "sports.yahoo.com",
         "thesun.ie"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "3a7e83967c4bbe077d7eee70",
         "title": "Joao Pedro a doubt for Ipswich game as Chelsea star forced to undergo scan on injury shortly after comeback hat-trick",
@@ -439527,13 +439531,17 @@
         "observation_count": 4,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-30T15:47:46.288236+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Joao Pedro, Reece James, Marco Palestra - Chelsea injury news and return dates ahead of Ipswich",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same injury story about Palestra",
+        "matched": "Alonso confirms Marco Palestra injury and outlines defensive return schedule"
+      }
     },
     "33f65c191531263885e1cf73": {
       "event_id": "33f65c191531263885e1cf73",
@@ -461751,7 +461759,7 @@
       "publisher_domains": [
         "chelseanews.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "0b3402930e59fba81ee63169",
         "title": "Chelsea Have ‘Submitted More Than One Offer’ For ‘Talented Winger’ Who Is Also Wanted By Arsenal",
@@ -461793,31 +461801,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-30T15:47:46.288236+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Chelsea Have ‘Submitted More Than One Offer’ For ‘Talented Winger’ Who Is Also Wanted By Arsenal",
+      "last_editorial_source_domains": [
+        "chelseanews.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://chelseanews.com/blog/chelsea-transfer-news-mo-missanga"
+      ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false,
-      "unfinished_draft": {
-        "title": "Chelsea Push Multiple Bids for Oxford United Winger Mo Missanga amid Arsenal Interest",
-        "search_description": "Chelsea have reportedly submitted more than one offer for 18‑year‑old Oxford United winger Mo Missanga, aiming to outpace Arsenal and secure the talent before January.",
-        "focus_keyword": "Chelsea Mo Missanga transfer",
-        "labels": [
-          "Transfer Rumour",
-          "Chelsea",
-          "Oxford United",
-          "Arsenal"
-        ],
-        "article_html": "<h2>Multiple Offers on the Table</h2>\n<p>According to a report from <em>chelseanews.com</em>, the Blues have put forward more than one proposal for Oxford United’s 18‑year‑old forward Mo Missanga. The Standard, cited by the outlet, says Chelsea’s bids have already reached the £1 million mark, though Oxford have yet to accept any. The club’s willingness to submit several offers suggests a desire to lock the teenager in before the January window, when competing Premier League sides are expected to intensify their pursuit.</p>\n<p>Missanga’s contract situation adds urgency. The report notes that the League One side does not hold him on a long‑term deal, meaning a relatively modest fee could secure a player with first‑team exposure already under his belt. For Chelsea, a club rebuilding under Xabi Alonso, the financial outlay aligns with a strategy of acquiring high‑potential talent at modest cost.</p>\n<p>While the exact figures remain unconfirmed, the fact that Chelsea have already made multiple attempts indicates a clear hierarchy of targets for the January market, with Missanga positioned ahead of other potential signings.</p>\n<h2>Player Profile and Development Path</h2>\n<p>Mo Missanga emerged from Oxford’s youth system, initially deployed as a holding midfielder before his dribbling and pace prompted a conversion to left wing. The report highlights his regular scoring record at Under‑18 level and a senior debut on the opening day of the current season, where he featured for fifteen minutes against MK Dons.</p>\n<p>He netted his first senior goal against Leicester City, contributing both a goal and an assist in a 4‑0 victory. Subsequent strikes against Reading, Luton Town and Blackpool have reinforced his reputation as a goal‑scoring winger capable of influencing matches in League One.</p>\n<p>Missanga is eligible for both England and Tanzania through family heritage, a detail that could raise his profile internationally if his development continues at a rapid pace. His ability to operate on the flank, combined with a proven knack for beating defenders, makes him an attractive prospect for a Chelsea side seeking depth on the wings.</p>\n<h2>Competition from Arsenal and Leeds United</h2>\n<p>The Standard report flags Arsenal and Leeds United as other Premier League clubs tracking Missanga. Their interest underscores the player’s rising stock and the perception that he could be a valuable asset for clubs looking to blend youthful flair with future resale value.</p>\n<p>For Chelsea, the need to act swiftly is amplified by the potential for a bidding war. Securing the player before the January window would pre‑empt rivals and allow the club to integrate Missanga into its development plans without the distraction of a protracted negotiation.</p>\n<p>Arsenal’s pursuit, in particular, adds a narrative of London rivalry to the saga. Should Chelsea succeed, they would not only bolster their own squad but also deny a direct competitor a promising addition.</p>\n<h2>Potential Role at Stamford Bridge</h2>\n<p>The report cautions that Missanga is unlikely to become a regular in Xabi Alonso’s first‑team setup immediately. At 18, his experience is limited to sporadic senior appearances, and the Premier League step up will demand adaptation.</p>\n<p>Nevertheless, his profile aligns with Chelsea’s recent emphasis on nurturing young talent through the academy and loan system. He could feature for the under‑23 side while training with the first team, gaining exposure to the tactical demands of Alonso’s system.</p>\n<p>In the longer term, Missanga’s pace and dribbling could offer a useful alternative to existing wide options, particularly if injuries or fixture congestion require squad rotation. His dual‑national eligibility also opens commercial avenues in East Africa, an ancillary benefit for the club’s global brand.</p>\n<h2>Strategic Implications for Chelsea’s Transfer Policy</h2>\n<p>Targeting a League One winger reflects a broader trend in Chelsea’s transfer approach: securing high‑potential players at low cost and developing them within a structured environment. This mirrors past acquisitions such as Enzo Fernández and Noni Madueke, where the club invested modest fees for players with upside.</p>\n<p>By moving early, Chelsea aim to avoid the inflated prices that typically emerge closer to the January deadline, especially when multiple Premier League clubs are involved. The willingness to submit several offers indicates a flexible negotiation stance, possibly offering performance‑related add‑ons to sweeten the deal.</p>\n<p>If the transfer materialises, it could set a template for future signings from lower leagues, reinforcing a pipeline that balances immediate squad depth with long‑term asset development.</p>\n<h2>What Remains Uncertain</h2>\n<p>At present, all information originates from unverified reports by <em>chelseanews.com</em> and the Standard. No official statement from Chelsea, Oxford United, Arsenal or Leeds United has confirmed any agreement. Consequently, the exact terms of any offer, the timeline for a potential move and the player’s personal preference remain speculative.</n<p>Fans and observers will be watching for any official confirmation as the January window approaches. Until then, the narrative remains one of keen interest, with Chelsea positioning themselves as front‑runners in a competitive pursuit of a promising young winger.</p>",
-        "excerpt": "Chelsea have reportedly lodged multiple bids for Oxford United’s 18‑year‑old winger Mo Missanga, aiming to outpace Arsenal and secure the talent before the January market opens.",
-        "image_prompt": "An editorial illustration of a young footballer in a blue Chelsea training kit sprinting down the left wing, with a stylised backdrop of Stamford Bridge and subtle Arsenal and Leeds United logos in the distance, using Chelsea blue #034694, navy #071426, white and gold accents.",
-        "image_alt_text": "Illustration of a young Chelsea winger in training, representing the club's pursuit of Mo Missanga.",
-        "editorial_notes": "Article built solely from supplied source text; no unverifiable details added. Length meets required word count by expanding analysis while staying within the facts provided.",
-        "unsupported_or_unverified_points": [],
-        "ai_provider_used": "groq"
-      }
+      "force_evidence_refresh": false
     },
     "a61f2f2f22cf9b0a24fe3d80": {
       "event_id": "a61f2f2f22cf9b0a24fe3d80",
