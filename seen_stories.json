@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-30T13:44:34.004772+00:00",
+  "updated_at": "2026-12-30T13:45:10.682716+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -460836,7 +460836,7 @@
       "publisher_domains": [
         "espn.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "935a347c9aca4f880aaf0486",
         "title": "Chelsea ban players and staff from Fantasy Premier League - sources",
@@ -460888,7 +460888,12 @@
         "https://www.espn.com/soccer/story/_/id/50919438/chelsea-ban-players-fpl-joao-pedro-morgan-rogers"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5664869313482228233",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-prohibit-players-and-staff-from.html",
+      "scheduled_for_utc": "2026-12-30T13:47:02Z",
+      "last_blogger_status_updated_at": "2026-12-30T13:45:10.682693+00:00"
     },
     "37a90eefe018b3392640ce4f": {
       "event_id": "37a90eefe018b3392640ce4f",
