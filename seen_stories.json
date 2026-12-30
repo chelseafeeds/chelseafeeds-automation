@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-30T22:04:17.333736+00:00",
+  "updated_at": "2026-12-30T22:04:50.344775+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -467709,7 +467709,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "3f37db2aa749c4798c84c07f",
         "title": "Alonso on Ezenwata trust and Joao Pedro caution | News | Official Site - Chelsea Football Club",
@@ -467762,7 +467762,12 @@
         "https://www.chelseafc.com/en/news/article/alonso-on-ezenwata-trust-and-joao-pedro-caution"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "821376849362459810",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-backs-teenage-striker-chizaram.html",
+      "scheduled_for_utc": "2026-12-30T22:06:45Z",
+      "last_blogger_status_updated_at": "2026-12-30T22:04:50.344753+00:00"
     },
     "309f293d8a511c9989a08e3a": {
       "event_id": "309f293d8a511c9989a08e3a",
