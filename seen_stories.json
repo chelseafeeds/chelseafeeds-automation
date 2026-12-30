@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-30T12:04:22.883325+00:00",
+  "updated_at": "2026-12-30T12:04:55.409241+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -456697,7 +456697,7 @@
       "publisher_domains": [
         "football365.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "3a46a3813c685f3dd72de709",
         "title": "Chelsea decide to accept ‘suitable offer’ to sell Wesley Fofana in January after Alonso makes demand",
@@ -456749,7 +456749,12 @@
         "https://www.football365.com/news/chelsea-decide-accept-suitable-offer-sell-wesley-fofana-january-alonso-demand"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2715414332183346478",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-weigh-suitable-offer-for-wesley.html",
+      "scheduled_for_utc": "2026-12-30T12:06:50Z",
+      "last_blogger_status_updated_at": "2026-12-30T12:04:55.409215+00:00"
     },
     "f14750312a488c1953c8dd99": {
       "event_id": "f14750312a488c1953c8dd99",
