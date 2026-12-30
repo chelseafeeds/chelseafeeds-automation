@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-30T00:28:16.395392+00:00",
+  "updated_at": "2026-12-30T00:29:00.947054+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -448090,7 +448090,7 @@
       "publisher_domains": [
         "independent.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "08e3b80b24edca053e0fd445",
         "title": "Chelsea tell all staff to delete fantasy football accounts after Joao Pedro leak",
@@ -448132,11 +448132,15 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-30T00:29:00.947054+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Chelsea tell all staff to delete fantasy football accounts after Joao Pedro leak",
+      "last_editorial_source_domains": [
+        "independent.co.uk"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.independent.co.uk/sport/football/chelsea-fantasy-football-fpl-morgan-rogers-joao-pedro-b3109573.html"
+      ],
       "last_quality_failures": [],
       "force_evidence_refresh": false
     },
