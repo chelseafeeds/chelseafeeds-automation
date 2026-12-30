@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-30T09:08:39.180642+00:00",
+  "updated_at": "2026-12-30T09:09:31.937997+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -457170,7 +457170,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "6cbf0b590c201c2b7cf9c3e8",
         "title": "Transfer news LIVE: Arsenal set for Nusa breakthrough; Haaland clause; Man Utd deal; Chelsea, Liverpool latest",
@@ -457212,13 +457212,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-30T09:09:31.937997+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Transfer news LIVE: Arsenal set for Nusa breakthrough; Haaland clause; Man Utd deal; Chelsea, Liverpool latest",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "near-identical headline",
+        "matched": "Transfer news LIVE: Arsenal target Yildiz, Nusa boost; Man Utd striker deal; Chelsea, Liverpool latest"
+      }
     },
     "e2d14782179f95b7e30d3b35": {
       "event_id": "e2d14782179f95b7e30d3b35",
@@ -457781,7 +457785,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "a1bed2f2425d245e938f47aa",
         "title": "'Morgan gives everything!' - Xabi Alonso fires back at critics as Chelsea chase 2027 breakthrough",
@@ -457823,13 +457827,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-30T09:09:31.937997+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "'Morgan gives everything!' - Xabi Alonso fires back at critics as Chelsea chase 2027 breakthrough",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same headline",
+        "matched": "'Morgan gives everything!' - Xabi Alonso fires back at critics as Chelsea chase 2027 breakthrough"
+      }
     },
     "f8c2533e135219a53a31c9b1": {
       "event_id": "f8c2533e135219a53a31c9b1",
@@ -458141,7 +458149,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "0b1fcb98423fc6eee941f71a",
         "title": "'It's been a rollercoaster!' - Jordan Henderson sends stark warning to Chelsea squad ahead of Ipswich trip",
@@ -458183,11 +458191,15 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-30T09:09:31.937997+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "'It's been a rollercoaster!' - Jordan Henderson sends stark warning to Chelsea squad ahead of Ipswich trip",
+      "last_editorial_source_domains": [
+        "goal.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.goal.com/en/news/chelsea-jordan-henderson-consistency-warning-ipswich-town/bltc416fe7d57de0fa5"
+      ],
       "last_quality_failures": [],
       "force_evidence_refresh": false
     },
