@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-30T01:38:22.329300+00:00",
+  "updated_at": "2026-12-30T01:39:00.430159+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -445209,7 +445209,7 @@
       "publisher_domains": [
         "talksport.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "8b3618aa04818a9bf9b778d2",
         "title": "Wesley Fofana issues public apology to Chelsea fans after interview backlash",
@@ -445251,13 +445251,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-30T01:39:00.430159+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Wesley Fofana issues public apology to Chelsea fans after interview backlash",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "near-identical headline",
+        "matched": "Wesley Fofana issues public apology after hostile reception and controversial interview"
+      }
     },
     "f4b20481e370868de6dbeb8c": {
       "event_id": "f4b20481e370868de6dbeb8c",
@@ -446084,7 +446088,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "aca2e789afbda8b9c607d562",
         "title": "Inside Wesley Fofana saga: Truth about Chelsea 'bust-up', transfer stance and lengthy apology",
@@ -446126,13 +446130,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-30T01:39:00.430159+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Inside Wesley Fofana saga: Truth about Chelsea 'bust-up', transfer stance and lengthy apology",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same transfer story about Fofana",
+        "matched": "Wesley Fofana reportedly refuses to apologise to Chelsea fans as Blues explore January loan exit after Xabi Alonso demand"
+      }
     },
     "190153506d334c5e9f3c1676": {
       "event_id": "190153506d334c5e9f3c1676",
@@ -452655,7 +452663,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "214480a1ae5cee4568238f46",
         "title": "Chelsea BAN players and staff from playing Fantasy Premier League! Xabi Alonso's Blues order immediate shutdown of FPL accounts after Morgan Rogers accidentally leaked Joao ...",
@@ -452697,13 +452705,21 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-30T01:39:00.430159+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Chelsea BAN players and staff from playing Fantasy Premier League! Xabi Alonso's Blues order immediate shutdown of FPL accounts after Morgan Rogers accidentally leaked Joao ...",
+      "last_editorial_source_domains": [
+        "goal.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.goal.com/en/news/chelsea-ban-fpl-accounts-after-joao-pedro-leak/blt7238b5cecda2950d"
+      ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "near-identical headline",
+        "matched": "Chelsea orders staff to delete FPL accounts after João Pedro leak"
+      }
     },
     "1ad27dd225a6430f8653bfd9": {
       "event_id": "1ad27dd225a6430f8653bfd9",
