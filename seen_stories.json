@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-30T19:59:15.110858+00:00",
+  "updated_at": "2026-12-30T19:59:51.467922+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -465477,7 +465477,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "bd181b810afc1151de419b62",
         "title": "Joao Pedro decision made for Chelsea vs Ipswich as Estevao absence explained",
@@ -465529,7 +465529,12 @@
         "https://www.football.london/chelsea-fc/news/joao-pedro-chelsea-ipswich-town-35120052"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6462556461058352481",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonsos-bold-move-18yearold-ezenwata.html",
+      "scheduled_for_utc": "2026-12-30T20:01:45Z",
+      "last_blogger_status_updated_at": "2026-12-30T19:59:51.467902+00:00"
     },
     "fb6400884fa555528a939dfd": {
       "event_id": "fb6400884fa555528a939dfd",
