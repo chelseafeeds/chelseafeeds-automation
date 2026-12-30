@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-30T07:18:32.893300+00:00",
+  "updated_at": "2026-12-30T07:19:26.877006+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -455926,7 +455926,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "c8e031edd01aefb95a586a37",
         "title": "Chelsea predicted team vs Ipswich - Joao Pedro decision and Alonso makes three key changes",
@@ -455968,13 +455968,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-30T07:19:26.877006+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Chelsea predicted team vs Ipswich - Joao Pedro decision and Alonso makes three key changes",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same lineup article for Ipswich",
+        "matched": "Chelsea XI vs Ipswich: Confirmed team news, predicted lineup, injury latest for Premier League"
+      }
     },
     "dc85067069fb3752f9f32ac0": {
       "event_id": "dc85067069fb3752f9f32ac0",
@@ -455986,7 +455990,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "dc85067069fb3752f9f32ac0",
         "title": "Ipswich vs Chelsea | Premier League predictions, preview and free bets",
@@ -456028,11 +456032,15 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-30T07:19:26.877006+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Ipswich vs Chelsea | Premier League predictions, preview and free bets",
+      "last_editorial_source_domains": [
+        "thesun.co.uk"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.thesun.co.uk/sport/41541716/ipswich-chelsea-predictions-free-bets"
+      ],
       "last_quality_failures": [],
       "force_evidence_refresh": false
     },
@@ -456106,7 +456114,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "1a035cafa70a1e0d06f280c6",
         "title": "How to watch Ipswich vs Chelsea: TV channel and live stream for Premier League today",
@@ -456148,13 +456156,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-30T07:19:26.877006+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "How to watch Ipswich vs Chelsea: TV channel and live stream for Premier League today",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same how to watch article for Ipswich",
+        "matched": "Ipswich Town vs Chelsea: Sky Sports TV channel, live stream and kick-off time"
+      }
     },
     "bc4a7ab967fd322887304757": {
       "event_id": "bc4a7ab967fd322887304757",
