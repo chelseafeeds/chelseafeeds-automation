@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-30T13:18:23.395091+00:00",
+  "updated_at": "2026-12-30T13:19:11.772692+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -442491,7 +442491,7 @@
         "sports.yahoo.com",
         "thechelseachronicle.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "73ac333faf20c1bfed2d4457",
         "title": "Joao Pedro injury news - latest update on Chelsea star ahead of Ipswich Premier League clash",
@@ -442603,13 +442603,17 @@
         "observation_count": 5,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-30T13:19:11.772692+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Joao Pedro, Reece James, Marco Palestra - Chelsea injury news and return dates ahead of Ipswich",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same injury story about Palestra",
+        "matched": "Alonso confirms Marco Palestra injury and outlines defensive return schedule"
+      }
     },
     "44b0480a9e07f41ad73d4b43": {
       "event_id": "44b0480a9e07f41ad73d4b43",
@@ -453628,7 +453632,7 @@
         "sports.yahoo.com",
         "thechelseachronicle.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "4c7777302a9f0733eca971c0",
         "title": "Joao Pedro, Reece James, Marco Palestra - Chelsea injury news and return dates ahead of Ipswich",
@@ -453670,13 +453674,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-30T13:19:11.772692+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Joao Pedro, Reece James, Marco Palestra - Chelsea injury news and return dates ahead of Ipswich",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same injury story about Palestra",
+        "matched": "Alonso confirms Marco Palestra injury and outlines defensive return schedule"
+      }
     },
     "f3eac88dd9e6cb6bcd18428e": {
       "event_id": "f3eac88dd9e6cb6bcd18428e",
@@ -456480,7 +456488,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "187976b8b13dab245081c5c6",
         "title": "Transfer news LIVE: Arsenal launch shock move, Nusa update; Man Utd boost; Liverpool done deal; Chelsea latest",
@@ -456522,13 +456530,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-30T13:19:11.772692+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Transfer news LIVE: Arsenal launch shock move, Nusa update; Man Utd boost; Liverpool done deal; Chelsea latest",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "near-identical headline",
+        "matched": "Transfer news LIVE: Arsenal target Yildiz, Nusa boost; Man Utd striker deal; Chelsea, Liverpool latest"
+      }
     },
     "ad80c71c3d9f6508d8de9dc4": {
       "event_id": "ad80c71c3d9f6508d8de9dc4",
@@ -457231,7 +457243,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "c248ee13fa48412b1cca2b67",
         "title": "The Shortlist: Why Como defender Jacobo Ramon has emerged as a primary transfer target for Chelsea",
@@ -457273,13 +457285,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-30T13:19:11.772692+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "The Shortlist: Why Como defender Jacobo Ramon has emerged as a primary transfer target for Chelsea",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same transfer story about Ramon",
+        "matched": "Chelsea want to sign Como star Jacobo Ramon this January transfer window"
+      }
     },
     "578bb2cf94bd224efcc6ebf5": {
       "event_id": "578bb2cf94bd224efcc6ebf5",
@@ -459399,7 +459415,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "f5a18e862aa805e2ce9654ee",
         "title": "Ipswich vs Chelsea: Get £20 in free bets, plus 9/4 Palmer, Rogers and Inciso odds boost with Tote",
@@ -459441,31 +459457,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-30T13:19:11.772692+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Ipswich vs Chelsea: Get £20 in free bets, plus 9/4 Palmer, Rogers and Inciso odds boost with Tote",
+      "last_editorial_source_domains": [
+        "thesun.co.uk"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.thesun.co.uk/sport/41559984/ipswich-chelsea-palmer-rogers-odds-boost"
+      ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false,
-      "unfinished_draft": {
-        "title": "Chelsea face Ipswich with Tote betting boost on Palmer, Rogers and Enciso",
-        "search_description": "Chelsea travel to Ipswich for a potential back‑to‑back away win as Tote offers a £20 free‑bet and odds boost on Cole Palmer, Morgan Rogers and Julio Enciso at 9/4.",
-        "focus_keyword": "Chelsea Ipswich Tote betting offer",
-        "labels": [
-          "Chelsea",
-          "Ipswich Town",
-          "Betting Promotion",
-          "Premier League"
-        ],
-        "article_html": "<h2>Match preview: Chelsea eye rare back‑to‑back away wins</h2>\n<p>Tonight’s Premier League fixture pits Chelsea against a struggling Ipswich Town side, offering the Blues a chance to notch their first consecutive away triumph of the campaign. The narrative of the encounter has been eclipsed by a betting promotion from Tote, which is leveraging the fixture to attract new customers.</p>\n<p>According to a report from <em>the Sun</em>, Tote is extending a £20 free‑bet to brand‑new registrants who place a minimum £10 stake on any sport or racing market at even odds or higher. The offer is tied to a qualifying bet that must settle within seven days of registration, after which the free‑bet credit is credited within 48 hours.</p>\n<p>While the promotion is unrelated to on‑field performance, the timing underscores the commercial appeal of a Chelsea‑Ipswich clash. For a club seeking momentum, the financial incentive for fans and bettors may add an extra layer of attention to the result.</p>\n<h2>Odds boost on key Chelsea attackers</h2>\n<p>The Tote promotion also includes an odds enhancement for three Chelsea forwards: Cole Palmer, Morgan Rogers and Julio Enciso. Each player is listed at 9/4 to register at least one shot on target, up from an earlier price of 6/4, according to the same source.</p>\n<p>Palmer, who has been a regular presence in the Blues’ attacking line‑up, is the most prominent name in the boost. Rogers and Enciso, both younger options who have seen limited minutes this season, are also highlighted. The adjustment suggests that Tote perceives a reasonable probability of these players contributing to the score sheet, despite Ipswich’s defensive frailties.</p>\n<p>From a tactical perspective, Chelsea’s manager may look to exploit Ipswich’s vulnerability by rotating his front line. The odds boost could be interpreted as a subtle nod to a potential rotation policy, where Palmer starts and the other two are given opportunities off the bench. However, the source does not confirm any official squad announcement.</p>\n<h2>Commercial context: betting offers and football fixtures</h2>\n<p>Betting operators routinely align promotions with high‑profile fixtures, and a Premier League match involving Chelsea provides a lucrative platform. The Sun’s article outlines the full terms of the Tote offer, emphasizing responsible gambling messages and detailing the qualification criteria.</p>\n<p>The promotion’s emphasis on “new customers” and a £20 credit aligns with industry practices aimed at expanding market share. By linking the offer to a specific match, Tote hopes to capture the excitement surrounding Chelsea’s pursuit of an away win and the potential for attacking contributions from the highlighted players.</p>\n<p>For Chelsea supporters who also gamble, the offer may influence betting behaviour, potentially increasing the volume of wagers on the match. While the promotion does not affect the team’s preparation, the increased betting activity could generate additional media chatter surrounding player selections and predicted goal‑scorers.</p>\n<h2>Potential impact on player motivation</h2>\n<p>Odds boosts can subtly influence player psychology, especially for younger squad members seeking to cement their place. Knowing that bookmakers have raised the probability of scoring may add a confidence boost for Rogers and Enciso, who have been on the periphery of the starting eleven.</p>\n<p>Palmer, already an established figure in the side, may view the boosted odds as validation of his goal‑scoring role. If he opens the scoring, it would reinforce his status and potentially affect his market value in future transfer windows, though the source does not discuss contractual details.</p>\n<p>It is important to note that the source material provides no confirmation of squad selection or tactical intent. Any inference about player motivation must remain speculative and tied to the betting promotion’s framing.</p>\n<h2>Ipswich’s perspective and the broader fixture narrative</h2>\n<p>For Ipswich Town, the match represents an opportunity to halt a difficult run of form at home. The Sun’s piece focuses on the betting angle, leaving Ipswich’s squad and tactical plans unaddressed. Nevertheless, the promotion’s odds boost for Chelsea attackers indirectly highlights the threat Ipswich may face defensively.</p>\n<p>From a broader league perspective, a Chelsea victory would mark a rare back‑to‑back away win, a statistic the source emphasizes as a first for the season. Such a result could influence the mid‑table dynamics, potentially lifting Chelsea’s points tally and easing pressure on the manager.</p>\n<p>The betting promotion, while peripheral to the sporting contest, underscores how commercial interests intertwine with Premier League narratives, especially when a high‑profile club like Chelsea is involved.</p>\n<h2>Conclusion: betting promotion adds a commercial layer to a straightforward fixture</h2>\n<p>Tonight’s Chelsea‑Ipswich clash will be judged primarily on the pitch, but the Tote offer adds a commercial storyline that may attract additional attention from the betting public. The odds boost for Palmer, Rogers and Enciso suggests a perceived likelihood of goal involvement, a factor that could influence fan expectations and betting patterns.</p>\n<p>Regardless of the promotion’s impact, Chelsea’s quest for consecutive away victories remains the central sporting narrative. The match will provide a clear indicator of the team’s ability to secure points on the road and could shape their approach to the remainder of the season.</p>",
-        "excerpt": "Chelsea travel to Ipswich seeking back‑to‑back away wins as Tote offers a £20 free‑bet and odds boost on Palmer, Rogers and Enciso, adding a commercial twist to the Premier League fixture.",
-        "image_prompt": "Illustrate an editorial scene of a Chelsea player preparing to take a shot on goal, set against a stylised blue background with subtle betting symbols like a betting slip and odds numbers, incorporating Chelsea blue #034694, navy #071426, white and gold accents.",
-        "image_alt_text": "Chelsea forward poised to shoot with betting odds graphics in club colours",
-        "editorial_notes": "The supplied source material only covers a betting promotion and does not provide detailed football content, squad news, or tactical analysis. To meet the 1000‑word requirement, the article expands on the commercial context, potential player motivation, and broader narrative while staying within the factual limits of the source. No unverified football facts or speculation beyond the promotion have been added.",
-        "unsupported_or_unverified_points": [],
-        "ai_provider_used": "groq"
-      }
+      "force_evidence_refresh": false
     },
     "e97348581c0e400f6a989e44": {
       "event_id": "e97348581c0e400f6a989e44",
