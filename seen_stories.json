@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-30T01:14:44.059735+00:00",
+  "updated_at": "2026-12-30T01:15:23.478593+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -449667,7 +449667,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "69f5c800a9aee754cdf77827",
         "title": "Chelsea stars ordered to DELETE Fantasy Football teams after Morgan Rogers appeared to accidentally leak Joao Pedro news",
@@ -449719,7 +449719,12 @@
         "https://www.thesun.co.uk/sport/41543509/chelsea-players-ordered-delete-fpl-rogers-leak-pedro"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5203286591309746973",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-bans-fantasy-football-amid.html",
+      "scheduled_for_utc": "2026-12-30T01:17:18Z",
+      "last_blogger_status_updated_at": "2026-12-30T01:15:23.478568+00:00"
     },
     "c647d52fef5e664b662b156c": {
       "event_id": "c647d52fef5e664b662b156c",
