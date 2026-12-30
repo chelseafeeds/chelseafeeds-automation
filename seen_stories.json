@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-30T19:09:16.801167+00:00",
+  "updated_at": "2026-12-30T19:09:52.087676+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -462747,7 +462747,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "b32884b78d0faa5f409ac605",
         "title": "Chelsea must have Mamadou Sarr regrets as seriously impressive loan stats emerge",
@@ -462799,7 +462799,12 @@
         "https://www.footballinsider247.com/chelsea/chelsea-must-have-mamadou-sarr-regrets-as-seriously-impressive-loan-stats-emerge"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2364718976632597371",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-loaned-centreback-mamadou-sarr.html",
+      "scheduled_for_utc": "2026-12-30T19:11:44Z",
+      "last_blogger_status_updated_at": "2026-12-30T19:09:52.087643+00:00"
     },
     "e37e3c7f6c24ff5587b356f5": {
       "event_id": "e37e3c7f6c24ff5587b356f5",
