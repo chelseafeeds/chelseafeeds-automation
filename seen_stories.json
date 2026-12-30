@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-30T06:53:20.759711+00:00",
+  "updated_at": "2026-12-30T06:53:59.658613+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -451210,7 +451210,7 @@
       "publisher_domains": [
         "sportsmole.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "1dbe29ebe9998e21b8566b2c",
         "title": "Chelsea January transfer targets ranked from worst fit to best fit including Antonio Nusa, Jarell Quansah",
@@ -451252,13 +451252,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-30T06:53:59.658613+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Chelsea January transfer targets ranked from worst fit to best fit including Antonio Nusa, Jarell Quansah",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same transfer story about Quansah",
+        "matched": "Chelsea’s Transfer Radar: Alvaro Carreras, Alex Scott and Jarell Quansah in the Mix"
+      }
     },
     "848e7758fedfab879b134b67": {
       "event_id": "848e7758fedfab879b134b67",
@@ -451331,7 +451335,7 @@
         "footballfancast.com",
         "yardbarker.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "7a5c0861d0ef57214c010616",
         "title": "Chelsea enter the race to sign £183,000-a-week PSG star as Alex Scott alternative",
@@ -451407,13 +451411,17 @@
         "observation_count": 3,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-30T06:53:59.658613+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Chelsea enter the race to sign £183,000-a-week PSG star as Alex Scott alternative",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same transfer story about Scott",
+        "matched": "Chelsea’s Transfer Radar: Alvaro Carreras, Alex Scott and Jarell Quansah in the Mix"
+      }
     },
     "678b30cc643ecd26429f0d65": {
       "event_id": "678b30cc643ecd26429f0d65",
@@ -455612,7 +455620,7 @@
       "publisher_domains": [
         "caughtoffside.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "3385091747c1773ae30d2172",
         "title": "“No doubts” – Alonso backs under-fire Chelsea player getting criticism from fans",
@@ -455654,13 +455662,21 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-30T06:53:59.658613+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "“No doubts” – Alonso backs under-fire Chelsea player getting criticism from fans",
+      "last_editorial_source_domains": [
+        "caughtoffside.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.caughtoffside.com/2026/12/30/alonso-backs-under-fire-chelsea-player-criticism-from-fans"
+      ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "near-identical headline",
+        "matched": "Alonso Defends Record Signing Morgan Rogers Amid Fan Criticism"
+      }
     },
     "5247e78408539cb77d5762af": {
       "event_id": "5247e78408539cb77d5762af",
@@ -455770,7 +455786,7 @@
       "publisher_domains": [
         "footballtransfers.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "3802ea50e69d83d6aec5b4f5",
         "title": "Chelsea Transfer News Today: Fofana future clarified, €50m star linked with move",
@@ -455812,13 +455828,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-30T06:53:59.658613+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Chelsea Transfer News Today: Fofana future clarified, €50m star linked with move",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same transfer story about Fofana",
+        "matched": "Chelsea Signal Willingness to Part with Wesley Fofana Amid Summer Transfer Market Shifts"
+      }
     }
   }
 }
