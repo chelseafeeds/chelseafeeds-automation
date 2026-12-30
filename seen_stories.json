@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-30T14:34:29.948139+00:00",
+  "updated_at": "2026-12-30T14:35:04.220389+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -460197,7 +460197,7 @@
       "publisher_domains": [
         "onefootball.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "b2bdbe199846f0d7ab816687",
         "title": "Chelsea seek funds: Is a star defender being forced out? | OneFootball",
@@ -460249,7 +460249,12 @@
         "https://onefootball.com/en/news/chelsea-seek-funds-is-a-star-defender-being-forced-out-44045902"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4176843263897329712",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-winter-funding-push-may-see.html",
+      "scheduled_for_utc": "2026-12-30T14:36:56Z",
+      "last_blogger_status_updated_at": "2026-12-30T14:35:04.220366+00:00"
     },
     "138754abf2ad1e172c7b638e": {
       "event_id": "138754abf2ad1e172c7b638e",
