@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-30T17:29:00.866019+00:00",
+  "updated_at": "2026-12-30T17:29:33.718853+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -463280,7 +463280,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "cc4cbb1e88ed19f5aace6838",
         "title": "Chelsea swoop in ahead of Arsenal for January transfer with multiple bids rejected",
@@ -463332,7 +463332,12 @@
         "https://www.football.london/chelsea-fc/transfer-news/chelsea-transfer-news-arsenal-missanga-35120122"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2303147132092135853",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-intensify-chase-for-oxford.html",
+      "scheduled_for_utc": "2026-12-30T17:31:28Z",
+      "last_blogger_status_updated_at": "2026-12-30T17:29:33.718834+00:00"
     },
     "432e7d7347cd29febbafcdd0": {
       "event_id": "432e7d7347cd29febbafcdd0",
