@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-30T07:19:26.877006+00:00",
+  "updated_at": "2026-12-30T07:20:00.321771+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -455990,7 +455990,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "dc85067069fb3752f9f32ac0",
         "title": "Ipswich vs Chelsea | Premier League predictions, preview and free bets",
@@ -456042,7 +456042,12 @@
         "https://www.thesun.co.uk/sport/41541716/ipswich-chelsea-predictions-free-bets"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8481272533840477817",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-head-to-ipswich-with-joao-pedro.html",
+      "scheduled_for_utc": "2026-12-30T07:21:53Z",
+      "last_blogger_status_updated_at": "2026-12-30T07:20:00.321742+00:00"
     },
     "22a2c56f809242375a90d406": {
       "event_id": "22a2c56f809242375a90d406",
