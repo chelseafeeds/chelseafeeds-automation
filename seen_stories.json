@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-30T14:06:52.411361+00:00",
+  "updated_at": "2026-12-30T14:07:41.861032+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -461019,7 +461019,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "651418e5085be8f661e6fc15",
         "title": "Exclusive: Chelsea step up talks to sign Arsenal target after bids rejected",
@@ -461071,7 +461071,12 @@
         "https://www.standard.co.uk/sport/football/chelsea-fc-transfer-news-mo-missanga-arsenal-b1310639.html"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2507185545566463030",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-intensify-pursuit-of-oxford.html",
+      "scheduled_for_utc": "2026-12-30T14:09:35Z",
+      "last_blogger_status_updated_at": "2026-12-30T14:07:41.861009+00:00"
     },
     "504c15198a76fb99317da458": {
       "event_id": "504c15198a76fb99317da458",
