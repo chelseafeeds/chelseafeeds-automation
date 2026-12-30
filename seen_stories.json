@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-30T05:03:50.535688+00:00",
+  "updated_at": "2026-12-30T05:04:36.278940+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -443319,7 +443319,7 @@
       "publisher_domains": [
         "skysports.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "9528f9276379f8d66b15c875",
         "title": "'My message was wrong' - Fofana apologises to Chelsea fans over interview",
@@ -443361,13 +443361,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-30T05:04:36.278940+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "'My message was wrong' - Fofana apologises to Chelsea fans over interview",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "near-identical headline",
+        "matched": "Wesley Fofana: Chelsea defender apologises to fans and the club and admits his 'message was wrong' in YouTube interview"
+      }
     },
     "4d5135b7cb9fef3d93c3c786": {
       "event_id": "4d5135b7cb9fef3d93c3c786",
@@ -443379,7 +443383,7 @@
       "publisher_domains": [
         "skysports.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "4d5135b7cb9fef3d93c3c786",
         "title": "'My message was wrong' - Fofana apologises to Chelsea fans over interview",
@@ -443421,13 +443425,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-30T05:04:36.278940+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "'My message was wrong' - Fofana apologises to Chelsea fans over interview",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "near-identical headline",
+        "matched": "Wesley Fofana: Chelsea defender apologises to fans and the club and admits his 'message was wrong' in YouTube interview"
+      }
     },
     "ee9a47c51748fc5c322b9fd7": {
       "event_id": "ee9a47c51748fc5c322b9fd7",
@@ -443499,7 +443507,7 @@
       "publisher_domains": [
         "skysports.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "44cdc35c2bd07146c4df45bb",
         "title": "'My message was wrong' - Fofana apologises to Chelsea fans over interview",
@@ -443541,13 +443549,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-30T05:04:36.278940+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "'My message was wrong' - Fofana apologises to Chelsea fans over interview",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "near-identical headline",
+        "matched": "Wesley Fofana: Chelsea defender apologises to fans and the club and admits his 'message was wrong' in YouTube interview"
+      }
     },
     "f36bce9bfacf7c4083a49dc8": {
       "event_id": "f36bce9bfacf7c4083a49dc8",
@@ -449144,7 +449156,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "1c82b3d35422eccc3abb487d",
         "title": "Chelsea defender apologises to fans: 'I was wrong to stay silent'",
@@ -449186,11 +449198,15 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-30T05:04:36.278940+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Chelsea defender apologises to fans: 'I was wrong to stay silent'",
+      "last_editorial_source_domains": [
+        "goal.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.goal.com/en/news/chelsea-defender-apologises-to-fans-i-was-wrong-to-stay-silent/blt32480f651e5a1b9b"
+      ],
       "last_quality_failures": [],
       "force_evidence_refresh": false
     },
