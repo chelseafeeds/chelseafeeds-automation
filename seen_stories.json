@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-30T09:09:31.937997+00:00",
+  "updated_at": "2026-12-30T09:10:27.068296+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -458149,7 +458149,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "0b1fcb98423fc6eee941f71a",
         "title": "'It's been a rollercoaster!' - Jordan Henderson sends stark warning to Chelsea squad ahead of Ipswich trip",
@@ -458201,7 +458201,12 @@
         "https://www.goal.com/en/news/chelsea-jordan-henderson-consistency-warning-ipswich-town/bltc416fe7d57de0fa5"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7824459343729145735",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/hendersons-call-for-consistency-ahead.html",
+      "scheduled_for_utc": "2026-12-30T09:12:20Z",
+      "last_blogger_status_updated_at": "2026-12-30T09:10:27.068273+00:00"
     },
     "22b6652978e1428a0d1fbd5d": {
       "event_id": "22b6652978e1428a0d1fbd5d",
