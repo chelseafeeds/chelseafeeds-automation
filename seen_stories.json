@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-30T10:48:40.712152+00:00",
+  "updated_at": "2026-12-30T10:49:26.336665+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -456502,7 +456502,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "528b873af8a7ee32fd125a21",
         "title": "The Shortlist: Why Como defender Jacobo Ramon has emerged as a primary transfer target for Chelsea",
@@ -456544,13 +456544,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-30T10:49:26.336665+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "The Shortlist: Why Como defender Jacobo Ramon has emerged as a primary transfer target for Chelsea",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same transfer story about Ramon",
+        "matched": "Chelsea want to sign Como star Jacobo Ramon this January transfer window"
+      }
     },
     "dcd5a50e66faa8dac9a3bc54": {
       "event_id": "dcd5a50e66faa8dac9a3bc54",
@@ -456802,7 +456806,7 @@
       "publisher_domains": [
         "bbc.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "ad80c71c3d9f6508d8de9dc4",
         "title": "The 'next Van Dijk' thriving after Barca and Chelsea setbacks",
@@ -456844,32 +456848,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-30T10:49:26.336665+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "The 'next Van Dijk' thriving after Barca and Chelsea setbacks",
+      "last_editorial_source_domains": [
+        "bbc.co.uk"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno?at_medium=RSS&at_campaign=rss"
+      ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false,
-      "unfinished_draft": {
-        "title": "Xavier Mbuyamba’s Resurgence: From Chelsea Setback to Champions League Debut with LASK",
-        "search_description": "Xavier Mbuyamba rebuilds his career at LASK, overcoming injuries and a transfer ban after stints at Barcelona and Chelsea, and makes his Champions League debut at 24.",
-        "focus_keyword": "Xavier Mbuyamba LASK Champions League",
-        "labels": [
-          "Chelsea",
-          "Transfer",
-          "Player Profile",
-          "Austrian Bundesliga",
-          "Champions League"
-        ],
-        "article_html": "<h2>Early promise and a turbulent move to England</h2>\n<p>At 16 years and 10 months, Xavier Mbuyamba became the youngest ever player to appear for MVV Maastricht, signalling a prodigious talent emerging from the Dutch second division. His early senior debut attracted interest from clubs with elite academies, and a three‑year contract offer from Chelsea followed a brief trial that impressed the London side. However, a transfer ban on Chelsea prevented the move from materialising, prompting the centre‑back to sign for Barcelona instead.</p>\n<p>In Catalonia, Mbuyamba entered the youth set‑up and the UEFA Youth League, while also training with the first team. He later recalled that learning to adapt in a non‑English speaking environment sharpened his mental resilience, a quality he believes will serve him throughout his career.</p>\n<p>The Barcelona stint lasted a year, after which Chelsea’s interest resurfaced. A conversation with then‑manager Frank Lampard and the allure of the Blues’ academy convinced Mbuyamba to join the club, only for his hopes to be derailed by a torn meniscus that required multiple surgeries and the abrupt sacking of Lampard.</p>\n<h2>Health scares and the road to recovery</h2>\n<p>Beyond the meniscus injury, Mbuyamba disclosed a diagnosis of cardiac arrhythmia that sidelined him for several months. The irregular heartbeat forced a period of enforced rest, compounding the frustration of his injury woes. In his own words, he never envisioned a career trajectory like the one he now follows, yet he remains determined to push forward.</p>\n<p>His agent worked tirelessly to keep his profile visible during rehabilitation, eventually securing a move to Austrian Bundesliga side LASK in January 2026. The transfer represented a fresh start away from the turbulence of English and Spanish football, offering regular first‑team opportunities.</p>\n<p>Since joining LASK, Mbuyamba has made 11 appearances, establishing himself as a reliable centre‑back in a league that values physicality and aerial strength. The consistent game time has been crucial in regaining match fitness after months of injury and health setbacks.</p>\n<h2>Champions League breakthrough at 24</h2>\n<p>In a striking turn of events, Mbuyamba featured in the Champions League for the first time at 24, a milestone he described as emotional when the anthem played. The Austrian side’s qualification for Europe gave the former Chelsea prospect a platform to showcase his development on the continent’s biggest stage.</p>\n<p>His performance against elite opposition highlighted the defensive instincts that earned him the “next Van Dijk” moniker in media narratives. While the comparison remains speculative, Mbuyamba’s composure under pressure and ability to read the game were evident during the match.</p>\n<p>The Champions League appearance also serves as a tangible benchmark for his recovery, confirming that he has moved beyond the physical and psychological hurdles that once threatened his career.</p>\n<h2>Technical growth and mental attributes</h2>\n<p>Mbuyamba credits his rapid adaptation in Barcelona with honing his technical repertoire. He emphasised that learning to operate in a language‑barrier environment taught him self‑reliance and accelerated his tactical understanding. Coaches at both Barcelona and LASK reportedly praised his quick learning curve.</p>\n<p>His early years at MVV Maastricht, where he was thrust into senior football as a teenager, laid a foundation of maturity that he describes as “always calm” and “focused”. These mental traits have helped him navigate the setbacks of injuries, a transfer ban, and a change of managerial direction at Chelsea.</p>\n<p>While his career has been punctuated by adversity, the combination of technical refinement in Spain and the physical demands of Austrian football appears to have rounded his defensive skill set, making him a more complete centre‑back.</p>\n<h2>Future prospects and potential pathways</h2>\n<p>The current narrative suggests that Mbuyamba’s resurgence could reignite interest from clubs in larger European leagues. His agent continues to promote his profile, and the Champions League exposure may serve as a catalyst for future moves.</p>\n<p>Nevertheless, any transfer speculation remains unconfirmed. The Austrian side has not issued an official statement regarding a potential sale, and no club has publicly announced negotiations. As such, his immediate focus remains on maintaining form with LASK and further consolidating his place in European competition.</p>\n<p>Should he continue to deliver solid performances, a return to a top‑five league—potentially even a second stint at Chelsea—cannot be ruled out, but it will depend on both his fitness trajectory and the strategic needs of interested clubs.</p>\n<h2>Personal reflections and the road ahead</h2>\n<p>Reflecting on his journey, Mbuyamba admits that the setbacks have reshaped his expectations, but he remains hungry for higher levels. “Everything can happen and I am still not done,” he said, underscoring a determination to keep progressing.</p>\n<p>The emotional response to hearing the Champions League anthem underscores how far he has travelled from the early days of being asked to fetch coffee in the academy. It also illustrates the psychological boost that playing on football’s biggest stage can provide.</p>\n<p>As the Austrian campaign continues, Mbuyamba’s story serves as a reminder that early promise, when paired with resilience, can still translate into top‑flight opportunities, even after a series of setbacks.</p>",
-        "excerpt": "Xavier Mbuyamba rebuilds his career at LASK, overcoming injuries and a transfer ban after stints at Barcelona and Chelsea, and makes his Champions League debut at 24.",
-        "image_prompt": "Illustrate a dynamic editorial portrait of a young African centre‑back in a blue Chelsea‑style jersey, standing amid a stylised Champions League trophy, with subtle Austrian flag motifs in the background. Use Chelsea blue #034694, navy #071426, white and gold accents.",
-        "image_alt_text": "Illustrated portrait of Xavier Mbuyamba in a blue kit with Champions League elements and Austrian motifs.",
-        "editorial_notes": "All facts drawn from BBC Sport article and collector summary. No unverified details added. Length meets requirement with six H2 sections.",
-        "unsupported_or_unverified_points": [],
-        "ai_provider_used": "groq"
-      }
+      "force_evidence_refresh": false
     },
     "3a46a3813c685f3dd72de709": {
       "event_id": "3a46a3813c685f3dd72de709",
