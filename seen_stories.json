@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-30T14:06:10.747517+00:00",
+  "updated_at": "2026-12-30T14:06:52.411361+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -453494,7 +453494,7 @@
         "msn.com",
         "sportskeeda.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "275a5fd609da731c41db1c2c",
         "title": "Chelsea receive update on Joao Pedro's injury after scans before Ipswich clash: Reports",
@@ -453554,13 +453554,17 @@
         "observation_count": 2,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-30T14:06:52.411361+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Joao Pedro, Reece James, Marco Palestra - Chelsea injury news and return dates ahead of Ipswich",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same injury story about Palestra",
+        "matched": "Alonso confirms Marco Palestra injury and outlines defensive return schedule"
+      }
     },
     "c2bdf456e96ecd6a29f1584b": {
       "event_id": "c2bdf456e96ecd6a29f1584b",
@@ -454318,7 +454322,7 @@
         "football.london",
         "msn.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "1ba48012f167fc62d8d9e82f",
         "title": "Joao Pedro, Reece James, Marco Palestra - Chelsea injury news and return dates ahead of Ipswich",
@@ -454360,13 +454364,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-30T14:06:52.411361+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Joao Pedro, Reece James, Marco Palestra - Chelsea injury news and return dates ahead of Ipswich",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same injury story about Palestra",
+        "matched": "Alonso confirms Marco Palestra injury and outlines defensive return schedule"
+      }
     },
     "a08cc4187d2b7888eb7776d4": {
       "event_id": "a08cc4187d2b7888eb7776d4",
@@ -461011,7 +461019,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "651418e5085be8f661e6fc15",
         "title": "Exclusive: Chelsea step up talks to sign Arsenal target after bids rejected",
@@ -461053,11 +461061,15 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-30T14:06:52.411361+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Exclusive: Chelsea step up talks to sign Arsenal target after bids rejected",
+      "last_editorial_source_domains": [
+        "standard.co.uk"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.standard.co.uk/sport/football/chelsea-fc-transfer-news-mo-missanga-arsenal-b1310639.html"
+      ],
       "last_quality_failures": [],
       "force_evidence_refresh": false
     },
@@ -461071,7 +461083,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "504c15198a76fb99317da458",
         "title": "Chelsea ‘ready to sell Wesley Fofana in January transfer’ after fan backlash to controversial interview",
@@ -461113,13 +461125,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-30T14:06:52.411361+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Chelsea ‘ready to sell Wesley Fofana in January transfer’ after fan backlash to controversial interview",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same transfer story about Fofana",
+        "matched": "Chelsea Signal Willingness to Part with Wesley Fofana Amid Summer Transfer Market Shifts"
+      }
     },
     "ef13370223067fbe44058c64": {
       "event_id": "ef13370223067fbe44058c64",
