@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-30T14:58:20.404072+00:00",
+  "updated_at": "2026-12-30T14:58:59.779464+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -435261,7 +435261,7 @@
         "football.london",
         "msn.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "08057062cfc5c637fa99d89c",
         "title": "Joao Pedro, Reece James, Marco Palestra - Chelsea injury news and return dates ahead of Ipswich",
@@ -435303,13 +435303,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-30T14:58:59.779464+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Joao Pedro, Reece James, Marco Palestra - Chelsea injury news and return dates ahead of Ipswich",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same injury story about Palestra",
+        "matched": "Alonso confirms Marco Palestra injury and outlines defensive return schedule"
+      }
     },
     "43ead770e20c7d288c6d0d67": {
       "event_id": "43ead770e20c7d288c6d0d67",
@@ -445607,7 +445611,7 @@
         "msn.com",
         "sportsmole.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "1a3cd57fd1574d49ca864020",
         "title": "Chelsea news: Xabi Alonso hails 'very versatile' Joao Pedro as one of world's best strikers",
@@ -445667,13 +445671,17 @@
         "observation_count": 2,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-30T14:58:59.779464+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Joao Pedro, Reece James, Marco Palestra - Chelsea injury news and return dates ahead of Ipswich",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same injury story about Palestra",
+        "matched": "Alonso confirms Marco Palestra injury and outlines defensive return schedule"
+      }
     },
     "f7f5806702bf03d22b06ca6c": {
       "event_id": "f7f5806702bf03d22b06ca6c",
@@ -461976,7 +461984,7 @@
       "publisher_domains": [
         "theprideoflondon.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "3a5b9072c42f549963fe1b2a",
         "title": "Chelsea joined by Liverpool in hunt for 23-year-old Real Madrid player",
@@ -462018,13 +462026,21 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-30T14:58:59.779464+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Chelsea joined by Liverpool in hunt for 23-year-old Real Madrid player",
+      "last_editorial_source_domains": [
+        "theprideoflondon.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://theprideoflondon.com/chelsea-joined-by-liverpool-in-hunt-for-23-year-old-real-madrid-player"
+      ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "near-identical headline",
+        "matched": "Chelsea and Liverpool Join the Chase for Real Madrid Left‑Back Álvaro Carreras"
+      }
     },
     "2e79d8e3be316f4b88fbaab4": {
       "event_id": "2e79d8e3be316f4b88fbaab4",
