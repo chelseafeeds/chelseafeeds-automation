@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-30T12:28:49.876990+00:00",
+  "updated_at": "2026-12-30T12:29:38.206293+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -455434,7 +455434,7 @@
       "publisher_domains": [
         "msn.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "6e3159471a7d3ce3c37f919d",
         "title": "Joao Pedro, Reece James, Marco Palestra - Chelsea injury news and return dates ahead of Ipswich",
@@ -455476,13 +455476,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-30T12:29:38.206293+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Joao Pedro, Reece James, Marco Palestra - Chelsea injury news and return dates ahead of Ipswich",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same injury story about Palestra",
+        "matched": "Alonso confirms Marco Palestra injury and outlines defensive return schedule"
+      }
     },
     "3385091747c1773ae30d2172": {
       "event_id": "3385091747c1773ae30d2172",
@@ -457190,7 +457194,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "dbba1f23e28ee33f9dd63d60",
         "title": "Ipswich vs Chelsea: Bet £10+ on football and get up to £30 in free bets | talkSPORT BET",
@@ -457232,11 +457236,15 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-30T12:29:38.206293+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Ipswich vs Chelsea: Bet £10+ on football and get up to £30 in free bets | talkSPORT BET",
+      "last_editorial_source_domains": [
+        "thesun.co.uk"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.thesun.co.uk/sport/41542321/ipswich-chelsea-free-bets-talksport"
+      ],
       "last_quality_failures": [],
       "force_evidence_refresh": false
     },
@@ -459241,7 +459249,7 @@
       "publisher_domains": [
         "msn.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "224d873be1dc8adfe2804b09",
         "title": "Chelsea XI vs Ipswich: Joao Pedro latest, predicted lineup, team news",
@@ -459283,13 +459291,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-30T12:29:38.206293+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Joao Pedro, Reece James, Marco Palestra - Chelsea injury news and return dates ahead of Ipswich",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same injury story about Palestra",
+        "matched": "Alonso confirms Marco Palestra injury and outlines defensive return schedule"
+      }
     },
     "3b6be46f9e6c910c0e77f7fa": {
       "event_id": "3b6be46f9e6c910c0e77f7fa",
@@ -460151,7 +460163,7 @@
       "publisher_domains": [
         "telegraph.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "140b455199f0d18cf1b3d567",
         "title": "Ipswich vs Chelsea predictions: Premier League bet builder, tips and odds",
@@ -460193,13 +460205,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-30T12:29:38.206293+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Ipswich vs Chelsea predictions: Premier League bet builder, tips and odds",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same preview article for Ipswich",
+        "matched": "Ipswich vs Chelsea | Premier League predictions, preview and free bets"
+      }
     },
     "b2bdbe199846f0d7ab816687": {
       "event_id": "b2bdbe199846f0d7ab816687",
