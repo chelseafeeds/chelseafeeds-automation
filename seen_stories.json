@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-30T19:08:24.818657+00:00",
+  "updated_at": "2026-12-30T19:09:16.801167+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -462747,7 +462747,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "b32884b78d0faa5f409ac605",
         "title": "Chelsea must have Mamadou Sarr regrets as seriously impressive loan stats emerge",
@@ -462789,32 +462789,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-30T19:09:16.801167+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Chelsea must have Mamadou Sarr regrets as seriously impressive loan stats emerge",
+      "last_editorial_source_domains": [
+        "footballinsider247.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.footballinsider247.com/chelsea/chelsea-must-have-mamadou-sarr-regrets-as-seriously-impressive-loan-stats-emerge"
+      ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false,
-      "unfinished_draft": {
-        "title": "Chelsea’s Loaned Centre‑Back Mamadou Sarr Thrives in Spain, Raising Questions About Defensive Depth",
-        "search_description": "Mamadou Sarr’s impressive loan stats at Real Sociedad highlight Chelsea’s defensive woes and spark debate over recalling the 21‑year‑old centre‑back.",
-        "focus_keyword": "Mamadou Sarr loan stats",
-        "labels": [
-          "Chelsea",
-          "Transfer Rumour",
-          "Defence",
-          "Loan",
-          "Real Sociedad"
-        ],
-        "article_html": "<h2>Impressive Numbers From La Liga</h2>\n<p>According to Football Insider, the 21‑year‑old Senegalese centre‑back has been a standout for Real Sociedad this season. Over 941 minutes he has recorded a 94.8% passing accuracy – a figure that places him in the 92nd percentile among his peers. His duel success rate sits at 67.6%, while he averages 4.97 recoveries per 90 minutes, landing him in the 81st percentile for that metric.</p>\n<p>These statistics suggest Sarr is comfortable on the ball and aggressive in the defensive third, traits that Chelsea’s back‑line has struggled to consistently deliver. The publication notes that his possession work and duel dominance are precisely the qualities Xabi Alonso’s side has been missing.</p>\n<p>While the source does not provide a full statistical breakdown, the highlighted metrics paint a picture of a young defender developing both technically and physically, and doing so in a competitive top‑flight environment.</p>\n<h2>Defensive Fragility at Stamford Bridge</h2>\n<p>Football Insider points out that Chelsea have been “leaking goals” this season, with centre‑back Wesley Fofana bearing much of the criticism. The lack of rotation options is presented as a key issue for Xabi Alonso, who appears to have limited alternatives at the heart of defence.</p>\n<p>The article argues that Sarr’s loan spell underscores a broader problem: the club’s failure to secure reliable backups for its starting centre‑backs. By sending Sarr out on loan, the Blues have effectively narrowed an already thin pool of defensive options.</p>\n<p>Given the urgency of defensive reinforcement, the publication suggests that Chelsea may be regretting the decision to loan Sarr, especially as his performances contrast starkly with the struggles of the current first‑team pairing.</p>\n<h2>Should Chelsea Recall Sarr?</h2>\n<p>Football Insider warns against a hasty recall, noting that the loan agreement deliberately excludes an option to buy, ensuring Sarr returns to Cobham in the summer. The source recalls a previous loan to Strasbourg, where Sarr’s limited game time after returning to London is said to have stalled his development.</p>\n<p>From this perspective, retaining him at Real Sociedad could be more beneficial. Continuous first‑team minutes in La Liga are likely to boost his confidence and sharpen the attributes Chelsea need.\n</p>\n<p>The piece argues that a recall, even if tempting, might repeat past mistakes and hinder the player’s progress. The recommendation is to let Sarr finish the season abroad before reassessing his role for the 2027‑28 campaign.</p>\n<h2>Potential Squad Impact</h2>\n<p>If Sarr returns in the summer, his proven passing range and duelling ability could give Alonso a new option to rotate alongside Fofana and any other centre‑backs in the squad. The source does not mention specific transfer targets, but the implication is that Sarr’s profile matches the club’s immediate defensive needs.</p>\n<p>Should the player be integrated, his high passing accuracy could aid Chelsea’s intent to build from the back, while his recovery numbers suggest a capacity to win second balls and protect the space behind the defensive line.</p>\n<p>However, the article also hints that a premature recall could disrupt the momentum he has built at Sociedad, potentially leaving the Blues with a player who is not match‑sharp at the crucial start of the new season.</p>\n<h2>Strategic Considerations for Alonso</h2>\n<p>Alonso’s tactical blueprint has often emphasised possession and progressive buildup. Sarr’s La Liga stats align with that philosophy, offering a centre‑back comfortable in possession and capable of contributing to the team’s ball progression.\n</p>\n<p>Conversely, the publication notes that the current defensive unit is “often leaking goals,” suggesting a need for a player who can combine defensive solidity with technical proficiency. Sarr’s duel success and recovery figures imply he could help tighten the defensive shape.</p>\n<p>In the broader strategic view, keeping Sarr on loan could be seen as a low‑risk investment: the player develops abroad, the club retains his registration, and the Blues preserve a potential future solution without committing to a transfer fee or a permanent deal.</p>\n<h2>What Lies Ahead for the Blues</h2>\n<p>As the season progresses, the disparity between Sarr’s loan performances and Chelsea’s domestic defensive record may become more pronounced. Football Insider’s assessment positions Sarr as a potential answer to a pressing problem.\n</p>\n<p>Whether the club will act on this information remains unconfirmed. The article stresses that the decision will hinge on the club’s evaluation of his development, the availability of other defensive targets, and the timing of the summer transfer window.\n</p>\n<p>For now, the Senegalese defender continues to build his résumé in Spain, while Chelsea’s back‑line remains under scrutiny. The coming weeks will determine if Sarr’s loan is a stepping stone back to Stamford Bridge or a missed opportunity for the club.\n</p>",
-        "excerpt": "Mamadou Sarr’s La Liga loan stats highlight Chelsea’s defensive struggles and fuel debate over whether the 21‑year‑old centre‑back should be recalled or allowed to finish the season abroad.",
-        "image_prompt": "Illustration of a Chelsea blue background with a stylised silhouette of a centre‑back defending, overlayed with statistical icons (passing accuracy, duel success, recoveries) in gold and white, evoking the theme of a loaned player thriving abroad.",
-        "image_alt_text": "Graphic showing a Chelsea defender with statistical icons representing passing accuracy, duel success and recoveries, symbolising Mamadou Sarr’s loan performance.",
-        "editorial_notes": "Source material provides only limited statistical data and commentary from a single unverified article. Expanding to the required ~1000 words required extrapolation of context and analysis while staying strictly within the supplied facts. No additional external information was introduced.",
-        "unsupported_or_unverified_points": [],
-        "ai_provider_used": "groq"
-      }
+      "force_evidence_refresh": false
     },
     "e37e3c7f6c24ff5587b356f5": {
       "event_id": "e37e3c7f6c24ff5587b356f5",
@@ -465437,7 +465422,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "be9bce136a99915ae47a0b5a",
         "title": "What TV channel is Ipswich vs Chelsea on and can it be live streamed?",
@@ -465479,13 +465464,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-30T19:09:16.801167+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "What TV channel is Ipswich vs Chelsea on and can it be live streamed?",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "near-identical headline",
+        "matched": "Ipswich Town vs Chelsea: Sky Sports TV channel, live stream and kick-off time"
+      }
     },
     "bd181b810afc1151de419b62": {
       "event_id": "bd181b810afc1151de419b62",
