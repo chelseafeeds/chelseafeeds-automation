@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-30T05:54:38.670859+00:00",
+  "updated_at": "2026-12-30T05:55:11.477809+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -443484,7 +443484,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "ee9a47c51748fc5c322b9fd7",
         "title": "Wesley Fofana apologises to Chelsea supporters after bombshell interview and Xabi Alonso request",
@@ -443536,7 +443536,12 @@
         "https://www.football.london/chelsea-fc/news/wesley-fofana-apologises-chelsea-supporters-35114396"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7968028470193899564",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/wesley-fofana-apologises-to-chelsea.html",
+      "scheduled_for_utc": "2026-12-30T05:57:04Z",
+      "last_blogger_status_updated_at": "2026-12-30T05:55:11.477778+00:00"
     },
     "44cdc35c2bd07146c4df45bb": {
       "event_id": "44cdc35c2bd07146c4df45bb",
