@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-30T02:54:35.272373+00:00",
+  "updated_at": "2026-12-30T02:55:14.152397+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -449527,7 +449527,7 @@
       "publisher_domains": [
         "football365.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "379b705a2d4071d7b34f5913",
         "title": "Man Utd react to ex-Chelsea star being ‘offered’ to Mauricio Pochettino as shock January signing",
@@ -449579,7 +449579,12 @@
         "https://www.football365.com/news/man-utd-react-ex-chelsea-star-offered-pochettino-shock-january-signing"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3213530345692823937",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/manchester-united-linked-with-former.html",
+      "scheduled_for_utc": "2026-12-30T02:57:07Z",
+      "last_blogger_status_updated_at": "2026-12-30T02:55:14.152371+00:00"
     },
     "7574446fcb0af9f01e428bc5": {
       "event_id": "7574446fcb0af9f01e428bc5",
