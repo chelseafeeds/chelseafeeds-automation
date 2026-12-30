@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-30T13:19:11.772692+00:00",
+  "updated_at": "2026-12-30T13:19:42.290289+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -459415,7 +459415,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "f5a18e862aa805e2ce9654ee",
         "title": "Ipswich vs Chelsea: Get £20 in free bets, plus 9/4 Palmer, Rogers and Inciso odds boost with Tote",
@@ -459467,7 +459467,12 @@
         "https://www.thesun.co.uk/sport/41559984/ipswich-chelsea-palmer-rogers-odds-boost"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1284870802983724324",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-face-ipswich-with-tote-betting.html",
+      "scheduled_for_utc": "2026-12-30T13:21:38Z",
+      "last_blogger_status_updated_at": "2026-12-30T13:19:42.290261+00:00"
     },
     "e97348581c0e400f6a989e44": {
       "event_id": "e97348581c0e400f6a989e44",
