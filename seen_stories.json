@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-30T06:28:59.812306+00:00",
+  "updated_at": "2026-12-30T06:29:34.339291+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -452410,7 +452410,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "899ebcee65ae87f937907965",
         "title": "Ex-Chelsea flop explains why dream transfer failed as new target set",
@@ -452462,7 +452462,12 @@
         "https://www.standard.co.uk/sport/football/chelsea-fc-transfer-latest-moreira-b1310552.html"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7174091757448385023",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/moreiras-chelsea-stint-cautionary-tale.html",
+      "scheduled_for_utc": "2026-12-30T06:31:26Z",
+      "last_blogger_status_updated_at": "2026-12-30T06:29:34.339269+00:00"
     },
     "271f377236c3605da2997474": {
       "event_id": "271f377236c3605da2997474",
