@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-30T12:03:21.196146+00:00",
+  "updated_at": "2026-12-30T12:04:22.883325+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -448106,7 +448106,7 @@
         "sportskeeda.com",
         "thechelseachronicle.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "5de315a9dd14df78fde85e06",
         "title": "James, Pedro & Palestra – Chelsea injury news for Ipswich Town clash in Premier League 2026-27",
@@ -448183,13 +448183,17 @@
         "observation_count": 3,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-30T12:04:22.883325+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Joao Pedro, Reece James, Marco Palestra - Chelsea injury news and return dates ahead of Ipswich",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same injury story about Palestra",
+        "matched": "Alonso confirms Marco Palestra injury and outlines defensive return schedule"
+      }
     },
     "58278b0ff81b2b52c7eb6f2a": {
       "event_id": "58278b0ff81b2b52c7eb6f2a",
@@ -456693,7 +456697,7 @@
       "publisher_domains": [
         "football365.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "3a46a3813c685f3dd72de709",
         "title": "Chelsea decide to accept ‘suitable offer’ to sell Wesley Fofana in January after Alonso makes demand",
@@ -456735,32 +456739,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-30T12:04:22.883325+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Chelsea decide to accept ‘suitable offer’ to sell Wesley Fofana in January after Alonso makes demand",
+      "last_editorial_source_domains": [
+        "football365.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.football365.com/news/chelsea-decide-accept-suitable-offer-sell-wesley-fofana-january-alonso-demand"
+      ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false,
-      "unfinished_draft": {
-        "title": "Chelsea weigh a ‘suitable offer’ for Wesley Fofana as January deadline looms",
-        "search_description": "According to football365.com, Chelsea have signalled a willingness to entertain a \"suitable offer\" for centre‑back Wesley Fofana during the January transfer window.",
-        "focus_keyword": "Wesley Fofana transfer",
-        "labels": [
-          "Chelsea",
-          "Transfer Rumour",
-          "Wesley Fofana",
-          "Xabi Alonso",
-          "January Window"
-        ],
-        "article_html": "<h2>Club’s public stance on a January sale</h2>\n<p>According to football365.com, Chelsea have signalled a willingness to entertain a \"suitable offer\" for centre‑back Wesley Fofana during the January transfer window. The report frames the decision as a response to growing discontent surrounding the 26‑year‑old’s performances and a recent interview that attracted criticism from both fans and the coaching staff.</p>\n<p>The club’s position appears to be a shift from earlier speculation that a loan might be on the table. The same source notes that Chelsea are \"not considering any loan move\" for Fofana, underscoring a preference for a permanent exit if the financial terms meet the board’s expectations.</p>\n<p>While the article does not disclose any concrete figures, the phrasing \"big enough offer\" suggests the Blues are seeking a fee that reflects Fofana’s market value despite a season that has seen him labelled one of Chelsea’s \"poorest performers\".</p>\n<h2>Alonso’s demand for accountability</h2>\n<p>Xabi Alonso, the newly‑appointed manager, has publicly called on Fofana to \"explain himself\" and accept responsibility for his recent remarks. Football365.com records Alonso saying the defender needs to apologise for the mis‑informed interview in which he made light of missing a penalty during Chelsea’s Carabao Cup loss to Liverpool.</p>\n<p>Alonso’s comments, delivered over the weekend, were framed as a broader call for a reset in the squad’s morale. He emphasized the need for every player to be in \"best shape\" and hinted that a clear apology could help \"refresh\" an \"uncomfortable situation\".</p>\n<p>The manager’s stance adds weight to the transfer narrative: a player who has fallen out of favour with the coaching staff may find his market value affected, while also giving Chelsea leverage in negotiations if they can portray the move as mutually beneficial.</p>\n<h2>Fofana’s apology and its impact</h2>\n<p>Following the backlash, Fofana issued a public apology, acknowledging the interview as a mistake and reiterating his love for the club. Football365.com quotes the defender saying he never intended to disrespect Chelsea, its fans, or teammates, and that his dream remains to play for the Blues.</p>\n<p>He also stressed a desire to move forward by focusing on performance, describing the season as \"tough\" and \"very long\" and calling for collective effort from the squad. The apology appears aimed at mending relations with supporters and the manager, but the same source reports that The Evening Standard has identified \"set conditions\" for his departure, implying that an internal resolution may still be pending.</p>\n<p>From a squad‑building perspective, Fofana’s contrition could preserve his resale value. A player who shows remorse and a willingness to improve is less likely to be discounted heavily, especially if Chelsea can negotiate a fee that reflects his age and potential.</p>\n<h2>Potential buyers and market context</h2>\n<p>The report does not name any clubs interested in Fofana, but the timing aligns with a busy January market where defensive reinforcements are often sought. Given his recent performances and the public nature of his apology, clubs looking for a centre‑back with Premier League experience may see an opportunity.\n</p>\n<p>However, the lack of a loan option narrows the field to those prepared to meet Chelsea’s financial expectations. Should a \"big enough offer\" materialise, it is likely to come from a side willing to invest in a player who still possesses a high ceiling despite a dip in form.</p>\n<p>Should the transfer fail to materialise, Chelsea risk retaining a player who may struggle to regain confidence, potentially affecting the defensive stability that Alonso seeks to rebuild.</p>\n<h2>Implications for Chelsea’s defensive planning</h2>\n<p>Alonso’s arrival has been marked by a focus on defensive organisation. Losing Fofana would free up a slot for a player more aligned with his tactical blueprint, perhaps a ball‑playing centre‑back capable of initiating attacks from deep.\n</p>\n<p>Conversely, retaining Fofana could provide squad depth, but only if his form improves. The manager’s public call for an apology suggests a desire for the player to demonstrate professionalism, a factor that could influence future selection.\n</p>\n<p>In the short term, Chelsea’s defensive options remain limited. If a sale proceeds, the club may need to look to the January market for a replacement, potentially targeting a player who can complement the existing back‑four while fitting Alonso’s high‑pressing approach.</p>\n<h2>What a January move could mean for the club</h2>\n<p>Should Chelsea accept an offer, the transaction would signal a willingness to cut ties with a player who has become a focal point of criticism. It would also provide a financial injection that could be redirected toward Alonso’s identified needs, whether that be a new centre‑back or reinforcement elsewhere.\n</p>\n<p>From a morale standpoint, the decision could serve as a message that the club values accountability and performance, reinforcing Alonso’s authority. It may also alleviate pressure on the dressing‑room, where lingering discontent around Fofana’s interview could have lingered.\n</p>\n<p>Ultimately, the club’s readiness to sell hinges on the receipt of a \"suitable\" offer, a term that remains undefined in the source material. Until such an offer emerges, the situation remains fluid, with Fofana’s future at Stamford Bridge uncertain.\n</p>",
-        "excerpt": "Chelsea are reportedly prepared to sell centre‑back Wesley Fofana in January if a suitable offer emerges, following Xabi Alonso’s demand for an explanation after the defender’s interview misstep.",
-        "image_prompt": "Illustration of a Chelsea blue background with a stylised silhouette of a centre‑back in motion, overlayed with a subtle transfer market graphic and the club’s crest in gold, capturing the theme of a potential January sale.",
-        "image_alt_text": "Chelsea-themed illustration representing a possible January transfer of centre‑back Wesley Fofana.",
-        "editorial_notes": "All facts derived from football365.com article; no unverified details added.",
-        "unsupported_or_unverified_points": [],
-        "ai_provider_used": "groq"
-      }
+      "force_evidence_refresh": false
     },
     "f14750312a488c1953c8dd99": {
       "event_id": "f14750312a488c1953c8dd99",
@@ -459537,7 +459526,7 @@
         "football.london",
         "khelnow.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "e97348581c0e400f6a989e44",
         "title": "Joao Pedro, Reece James, Marco Palestra - Chelsea injury news and return dates ahead of Ipswich",
@@ -459579,13 +459568,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-30T12:04:22.883325+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Joao Pedro, Reece James, Marco Palestra - Chelsea injury news and return dates ahead of Ipswich",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same injury story about Palestra",
+        "matched": "Alonso confirms Marco Palestra injury and outlines defensive return schedule"
+      }
     },
     "59402226643f75a962d221eb": {
       "event_id": "59402226643f75a962d221eb",
