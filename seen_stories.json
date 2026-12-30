@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-30T16:39:24.951784+00:00",
+  "updated_at": "2026-12-30T16:40:00.349900+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -462422,7 +462422,7 @@
       "publisher_domains": [
         "talksport.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "a5728f08bfee93b9c13dfcbf",
         "title": "Premier League players should have FPL bans after Morgan Rogers leaks Chelsea team news",
@@ -462474,7 +462474,12 @@
         "https://talksport.com/football/4794195/fantasy-football-ban-chelsea-morgan-rogers-joao-pedro"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "9146215364663745503",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-fantasy-leak-sparks-calls-for.html",
+      "scheduled_for_utc": "2026-12-30T16:41:52Z",
+      "last_blogger_status_updated_at": "2026-12-30T16:40:00.349877+00:00"
     },
     "5f341a4f30fa0f784d1007ff": {
       "event_id": "5f341a4f30fa0f784d1007ff",
