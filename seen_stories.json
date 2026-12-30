@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-30T08:43:23.930333+00:00",
+  "updated_at": "2026-12-30T08:44:16.330918+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -457655,7 +457655,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "93fb4d56a1bb55893ebff636",
         "title": "Becky Spencer on her mentoring role and dodging TikTok dances | News | Official Site - Chelsea Football Club",
@@ -457698,11 +457698,15 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-30T08:44:16.330918+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Becky Spencer on her mentoring role and dodging TikTok dances | News | Official Site - Chelsea Football Club",
+      "last_editorial_source_domains": [
+        "chelseafc.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.chelseafc.com/en/news/article/becky-spencer-on-her-mentoring-role-and-dodging-tiktok-dances"
+      ],
       "last_quality_failures": [],
       "force_evidence_refresh": false
     },
