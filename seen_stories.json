@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-30T03:49:39.690453+00:00",
+  "updated_at": "2026-12-30T03:50:13.179056+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -449631,7 +449631,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "7574446fcb0af9f01e428bc5",
         "title": "Ex-Chelsea star explains why he chose summer transfer: ‘Things change’",
@@ -449683,7 +449683,12 @@
         "https://www.standard.co.uk/sport/football/chelsea-fc-transfer-decision-latest-chalobah-b1310546.html"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2816827364623122275",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chalobahs-como-switch-why-former.html",
+      "scheduled_for_utc": "2026-12-30T03:52:08Z",
+      "last_blogger_status_updated_at": "2026-12-30T03:50:13.179032+00:00"
     },
     "69f5c800a9aee754cdf77827": {
       "event_id": "69f5c800a9aee754cdf77827",
