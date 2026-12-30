@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-30T13:43:31.946696+00:00",
+  "updated_at": "2026-12-30T13:44:34.004772+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -441857,7 +441857,7 @@
       "publisher_domains": [
         "footballtransfers.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "6ba926918e1e49f9c15f347a",
         "title": "Chelsea Transfer News Today: Wonderkid ready to push for January move",
@@ -441899,13 +441899,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-30T13:44:34.004772+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Transfer news LIVE: Arsenal launch shock move, Nusa update; Man Utd boost; Liverpool done deal; Chelsea latest",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "near-identical headline",
+        "matched": "Transfer news LIVE: Arsenal target Yildiz, Nusa boost; Man Utd striker deal; Chelsea, Liverpool latest"
+      }
     },
     "4aafc2f91e3412791ad720cf": {
       "event_id": "4aafc2f91e3412791ad720cf",
@@ -454433,7 +454437,7 @@
       "publisher_domains": [
         "sports.yahoo.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "6840459603908396749a4ba1",
         "title": "Predicted Chelsea Line-Up vs Ipswich Town: Xabi Alonso Opts For False Nine Amid Joao Pedro Injury Concerns",
@@ -454475,13 +454479,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-30T13:44:34.004772+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Joao Pedro, Reece James, Marco Palestra - Chelsea injury news and return dates ahead of Ipswich",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same injury story about Palestra",
+        "matched": "Alonso confirms Marco Palestra injury and outlines defensive return schedule"
+      }
     },
     "6a9860a24f0a0ae8fa24f384": {
       "event_id": "6a9860a24f0a0ae8fa24f384",
@@ -459840,7 +459848,7 @@
       "publisher_domains": [
         "nytimes.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "8548ad1ed7b1b335216bbcd9",
         "title": "Chelsea ban players and staff from playing Fantasy Premier League over team news leaks",
@@ -459882,13 +459890,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-30T13:44:34.004772+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Chelsea ban players and staff from playing Fantasy Premier League over team news leaks",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "near-identical headline",
+        "matched": "Chelsea ban players and staff from Fantasy Premier League - sources"
+      }
     },
     "c8a95068dc072369b277ab15": {
       "event_id": "c8a95068dc072369b277ab15",
@@ -460700,7 +460712,7 @@
       "publisher_domains": [
         "msn.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "5fa9909ddb13a0ae9e3ab9d2",
         "title": "Will Joao Pedro play for Chelsea today? Latest after new injury scare",
@@ -460742,13 +460754,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-30T13:44:34.004772+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Joao Pedro, Reece James, Marco Palestra - Chelsea injury news and return dates ahead of Ipswich",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same injury story about Palestra",
+        "matched": "Alonso confirms Marco Palestra injury and outlines defensive return schedule"
+      }
     },
     "dadc9ef4b88631284dde1359": {
       "event_id": "dadc9ef4b88631284dde1359",
@@ -460820,7 +460836,7 @@
       "publisher_domains": [
         "espn.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "935a347c9aca4f880aaf0486",
         "title": "Chelsea ban players and staff from Fantasy Premier League - sources",
@@ -460862,11 +460878,15 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-30T13:44:34.004772+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Chelsea ban players and staff from Fantasy Premier League - sources",
+      "last_editorial_source_domains": [
+        "espn.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.espn.com/soccer/story/_/id/50919438/chelsea-ban-players-fpl-joao-pedro-morgan-rogers"
+      ],
       "last_quality_failures": [],
       "force_evidence_refresh": false
     },
