@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-30T18:18:27.897867+00:00",
+  "updated_at": "2026-12-30T18:18:59.142033+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -464252,7 +464252,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "99a7b18a3ce6e5f3ee82c6e1",
         "title": "\"Number 10\": Barcelona enter fierce battle with Chelsea for Argentine star",
@@ -464304,7 +464304,12 @@
         "https://www.goal.com/en/news/number-10-barcelona-enter-fierce-battle-with-chelsea-for-argentine-star/blt159a3b147f953c2f"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3448883804947244073",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/barcelona-and-chelsea-in-tussle-over.html",
+      "scheduled_for_utc": "2026-12-30T18:20:54Z",
+      "last_blogger_status_updated_at": "2026-12-30T18:18:59.142006+00:00"
     },
     "dd8948ebd98aecc62c55d8b8": {
       "event_id": "dd8948ebd98aecc62c55d8b8",
