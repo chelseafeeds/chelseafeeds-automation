@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-30T11:13:34.532857+00:00",
+  "updated_at": "2026-12-30T11:14:34.540383+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -458968,7 +458968,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "rejected_quality_gate",
       "candidate_snapshot": {
         "event_id": "59b000ea689837443ac5cae3",
         "title": "Transfer news LIVE: Arsenal launch shock move; Man Utd want Stones; Liverpool done deal; Chelsea latest",
@@ -459010,12 +459010,18 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
-      "last_quality_failures": [],
+      "last_processed_at": "2026-12-30T11:14:34.540383+00:00",
+      "last_editorial_outcome": "rejected_quality_gate",
+      "last_processed_headline": "Transfer news LIVE: Arsenal launch shock move; Man Utd want Stones; Liverpool done deal; Chelsea latest",
+      "last_editorial_source_domains": [
+        "standard.co.uk"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-manzambi-stones-nguessan-b1310010.html?page=13"
+      ],
+      "last_quality_failures": [
+        "title_present_and_reasonable"
+      ],
       "force_evidence_refresh": false
     },
     "41d6cf11f39df4cf45596d0f": {
@@ -459448,7 +459454,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "3b6be46f9e6c910c0e77f7fa",
         "title": "Transfer news LIVE: Arsenal launch shock move; Man Utd want Stones; Liverpool done deal; Chelsea latest",
@@ -459490,13 +459496,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-30T11:14:34.540383+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Transfer news LIVE: Arsenal launch shock move; Man Utd want Stones; Liverpool done deal; Chelsea latest",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same transfer story about Pochettino",
+        "matched": "Man Utd react to ex-Chelsea star being ‘offered’ to Mauricio Pochettino as shock January signing"
+      }
     },
     "8efea067c9c2763c7b9923e6": {
       "event_id": "8efea067c9c2763c7b9923e6",
