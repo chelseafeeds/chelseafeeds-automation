@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-30T04:38:54.516398+00:00",
+  "updated_at": "2026-12-30T04:39:28.031979+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -450839,7 +450839,7 @@
       "publisher_domains": [
         "bbc.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "1666d41a569d401eac8c5dd0",
         "title": "Chelsea open to selling Fofana - Wednesday's gossip",
@@ -450891,7 +450891,12 @@
         "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&at_campaign=rss"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3580768956230315191",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-signal-willingness-to-part-with.html",
+      "scheduled_for_utc": "2026-12-30T04:41:23Z",
+      "last_blogger_status_updated_at": "2026-12-30T04:39:28.031957+00:00"
     },
     "7a6880dc22f572cdbc7746cf": {
       "event_id": "7a6880dc22f572cdbc7746cf",
