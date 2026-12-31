@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-31T04:23:52.343967+00:00",
+  "updated_at": "2026-12-31T04:24:27.907582+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -467874,7 +467874,7 @@
       "publisher_domains": [
         "talksport.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "21a08943ba504328bcd2f528",
         "title": "Chelsea set to recall loanee following nightmare stay at Champions League side",
@@ -467926,7 +467926,12 @@
         "https://talksport.com/football/4794844/chelsea-jesse-derry-transfer-news-loan-terminated"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "244341901197920783",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-move-to-recall-jesse-derry-as.html",
+      "scheduled_for_utc": "2026-12-31T04:26:22Z",
+      "last_blogger_status_updated_at": "2026-12-31T04:24:27.907560+00:00"
     },
     "f4d328361998d90a1a14b7c5": {
       "event_id": "f4d328361998d90a1a14b7c5",
