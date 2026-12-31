@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-31T09:38:37.142671+00:00",
+  "updated_at": "2026-12-31T09:39:08.634933+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -465026,7 +465026,7 @@
       "publisher_domains": [
         "skysports.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "d30a808ca8ea63ba4f907d15",
         "title": "Chelsea rampage past managerless Ipswich",
@@ -465094,7 +465094,12 @@
         "https://www.skysports.com/football/ipswich-town-vs-chelsea/report/559620"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1157147950624189267",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-dominate-ipswich-with-4-0.html",
+      "scheduled_for_utc": "2026-12-31T09:41:01Z",
+      "last_blogger_status_updated_at": "2026-12-31T09:39:08.634909+00:00"
     },
     "38e0dcce670243a58fa0c286": {
       "event_id": "38e0dcce670243a58fa0c286",
