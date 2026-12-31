@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-31T13:15:36.895095+00:00",
+  "updated_at": "2026-12-31T13:44:13.448240+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -632,7 +632,7 @@
       "event_id": "5f596cb901f438b5057f6780",
       "title": "Chelsea latest: Colwill's contract talks on hold after agreement not reached",
       "first_seen_at": "2026-11-11T12:51:34.962528+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-31T12:58:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -13421,7 +13421,7 @@
       "event_id": "f624ce674540d0601d2c171a",
       "title": "Chelsea latest: Colwill's contract talks on hold after agreement not reached",
       "first_seen_at": "2026-11-17T12:26:08.616179+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-31T12:58:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -376535,7 +376535,7 @@
       "event_id": "edbd5c51cb504c168946a414",
       "title": "Transfer Centre LIVE! 'Arsenal to rival Chelsea for Bournemouth's Scott'",
       "first_seen_at": "2026-12-24T11:11:13.348895+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-31T12:14:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -376595,7 +376595,7 @@
       "event_id": "db7bbd4fdc2e0bd86c143d6d",
       "title": "Transfer Centre LIVE! 'Arsenal to rival Chelsea for Bournemouth's Scott'",
       "first_seen_at": "2026-12-24T11:11:13.348895+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-31T12:14:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -394286,8 +394286,8 @@
       "title": "",
       "status": "source_cursor",
       "first_seen_at": "2026-12-26T19:22:35.379365+00:00",
-      "last_seen_at": "2026-12-31T13:14:10.617367+00:00",
-      "last_poll_at": "2026-12-31T13:14:10.617367+00:00",
+      "last_seen_at": "2026-12-31T13:44:12.789215+00:00",
+      "last_poll_at": "2026-12-31T13:44:12.789215+00:00",
       "since_id": "2137215763404685539",
       "reads_day": "2026-12-31",
       "reads_today": 0,
@@ -408005,7 +408005,7 @@
       "event_id": "2ffcc05b6dce06c6d091f79a",
       "title": "Chelsea XI vs Ipswich: Joao Pedro injury latest, starting lineup and confirmed team news",
       "first_seen_at": "2026-12-27T14:02:09.782791+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-30T19:02:30+00:00",
       "last_observation_count": 10,
       "publisher_domains": [
@@ -408026,7 +408026,7 @@
         "story_type": "injury_update",
         "team_scope": "mens_first_team_or_club",
         "published": "2026-12-30T19:02:30+00:00",
-        "best_summary": "With Joao Pedro only fit enough for the bench and Emmanuel Emegha injured, 18-year-old makes shock senior debut at Portman Road",
+        "best_summary": "Joao Pedro is expected to be available for selection when Chelsea take on Newcastle United in the Premier League this Sunday.The forward suffered an injury scare last weekend when he limped off after ...",
         "representative_title": "Chelsea XI vs Ipswich: Joao Pedro injury latest, starting lineup and confirmed team news",
         "representative_url": "https://www.standard.co.uk/sport/football/chelsea-fc-xi-vs-ipswich-joao-pedro-injury-latest-starting-lineup-confirmed-team-news-premier-league-2026-b1310394.html",
         "representative_publisher": "standard.co.uk",
@@ -408056,6 +408056,21 @@
             "source_feed": "The Independent Football",
             "published": "2026-12-30T19:13:53+00:00",
             "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "injury_update",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "joao_pedro"
+          },
+          {
+            "title": "Joao Pedro injury update ahead of Chelsea vs Newcastle",
+            "summary": "Joao Pedro is expected to be available for selection when Chelsea take on Newcastle United in the Premier League this Sunday.The forward suffered an injury scare last weekend when he limped off after ...",
+            "url": "https://sports.yahoo.com/soccer/articles/joao-pedro-injury-ahead-chelsea-132300900.html",
+            "publisher_domain": "sports.yahoo.com",
+            "publisher_name_hint": "The Football Faithful",
+            "source_feed": "Yahoo Sports",
+            "published": "2026-12-31T13:23:00+00:00",
+            "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "injury_update",
             "opponent_key": "",
@@ -408094,6 +408109,7 @@
           }
         ],
         "source_urls": [
+          "https://sports.yahoo.com/soccer/articles/joao-pedro-injury-ahead-chelsea-132300900.html",
           "https://www.football.london/chelsea-fc/news/xabi-alonso-reveals-joao-pedro-35120882",
           "https://www.independent.co.uk/sport/football/joao-pedro-injury-update-chelsea-team-news-ipswich-b3110303.html",
           "https://www.standard.co.uk/sport/football/chelsea-fc-xi-vs-ipswich-joao-pedro-injury-latest-starting-lineup-confirmed-team-news-premier-league-2026-b1310394.html",
@@ -408102,15 +408118,17 @@
         "publisher_domains": [
           "football.london",
           "independent.co.uk",
+          "sports.yahoo.com",
           "standard.co.uk"
         ],
         "source_feeds": [
           "Evening Standard Sport",
           "Football London Chelsea",
-          "The Independent Football"
+          "The Independent Football",
+          "Yahoo Sports"
         ],
-        "publisher_count": 3,
-        "observation_count": 4,
+        "publisher_count": 4,
+        "observation_count": 5,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
       "last_processed_at": "2026-12-27T16:09:18.648444+00:00",
@@ -432563,7 +432581,7 @@
       "event_id": "bf43b0e125c8176decd8527c",
       "title": "Who will take charge of Ipswich against Chelsea tonight after new talks appoint head coach?",
       "first_seen_at": "2026-12-28T14:01:09.787665+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-30T17:43:13+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -459466,7 +459484,7 @@
       "event_id": "59402226643f75a962d221eb",
       "title": "ESPN ScoutCenter: Which midfielder should Chelsea sign to replace Fernández?",
       "first_seen_at": "2026-12-30T11:38:25.377482+00:00",
-      "last_seen_at": "2026-12-31T11:21:26.387523+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-31T09:13:07+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -461252,7 +461270,7 @@
       "event_id": "7d5bc2832df4e5c1d07a6b53",
       "title": "Chelsea ramp up interest in 18-year-old Oxford winger Mo Missanga ahead of potential £1million deal - with Arsenal and Leeds circling too",
       "first_seen_at": "2026-12-30T14:04:17.820879+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-30T13:47:17+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -463281,7 +463299,7 @@
       "event_id": "cc4cbb1e88ed19f5aace6838",
       "title": "Chelsea swoop in ahead of Arsenal for January transfer with multiple bids rejected",
       "first_seen_at": "2026-12-30T17:01:31.085143+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-30T16:51:17+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -463711,7 +463729,7 @@
       "event_id": "2ebb407eaafa80b307018e6a",
       "title": "Chelsea fans’ preferred lineup against Ipswich Town: Strikerless, if we must",
       "first_seen_at": "2026-12-30T17:03:13.584479+00:00",
-      "last_seen_at": "2026-12-31T12:48:58.895615+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
       "last_published_at": "2026-12-30T16:32:53+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -463771,7 +463789,7 @@
       "event_id": "6d50dc29459d06256a4ef66c",
       "title": "Ipswich vs Chelsea prediction: Visitors to rack up the goals at Portman Road",
       "first_seen_at": "2026-12-30T17:26:12.555217+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-30T17:08:50+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -463835,7 +463853,7 @@
       "event_id": "1928e40ede75eaef6742fdc7",
       "title": "Watch Ipswich Town vs Chelsea: Live streams and TV channels",
       "first_seen_at": "2026-12-30T17:26:12.555217+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-30T17:15:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -464772,7 +464790,7 @@
       "event_id": "70ca624e21a7b0c00846b363",
       "title": "Fabrizio Romano reveals Real Madrid decision on selling ex-Chelsea star to Man Utd after ‘surprise talks’",
       "first_seen_at": "2026-12-30T18:41:18.495580+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-30T18:24:16+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -464892,7 +464910,7 @@
       "event_id": "476702738c4c4f42d9a93cb8",
       "title": "Jesse Derry to have Sporting CP loan terminated and return to Chelsea",
       "first_seen_at": "2026-12-30T18:41:18.495580+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-30T18:38:33+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -465201,7 +465219,7 @@
       "event_id": "709b063de158ba24d9cee649",
       "title": "Xabi Alonso admits to Chelsea’s limited progress in his time with Blues",
       "first_seen_at": "2026-12-30T19:06:14.261570+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-30T18:46:54+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -465321,7 +465339,7 @@
       "event_id": "8de1bb26ead9ea26c61aa988",
       "title": "Surprise Arsenal team news makes midfielder’s Chelsea transfer that much more likely",
       "first_seen_at": "2026-12-30T19:06:14.261570+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-30T18:54:07+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -465445,7 +465463,7 @@
       "event_id": "bd181b810afc1151de419b62",
       "title": "Joao Pedro decision made for Chelsea vs Ipswich as Estevao absence explained",
       "first_seen_at": "2026-12-30T19:06:14.261570+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-30T19:03:41+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -465514,7 +465532,7 @@
       "event_id": "fb6400884fa555528a939dfd",
       "title": "Who is Chizaram Ezenwata? The Chelsea teenager replacing Joao Pedro for Ipswich clash",
       "first_seen_at": "2026-12-30T19:06:14.261570+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-30T19:04:35+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -465994,7 +466012,7 @@
       "event_id": "b09cb74588df81adc6cabb82",
       "title": "Ipswich vs Chelsea live: Confirmed teams and line ups in Premier League",
       "first_seen_at": "2026-12-30T19:31:06.504095+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-30T19:07:29+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -466054,7 +466072,7 @@
       "event_id": "57509c8717a7062b9b7a8557",
       "title": "Chelsea ban players and staff from playing Fantasy Premier League",
       "first_seen_at": "2026-12-30T19:31:06.504095+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-30T19:08:29+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -466114,7 +466132,7 @@
       "event_id": "43856a10aeb45d3da05cb4e0",
       "title": "Premier League: Reaction as Liverpool stage stunning comeback to beat 10-man Aston Villa 5-2, rampant Chelsea thump four past Ipswich - and Man United end dismal 2026 with a win",
       "first_seen_at": "2026-12-30T19:31:06.504095+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-31T00:02:51+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -466354,7 +466372,7 @@
       "event_id": "15261ce5ce69d98d012b0c50",
       "title": "Ipswich Town vs. Chelsea, Premier League: Confirmed lineups; how to watch",
       "first_seen_at": "2026-12-30T19:32:44.798916+00:00",
-      "last_seen_at": "2026-12-31T12:48:58.895615+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
       "last_published_at": "2026-12-30T19:05:39+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -466414,7 +466432,7 @@
       "event_id": "8a00b21d32d8809d70204384",
       "title": "Why Estevao and Danny Welbeck are not playing for Chelsea tonight as Xabi Alonso explains squad",
       "first_seen_at": "2026-12-30T19:56:20.517342+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-30T19:59:32+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -466783,7 +466801,7 @@
       "event_id": "84bf16bb96b7f6db645a6a2d",
       "title": "Chelsea starter’s performances criticised by former Blues goalkeeper",
       "first_seen_at": "2026-12-30T20:21:15.146509+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-30T20:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -467023,7 +467041,7 @@
       "event_id": "42b0d097fa8c5d71e06f7f85",
       "title": "Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?",
       "first_seen_at": "2026-12-30T20:21:15.146509+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-30T23:21:24+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -467143,7 +467161,7 @@
       "event_id": "7ab05fbe153e7d17b65822f5",
       "title": "Who is Chelsea’s 18-year-old striker Chizaram Ezenwata?",
       "first_seen_at": "2026-12-30T20:21:15.146509+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-30T20:11:34+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -467632,7 +467650,7 @@
       "event_id": "3f37db2aa749c4798c84c07f",
       "title": "Alonso on Ezenwata trust and Joao Pedro caution | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-30T20:22:59.193263+00:00",
-      "last_seen_at": "2026-12-31T13:14:11.641127+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
       "last_published_at": "2026-12-30T20:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -468454,7 +468472,7 @@
       "event_id": "e3ead8260b7dbd7b3da1af6c",
       "title": "(Video): Another set piece routine pays off as Chelsea take the lead against Ipswich",
       "first_seen_at": "2026-12-30T21:36:15.568916+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-30T21:23:30+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -468878,7 +468896,7 @@
       "event_id": "1e80e4888b95c36e117433d0",
       "title": "Moises Caicedo at the double as Chelsea cruise past struggling Ipswich",
       "first_seen_at": "2026-12-30T22:26:19.617367+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-30T22:28:33+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -468938,7 +468956,7 @@
       "event_id": "8741805d801239d6ab0775f8",
       "title": "Ipswich 0 Chelsea 4: Rogers scores wonder goal after Caicedo double as Blues batter managerless Tractor Boys",
       "first_seen_at": "2026-12-30T22:26:19.617367+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-30T22:07:06+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -469127,7 +469145,7 @@
       "event_id": "4dd662a44a99e1db61e1c10f",
       "title": "Chelsea player ratings vs Ipswich as Morgan Rogers and Joao Pedro star but 8/10 steals the show",
       "first_seen_at": "2026-12-30T22:26:19.617367+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-30T22:07:32+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -469196,7 +469214,7 @@
       "event_id": "330fb19c3feebd7103630ecc",
       "title": "Ipswich 0-4 Chelsea: Back-to-back wins for Blues as bottom club routed again",
       "first_seen_at": "2026-12-30T22:26:19.617367+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-30T22:07:38+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -469316,7 +469334,7 @@
       "event_id": "b437372732d0f11c0d60ed0f",
       "title": "Chelsea player ratings vs Ipswich: Academy wonder grabs chance with both hands as mainstay bags 9/10",
       "first_seen_at": "2026-12-30T22:26:19.617367+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-30T23:58:11+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -469376,7 +469394,7 @@
       "event_id": "78b118ebf3e00d52d7745e76",
       "title": "Chelsea's boy wonder 'Chizzy', 18, repays Xabi Alonso's remarkable show of faith in style - as Danny Welbeck handed damning blow after being left at home for Ipswich win, writes KIERAN GILL",
       "first_seen_at": "2026-12-30T22:26:19.617367+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-30T23:05:40+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -469451,7 +469469,7 @@
       "event_id": "5901514eda8bc85163c0810b",
       "title": "Premier League live scores: Latest reaction as Liverpool, Chelsea run riot after Man Utd, Arsenal wins",
       "first_seen_at": "2026-12-30T22:26:19.617367+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-30T23:26:13+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -469879,7 +469897,7 @@
       "event_id": "7b51d15d78534abbac7fc028",
       "title": "Match report: Ipswich Town 0-4 Chelsea | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-30T22:28:05.868774+00:00",
-      "last_seen_at": "2026-12-31T13:14:11.641127+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
       "last_published_at": "2026-12-30T22:16:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -470017,7 +470035,7 @@
       "event_id": "a81fa424277d6b71ec1e24a5",
       "title": "Moises Caicedo and Morgan Rogers score stunners as Chelsea thrash Ipswich",
       "first_seen_at": "2026-12-30T22:51:11.140333+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-30T22:30:03+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -470137,7 +470155,7 @@
       "event_id": "202328efc92501bdfcef0f4a",
       "title": "Rogers scores stunner as Chelsea add to Ipswich's woes",
       "first_seen_at": "2026-12-30T22:51:11.140333+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-30T22:36:52+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -470273,7 +470291,7 @@
       "event_id": "60b375e790a8a6d53b969aaf",
       "title": "Chelsea ratings: Morgan Rogers shows how good he is with incredible goal but Palmer is shadow of his former self",
       "first_seen_at": "2026-12-30T22:51:11.140333+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-30T22:46:30+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -470333,7 +470351,7 @@
       "event_id": "61def5ea8f7f6c9ec0a1a983",
       "title": "Ipswich vs Chelsea: Caicedo steals the show as Ezenwata makes solid Blues debut",
       "first_seen_at": "2026-12-30T22:52:41.601657+00:00",
-      "last_seen_at": "2026-12-31T12:19:35.594231+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
       "last_published_at": "2026-12-30T15:18:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -470753,7 +470771,7 @@
       "event_id": "a39ef5de531febaaed52e8a8",
       "title": "Emphatic win: Chelsea give Ipswich no chance | OneFootball",
       "first_seen_at": "2026-12-30T22:52:41.601657+00:00",
-      "last_seen_at": "2026-12-31T12:19:35.594231+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
       "last_published_at": "2026-12-30T14:14:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -470882,7 +470900,7 @@
       "event_id": "d9e09d6d3cfd583a6a588ec5",
       "title": "Who is Chizzy Ezenwata? Son of former Gombe United star chosen to lead Chelsea's attack vs Ipswich",
       "first_seen_at": "2026-12-30T22:52:41.601657+00:00",
-      "last_seen_at": "2026-12-31T12:19:35.594231+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
       "last_published_at": "2026-12-30T14:39:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -471002,7 +471020,7 @@
       "event_id": "84970fb2c58decde08231189",
       "title": "Ipswich Town 0-4 Chelsea, Premier League: Post-match reaction, ratings",
       "first_seen_at": "2026-12-30T22:52:41.601657+00:00",
-      "last_seen_at": "2026-12-31T12:48:58.895615+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
       "last_published_at": "2026-12-30T22:07:13+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -471131,7 +471149,7 @@
       "event_id": "b4bc91cf2a2faa5911ecfc1d",
       "title": "New Year looking bright for Chelsea as Xabi Alonso succeeds in two key missions",
       "first_seen_at": "2026-12-30T23:16:05.398348+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-30T22:52:41+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -471251,7 +471269,7 @@
       "event_id": "d3eb72f0556ae8d90d239f54",
       "title": "Joao Pedro and Estevao victims of Xabi Alonso’s puzzling Chelsea decisions",
       "first_seen_at": "2026-12-30T23:16:05.398348+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-30T23:06:26+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -471686,7 +471704,7 @@
       "event_id": "185cdccca9b01c770e8bc599",
       "title": "Chelsea player ratings vs. Ipswich: Champions League places within Blues’ reach",
       "first_seen_at": "2026-12-30T23:17:49.001404+00:00",
-      "last_seen_at": "2026-12-31T10:28:10.511251+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
       "last_published_at": "2026-12-30T14:39:43+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -472046,7 +472064,7 @@
       "event_id": "807fc772db3df7d1e3705b89",
       "title": "Alonso post-match interview - Ipswich Town 0-4 Chelsea",
       "first_seen_at": "2026-12-30T23:41:07.926474+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-30T23:15:21+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -472900,7 +472918,7 @@
       "event_id": "c734945710fba60fdc34d8a1",
       "title": "Ipswich Town 0-4 Chelsea: Caicedo and Rogers lead Alonso's side to emphatic win",
       "first_seen_at": "2026-12-31T00:07:51.748659+00:00",
-      "last_seen_at": "2026-12-31T12:19:35.594231+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
       "last_published_at": "2026-12-30T14:46:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -472960,7 +472978,7 @@
       "event_id": "6ebb6967594c08ddadc369d2",
       "title": "Alonso challenges Chelsea to maintain festive form into 2027",
       "first_seen_at": "2026-12-31T00:07:51.748659+00:00",
-      "last_seen_at": "2026-12-31T12:19:35.594231+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
       "last_published_at": "2026-12-30T15:33:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -473080,7 +473098,7 @@
       "event_id": "239d5ad9d4c15d6a8a477247",
       "title": "Alonso provides latest on Joao Pedro, Estevao and Welbeck after Ipswich | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-31T00:07:51.748659+00:00",
-      "last_seen_at": "2026-12-31T13:14:11.641127+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
       "last_published_at": "2026-12-31T00:01:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -473147,7 +473165,7 @@
       "event_id": "9b70253496d7cdc4b675a173",
       "title": "Alonso on a worthy win and Ezenwata’s day to remember | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-31T00:07:51.748659+00:00",
-      "last_seen_at": "2026-12-31T13:14:11.641127+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
       "last_published_at": "2026-12-30T23:40:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -473217,7 +473235,7 @@
       "event_id": "ed6000e9fe99fc25eddce870",
       "title": "Xabi Alonso issues Chizaram Ezenwata prediction as Chelsea wonderkid dazzles on debut",
       "first_seen_at": "2026-12-31T00:31:27.120067+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-31T00:06:29+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -474383,7 +474401,7 @@
       "event_id": "15e767214440b72d47b1bdc5",
       "title": "Ipswich 0-4 Chelsea: Post-Match Chelsea Player Ratings",
       "first_seen_at": "2026-12-31T03:32:41.074740+00:00",
-      "last_seen_at": "2026-12-31T12:19:35.594231+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
       "last_published_at": "2026-12-30T18:23:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -474743,7 +474761,7 @@
       "event_id": "06f53c4b777bd4ef4078bf60",
       "title": "Alonso praises young Chelsea star and hints at more minutes to come",
       "first_seen_at": "2026-12-31T05:36:08.918004+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-31T05:31:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -474863,7 +474881,7 @@
       "event_id": "b3f05fc01190233a42ad6dcb",
       "title": "EPL: Alonso explains reason he left out Estevão, Welbeck in Chelsea’s Ipswich win",
       "first_seen_at": "2026-12-31T06:03:03.860819+00:00",
-      "last_seen_at": "2026-12-31T12:19:35.594231+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
       "last_published_at": "2026-12-30T16:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -474923,7 +474941,7 @@
       "event_id": "760c758ce144e1d7f9065596",
       "title": "EPL: Real reason I gave Chizaram Ezenwata Chelsea debut - Xabi Alonso",
       "first_seen_at": "2026-12-31T06:03:03.860819+00:00",
-      "last_seen_at": "2026-12-31T12:19:35.594231+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
       "last_published_at": "2026-12-30T16:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -474983,7 +475001,7 @@
       "event_id": "d3a45456715a743264d05c5d",
       "title": "EPL: Aluko suffers first defeat as Ipswich lose 4-0 to Chelsea",
       "first_seen_at": "2026-12-31T06:03:03.860819+00:00",
-      "last_seen_at": "2026-12-31T12:19:35.594231+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
       "last_published_at": "2026-12-30T16:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -475182,7 +475200,7 @@
       "event_id": "d072ccc24525907f5b2b47fa",
       "title": "Two-goal Caicedo on an ‘amazing night’ and ‘intelligent’ performance | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-31T06:28:05.475873+00:00",
-      "last_seen_at": "2026-12-31T13:14:11.641127+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
       "last_published_at": "2026-12-31T06:04:56+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -475312,7 +475330,7 @@
       "event_id": "406b9b5b16ebb2f6f33923ac",
       "title": "Chelsea injury update: Welbeck, James, Palestra latest return dates",
       "first_seen_at": "2026-12-31T06:53:03.429436+00:00",
-      "last_seen_at": "2026-12-31T13:14:11.641127+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
       "last_published_at": "2026-12-30T22:15:14+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -475510,7 +475528,7 @@
       "event_id": "854c2b3190359452c155f93f",
       "title": "Morgan Rogers' verdict about Chelsea star says it all as Xabi Alonso decision causes headache",
       "first_seen_at": "2026-12-31T07:16:10.041000+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-31T07:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -475750,7 +475768,7 @@
       "event_id": "5fe97fe683953cfdc0a62135",
       "title": "Caicedo double gives Chelsea first Premier League win at Portman Road in 4-0 rout",
       "first_seen_at": "2026-12-31T07:41:06.866392+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-31T07:16:16+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -475810,7 +475828,7 @@
       "event_id": "fabf4184dbe9011eead7d64f",
       "title": "Inside the curious case of Myles Lewis-Skelly after he was axed - and the mystery surrounding his Arsenal future after they offered him to Chelsea and Man United: ISAAN KHAN",
       "first_seen_at": "2026-12-31T07:41:06.866392+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-31T08:10:21+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -475870,7 +475888,7 @@
       "event_id": "b7f832425a95f0f8e008e23c",
       "title": "Transfer news LIVE: Arsenal want £100m Chelsea target; Man Utd double deal; Chelsea, Liverpool latest",
       "first_seen_at": "2026-12-31T07:41:06.866392+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-31T13:04:01+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -475990,7 +476008,7 @@
       "event_id": "23e41b8b856e063206cbaf9e",
       "title": "Chelsea sign superstar midfielder and more 2027 predictions",
       "first_seen_at": "2026-12-31T07:41:06.866392+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-31T07:30:05+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -476230,7 +476248,7 @@
       "event_id": "d4b88b59e10ba98652bacf71",
       "title": "Alonso explanation for wonderkid absence does nothing to calm Chelsea fears",
       "first_seen_at": "2026-12-31T08:06:09.199152+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-31T08:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -476290,7 +476308,7 @@
       "event_id": "5a879af536a76c01b4316490",
       "title": "Chelsea injury update: Welbeck, James, Palestra latest return dates",
       "first_seen_at": "2026-12-31T08:08:03.788729+00:00",
-      "last_seen_at": "2026-12-31T13:14:11.641127+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
       "last_published_at": "2026-12-30T22:15:14+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -476591,7 +476609,7 @@
       "event_id": "0efbcc7e1a095de7d458319a",
       "title": "Super Eagles latest news: Aluko hits snag vs Chelsea, Osimhen gets Man Utd boost & more",
       "first_seen_at": "2026-12-31T08:22:19.720856+00:00",
-      "last_seen_at": "2026-12-31T12:19:35.594231+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
       "last_published_at": "2026-12-31T00:23:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -476651,7 +476669,7 @@
       "event_id": "cb5ef225ed860cc96f795fe8",
       "title": "'Not time to look back!' - Xabi Alonso demands more from Chelsea after Moises Caicedo brace inspires 4-0 rout at Ipswich",
       "first_seen_at": "2026-12-31T08:22:19.720856+00:00",
-      "last_seen_at": "2026-12-31T12:19:35.594231+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
       "last_published_at": "2026-12-30T23:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -476771,7 +476789,7 @@
       "event_id": "8a20855a9657ddc137fa7cf9",
       "title": "3 Chelsea players who might be better off if the club make no signings in January",
       "first_seen_at": "2026-12-31T08:22:19.720856+00:00",
-      "last_seen_at": "2026-12-31T12:19:35.594231+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
       "last_published_at": "2026-12-31T00:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -476831,7 +476849,7 @@
       "event_id": "9dd1b782b8b00ab8ccf17eff",
       "title": "Xabi Alonso hails 'extraordinary' Morgan Rogers as £117m man inspires Chelsea rout against Ipswich",
       "first_seen_at": "2026-12-31T08:22:19.720856+00:00",
-      "last_seen_at": "2026-12-31T12:19:35.594231+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
       "last_published_at": "2026-12-31T10:31:32+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -476953,7 +476971,7 @@
       "event_id": "d4aaff50772c464d22c317de",
       "title": "Xabi Alonso hails 'extraordinary' Morgan Rogers as £117m man inspires Chelsea rout against Ipswich",
       "first_seen_at": "2026-12-31T08:48:22.363728+00:00",
-      "last_seen_at": "2026-12-31T13:14:11.641127+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
       "last_published_at": "2026-12-31T00:01:33+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -477511,7 +477529,7 @@
       "event_id": "b7383ee68ff1b141a10a843a",
       "title": "Every Premier League club’s 2027 New Year’s resolution from Man Utd avoiding relegation to Chelsea quitting shopping",
       "first_seen_at": "2026-12-31T09:36:05.483848+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-31T09:14:44+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -477700,7 +477718,7 @@
       "event_id": "292c8fadf3014df4f35b0856",
       "title": "Sone Aluko: Ex-Man Utd star impressed with Nigerian coach despite 0-4 loss to Chelsea",
       "first_seen_at": "2026-12-31T09:38:00.172624+00:00",
-      "last_seen_at": "2026-12-31T12:19:35.594231+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
       "last_published_at": "2026-12-31T01:18:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -477760,7 +477778,7 @@
       "event_id": "049b4ff08a94e9155eaa633d",
       "title": "Revealed: Your Player of the Match against Ipswich! | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-31T09:38:00.172624+00:00",
-      "last_seen_at": "2026-12-31T13:14:11.641127+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
       "last_published_at": "2026-12-31T09:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -478361,7 +478379,7 @@
       "event_id": "df78fcb7edf9fb0d92da4866",
       "title": "Moises Caicedo brace inspires Chelsea to first-ever Premier League win at Ipswich Town",
       "first_seen_at": "2026-12-31T10:51:29.212469+00:00",
-      "last_seen_at": "2026-12-31T13:14:11.641127+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
       "last_published_at": "2026-12-31T02:17:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -478481,7 +478499,7 @@
       "event_id": "a73380d43b19ac6bf8503076",
       "title": "Why I gave 18-year-old Nigerian Ezenwata his Chelsea debut — Xabi Alonso",
       "first_seen_at": "2026-12-31T10:55:06.800320+00:00",
-      "last_seen_at": "2026-12-31T12:19:35.594231+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
       "last_published_at": "2026-12-31T02:59:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -478541,7 +478559,7 @@
       "event_id": "fd4d30765aca26fe9e7b4dec",
       "title": "Sone Aluko: What Ipswich Town must address after Chelsea defeat",
       "first_seen_at": "2026-12-31T10:55:06.800320+00:00",
-      "last_seen_at": "2026-12-31T12:19:35.594231+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
       "last_published_at": "2026-12-31T03:39:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -478601,7 +478619,7 @@
       "event_id": "fe23e8f17eb578aa34965a60",
       "title": "EPL: Aluko defends starting Nigerian striker against Chelsea",
       "first_seen_at": "2026-12-31T10:55:06.800320+00:00",
-      "last_seen_at": "2026-12-31T12:19:35.594231+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
       "last_published_at": "2026-12-31T02:08:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -478661,7 +478679,7 @@
       "event_id": "b33304cac9f6935b7648b54a",
       "title": "Transfer scramble! Everton and Aston Villa battle Chelsea and Man City owners for $20m Boca Juniors midfield prodigy",
       "first_seen_at": "2026-12-31T10:55:06.800320+00:00",
-      "last_seen_at": "2026-12-31T12:19:35.594231+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
       "last_published_at": "2026-12-31T02:31:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -478781,7 +478799,7 @@
       "event_id": "113fd0b522d3478b33d8b1c3",
       "title": "Filip Jorgensen is finished at Chelsea, his loan data speaks volumes",
       "first_seen_at": "2026-12-31T11:21:26.387523+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-31T11:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -478841,7 +478859,7 @@
       "event_id": "5eafc2a75782777d6be45d4a",
       "title": "Morgan Rogers hits nail on the head with three-word Joao Pedro comment after Chelsea masterclass",
       "first_seen_at": "2026-12-31T11:21:26.387523+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-31T11:00:29+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -479271,7 +479289,7 @@
       "event_id": "350d784d9f3d18fb96873ad5",
       "title": "“They didn’t even know him” – Agent reveals how Chelsea sealed summer deal",
       "first_seen_at": "2026-12-31T12:19:35.594231+00:00",
-      "last_seen_at": "2026-12-31T12:19:35.594231+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
       "last_published_at": "2026-12-31T02:28:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -479331,7 +479349,7 @@
       "event_id": "0ad14dff87bba5e752866d19",
       "title": "Where is Estevao? Xabi Alonso explains why Chelsea starlet was axed from squad for Ipswich thumping as 'technical decision' explained",
       "first_seen_at": "2026-12-31T12:19:35.594231+00:00",
-      "last_seen_at": "2026-12-31T12:19:35.594231+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
       "last_published_at": "2026-12-31T02:46:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -479451,7 +479469,7 @@
       "event_id": "4312c9f653b09962c7538a05",
       "title": "Arsenal Accelerate Move to Sign £100m Star in January Ahead of Chelsea",
       "first_seen_at": "2026-12-31T12:19:35.594231+00:00",
-      "last_seen_at": "2026-12-31T12:19:35.594231+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
       "last_published_at": "2026-12-31T03:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -479571,7 +479589,7 @@
       "event_id": "e032d7e93936bb03fef54108",
       "title": "Chelsea starlet ‘absolutely’ part of Alonso’s first-team plans following debut",
       "first_seen_at": "2026-12-31T12:19:35.594231+00:00",
-      "last_seen_at": "2026-12-31T12:19:35.594231+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
       "last_published_at": "2026-12-31T03:50:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -479631,7 +479649,7 @@
       "event_id": "116bdbaad71d69a0f9b522cb",
       "title": "Xabi Alonso issues triple Chelsea injury update as Danny Welbeck problem revealed amid Estevao verdict",
       "first_seen_at": "2026-12-31T12:19:35.594231+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-31T03:50:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -479692,7 +479710,7 @@
       "event_id": "f12047d6ffbecb11dfc94e92",
       "title": "Morgan Rogers blown away by Chelsea teammate this season",
       "first_seen_at": "2026-12-31T12:19:35.594231+00:00",
-      "last_seen_at": "2026-12-31T12:19:35.594231+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
       "last_published_at": "2026-12-31T03:51:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -479828,7 +479846,7 @@
       "event_id": "52cfe525faf490cd176f3ceb",
       "title": "Alonso: Chelsea's set-piece work is paying off | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-31T12:19:35.594231+00:00",
-      "last_seen_at": "2026-12-31T13:14:11.641127+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
       "last_published_at": "2026-12-31T12:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -479889,7 +479907,7 @@
       "event_id": "a32ec46c3dccc490c15058bc",
       "title": "Xabi Alonso’s Explanation for Estevao’s Absence Against Ipswich Fuels Chelsea Fans’ Fears",
       "first_seen_at": "2026-12-31T12:46:22.909713+00:00",
-      "last_seen_at": "2026-12-31T13:11:24.156388+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
       "last_published_at": "2026-12-31T12:15:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -480431,7 +480449,7 @@
       "event_id": "3e06fc670e637568bee51e83",
       "title": "Chelsea starlet ‘absolutely’ part of Alonso’s first-team plans following debut",
       "first_seen_at": "2026-12-31T13:14:11.641127+00:00",
-      "last_seen_at": "2026-12-31T13:14:11.641127+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
       "last_published_at": "2026-12-31T03:50:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -480489,51 +480507,52 @@
     },
     "9b7b0936edefbcaf28788095": {
       "event_id": "9b7b0936edefbcaf28788095",
-      "title": "\"Would have loved him in an Arsenal shirt\" - Theo Walcott hails 'confident' Chelsea star",
+      "title": "Best Premier League XI of 2026 including Man Utd, Arsenal and Chelsea stars… as well as surprise 35-year-old baller",
       "first_seen_at": "2026-12-31T13:14:11.641127+00:00",
-      "last_seen_at": "2026-12-31T13:14:11.641127+00:00",
-      "last_published_at": "2026-12-31T04:09:00+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
+      "last_published_at": "2026-12-31T12:05:13+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
-        "sportskeeda.com"
+        "sportskeeda.com",
+        "thesun.co.uk"
       ],
       "status": "observed_not_processed",
       "candidate_snapshot": {
         "event_id": "9b7b0936edefbcaf28788095",
-        "title": "\"Would have loved him in an Arsenal shirt\" - Theo Walcott hails 'confident' Chelsea star",
+        "title": "Best Premier League XI of 2026 including Man Utd, Arsenal and Chelsea stars… as well as surprise 35-year-old baller",
         "story_type": "match_report",
         "team_scope": "mens_first_team_or_club",
-        "published": "2026-12-31T04:09:00+00:00",
-        "best_summary": "Arsenal icon Theo Walcott has revealed that he wishes Morgan Rogers had joined the Gunners instead of Chelsea after watching the forward's wonder goal vs Ipswich Town.",
-        "representative_title": "\"Would have loved him in an Arsenal shirt\" - Theo Walcott hails 'confident' Chelsea star",
-        "representative_url": "https://www.sportskeeda.com/football/news-would-loved-arsenal-shirt-theo-walcott-hails-confident-chelsea-star",
-        "representative_publisher": "sportskeeda.com",
-        "representative_publisher_type": "other_direct_domain",
+        "published": "2026-12-31T12:05:13+00:00",
+        "best_summary": "WHAT a year it has been for the Premier League. Arsenal returned to the top of the mountain for the first time in over 20 years, while the three B's - Brighton, Bournemouth and Brentford - have continued to cause havoc throughout the division. We have seen huge relegation scares for Tottenham at the back...",
+        "representative_title": "Best Premier League XI of 2026 including Man Utd, Arsenal and Chelsea stars… as well as surprise 35-year-old baller",
+        "representative_url": "https://www.thesun.co.uk/sport/41570197/best-premier-league-team-2026-fernandes-rice-haaland",
+        "representative_publisher": "thesun.co.uk",
+        "representative_publisher_type": "established_domain",
         "source_observations": [
           {
-            "title": "\"Would have loved him in an Arsenal shirt\" - Theo Walcott hails 'confident' Chelsea star",
-            "summary": "Arsenal icon Theo Walcott has revealed that he wishes Morgan Rogers had joined the Gunners instead of Chelsea after watching the forward's wonder goal vs Ipswich Town.",
-            "url": "https://www.sportskeeda.com/football/news-would-loved-arsenal-shirt-theo-walcott-hails-confident-chelsea-star",
-            "publisher_domain": "sportskeeda.com",
-            "publisher_name_hint": "sportskeeda.com",
-            "source_feed": "Publisher search: sportskeeda.com",
-            "published": "2026-12-31T04:09:00+00:00",
-            "publisher_type": "other_direct_domain",
+            "title": "Best Premier League XI of 2026 including Man Utd, Arsenal and Chelsea stars… as well as surprise 35-year-old baller",
+            "summary": "WHAT a year it has been for the Premier League. Arsenal returned to the top of the mountain for the first time in over 20 years, while the three B's - Brighton, Bournemouth and Brentford - have continued to cause havoc throughout the division. We have seen huge relegation scares for Tottenham at the back...",
+            "url": "https://www.thesun.co.uk/sport/41570197/best-premier-league-team-2026-fernandes-rice-haaland",
+            "publisher_domain": "thesun.co.uk",
+            "publisher_name_hint": null,
+            "source_feed": "The Sun Football",
+            "published": "2026-12-31T12:05:13+00:00",
+            "publisher_type": "established_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "match_report",
             "opponent_key": "arsenal",
             "fixture_key": "",
-            "subject_key": "morgan_rogers"
+            "subject_key": ""
           }
         ],
         "source_urls": [
-          "https://www.sportskeeda.com/football/news-would-loved-arsenal-shirt-theo-walcott-hails-confident-chelsea-star"
+          "https://www.thesun.co.uk/sport/41570197/best-premier-league-team-2026-fernandes-rice-haaland"
         ],
         "publisher_domains": [
-          "sportskeeda.com"
+          "thesun.co.uk"
         ],
         "source_feeds": [
-          "Publisher search: sportskeeda.com"
+          "The Sun Football"
         ],
         "publisher_count": 1,
         "observation_count": 1,
@@ -480671,7 +480690,7 @@
       "event_id": "4dad05649a792e97cdba238f",
       "title": "Meet Chizaram Ezenwata: Chelsea’s 18-Year-Old Striker With Nigerian Roots And England Caps",
       "first_seen_at": "2026-12-31T13:14:11.641127+00:00",
-      "last_seen_at": "2026-12-31T13:14:11.641127+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
       "last_published_at": "2026-12-31T04:43:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -480791,7 +480810,7 @@
       "event_id": "352beac2f103552fcfa2f953",
       "title": "Chelsea great Frank Blunstone awarded MBE in King’s New Year Honours List | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2026-12-31T13:14:11.641127+00:00",
-      "last_seen_at": "2026-12-31T13:14:11.641127+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
       "last_published_at": "2026-12-31T12:45:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -480835,6 +480854,546 @@
         ],
         "source_feeds": [
           "Google News official-source discovery"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "e5925d7b5a860eda4436f31d": {
+      "event_id": "e5925d7b5a860eda4436f31d",
+      "title": "Chelsea get £232m transfer justification as Pedro Neto dilemma emerges ahead of Newcastle",
+      "first_seen_at": "2026-12-31T13:41:44.580697+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
+      "last_published_at": "2026-12-31T13:10:29+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "football.london"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "e5925d7b5a860eda4436f31d",
+        "title": "Chelsea get £232m transfer justification as Pedro Neto dilemma emerges ahead of Newcastle",
+        "story_type": "transfer_rumour",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-31T13:10:29+00:00",
+        "best_summary": "What we learned from Chelsea's 4-0 win over Ipswich, including the Blues' £232million transfer justification, Joao Pedro's goalscoring run and Pedro Neto dilemma",
+        "representative_title": "Chelsea get £232m transfer justification as Pedro Neto dilemma emerges ahead of Newcastle",
+        "representative_url": "https://www.football.london/chelsea-fc/news/chelsea-232m-transfer-justification-pedro-35122823",
+        "representative_publisher": "football.london",
+        "representative_publisher_type": "established_domain",
+        "source_observations": [
+          {
+            "title": "Chelsea get £232m transfer justification as Pedro Neto dilemma emerges ahead of Newcastle",
+            "summary": "What we learned from Chelsea's 4-0 win over Ipswich, including the Blues' £232million transfer justification, Joao Pedro's goalscoring run and Pedro Neto dilemma",
+            "url": "https://www.football.london/chelsea-fc/news/chelsea-232m-transfer-justification-pedro-35122823",
+            "publisher_domain": "football.london",
+            "publisher_name_hint": null,
+            "source_feed": "Football London Chelsea",
+            "published": "2026-12-31T13:10:29+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "transfer_rumour",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "joao_pedro"
+          }
+        ],
+        "source_urls": [
+          "https://www.football.london/chelsea-fc/news/chelsea-232m-transfer-justification-pedro-35122823"
+        ],
+        "publisher_domains": [
+          "football.london"
+        ],
+        "source_feeds": [
+          "Football London Chelsea"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "10a7276c2d4fd3088139c2bf": {
+      "event_id": "10a7276c2d4fd3088139c2bf",
+      "title": "Chelsea make Jesse Derry transfer decision after failed Sporting loan",
+      "first_seen_at": "2026-12-31T13:41:44.580697+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
+      "last_published_at": "2026-12-31T13:20:51+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "standard.co.uk"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "10a7276c2d4fd3088139c2bf",
+        "title": "Chelsea make Jesse Derry transfer decision after failed Sporting loan",
+        "story_type": "general_news",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-31T13:20:51+00:00",
+        "best_summary": "Young star has struggled for minutes in Portugal",
+        "representative_title": "Chelsea make Jesse Derry transfer decision after failed Sporting loan",
+        "representative_url": "https://www.standard.co.uk/sport/football/chelsea-fc-transfer-news-jesse-derry-b1310775.html",
+        "representative_publisher": "standard.co.uk",
+        "representative_publisher_type": "established_domain",
+        "source_observations": [
+          {
+            "title": "Chelsea make Jesse Derry transfer decision after failed Sporting loan",
+            "summary": "Young star has struggled for minutes in Portugal",
+            "url": "https://www.standard.co.uk/sport/football/chelsea-fc-transfer-news-jesse-derry-b1310775.html",
+            "publisher_domain": "standard.co.uk",
+            "publisher_name_hint": null,
+            "source_feed": "Evening Standard Sport",
+            "published": "2026-12-31T13:20:51+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "general_news",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.standard.co.uk/sport/football/chelsea-fc-transfer-news-jesse-derry-b1310775.html"
+        ],
+        "publisher_domains": [
+          "standard.co.uk"
+        ],
+        "source_feeds": [
+          "Evening Standard Sport"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "8cb17d7bb76cfd99bdcf38ba": {
+      "event_id": "8cb17d7bb76cfd99bdcf38ba",
+      "title": "Man Utd reach firm verdict on signing Fikayo Tomori in January as offer made for ex-Chelsea star",
+      "first_seen_at": "2026-12-31T13:41:44.580697+00:00",
+      "last_seen_at": "2026-12-31T13:41:44.580697+00:00",
+      "last_published_at": "2026-12-31T13:39:49+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "football365.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "8cb17d7bb76cfd99bdcf38ba",
+        "title": "Man Utd reach firm verdict on signing Fikayo Tomori in January as offer made for ex-Chelsea star",
+        "story_type": "opinion_analysis",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-31T13:39:49+00:00",
+        "best_summary": "Fabrizio Romano has revealed whether Manchester United plan to sign former Chelsea star Fikayo Tomori from AC Milan in January.",
+        "representative_title": "Man Utd reach firm verdict on signing Fikayo Tomori in January as offer made for ex-Chelsea star",
+        "representative_url": "https://www.football365.com/news/man-utd-reach-firm-verdict-signing-fikayo-tomori-january-offer-made-ex-chelsea-star",
+        "representative_publisher": "football365.com",
+        "representative_publisher_type": "established_domain",
+        "source_observations": [
+          {
+            "title": "Man Utd reach firm verdict on signing Fikayo Tomori in January as offer made for ex-Chelsea star",
+            "summary": "Fabrizio Romano has revealed whether Manchester United plan to sign former Chelsea star Fikayo Tomori from AC Milan in January.",
+            "url": "https://www.football365.com/news/man-utd-reach-firm-verdict-signing-fikayo-tomori-january-offer-made-ex-chelsea-star",
+            "publisher_domain": "football365.com",
+            "publisher_name_hint": null,
+            "source_feed": "Football365",
+            "published": "2026-12-31T13:39:49+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "opinion_analysis",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.football365.com/news/man-utd-reach-firm-verdict-signing-fikayo-tomori-january-offer-made-ex-chelsea-star"
+        ],
+        "publisher_domains": [
+          "football365.com"
+        ],
+        "source_feeds": [
+          "Football365"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "bfdb4c4a8f46ebcf41c4ceac": {
+      "event_id": "bfdb4c4a8f46ebcf41c4ceac",
+      "title": "Transfer news LIVE: Arsenal get Nusa response; new Man Utd striker target; Chelsea, Liverpool latest",
+      "first_seen_at": "2026-12-31T13:44:13.448240+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
+      "last_published_at": "2026-12-31T00:45:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "standard.co.uk"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "bfdb4c4a8f46ebcf41c4ceac",
+        "title": "Transfer news LIVE: Arsenal get Nusa response; new Man Utd striker target; Chelsea, Liverpool latest",
+        "story_type": "transfer_rumour",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-31T00:45:00+00:00",
+        "best_summary": "Liverpool had hoped to snatch Alejandro Balde from Man Utd’s clutches, but may now have to settle for Lamine Camara.",
+        "representative_title": "Transfer news LIVE: Arsenal get Nusa response; new Man Utd striker target; Chelsea, Liverpool latest",
+        "representative_url": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-nusa-adeyemi-vlahovic-b1310010.html?page=230",
+        "representative_publisher": "standard.co.uk",
+        "representative_publisher_type": "established_domain",
+        "source_observations": [
+          {
+            "title": "Transfer news LIVE: Arsenal get Nusa response; new Man Utd striker target; Chelsea, Liverpool latest",
+            "summary": "Liverpool had hoped to snatch Alejandro Balde from Man Utd’s clutches, but may now have to settle for Lamine Camara.",
+            "url": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-nusa-adeyemi-vlahovic-b1310010.html?page=230",
+            "publisher_domain": "standard.co.uk",
+            "publisher_name_hint": "standard.co.uk",
+            "source_feed": "Bing News discovery: Chelsea transfer news",
+            "published": "2026-12-31T00:45:00+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "transfer_rumour",
+            "opponent_key": "arsenal",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-nusa-adeyemi-vlahovic-b1310010.html?page=230"
+        ],
+        "publisher_domains": [
+          "standard.co.uk"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Chelsea transfer news"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "be1ca962fde45319bf8ec98d": {
+      "event_id": "be1ca962fde45319bf8ec98d",
+      "title": "Chelsea transfer news: Valentin Barco loan options weighed up",
+      "first_seen_at": "2026-12-31T13:44:13.448240+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
+      "last_published_at": "2026-12-31T02:18:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "sportsmole.co.uk"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "be1ca962fde45319bf8ec98d",
+        "title": "Chelsea transfer news: Valentin Barco loan options weighed up",
+        "story_type": "match_preview",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-31T02:18:00+00:00",
+        "best_summary": "Struggling at Chelsea, Valentin Barco has attracted interest from several French clubs ahead of a possible return to Ligue 1 in January 2027.",
+        "representative_title": "Chelsea transfer news: Valentin Barco loan options weighed up",
+        "representative_url": "https://www.sportsmole.co.uk/football/chelsea/transfer-talk/feature/valentin-barco-loan-options-weighed-up_612169.html",
+        "representative_publisher": "sportsmole.co.uk",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Chelsea transfer news: Valentin Barco loan options weighed up",
+            "summary": "Struggling at Chelsea, Valentin Barco has attracted interest from several French clubs ahead of a possible return to Ligue 1 in January 2027.",
+            "url": "https://www.sportsmole.co.uk/football/chelsea/transfer-talk/feature/valentin-barco-loan-options-weighed-up_612169.html",
+            "publisher_domain": "sportsmole.co.uk",
+            "publisher_name_hint": "sportsmole.co.uk",
+            "source_feed": "Publisher search: sportsmole.co.uk",
+            "published": "2026-12-31T02:18:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "match_preview",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.sportsmole.co.uk/football/chelsea/transfer-talk/feature/valentin-barco-loan-options-weighed-up_612169.html"
+        ],
+        "publisher_domains": [
+          "sportsmole.co.uk"
+        ],
+        "source_feeds": [
+          "Publisher search: sportsmole.co.uk"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "6e06ef03e8fcbe179b8e3baa": {
+      "event_id": "6e06ef03e8fcbe179b8e3baa",
+      "title": "Chelsea news: Chizaram Ezenwata debut praised by Xabi Alonso after 18-year-old stars against Ipswich Town",
+      "first_seen_at": "2026-12-31T13:44:13.448240+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
+      "last_published_at": "2026-12-31T02:18:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "sportsmole.co.uk"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "6e06ef03e8fcbe179b8e3baa",
+        "title": "Chelsea news: Chizaram Ezenwata debut praised by Xabi Alonso after 18-year-old stars against Ipswich Town",
+        "story_type": "general_news",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-31T02:18:00+00:00",
+        "best_summary": "Chelsea manager Xabi Alonso heaped praise on Chizaram Ezenwata after the 18-year-old starlet impressed on his debut against Ipswich Town on Wednesday night.",
+        "representative_title": "Chelsea news: Chizaram Ezenwata debut praised by Xabi Alonso after 18-year-old stars against Ipswich Town",
+        "representative_url": "https://www.sportsmole.co.uk/football/chelsea/news/you-didnt-notice-alonso-heaps-praises-on-ezenwata-after-chelsea-debut_612168.html",
+        "representative_publisher": "sportsmole.co.uk",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Chelsea news: Chizaram Ezenwata debut praised by Xabi Alonso after 18-year-old stars against Ipswich Town",
+            "summary": "Chelsea manager Xabi Alonso heaped praise on Chizaram Ezenwata after the 18-year-old starlet impressed on his debut against Ipswich Town on Wednesday night.",
+            "url": "https://www.sportsmole.co.uk/football/chelsea/news/you-didnt-notice-alonso-heaps-praises-on-ezenwata-after-chelsea-debut_612168.html",
+            "publisher_domain": "sportsmole.co.uk",
+            "publisher_name_hint": "sportsmole.co.uk",
+            "source_feed": "Publisher search: sportsmole.co.uk",
+            "published": "2026-12-31T02:18:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "general_news",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.sportsmole.co.uk/football/chelsea/news/you-didnt-notice-alonso-heaps-praises-on-ezenwata-after-chelsea-debut_612168.html"
+        ],
+        "publisher_domains": [
+          "sportsmole.co.uk"
+        ],
+        "source_feeds": [
+          "Publisher search: sportsmole.co.uk"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "235d84b2644a6d3aafb4d235": {
+      "event_id": "235d84b2644a6d3aafb4d235",
+      "title": "Big Amad Upgrade: Man Utd Must Seal Ambitious Move for £51m Chelsea Star After Alonso Decision",
+      "first_seen_at": "2026-12-31T13:44:13.448240+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
+      "last_published_at": "2026-12-31T04:16:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "givemesport.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "235d84b2644a6d3aafb4d235",
+        "title": "Big Amad Upgrade: Man Utd Must Seal Ambitious Move for £51m Chelsea Star After Alonso Decision",
+        "story_type": "transfer_rumour",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-31T04:16:00+00:00",
+        "best_summary": "One star who could be on the move out of Old Trafford is winger Amad, with the Ivorian having fallen down the pecking order in recent weeks, featuring for just 27 minutes over the club's last six ...",
+        "representative_title": "Big Amad Upgrade: Man Utd Must Seal Ambitious Move for £51m Chelsea Star After Alonso Decision",
+        "representative_url": "https://www.givemesport.com/man-utd-must-seal-estevao-transfer-amad-upgrade-alonso-decision",
+        "representative_publisher": "givemesport.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Big Amad Upgrade: Man Utd Must Seal Ambitious Move for £51m Chelsea Star After Alonso Decision",
+            "summary": "One star who could be on the move out of Old Trafford is winger Amad, with the Ivorian having fallen down the pecking order in recent weeks, featuring for just 27 minutes over the club's last six ...",
+            "url": "https://www.givemesport.com/man-utd-must-seal-estevao-transfer-amad-upgrade-alonso-decision",
+            "publisher_domain": "givemesport.com",
+            "publisher_name_hint": "givemesport.com",
+            "source_feed": "Publisher search: givemesport.com",
+            "published": "2026-12-31T04:16:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "transfer_rumour",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.givemesport.com/man-utd-must-seal-estevao-transfer-amad-upgrade-alonso-decision"
+        ],
+        "publisher_domains": [
+          "givemesport.com"
+        ],
+        "source_feeds": [
+          "Publisher search: givemesport.com"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "68a8f5d34693dc761fdb5015": {
+      "event_id": "68a8f5d34693dc761fdb5015",
+      "title": "Chelsea make Derry transfer decision after failed Sporting loan",
+      "first_seen_at": "2026-12-31T13:44:13.448240+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
+      "last_published_at": "2026-12-31T05:20:51+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "msn.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "68a8f5d34693dc761fdb5015",
+        "title": "Chelsea make Derry transfer decision after failed Sporting loan",
+        "story_type": "general_news",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-31T05:20:51+00:00",
+        "best_summary": "Chelsea make Jesse Derry transfer decision after failed Sporting loan - Young star has struggled for minutes in Portugal ...",
+        "representative_title": "Chelsea make Derry transfer decision after failed Sporting loan",
+        "representative_url": "https://www.msn.com/en-us/news/other/chelsea-make-derry-transfer-decision-after-failed-sporting-loan/ar-AA2kGlNx",
+        "representative_publisher": "msn.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Chelsea make Derry transfer decision after failed Sporting loan",
+            "summary": "Chelsea make Jesse Derry transfer decision after failed Sporting loan - Young star has struggled for minutes in Portugal ...",
+            "url": "https://www.msn.com/en-us/news/other/chelsea-make-derry-transfer-decision-after-failed-sporting-loan/ar-AA2kGlNx",
+            "publisher_domain": "msn.com",
+            "publisher_name_hint": "msn.com",
+            "source_feed": "Bing News discovery: Chelsea transfer news",
+            "published": "2026-12-31T05:20:51+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "general_news",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.msn.com/en-us/news/other/chelsea-make-derry-transfer-decision-after-failed-sporting-loan/ar-AA2kGlNx"
+        ],
+        "publisher_domains": [
+          "msn.com"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Chelsea transfer news"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "b824d7d64b4244583a7e61d4": {
+      "event_id": "b824d7d64b4244583a7e61d4",
+      "title": "Transfer news LIVE: Arsenal want £100m Chelsea target; Man Utd double deal; Chelsea, Liverpool latest",
+      "first_seen_at": "2026-12-31T13:44:13.448240+00:00",
+      "last_seen_at": "2026-12-31T13:44:13.448240+00:00",
+      "last_published_at": "2026-12-31T05:25:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "standard.co.uk"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "b824d7d64b4244583a7e61d4",
+        "title": "Transfer news LIVE: Arsenal want £100m Chelsea target; Man Utd double deal; Chelsea, Liverpool latest",
+        "story_type": "transfer_rumour",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2026-12-31T05:25:00+00:00",
+        "best_summary": "Liverpool had hoped to snatch Alejandro Balde from Man Utd’s clutches, but may now have to settle for Lamine Camara. Reports in Italy suggest Alejandro Garnacho is of interest to Roma and Getafe. The ...",
+        "representative_title": "Transfer news LIVE: Arsenal want £100m Chelsea target; Man Utd double deal; Chelsea, Liverpool latest",
+        "representative_url": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-nusa-adeyemi-vlahovic-b1310010.html?page=9",
+        "representative_publisher": "standard.co.uk",
+        "representative_publisher_type": "established_domain",
+        "source_observations": [
+          {
+            "title": "Transfer news LIVE: Arsenal want £100m Chelsea target; Man Utd double deal; Chelsea, Liverpool latest",
+            "summary": "Liverpool had hoped to snatch Alejandro Balde from Man Utd’s clutches, but may now have to settle for Lamine Camara. Reports in Italy suggest Alejandro Garnacho is of interest to Roma and Getafe. The ...",
+            "url": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-nusa-adeyemi-vlahovic-b1310010.html?page=9",
+            "publisher_domain": "standard.co.uk",
+            "publisher_name_hint": "standard.co.uk",
+            "source_feed": "Bing News discovery: Chelsea transfer news",
+            "published": "2026-12-31T05:25:00+00:00",
+            "publisher_type": "established_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "transfer_rumour",
+            "opponent_key": "arsenal",
+            "fixture_key": "",
+            "subject_key": "alejandro_garnacho"
+          }
+        ],
+        "source_urls": [
+          "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-nusa-adeyemi-vlahovic-b1310010.html?page=9"
+        ],
+        "publisher_domains": [
+          "standard.co.uk"
+        ],
+        "source_feeds": [
+          "Bing News discovery: Chelsea transfer news"
         ],
         "publisher_count": 1,
         "observation_count": 1,
