@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-31T18:43:40.456081+00:00",
+  "updated_at": "2026-12-31T18:44:25.115726+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -476721,7 +476721,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "cb5ef225ed860cc96f795fe8",
         "title": "'Not time to look back!' - Xabi Alonso demands more from Chelsea after Moises Caicedo brace inspires 4-0 rout at Ipswich",
@@ -476773,7 +476773,12 @@
         "https://www.goal.com/en-us/news/xabi-alonso-demands-more-chelsea-moises-caicedo-brace-ipswich/blt3bb677431af48f69"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7765880734014155167",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonsos-warning-after-caicedos-brace.html",
+      "scheduled_for_utc": "2026-12-31T18:46:19Z",
+      "last_blogger_status_updated_at": "2026-12-31T18:44:25.115699+00:00"
     },
     "a4e3e4cc558dbffc0ea1499c": {
       "event_id": "a4e3e4cc558dbffc0ea1499c",
