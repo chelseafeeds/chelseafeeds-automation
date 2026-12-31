@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-31T17:52:53.685626+00:00",
+  "updated_at": "2026-12-31T17:53:35.328047+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -482622,7 +482622,7 @@
         "standard.co.uk",
         "thefootballfaithful.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "332c75a0002a172b3bd3910f",
         "title": "Chelsea XI vs Newcastle: Confirmed team news, predicted lineup and injury latest for Premier League",
@@ -482682,13 +482682,17 @@
         "observation_count": 2,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2026-12-31T17:53:35.328047+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Chelsea XI vs Newcastle: Confirmed team news, predicted lineup and injury latest for Premier League",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same injury story about Pedro",
+        "matched": "Alonso backs teenage striker Chizaram Ezenwata as João Pedro recovers from knee injury"
+      }
     },
     "14e55f27a185df35f59e51b9": {
       "event_id": "14e55f27a185df35f59e51b9",
@@ -483759,7 +483763,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "32866d90d33efecebddec459",
         "title": "Latest Chelsea wonderkid Chizzy Ezenwata hailed by ‘proud’ Moises Caicedo as captain beams ‘he showed character we need’",
@@ -483801,11 +483805,15 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-31T17:53:35.328047+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Latest Chelsea wonderkid Chizzy Ezenwata hailed by ‘proud’ Moises Caicedo as captain beams ‘he showed character we need’",
+      "last_editorial_source_domains": [
+        "thesun.co.uk"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.thesun.co.uk/sport/41573708/chelsea-star-moises-caicedo-hails-wonderkid-chizzy-ezenwata"
+      ],
       "last_quality_failures": [],
       "force_evidence_refresh": false
     },
