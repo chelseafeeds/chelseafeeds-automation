@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-31T10:56:23.031135+00:00",
+  "updated_at": "2026-12-31T10:57:04.688388+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -471016,7 +471016,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "7522332dbda248b093dab554",
         "title": "Christian Walton the standout, 2/10 shocking, trio get 4/10: Ipswich player ratings vs Chelsea",
@@ -471068,7 +471068,12 @@
         "https://www.footballinsider247.com/chelsea/christian-walton-the-standout-210-shocking-trio-get-410-ipswich-player-ratings-vs-chelsea"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "265525496308845714",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-4-0-rout-of-ipswich-how.html",
+      "scheduled_for_utc": "2026-12-31T10:58:50Z",
+      "last_blogger_status_updated_at": "2026-12-31T10:56:57.740299+00:00"
     },
     "b4bc91cf2a2faa5911ecfc1d": {
       "event_id": "b4bc91cf2a2faa5911ecfc1d",
@@ -471200,7 +471205,7 @@
       "publisher_domains": [
         "football365.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "d3eb72f0556ae8d90d239f54",
         "title": "Joao Pedro and Estevao victims of Xabi Alonso’s puzzling Chelsea decisions",
@@ -471252,7 +471257,12 @@
         "https://www.football365.com/news/opinion-joao-pedro-estevao-victims-xabi-alonso-puzzling-chelsea-decisions"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5892458857831539312",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonsos-risky-roulette-joaopedros.html",
+      "scheduled_for_utc": "2026-12-31T11:00:50Z",
+      "last_blogger_status_updated_at": "2026-12-31T10:57:04.688364+00:00"
     },
     "80adb4c2401e1aea93919811": {
       "event_id": "80adb4c2401e1aea93919811",
