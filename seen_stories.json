@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-31T12:20:38.524469+00:00",
+  "updated_at": "2026-12-31T12:21:11.575626+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -475395,7 +475395,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "10914a91169c8844aa227d46",
         "title": "Ref Watch: Missed red card among three Darren England mistakes in Ipswich vs Chelsea",
@@ -475447,7 +475447,12 @@
         "https://www.footballinsider247.com/chelsea/ref-watch-missed-red-card-among-three-darren-england-mistakes-in-ipswich-vs-chelsea"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2128845102076205190",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/referee-darren-englands-costly-errors.html",
+      "scheduled_for_utc": "2026-12-31T12:23:05Z",
+      "last_blogger_status_updated_at": "2026-12-31T12:21:11.575604+00:00"
     },
     "854c2b3190359452c155f93f": {
       "event_id": "854c2b3190359452c155f93f",
