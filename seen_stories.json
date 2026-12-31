@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-31T01:24:04.974803+00:00",
+  "updated_at": "2026-12-31T01:24:38.934525+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -469687,7 +469687,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "4db4247004254f9ab6b15042",
         "title": "Video: Chelsea crush Ipswich 4-0 and deepen their misery at the bottom",
@@ -469755,7 +469755,12 @@
         "https://www.goal.com/en/news/video-chelsea-crush-ipswich-4-0-and-deepen-their-misery-at-the-bottom/blt267528b78045c5d2"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6415858638571677583",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-fourgoal-masterclass-at.html",
+      "scheduled_for_utc": "2026-12-31T01:26:31Z",
+      "last_blogger_status_updated_at": "2026-12-31T01:24:38.934491+00:00"
     },
     "9a98b186b92c4a00a0117b6d": {
       "event_id": "9a98b186b92c4a00a0117b6d",
