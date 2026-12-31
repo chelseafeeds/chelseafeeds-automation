@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-31T08:08:03.788729+00:00",
+  "updated_at": "2026-12-31T08:08:37.613487+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -469926,7 +469926,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "45d96e1f317516704d51b5ce",
         "title": "Moises Caicedo superb, 4/10 struggles, trio get 8/10: Chelsea player ratings vs Ipswich",
@@ -469968,13 +469968,21 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-31T08:08:37.613487+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Moises Caicedo superb, 4/10 struggles, trio get 8/10: Chelsea player ratings vs Ipswich",
+      "last_editorial_source_domains": [
+        "footballinsider247.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.footballinsider247.com/chelsea/moises-caicedo-superb-410-struggles-trio-get-810-chelsea-player-ratings-vs-ipswich"
+      ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "near-identical headline",
+        "matched": "Chelsea dominate Ipswich with a 4‑0 win as Caicedo shines"
+      }
     },
     "a81fa424277d6b71ec1e24a5": {
       "event_id": "a81fa424277d6b71ec1e24a5",
