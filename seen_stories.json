@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-31T11:24:40.957757+00:00",
+  "updated_at": "2026-12-31T11:25:13.138624+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -479033,7 +479033,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "a407ea5d4f00f9fe3e0894ee",
         "title": "Gusto delighted for Chelsea Academy debutant Ezenwata after Ipswich win | News | Official Site - Chelsea Football Club",
@@ -479086,7 +479086,12 @@
         "https://www.chelseafc.com/en/news/article/gusto-delighted-for-chelsea-academy-debutant-ezenwata-after-ipswich-win"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2987066573059482409",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/gusto-hails-academy-debutant-chizaram.html",
+      "scheduled_for_utc": "2026-12-31T11:27:07Z",
+      "last_blogger_status_updated_at": "2026-12-31T11:25:13.138599+00:00"
     }
   }
 }
