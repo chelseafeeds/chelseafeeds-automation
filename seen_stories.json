@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-31T11:23:59.934375+00:00",
+  "updated_at": "2026-12-31T11:24:40.957757+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -479033,7 +479033,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "a407ea5d4f00f9fe3e0894ee",
         "title": "Gusto delighted for Chelsea Academy debutant Ezenwata after Ipswich win | News | Official Site - Chelsea Football Club",
@@ -479076,11 +479076,15 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-31T11:24:40.957757+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Gusto delighted for Chelsea Academy debutant Ezenwata after Ipswich win | News | Official Site - Chelsea Football Club",
+      "last_editorial_source_domains": [
+        "chelseafc.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.chelseafc.com/en/news/article/gusto-delighted-for-chelsea-academy-debutant-ezenwata-after-ipswich-win"
+      ],
       "last_quality_failures": [],
       "force_evidence_refresh": false
     }
