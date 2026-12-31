@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-31T13:15:03.102623+00:00",
+  "updated_at": "2026-12-31T13:15:36.895095+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -477517,7 +477517,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "b7383ee68ff1b141a10a843a",
         "title": "Every Premier League club’s 2027 New Year’s resolution from Man Utd avoiding relegation to Chelsea quitting shopping",
@@ -477569,7 +477569,12 @@
         "https://www.thesun.co.uk/sport/41541186/premier-league-clubs-new-years-resolutions-man-utd-chelsea"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6734229767638586254",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-2027-new-years-resolution.html",
+      "scheduled_for_utc": "2026-12-31T13:17:30Z",
+      "last_blogger_status_updated_at": "2026-12-31T13:15:36.895069+00:00"
     },
     "5ba0075aacf7b476a2e85d0b": {
       "event_id": "5ba0075aacf7b476a2e85d0b",
