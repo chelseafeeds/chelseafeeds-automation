@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-31T17:53:35.328047+00:00",
+  "updated_at": "2026-12-31T17:54:03.337380+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -483763,7 +483763,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "32866d90d33efecebddec459",
         "title": "Latest Chelsea wonderkid Chizzy Ezenwata hailed by ‘proud’ Moises Caicedo as captain beams ‘he showed character we need’",
@@ -483815,7 +483815,12 @@
         "https://www.thesun.co.uk/sport/41573708/chelsea-star-moises-caicedo-hails-wonderkid-chizzy-ezenwata"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3754056828647022310",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-youngest-starter-in-four-years.html",
+      "scheduled_for_utc": "2026-12-31T17:55:58Z",
+      "last_blogger_status_updated_at": "2026-12-31T17:54:03.337359+00:00"
     },
     "9a009b32862404b1e4664fe0": {
       "event_id": "9a009b32862404b1e4664fe0",
