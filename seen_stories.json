@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-31T23:08:44.688490+00:00",
+  "updated_at": "2026-12-31T23:09:17.816934+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -478821,7 +478821,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "113fd0b522d3478b33d8b1c3",
         "title": "Filip Jorgensen is finished at Chelsea, his loan data speaks volumes",
@@ -478873,7 +478873,12 @@
         "https://www.footballinsider247.com/chelsea/filip-jorgensen-is-finished-at-chelsea-his-loan-data-speaks-volumes"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6221016429671972223",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/filip-jorgensens-strasbourg-loan.html",
+      "scheduled_for_utc": "2026-12-31T23:11:10Z",
+      "last_blogger_status_updated_at": "2026-12-31T23:09:17.816910+00:00"
     },
     "5eafc2a75782777d6be45d4a": {
       "event_id": "5eafc2a75782777d6be45d4a",
