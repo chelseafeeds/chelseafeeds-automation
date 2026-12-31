@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-31T22:03:44.866465+00:00",
+  "updated_at": "2026-12-31T22:04:14.502216+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -478769,7 +478769,7 @@
       "publisher_domains": [
         "talksport.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "6930b6fb1016e6c57fd43318",
         "title": "Arsenal ready to rival Chelsea for £100million Alex Scott amid Myles Lewis-Skelly saga",
@@ -478821,7 +478821,12 @@
         "https://talksport.com/football/4795441/arsenal-chelsea-alex-scott-myles-lewis-skelly-exit"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3941692838101666190",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-transfer-puzzle-alex-scott.html",
+      "scheduled_for_utc": "2026-12-31T22:06:08Z",
+      "last_blogger_status_updated_at": "2026-12-31T22:04:14.502194+00:00"
     },
     "113fd0b522d3478b33d8b1c3": {
       "event_id": "113fd0b522d3478b33d8b1c3",
