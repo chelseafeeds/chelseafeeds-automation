@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-31T08:49:09.456567+00:00",
+  "updated_at": "2026-12-31T08:49:37.611781+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -475265,7 +475265,7 @@
       "publisher_domains": [
         "msn.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "406b9b5b16ebb2f6f33923ac",
         "title": "Chelsea injury update: Welbeck, James, Palestra latest return dates",
@@ -475317,7 +475317,12 @@
         "https://www.standard.co.uk/sport/football/chelsea-fc-injury-update-welbeck-james-palestra-latest-news-return-dates-b1310678.html"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6825883404309676731",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-injury-update-palestra-out.html",
+      "scheduled_for_utc": "2026-12-31T08:51:32Z",
+      "last_blogger_status_updated_at": "2026-12-31T08:49:37.611753+00:00"
     },
     "6110c7b2034999f36ac185ec": {
       "event_id": "6110c7b2034999f36ac185ec",
