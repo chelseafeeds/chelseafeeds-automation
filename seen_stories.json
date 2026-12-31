@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-31T02:18:22.931182+00:00",
+  "updated_at": "2026-12-31T02:18:57.711127+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -470818,7 +470818,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "794aee0863b141e0997d201e",
         "title": "Chelsea player ratings vs Ipswich Town: Moises Caicedo brace leads four-goal rout as Morgan Rogers shines at Portman Road",
@@ -470870,7 +470870,12 @@
         "https://www.goal.com/en/news/chelsea-player-ratings-vs-ipswich-town-moises-caicedo-brace-leads-four-goal-rout-as-morgan-rogers-shines-at-portman-road/blted0e69975c947e99"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "950225330325223869",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/caicedos-double-fuels-chelseas-4-0-win.html",
+      "scheduled_for_utc": "2026-12-31T02:20:50Z",
+      "last_blogger_status_updated_at": "2026-12-31T02:18:57.711105+00:00"
     },
     "d9e09d6d3cfd583a6a588ec5": {
       "event_id": "d9e09d6d3cfd583a6a588ec5",
