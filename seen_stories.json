@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-31T03:33:27.378899+00:00",
+  "updated_at": "2026-12-31T03:33:53.646337+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -472541,7 +472541,7 @@
       "publisher_domains": [
         "bbc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "ce00d8bb063246ad53d57658",
         "title": "Premier League: Liverpool fight back to hit five at Villa, Chelsea thrash Ipswich",
@@ -472593,7 +472593,12 @@
         "https://www.bbc.com/sport/football/live/c34gn2wljzwdt"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4533971493537100302",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-dominate-ipswich-with-40-win-as.html",
+      "scheduled_for_utc": "2026-12-31T03:35:48Z",
+      "last_blogger_status_updated_at": "2026-12-31T03:33:53.646316+00:00"
     },
     "bfc0aea2f9f98b0217f8d78f": {
       "event_id": "bfc0aea2f9f98b0217f8d78f",
