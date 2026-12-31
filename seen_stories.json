@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-31T15:58:30.034017+00:00",
+  "updated_at": "2026-12-31T15:58:59.144221+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -482925,7 +482925,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "65b469c361052cc8e9ab751b",
         "title": "Ezenwata on family, feeling comfortable and showing his qualities | News | Official Site - Chelsea Football Club",
@@ -482978,7 +482978,12 @@
         "https://www.chelseafc.com/en/news/article/ezenwata-on-family-feeling-comfortable-and-showing-his-qualities"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7483393902507592873",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/ezenwatas-debut-family-celebration-and.html",
+      "scheduled_for_utc": "2026-12-31T16:00:54Z",
+      "last_blogger_status_updated_at": "2026-12-31T15:58:59.144200+00:00"
     },
     "aba1b049dbae9989529bb181": {
       "event_id": "aba1b049dbae9989529bb181",
