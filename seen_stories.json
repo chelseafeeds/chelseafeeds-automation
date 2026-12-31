@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-31T06:03:56.496304+00:00",
+  "updated_at": "2026-12-31T06:04:25.920860+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -469217,7 +469217,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "4dd662a44a99e1db61e1c10f",
         "title": "Chelsea player ratings vs Ipswich as Morgan Rogers and Joao Pedro star but 8/10 steals the show",
@@ -469269,7 +469269,12 @@
         "https://www.football.london/chelsea-fc/news/chelsea-player-ratings-vs-ipswich-35120271"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6324665488145478587",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-cruise-past-ipswich-4-0.html",
+      "scheduled_for_utc": "2026-12-31T06:06:21Z",
+      "last_blogger_status_updated_at": "2026-12-31T06:04:25.920837+00:00"
     },
     "330fb19c3feebd7103630ecc": {
       "event_id": "330fb19c3feebd7103630ecc",
