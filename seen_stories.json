@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-31T17:24:51.812434+00:00",
+  "updated_at": "2026-12-31T17:25:35.078485+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -478908,7 +478908,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "5eafc2a75782777d6be45d4a",
         "title": "Morgan Rogers hits nail on the head with three-word Joao Pedro comment after Chelsea masterclass",
@@ -478960,7 +478960,12 @@
         "https://www.football.london/chelsea-fc/news/morgan-rogers-hits-nail-head-35121991"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5660397366855087806",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/rogers-curl-and-pedros-header-underline.html",
+      "scheduled_for_utc": "2026-12-31T17:27:29Z",
+      "last_blogger_status_updated_at": "2026-12-31T17:25:35.078461+00:00"
     },
     "b7e3d3b25c1bd7f3884f3fb3": {
       "event_id": "b7e3d3b25c1bd7f3884f3fb3",
