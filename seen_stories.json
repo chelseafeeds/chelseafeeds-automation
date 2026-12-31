@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-31T20:47:32.781400+00:00",
+  "updated_at": "2026-12-31T20:48:13.492283+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -484838,7 +484838,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "cbe8503d2c759490d3394151",
         "title": "Xabi Alonso proven right after what Malo Gusto just did for Chelsea",
@@ -484880,11 +484880,15 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2026-12-31T20:48:13.492283+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Xabi Alonso proven right after what Malo Gusto just did for Chelsea",
+      "last_editorial_source_domains": [
+        "footballinsider247.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.footballinsider247.com/chelsea/xabi-alonso-proven-right-after-what-malo-gusto-just-did-for-chelsea"
+      ],
       "last_quality_failures": [],
       "force_evidence_refresh": false
     },
