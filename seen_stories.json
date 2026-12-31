@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-31T20:48:13.492283+00:00",
+  "updated_at": "2026-12-31T20:48:43.089214+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -484838,7 +484838,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "cbe8503d2c759490d3394151",
         "title": "Xabi Alonso proven right after what Malo Gusto just did for Chelsea",
@@ -484890,7 +484890,12 @@
         "https://www.footballinsider247.com/chelsea/xabi-alonso-proven-right-after-what-malo-gusto-just-did-for-chelsea"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1697952176811980569",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonsos-faith-in-malo-gusto-rewarded-as.html",
+      "scheduled_for_utc": "2026-12-31T20:50:35Z",
+      "last_blogger_status_updated_at": "2026-12-31T20:48:43.089184+00:00"
     },
     "d5169fbdc5d4df0dbf4d6c41": {
       "event_id": "d5169fbdc5d4df0dbf4d6c41",
