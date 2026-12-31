@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-31T14:38:42.716374+00:00",
+  "updated_at": "2026-12-31T14:39:14.894357+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -470125,7 +470125,7 @@
       "publisher_domains": [
         "bbc.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "202328efc92501bdfcef0f4a",
         "title": "Rogers scores stunner as Chelsea add to Ipswich's woes",
@@ -470193,7 +470193,12 @@
         "https://www.bbc.co.uk/sport/football/videos/cm0rkxx0l85no?at_medium=RSS&at_campaign=rss"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "540690501811620396",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-4-0-demolition-of-ipswich-town.html",
+      "scheduled_for_utc": "2026-12-31T14:41:10Z",
+      "last_blogger_status_updated_at": "2026-12-31T14:39:14.894331+00:00"
     },
     "58afeb4ac1cc72bc31900d4a": {
       "event_id": "58afeb4ac1cc72bc31900d4a",
