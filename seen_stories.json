@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-31T00:08:36.894132+00:00",
+  "updated_at": "2026-12-31T00:09:13.050793+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -473055,7 +473055,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "9b70253496d7cdc4b675a173",
         "title": "Alonso on a worthy win and Ezenwata’s day to remember | News | Official Site - Chelsea Football Club",
@@ -473108,7 +473108,12 @@
         "https://www.chelseafc.com/en/news/article/alonso-on-a-worthy-win-and-ezenwatas-day-to-remember"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2855829449340999320",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/alonso-praises-dominant-4-0-victory-as.html",
+      "scheduled_for_utc": "2026-12-31T00:11:06Z",
+      "last_blogger_status_updated_at": "2026-12-31T00:09:13.050770+00:00"
     }
   }
 }
