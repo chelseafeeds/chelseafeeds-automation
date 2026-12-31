@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-31T07:19:11.200937+00:00",
+  "updated_at": "2026-12-31T07:20:00.361617+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -475243,7 +475243,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "d072ccc24525907f5b2b47fa",
         "title": "Two-goal Caicedo on an ‘amazing night’ and ‘intelligent’ performance | News | Official Site - Chelsea Football Club",
@@ -475296,7 +475296,12 @@
         "https://www.chelseafc.com/en/news/article/two-goal-caicedo-on-an-amazing-night-and-intelligent-performance"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2338803796764261881",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/caicedos-brace-fuels-chelseas-40.html",
+      "scheduled_for_utc": "2026-12-31T07:21:54Z",
+      "last_blogger_status_updated_at": "2026-12-31T07:20:00.361594+00:00"
     },
     "4ec95a438c58746bb2280ac6": {
       "event_id": "4ec95a438c58746bb2280ac6",
