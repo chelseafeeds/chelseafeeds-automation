@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-31T05:14:21.979896+00:00",
+  "updated_at": "2026-12-31T05:14:55.793543+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -468894,7 +468894,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "8741805d801239d6ab0775f8",
         "title": "Ipswich 0 Chelsea 4: Rogers scores wonder goal after Caicedo double as Blues batter managerless Tractor Boys",
@@ -468946,7 +468946,12 @@
         "https://www.thesun.co.uk/sport/41567803/chelsea-crush-ipswich-morgan-rogers-wonder-goal"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8294072418536246203",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-fourgoal-away-win-over-ipswich.html",
+      "scheduled_for_utc": "2026-12-31T05:16:49Z",
+      "last_blogger_status_updated_at": "2026-12-31T05:14:55.793519+00:00"
     },
     "7cf60f902f36327f8a46af02": {
       "event_id": "7cf60f902f36327f8a46af02",
