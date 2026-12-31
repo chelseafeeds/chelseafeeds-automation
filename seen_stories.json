@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-31T16:39:01.444943+00:00",
+  "updated_at": "2026-12-31T16:39:36.114835+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -483315,7 +483315,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "b043167c824104c9c376fee3",
         "title": "January 2027 transfer window: Everything you need to know | News | Official Site - Chelsea Football Club",
@@ -483368,7 +483368,12 @@
         "https://www.chelseafc.com/en/news/article/january-2027-transfer-window-everything-you-need-to-know"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "629755156725550158",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelseas-january-2027-transfer-window.html",
+      "scheduled_for_utc": "2026-12-31T16:41:28Z",
+      "last_blogger_status_updated_at": "2026-12-31T16:39:36.114814+00:00"
     },
     "771b7051cc043e28825f248b": {
       "event_id": "771b7051cc043e28825f248b",
