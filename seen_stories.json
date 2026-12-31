@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-31T21:38:35.444895+00:00",
+  "updated_at": "2026-12-31T21:39:03.573711+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -466995,7 +466995,7 @@
       "publisher_domains": [
         "bbc.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "42b0d097fa8c5d71e06f7f85",
         "title": "Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?",
@@ -467047,7 +467047,12 @@
         "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o?at_medium=RSS&at_campaign=rss"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5143277361222431945",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/chelsea-gamble-on-18yearold-chizaram.html",
+      "scheduled_for_utc": "2026-12-31T21:40:57Z",
+      "last_blogger_status_updated_at": "2026-12-31T21:39:03.573688+00:00"
     },
     "9be991b4c51dd11ed729cdc8": {
       "event_id": "9be991b4c51dd11ed729cdc8",
