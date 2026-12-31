@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2026-12-31T13:44:55.964274+00:00",
+  "updated_at": "2026-12-31T13:45:21.903665+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -479979,7 +479979,7 @@
         "thesun.co.uk",
         "thesun.ie"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "3a44487da61f040ee7f693d3",
         "title": "Best Premier League XI of 2026 including Man Utd, Arsenal and Chelsea stars… as well as surprise 35-year-old baller",
@@ -480031,7 +480031,12 @@
         "https://www.thesun.co.uk/sport/41570197/best-premier-league-team-2026-fernandes-rice-haaland"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3725251714928716836",
+      "blogger_post_url": "https://www.chelseafeeds.com/2026/12/the-suns-premier-league-xi-2026-what.html",
+      "scheduled_for_utc": "2026-12-31T13:47:17Z",
+      "last_blogger_status_updated_at": "2026-12-31T13:45:21.903639+00:00"
     },
     "96fc7b313944ce5607e64d2a": {
       "event_id": "96fc7b313944ce5607e64d2a",
