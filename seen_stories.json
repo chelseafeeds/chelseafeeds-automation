@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-01T21:07:27.375742+00:00",
+  "updated_at": "2027-01-01T21:08:17.398149+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -492100,7 +492100,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "7b0e8309e7b671207d549352",
         "title": "Every word Xabi Alonso said on Wesley Fofana apology, Morgan Rogers ceiling and Chelsea FPL ban",
@@ -492142,11 +492142,15 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2027-01-01T21:08:17.398149+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Every word Xabi Alonso said on Wesley Fofana apology, Morgan Rogers ceiling and Chelsea FPL ban",
+      "last_editorial_source_domains": [
+        "football.london"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.football.london/chelsea-fc/news/every-word-xabi-alonso-said-35125479"
+      ],
       "last_quality_failures": [],
       "force_evidence_refresh": false
     },
