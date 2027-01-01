@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-01T12:38:08.934426+00:00",
+  "updated_at": "2027-01-01T12:38:52.814883+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -489848,7 +489848,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "479efbc89d2c51b1b917c898",
         "title": "Chelsea handed huge triple boost as three players ruled out for Newcastle United",
@@ -489900,7 +489900,12 @@
         "https://www.football.london/chelsea-fc/news/injury-news-newcastle-premier-league-35125329"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4969029673189296230",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/chelsea-gain-triple-injury-lift-ahead.html",
+      "scheduled_for_utc": "2027-01-01T12:40:48Z",
+      "last_blogger_status_updated_at": "2027-01-01T12:38:52.814846+00:00"
     },
     "59296cac0ed8581ebae8fdec": {
       "event_id": "59296cac0ed8581ebae8fdec",
