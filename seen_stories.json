@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-01T00:28:42.437006+00:00",
+  "updated_at": "2027-01-01T00:29:10.075710+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -479269,7 +479269,7 @@
       "publisher_domains": [
         "espn.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "065e5d52899ecc69bca49cf1",
         "title": "Xabi Alonso promises Chizaram Ezenwata more Chelsea chances after surprise debut",
@@ -479321,7 +479321,12 @@
         "https://www.espn.com/soccer/story/_/id/50928341/xabi-alonso-chizaram-ezenwata-chelsea"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5265738783548957892",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/alonso-backs-teenage-striker-chizaram.html",
+      "scheduled_for_utc": "2027-01-01T00:31:05Z",
+      "last_blogger_status_updated_at": "2027-01-01T00:29:10.075683+00:00"
     },
     "350d784d9f3d18fb96873ad5": {
       "event_id": "350d784d9f3d18fb96873ad5",
