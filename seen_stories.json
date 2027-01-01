@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-01T20:43:03.377202+00:00",
+  "updated_at": "2027-01-01T20:43:54.118018+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -490598,7 +490598,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "1afc7eedec9e5d97b196f6c3",
         "title": "Chelsea: Moises Caicedo gives Xabi Alonso double dilemma with new injury update",
@@ -490640,13 +490640,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2027-01-01T20:43:54.118018+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Chelsea: Moises Caicedo gives Xabi Alonso double dilemma with new injury update",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same source article",
+        "matched": "Chelsea: Moises Caicedo gives Xabi Alonso double dilemma with new injury update"
+      }
     },
     "c189190f4978d0d0640bf497": {
       "event_id": "c189190f4978d0d0640bf497",
@@ -491083,7 +491087,7 @@
         "independent.co.uk",
         "sports.yahoo.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "2ced4ee66502fc5c78ee8ba6",
         "title": "Transfer news LIVE: Man Utd plan revealed, Arsenal rival Chelsea for Scott, Liverpool update",
@@ -491125,31 +491129,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2027-01-01T20:43:54.118018+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Transfer news LIVE: Man Utd plan revealed, Arsenal rival Chelsea for Scott, Liverpool update",
+      "last_editorial_source_domains": [
+        "independent.co.uk"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.independent.co.uk/sport/football/transfer-news-live-man-utd-arsenal-liverpool-rashfrod-b3110543.html"
+      ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false,
-      "unfinished_draft": {
-        "title": "Chelsea’s Pursuit of Alex Scott Gains Momentum as Arsenal Weigh Options",
-        "search_description": "Chelsea join Arsenal in the race for Bournemouth midfielder Alex Scott, a £100m target, prompting strategic considerations for both clubs in the January window.",
-        "focus_keyword": "Chelsea Alex Scott transfer",
-        "labels": [
-          "Transfer",
-          "Chelsea",
-          "Premier League",
-          "January window"
-        ],
-        "article_html": "<h2>Chelsea’s interest intensifies</h2>\n<p>Reports from <em>The Independent</em> indicate that Chelsea have entered the race for Bournemouth’s midfield dynamo Alex Scott, a player valued at £100 million. The south London club’s scouting department is said to be monitoring the 22‑year‑old’s situation closely, with the prospect of a January move now being taken seriously.</p>\n<p>Scott, whose performances this season have drawn attention for his box‑to‑box work rate and ability to dictate tempo, is also on Arsenal’s radar. The two London rivals appear poised to compete for his signature, a scenario that could reshape the midfield hierarchies of both sides if a deal materialises before the window shuts.</p>\n<p>While no formal offer has been disclosed, the report frames Chelsea’s interest as genuine rather than speculative, suggesting that the Blues see Scott as a long‑term solution to their creative midfield deficit.</p>\n<h2>Arsenal’s position and the broader market</h2>\n<p>Arsenal manager Mikel Arteta is reportedly reluctant to let 20‑year‑old Myles Lewis‑Skelly depart, despite his recent omission from the matchday squad. That stance highlights Arsenal’s broader strategy of retaining youthful assets while probing the market for established talent such as Scott.</p>\n<p>Meanwhile, the broader January landscape is characterised by clubs seeking immediate impact. Manchester United, as noted by <em>The Independent</em>, are targeting a centre‑back, left‑back and striker, but have pledged to avoid panic buying. Liverpool’s Andoni Iraola also expects activity, hinting at a competitive environment for any player of Scott’s caliber.</p>\n<p>In this climate, Chelsea’s pursuit of a £100m midfielder could signal a willingness to invest heavily to secure a player who can contribute both defensively and offensively, a trait increasingly prized in the modern Premier League.</p>\n<h2>Potential squad impact for Chelsea</h2>\n<p>Should Chelsea acquire Scott, the immediate tactical implication would be an upgrade to the central midfield core that has, at times, struggled for consistency. His ability to transition quickly between defence and attack could complement the creative freedom afforded to players like Enzo Reyna and Kai Havertz.</p>\n<p>Furthermore, Scott’s experience in a promotion‑chasing side could add a competitive edge to a Chelsea squad looking to re‑establish itself among the league’s elite after a turbulent start to the season.</p>\n<p>From a squad depth perspective, Scott would provide a viable alternative to the rotating midfield options currently employed, allowing manager Mauricio Pochettino—who is also linked to Manchester United’s transfer plans—to experiment with varied formations without compromising balance.</p>\n<h2>Financial considerations and market dynamics</h2>\n<p>The £100m valuation attached to Scott reflects a growing trend of inflated midfield fees in the Premier League, driven by clubs’ urgency to secure quality talent before the season’s decisive phase. Chelsea’s willingness to enter this price band suggests confidence in their financial footing and a strategic decision to prioritise immediate reinforcement over potential future sales.</p>\n<p>Arsenal, meanwhile, may need to justify a comparable outlay or risk losing the player to a rival. The competition could push both clubs to negotiate creative payment structures or include performance‑related add‑ons to mitigate risk.</p>\n<p>Regardless of the outcome, the pursuit underscores a broader shift in January spending patterns, where clubs are less hesitant to break the £100m barrier for midfielders capable of influencing both phases of play.</p>\n<h2>Strategic implications for the January window</h2>\n<p>Both Chelsea and Arsenal are navigating a transfer market that, according to the report, is less fluid than the summer but still offers movement. The interest in Scott demonstrates that clubs are willing to act decisively despite the typically constrained January activity.</p>\n<p>For Chelsea, securing Scott could serve as a catalyst for further acquisitions, signalling to other potential targets that the club is proactive. Conversely, a failed bid might compel the Blues to redirect resources toward alternative midfield options or reinforce other areas of the squad.</p>\n<p>Arsenal’s parallel pursuit creates a potential bidding war that could inflate the final fee, forcing both clubs to assess the cost‑benefit ratio amid the pressure to improve league position before the season’s climax.</p>\n<h2>Outlook and next steps</h2>\n<p>At present, the transfer remains unconfirmed, and both clubs are likely to engage in behind‑the‑scenes discussions. The next few weeks will be pivotal as Chelsea’s scouting reports and financial calculations mature, while Arsenal will weigh the risk of losing a player to a city rival against their own squad-building objectives.</p>\n<p>Fans of both clubs should monitor official club statements and reputable transfer trackers for any concrete developments. Until an official announcement emerges, the narrative remains a speculative yet significant subplot of the January window.</p>\n<p>Should the deal go through, it could reshape the midfield dynamics of two of London’s biggest clubs and set a benchmark for future high‑value January signings.</p>",
-        "excerpt": "Chelsea have entered the race for Bournemouth midfielder Alex Scott, valued at £100m, as they compete with Arsenal for his signature in the January window.",
-        "image_prompt": "Illustrate a dynamic editorial concept showing a stylised Chelsea badge in blue and gold alongside a silhouette of a midfielder in motion, with subtle references to Bournemouth and Arsenal colours, set against a modern stadium backdrop.",
-        "image_alt_text": "Editorial illustration depicting Chelsea's interest in Bournemouth midfielder Alex Scott, with club colours and stadium ambience.",
-        "editorial_notes": "The article adheres to the supplied source material, attributing all claims to The Independent. No unverified specifics beyond the reported interest and valuation have been added.",
-        "unsupported_or_unverified_points": [],
-        "ai_provider_used": "groq"
-      }
+      "force_evidence_refresh": false
     },
     "605613c4b7686725c4b98bdb": {
       "event_id": "605613c4b7686725c4b98bdb",
