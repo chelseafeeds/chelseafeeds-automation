@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-01T04:33:15.354649+00:00",
+  "updated_at": "2027-01-01T04:33:46.337117+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -475887,7 +475887,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "b7f832425a95f0f8e008e23c",
         "title": "Transfer news LIVE: Arsenal want £100m Chelsea target; Man Utd double deal; Liverpool, Tottenham latest",
@@ -475939,7 +475939,12 @@
         "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-nusa-adeyemi-vlahovic-b1310010.html"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4899949532906164876",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/chelsea-in-talks-for-oxford-wonderkid.html",
+      "scheduled_for_utc": "2027-01-01T04:35:39Z",
+      "last_blogger_status_updated_at": "2027-01-01T04:33:46.337095+00:00"
     },
     "d08a2fc282d28af983ade167": {
       "event_id": "d08a2fc282d28af983ade167",
