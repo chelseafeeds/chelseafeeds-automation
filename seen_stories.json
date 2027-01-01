@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-01T13:53:40.725001+00:00",
+  "updated_at": "2027-01-01T13:54:10.330058+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -492501,7 +492501,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "493fb37b236e89c04c8256f1",
         "title": "Chelsea Women's standout stats and records from 2026 | News | Official Site - Chelsea Football Club",
@@ -492554,7 +492554,12 @@
         "https://www.chelseafc.com/en/news/article/chelsea-womens-standout-stats-and-records-from-2026"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3697275285382911385",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/chelsea-womens-2026-recordbreaking-year.html",
+      "scheduled_for_utc": "2027-01-01T13:56:03Z",
+      "last_blogger_status_updated_at": "2027-01-01T13:54:10.330036+00:00"
     },
     "8e2a5a7a2434f688fe2e2921": {
       "event_id": "8e2a5a7a2434f688fe2e2921",
