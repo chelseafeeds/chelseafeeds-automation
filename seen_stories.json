@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-01T14:43:31.240876+00:00",
+  "updated_at": "2027-01-01T14:44:03.821759+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -491937,7 +491937,7 @@
       "publisher_domains": [
         "football365.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "68ec9f8a40daee532d46a7eb",
         "title": "Lamine Camara chooses between Liverpool and Chelsea with deal AGREED",
@@ -491989,7 +491989,12 @@
         "https://www.football365.com/news/lamine-camara-chooses-between-liverpool-chelsea-deal-agreed"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2732266714443100468",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/laminecamara-opts-for-liverpool-over.html",
+      "scheduled_for_utc": "2027-01-01T14:45:55Z",
+      "last_blogger_status_updated_at": "2027-01-01T14:44:03.821737+00:00"
     },
     "7b0e8309e7b671207d549352": {
       "event_id": "7b0e8309e7b671207d549352",
