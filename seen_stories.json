@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-01T10:28:34.104494+00:00",
+  "updated_at": "2027-01-01T10:29:06.059103+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -488081,7 +488081,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "bf7a7e27693e42d41603877c",
         "title": "One huge question facing Chelsea in 2027",
@@ -488133,7 +488133,12 @@
         "https://www.standard.co.uk/sport/football/chelsea-fc-one-huge-question-2027-b1310797.html"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7147349791667447718",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/chelseas-2027-title-question-progress.html",
+      "scheduled_for_utc": "2027-01-01T10:31:00Z",
+      "last_blogger_status_updated_at": "2027-01-01T10:29:06.059080+00:00"
     },
     "5272467f7b34047dbeb1fa92": {
       "event_id": "5272467f7b34047dbeb1fa92",
