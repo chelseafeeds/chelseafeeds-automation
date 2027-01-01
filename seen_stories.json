@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-01T19:29:17.226375+00:00",
+  "updated_at": "2027-01-01T19:29:42.481929+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -489807,7 +489807,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "3293b6538817392d0bf33192",
         "title": "Joao Pedro sends blunt message to Estevao Willian after Chelsea wonderkid is axed from Xabi Alonso's squad",
@@ -489859,7 +489859,12 @@
         "https://www.goal.com/en/news/joao-pedro-estevao-willian-chelsea-xabi-alonso-squad/bltb9930a2c0029227f"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4366256291612921296",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/joao-pedro-urges-patience-as-estevao.html",
+      "scheduled_for_utc": "2027-01-01T19:31:37Z",
+      "last_blogger_status_updated_at": "2027-01-01T19:29:42.481897+00:00"
     },
     "479efbc89d2c51b1b917c898": {
       "event_id": "479efbc89d2c51b1b917c898",
