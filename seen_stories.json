@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-01T23:13:39.018299+00:00",
+  "updated_at": "2027-01-01T23:14:24.554762+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -495068,7 +495068,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "5a1b1c72c4fc9a93621ebefa",
         "title": "Alonso decides Fofana's future and comments on Chelsea players' Fantasy Premier League ban",
@@ -495120,7 +495120,12 @@
         "https://www.goal.com/en/news/alonso-decides-fofana-s-future-and-comments-on-chelsea-players-fantasy-premier-league-ban/bltb1363c8566186ac3"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8773198001528430437",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/alonso-backs-fofanas-comeback-and.html",
+      "scheduled_for_utc": "2027-01-01T23:16:18Z",
+      "last_blogger_status_updated_at": "2027-01-01T23:14:24.554737+00:00"
     },
     "b246df6250fd151d57a94992": {
       "event_id": "b246df6250fd151d57a94992",
