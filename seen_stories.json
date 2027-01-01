@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-01T22:48:36.168536+00:00",
+  "updated_at": "2027-01-01T22:49:18.678188+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -489543,7 +489543,7 @@
       "publisher_domains": [
         "espn.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "5deb8d4e2befd52288fd6f68",
         "title": "Where will Chelsea's Chizaram Ezenwata fall amongst Nigeria's Premier League wonderkids?",
@@ -489595,7 +489595,12 @@
         "https://www.espn.com/espn/story/_/id/50936486/chelsea-chizaram-ezenwata-nigeria-premier-league-wonderkids"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5773714806420975043",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/chizaram-ezenwatas-debut-sparks-debate.html",
+      "scheduled_for_utc": "2027-01-01T22:51:14Z",
+      "last_blogger_status_updated_at": "2027-01-01T22:49:18.678164+00:00"
     },
     "2e83962faf282a0ae48a2209": {
       "event_id": "2e83962faf282a0ae48a2209",
