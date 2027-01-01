@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-01T05:23:12.175350+00:00",
+  "updated_at": "2027-01-01T05:23:58.192369+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -485378,7 +485378,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "bb3a62c4f704fcd1482bda97",
         "title": "West Ham target Chelsea legend’s £20m-rated son, 24, with Wolves and Southampton also keen on transfer",
@@ -485430,7 +485430,12 @@
         "https://www.thesun.co.uk/sport/41576202/transfer-news-andri-gudjohnsen-west-ham-blackburn-rover"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "879313105699907015",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/west-ham-and-championship-rivals-eye.html",
+      "scheduled_for_utc": "2027-01-01T05:25:52Z",
+      "last_blogger_status_updated_at": "2027-01-01T05:23:58.192346+00:00"
     },
     "a3d94ce71bd694756eeacee5": {
       "event_id": "a3d94ce71bd694756eeacee5",
