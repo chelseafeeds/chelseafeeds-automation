@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-01T13:28:33.988410+00:00",
+  "updated_at": "2027-01-01T13:29:05.791103+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -491789,7 +491789,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "7548cf771a2ea6310c3fb6fe",
         "title": "Chelsea vs Newcastle United: Sky Sports TV channel, live stream and kick-off time",
@@ -491841,7 +491841,12 @@
         "https://www.goal.com/en-gb/news/chelsea-newcastle-united-watch-live-tv/blt344e23477cb212e7"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "9173208346408864748",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/chelsea-vs-newcastle-united-how-to.html",
+      "scheduled_for_utc": "2027-01-01T13:30:58Z",
+      "last_blogger_status_updated_at": "2027-01-01T13:29:05.791072+00:00"
     },
     "127a9efafe5d641805d363e4": {
       "event_id": "127a9efafe5d641805d363e4",
