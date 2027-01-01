@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-01T16:23:14.740748+00:00",
+  "updated_at": "2027-01-01T16:23:49.037558+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -494192,7 +494192,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "fdd60dbccc8e445b2c66dc2d",
         "title": "Wesley Fofana's going nowhere! Chelsea exit ruled out as Xabi Alonso hails 'important' apology after unauthorised interview drama",
@@ -494244,7 +494244,12 @@
         "https://www.goal.com/en-us/news/wesley-fofana-chelsea-exit-xabi-alonso-apology/blt65fba4972f713e36"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2417243595126541406",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/alonso-rules-out-fofana-exit-after.html",
+      "scheduled_for_utc": "2027-01-01T16:25:41Z",
+      "last_blogger_status_updated_at": "2027-01-01T16:23:49.037535+00:00"
     },
     "71221b8479f7d3279925dc1d": {
       "event_id": "71221b8479f7d3279925dc1d",
