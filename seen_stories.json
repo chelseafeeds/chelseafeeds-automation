@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-01T02:08:46.236642+00:00",
+  "updated_at": "2027-01-01T02:09:14.480884+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -477611,7 +477611,7 @@
         "sportskeeda.com",
         "talksport.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "5ba0075aacf7b476a2e85d0b",
         "title": "Transfer news LIVE: Real Madrid agree JJ Gabriel deal, Dowman signs pro Arsenal contract, Chelsea face Scott competition",
@@ -477663,7 +477663,12 @@
         "https://talksport.com/football/4795161/transfer-news-rumours-live-january-done-deal"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "825046650155883263",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/chelsea-brace-for-100m-scott-standoff.html",
+      "scheduled_for_utc": "2027-01-01T02:11:09Z",
+      "last_blogger_status_updated_at": "2027-01-01T02:09:14.480859+00:00"
     },
     "b354666cb200cf6cb059ec58": {
       "event_id": "b354666cb200cf6cb059ec58",
