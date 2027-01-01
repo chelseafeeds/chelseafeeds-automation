@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-01T21:08:17.398149+00:00",
+  "updated_at": "2027-01-01T21:08:46.431073+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -492100,7 +492100,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "7b0e8309e7b671207d549352",
         "title": "Every word Xabi Alonso said on Wesley Fofana apology, Morgan Rogers ceiling and Chelsea FPL ban",
@@ -492152,7 +492152,12 @@
         "https://www.football.london/chelsea-fc/news/every-word-xabi-alonso-said-35125479"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1308446074191026932",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/alonsos-prenewcastle-briefing-rogers.html",
+      "scheduled_for_utc": "2027-01-01T21:10:39Z",
+      "last_blogger_status_updated_at": "2027-01-01T21:08:46.431044+00:00"
     },
     "eb335be06c9cb736453c897f": {
       "event_id": "eb335be06c9cb736453c897f",
