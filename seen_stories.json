@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-01T17:38:25.065203+00:00",
+  "updated_at": "2027-01-01T17:39:19.855539+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -492626,7 +492626,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "8e2a5a7a2434f688fe2e2921",
         "title": "Xabi Alonso lifts lid on Chelsea ban and reveals honest Morgan Rogers chat",
@@ -492678,7 +492678,12 @@
         "https://www.football.london/chelsea-fc/news/xabi-alonso-reveals-honest-morgan-35125853"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2439190496231703074",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/alonso-lauds-morgan-rogers-start-but.html",
+      "scheduled_for_utc": "2027-01-01T17:41:09Z",
+      "last_blogger_status_updated_at": "2027-01-01T17:39:14.601223+00:00"
     },
     "0044ad3437b61528f018c420": {
       "event_id": "0044ad3437b61528f018c420",
@@ -495261,7 +495266,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "7f1752656cbfb59c80ac6cb5",
         "title": "Chelsea vs Newcastle: Key statistics and facts | News | Official Site - Chelsea Football Club",
@@ -495314,7 +495319,12 @@
         "https://www.chelseafc.com/en/news/article/chelsea-vs-newcastle-key-statistics-and-facts"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3182774146395472076",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/chelsea-vs-newcastle-midseason-showdown.html",
+      "scheduled_for_utc": "2027-01-01T17:43:09Z",
+      "last_blogger_status_updated_at": "2027-01-01T17:39:19.855512+00:00"
     },
     "7e26dabcdc826287bceef454": {
       "event_id": "7e26dabcdc826287bceef454",
