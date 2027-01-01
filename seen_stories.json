@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-01T11:34:03.100865+00:00",
+  "updated_at": "2027-01-01T11:34:28.311174+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -490088,7 +490088,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "faf32d840530eef7373a5b1a",
         "title": "Erin Cuthbert on her favourite moments in 10 years at Chelsea | News | Official Site - Chelsea Football Club",
@@ -490141,7 +490141,12 @@
         "https://www.chelseafc.com/en/news/article/erin-cuthbert-on-her-favourite-moments-in-10-years-at-chelsea"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5062995633277899842",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/erin-cuthbert-reflects-on-decade-of.html",
+      "scheduled_for_utc": "2027-01-01T11:36:23Z",
+      "last_blogger_status_updated_at": "2027-01-01T11:34:28.311152+00:00"
     },
     "183feb42a2b8d4810374a406": {
       "event_id": "183feb42a2b8d4810374a406",
