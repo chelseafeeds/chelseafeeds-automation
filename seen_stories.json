@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-01T10:03:26.000974+00:00",
+  "updated_at": "2027-01-01T10:03:54.681512+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -488731,7 +488731,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "1dcd1a4e02f571e51db63ddc",
         "title": "Six memorable Chelsea New Year's Day victories | News | Official Site - Chelsea Football Club",
@@ -488784,7 +488784,12 @@
         "https://www.chelseafc.com/en/news/article/six-memorable-chelsea-new-years-day-victories"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5676150837468806250",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/chelseas-new-years-day-classics-six.html",
+      "scheduled_for_utc": "2027-01-01T10:05:48Z",
+      "last_blogger_status_updated_at": "2027-01-01T10:03:54.681479+00:00"
     },
     "3b1d9abc9ec88514d145c5e0": {
       "event_id": "3b1d9abc9ec88514d145c5e0",
