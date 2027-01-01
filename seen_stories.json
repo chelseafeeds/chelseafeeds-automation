@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-01T19:29:42.481929+00:00",
+  "updated_at": "2027-01-01T19:52:30.848802+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -630,10 +630,10 @@
     },
     "5f596cb901f438b5057f6780": {
       "event_id": "5f596cb901f438b5057f6780",
-      "title": "Chelsea latest: Alonso wants club to avoid mistakes of Fofana controversy",
+      "title": "Chelsea latest: 'Roma in talks to sign Garnacho'",
       "first_seen_at": "2026-11-11T12:51:34.962528+00:00",
-      "last_seen_at": "2027-01-01T19:26:03.480390+00:00",
-      "last_published_at": "2027-01-01T13:04:00+00:00",
+      "last_seen_at": "2027-01-01T19:51:00.655347+00:00",
+      "last_published_at": "2027-01-01T19:28:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
         "skysports.com"
@@ -644,27 +644,27 @@
       "last_processed_headline": "Chelsea latest: 'Blues join race to sign Arsenal midfielder'",
       "candidate_snapshot": {
         "event_id": "5f596cb901f438b5057f6780",
-        "title": "Chelsea latest: Alonso wants club to avoid mistakes of Fofana controversy",
-        "story_type": "general_news",
+        "title": "Chelsea latest: 'Roma in talks to sign Garnacho'",
+        "story_type": "transfer_rumour",
         "team_scope": "mens_first_team_or_club",
-        "published": "2027-01-01T13:04:00+00:00",
+        "published": "2027-01-01T19:28:00+00:00",
         "best_summary": "",
-        "representative_title": "Chelsea latest: Alonso wants club to avoid mistakes of Fofana controversy",
+        "representative_title": "Chelsea latest: 'Roma in talks to sign Garnacho'",
         "representative_url": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
         "representative_publisher": "skysports.com",
         "representative_publisher_type": "established_domain",
         "source_observations": [
           {
-            "title": "Chelsea latest: Alonso wants club to avoid mistakes of Fofana controversy",
+            "title": "Chelsea latest: 'Roma in talks to sign Garnacho'",
             "summary": "",
             "url": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
             "publisher_domain": "skysports.com",
             "publisher_name_hint": null,
             "source_feed": "Sky Sports Football",
-            "published": "2027-01-01T13:04:00+00:00",
+            "published": "2027-01-01T19:28:00+00:00",
             "publisher_type": "established_domain",
             "team_scope": "mens_first_team_or_club",
-            "story_type": "general_news",
+            "story_type": "transfer_rumour",
             "opponent_key": "",
             "fixture_key": "",
             "subject_key": ""
@@ -13419,10 +13419,10 @@
     },
     "f624ce674540d0601d2c171a": {
       "event_id": "f624ce674540d0601d2c171a",
-      "title": "Chelsea latest: Alonso wants club to avoid mistakes of Fofana controversy",
+      "title": "Chelsea latest: 'Roma in talks to sign Garnacho'",
       "first_seen_at": "2026-11-17T12:26:08.616179+00:00",
-      "last_seen_at": "2027-01-01T19:26:03.480390+00:00",
-      "last_published_at": "2027-01-01T13:04:00+00:00",
+      "last_seen_at": "2027-01-01T19:51:00.655347+00:00",
+      "last_published_at": "2027-01-01T19:28:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
         "skysports.com"
@@ -13430,27 +13430,27 @@
       "status": "rejected_quality_gate",
       "candidate_snapshot": {
         "event_id": "f624ce674540d0601d2c171a",
-        "title": "Chelsea latest: Alonso wants club to avoid mistakes of Fofana controversy",
-        "story_type": "general_news",
+        "title": "Chelsea latest: 'Roma in talks to sign Garnacho'",
+        "story_type": "transfer_rumour",
         "team_scope": "mens_first_team_or_club",
-        "published": "2027-01-01T13:04:00+00:00",
+        "published": "2027-01-01T19:28:00+00:00",
         "best_summary": "",
-        "representative_title": "Chelsea latest: Alonso wants club to avoid mistakes of Fofana controversy",
+        "representative_title": "Chelsea latest: 'Roma in talks to sign Garnacho'",
         "representative_url": "https://www.skysports.com/football/live-blog/11661/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
         "representative_publisher": "skysports.com",
         "representative_publisher_type": "established_domain",
         "source_observations": [
           {
-            "title": "Chelsea latest: Alonso wants club to avoid mistakes of Fofana controversy",
+            "title": "Chelsea latest: 'Roma in talks to sign Garnacho'",
             "summary": "",
             "url": "https://www.skysports.com/football/live-blog/11661/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
             "publisher_domain": "skysports.com",
             "publisher_name_hint": null,
             "source_feed": "Sky Sports Premier League",
-            "published": "2027-01-01T13:04:00+00:00",
+            "published": "2027-01-01T19:28:00+00:00",
             "publisher_type": "established_domain",
             "team_scope": "mens_first_team_or_club",
-            "story_type": "general_news",
+            "story_type": "transfer_rumour",
             "opponent_key": "",
             "fixture_key": "",
             "subject_key": ""
@@ -394286,8 +394286,8 @@
       "title": "",
       "status": "source_cursor",
       "first_seen_at": "2026-12-26T19:22:35.379365+00:00",
-      "last_seen_at": "2027-01-01T19:28:00.010102+00:00",
-      "last_poll_at": "2027-01-01T19:28:00.010102+00:00",
+      "last_seen_at": "2027-01-01T19:52:29.888922+00:00",
+      "last_poll_at": "2027-01-01T19:52:29.888922+00:00",
       "since_id": "2137215763404685539",
       "reads_day": "2027-01-01",
       "reads_today": 0,
@@ -475821,7 +475821,7 @@
       "event_id": "fabf4184dbe9011eead7d64f",
       "title": "Inside the curious case of Myles Lewis-Skelly after he was axed - and the mystery surrounding his Arsenal future after they offered him to Chelsea and Man United: ISAAN KHAN",
       "first_seen_at": "2026-12-31T07:41:06.866392+00:00",
-      "last_seen_at": "2027-01-01T19:26:03.480390+00:00",
+      "last_seen_at": "2027-01-01T19:51:00.655347+00:00",
       "last_published_at": "2026-12-31T21:41:04+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -485139,7 +485139,7 @@
       "event_id": "a7300c891dedfe89bbdce795",
       "title": "Arsenal to rival Chelsea for Scott - Friday's gossip",
       "first_seen_at": "2026-12-31T20:46:01.648579+00:00",
-      "last_seen_at": "2027-01-01T19:26:03.480390+00:00",
+      "last_seen_at": "2027-01-01T19:51:00.655347+00:00",
       "last_published_at": "2026-12-31T20:39:11+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -486342,7 +486342,7 @@
       "event_id": "016bf51517a14a40cec83d08",
       "title": "Ipswich Town 0-4 Chelsea, Player Ratings: Moisés Caicedo, Goal Machine",
       "first_seen_at": "2027-01-01T01:18:02.929668+00:00",
-      "last_seen_at": "2027-01-01T19:28:01.168679+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2027-01-01T00:50:56+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -486663,7 +486663,7 @@
       "event_id": "9ed79f5b6e69a958eea1296c",
       "title": "Premier League predictions: Spurs vs Man City, Chelsea vs Newcastle and the rest of GW19",
       "first_seen_at": "2027-01-01T05:21:01.256530+00:00",
-      "last_seen_at": "2027-01-01T19:28:01.168679+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2026-12-31T21:05:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -486723,7 +486723,7 @@
       "event_id": "9209debe0af93eab26e1cad8",
       "title": "The 16 players Man Utd, Liverpool, Arsenal and Chelsea must sign this month",
       "first_seen_at": "2027-01-01T05:22:24.245490+00:00",
-      "last_seen_at": "2027-01-01T18:37:05.625705+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2026-12-31T21:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -486843,7 +486843,7 @@
       "event_id": "360093d70e9c63dd55460e5a",
       "title": "Xabi Alonso wants Malo Gusto to stay at Chelsea despite exit links",
       "first_seen_at": "2027-01-01T05:46:06.082202+00:00",
-      "last_seen_at": "2027-01-01T19:26:03.480390+00:00",
+      "last_seen_at": "2027-01-01T19:51:00.655347+00:00",
       "last_published_at": "2027-01-01T05:38:18+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -486963,7 +486963,7 @@
       "event_id": "c411d98ce43f3ec5382f90ad",
       "title": "Chelsea 2027 predictions - Alex Scott move, Champions League hope and shock £56m summer exit",
       "first_seen_at": "2027-01-01T06:11:11.515695+00:00",
-      "last_seen_at": "2027-01-01T19:26:03.480390+00:00",
+      "last_seen_at": "2027-01-01T19:51:00.655347+00:00",
       "last_published_at": "2027-01-01T06:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -487087,7 +487087,7 @@
       "event_id": "42d572e67a9570bb3ea1535d",
       "title": "The Chelsea Academy senior debuts in 2026 | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2027-01-01T06:13:17.298783+00:00",
-      "last_seen_at": "2027-01-01T19:28:01.168679+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2027-01-01T06:04:50+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -487646,7 +487646,7 @@
       "event_id": "146f408d7e62671886d0975e",
       "title": "Poll - What is Chelsea's biggest priority in January transfer window?",
       "first_seen_at": "2027-01-01T07:31:13.286140+00:00",
-      "last_seen_at": "2027-01-01T19:26:03.480390+00:00",
+      "last_seen_at": "2027-01-01T19:51:00.655347+00:00",
       "last_published_at": "2027-01-01T07:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -487896,7 +487896,7 @@
       "event_id": "6084fd3abdc64f79baa4f9e7",
       "title": "Chelsea have already got a \"midfield powerhouse\" who's even more talented than Ezenwata",
       "first_seen_at": "2027-01-01T07:58:01.507711+00:00",
-      "last_seen_at": "2027-01-01T18:37:05.625705+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2026-12-31T23:10:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -487956,7 +487956,7 @@
       "event_id": "3a5b53ad8e1659c16b3fe7c5",
       "title": "Liverpool discussing Chelsea hijack to sign \"unbelievable\" star, he's better than Nyoni",
       "first_seen_at": "2027-01-01T07:58:01.507711+00:00",
-      "last_seen_at": "2027-01-01T18:37:05.625705+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2026-12-31T23:10:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -488076,7 +488076,7 @@
       "event_id": "bf7a7e27693e42d41603877c",
       "title": "One huge question facing Chelsea in 2027",
       "first_seen_at": "2027-01-01T08:21:07.498168+00:00",
-      "last_seen_at": "2027-01-01T19:26:03.480390+00:00",
+      "last_seen_at": "2027-01-01T19:51:00.655347+00:00",
       "last_published_at": "2027-01-01T08:00:13+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -488344,7 +488344,7 @@
       "event_id": "d77b3cfe9a9bd223cf643a10",
       "title": "Transfer news LIVE: Arsenal double deal, Scott decision; Man Utd hijack; Chelsea, Liverpool latest",
       "first_seen_at": "2027-01-01T08:46:09.896455+00:00",
-      "last_seen_at": "2027-01-01T19:26:03.480390+00:00",
+      "last_seen_at": "2027-01-01T19:51:00.655347+00:00",
       "last_published_at": "2027-01-01T16:12:14+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -488473,7 +488473,7 @@
       "event_id": "356009f9ae5fb5945d9ac13b",
       "title": "David Luiz reveals the extraordinary mix-up in his Chelsea transfer",
       "first_seen_at": "2027-01-01T09:10:57.847238+00:00",
-      "last_seen_at": "2027-01-01T19:26:03.480390+00:00",
+      "last_seen_at": "2027-01-01T19:51:00.655347+00:00",
       "last_published_at": "2027-01-01T09:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -488594,7 +488594,7 @@
       "event_id": "92d2dbf2de43604ccefbe1a6",
       "title": "Birmingham City can find QPR transfer gold and Chelsea would love it",
       "first_seen_at": "2027-01-01T09:12:32.561585+00:00",
-      "last_seen_at": "2027-01-01T18:37:05.625705+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2027-01-01T00:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -488718,7 +488718,7 @@
       "event_id": "1dcd1a4e02f571e51db63ddc",
       "title": "Six memorable Chelsea New Year's Day victories | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2027-01-01T09:12:32.561585+00:00",
-      "last_seen_at": "2027-01-01T19:28:01.168679+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2027-01-01T09:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -488788,7 +488788,7 @@
       "event_id": "3b1d9abc9ec88514d145c5e0",
       "title": "Arsenal ready to battle Chelsea in the race to sign Premier League star",
       "first_seen_at": "2027-01-01T09:36:03.988754+00:00",
-      "last_seen_at": "2027-01-01T19:28:01.168679+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2027-01-01T01:20:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -489352,7 +489352,7 @@
       "event_id": "7bd0c1196c6ccab2415b3fc2",
       "title": "Arsenal ready to battle Chelsea in the race to sign Premier League star",
       "first_seen_at": "2027-01-01T10:27:53.619288+00:00",
-      "last_seen_at": "2027-01-01T18:37:05.625705+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2027-01-01T01:20:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -489536,7 +489536,7 @@
       "event_id": "5deb8d4e2befd52288fd6f68",
       "title": "Where will Chelsea's Chizaram Ezenwata fall amongst Nigeria's Premier League wonderkids?",
       "first_seen_at": "2027-01-01T10:27:53.619288+00:00",
-      "last_seen_at": "2027-01-01T19:28:01.168679+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2027-01-01T02:25:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -489726,7 +489726,7 @@
       "event_id": "af91475498ff4e2a4e9e4f3c",
       "title": "'Do I hit team-mates? Not anymore': Former Chelsea and Man City target Mike Maignan reveals 'uncontrollable urges' force him to 'smash walls and TVs' in astonishing confession",
       "first_seen_at": "2027-01-01T10:40:50.690699+00:00",
-      "last_seen_at": "2027-01-01T19:26:03.480390+00:00",
+      "last_seen_at": "2027-01-01T19:51:00.655347+00:00",
       "last_published_at": "2027-01-01T11:42:23+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -489870,7 +489870,7 @@
       "event_id": "479efbc89d2c51b1b917c898",
       "title": "Chelsea handed huge triple boost as three players ruled out for Newcastle United",
       "first_seen_at": "2027-01-01T10:42:30.571858+00:00",
-      "last_seen_at": "2027-01-01T19:26:03.480390+00:00",
+      "last_seen_at": "2027-01-01T19:51:00.655347+00:00",
       "last_published_at": "2027-01-01T10:38:23+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -489939,7 +489939,7 @@
       "event_id": "59296cac0ed8581ebae8fdec",
       "title": "Alex Scott latest, Lamine Camara interest and Chelsea's January transfer plans revealed",
       "first_seen_at": "2027-01-01T11:06:04.739371+00:00",
-      "last_seen_at": "2027-01-01T19:26:03.480390+00:00",
+      "last_seen_at": "2027-01-01T19:51:00.655347+00:00",
       "last_published_at": "2027-01-01T10:50:49+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -490003,7 +490003,7 @@
       "event_id": "3b4f3843f1412d5fe810159e",
       "title": "David Luiz reveals crazy story about not taking a shower and receiving Fernando Torres' contract by mistake before Chelsea transfer",
       "first_seen_at": "2027-01-01T11:07:22.665506+00:00",
-      "last_seen_at": "2027-01-01T18:37:05.625705+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2027-01-01T03:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -490063,7 +490063,7 @@
       "event_id": "dd633d5753c2582a8470a5d1",
       "title": "Football hospitality: Begin 2027 in style with a VIP Matchday Experience! | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2027-01-01T11:07:22.665506+00:00",
-      "last_seen_at": "2027-01-01T19:28:01.168679+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2027-01-01T11:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -490124,7 +490124,7 @@
       "event_id": "faf32d840530eef7373a5b1a",
       "title": "Erin Cuthbert on her favourite moments in 10 years at Chelsea | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2027-01-01T11:07:22.665506+00:00",
-      "last_seen_at": "2027-01-01T19:28:01.168679+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2027-01-01T11:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -490194,7 +490194,7 @@
       "event_id": "183feb42a2b8d4810374a406",
       "title": "Chelsea have already got a 'midfield powerhouse' who's even more talented than Ezenwata",
       "first_seen_at": "2027-01-01T11:33:02.475998+00:00",
-      "last_seen_at": "2027-01-01T18:37:05.625705+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2026-12-31T23:10:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -490254,7 +490254,7 @@
       "event_id": "935e68186e459d3c4696d6f8",
       "title": "Liverpool discussing Chelsea hijack to sign 'unbelievable' star, he's better than Nyoni",
       "first_seen_at": "2027-01-01T11:33:02.475998+00:00",
-      "last_seen_at": "2027-01-01T18:37:05.625705+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2026-12-31T23:10:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -490494,7 +490494,7 @@
       "event_id": "5564d75d3b3da3c37d514fbf",
       "title": "Jacob Steinberg: Chelsea in pole position to sign forward duo after January update",
       "first_seen_at": "2027-01-01T11:33:02.475998+00:00",
-      "last_seen_at": "2027-01-01T18:37:05.625705+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2027-01-01T03:05:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -490614,7 +490614,7 @@
       "event_id": "c189190f4978d0d0640bf497",
       "title": "Latest update on Chelsea star making surprise potential transfer to Manchester United",
       "first_seen_at": "2027-01-01T11:44:28.372084+00:00",
-      "last_seen_at": "2027-01-01T19:28:01.168679+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2026-12-31T22:26:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -490639,6 +490639,21 @@
             "url": "https://www.yardbarker.com/soccer/articles/latest_update_on_chelsea_star_making_surprise_potential_transfer_to_manchester_united/s1_15953_44785438",
             "publisher_domain": "yardbarker.com",
             "publisher_name_hint": "yardbarker.com",
+            "source_feed": "Publisher search: yardbarker.com",
+            "published": "2026-12-31T22:26:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "transfer_rumour",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          },
+          {
+            "title": "Latest update on Chelsea star making surprise potential transfer to Manchester United",
+            "summary": "Chelsea reportedly have no plans to let Danny Welbeck leave the club in the January transfer window despite links with Manchester United. The veteran English ...",
+            "url": "https://www.yardbarker.com/soccer/articles/latest_update_on_chelsea_star_making_surprise_potential_transfer_to_manchester_united/s1_15953_44785438",
+            "publisher_domain": "yardbarker.com",
+            "publisher_name_hint": "yardbarker.com",
             "source_feed": "Bing News discovery: Chelsea transfer news",
             "published": "2026-12-31T22:26:00+00:00",
             "publisher_type": "other_direct_domain",
@@ -490656,10 +490671,11 @@
           "yardbarker.com"
         ],
         "source_feeds": [
-          "Bing News discovery: Chelsea transfer news"
+          "Bing News discovery: Chelsea transfer news",
+          "Publisher search: yardbarker.com"
         ],
         "publisher_count": 1,
-        "observation_count": 1,
+        "observation_count": 2,
         "corroboration_status": "single_publisher_observation"
       },
       "last_processed_at": null,
@@ -490674,7 +490690,7 @@
       "event_id": "dffb65b44206970c129d16a3",
       "title": "David Luiz reveals the extraordinary mix-up in his Chelsea transfer",
       "first_seen_at": "2027-01-01T11:44:28.372084+00:00",
-      "last_seen_at": "2027-01-01T19:28:01.168679+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2027-01-01T01:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -490858,8 +490874,8 @@
       "event_id": "b1ff90836edb0d1f183aeeea",
       "title": "Transfer news LIVE: Arsenal double deal, Scott decision; Man Utd hijack; Chelsea, Liverpool latest",
       "first_seen_at": "2027-01-01T11:44:28.372084+00:00",
-      "last_seen_at": "2027-01-01T19:28:01.168679+00:00",
-      "last_published_at": "2027-01-01T11:00:00+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
+      "last_published_at": "2027-01-01T11:40:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
         "standard.co.uk"
@@ -490870,7 +490886,7 @@
         "title": "Transfer news LIVE: Arsenal double deal, Scott decision; Man Utd hijack; Chelsea, Liverpool latest",
         "story_type": "transfer_rumour",
         "team_scope": "mens_first_team_or_club",
-        "published": "2027-01-01T11:00:00+00:00",
+        "published": "2027-01-01T11:40:00+00:00",
         "best_summary": "Chelsea are in talks over a deal for Oxford wonderkid Mo Missanga, who is also of interest to Arsenal, and are alert to Scott’s situation as Bournemouth continue to demand £100 ...",
         "representative_title": "Transfer news LIVE: Arsenal double deal, Scott decision; Man Utd hijack; Chelsea, Liverpool latest",
         "representative_url": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-nusa-paz-vinicius-jr-b1310010.html?page=4",
@@ -490884,7 +490900,7 @@
             "publisher_domain": "standard.co.uk",
             "publisher_name_hint": "standard.co.uk",
             "source_feed": "Bing News discovery: Chelsea transfer news",
-            "published": "2027-01-01T11:00:00+00:00",
+            "published": "2027-01-01T11:40:00+00:00",
             "publisher_type": "established_domain",
             "team_scope": "mens_first_team_or_club",
             "story_type": "transfer_rumour",
@@ -491038,7 +491054,7 @@
       "event_id": "2ced4ee66502fc5c78ee8ba6",
       "title": "Transfer news LIVE: Man Utd plan revealed, Arsenal rival Chelsea for Scott, Liverpool update",
       "first_seen_at": "2027-01-01T12:11:06.550505+00:00",
-      "last_seen_at": "2027-01-01T19:26:03.480390+00:00",
+      "last_seen_at": "2027-01-01T19:51:00.655347+00:00",
       "last_published_at": "2027-01-01T14:03:30+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -491299,7 +491315,7 @@
       "event_id": "ed091c545b61f31a5c21af25",
       "title": "Caicedo gives Alonso double Chelsea dilemma with new injury update",
       "first_seen_at": "2027-01-01T12:12:32.538424+00:00",
-      "last_seen_at": "2027-01-01T19:28:01.168679+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2027-01-01T03:32:07+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -491368,7 +491384,7 @@
       "event_id": "c536e31e2e58c210588fe8ba",
       "title": "‘I Firmly Believe’—Liverpool, Chelsea Sent Huge January Transfer Blow by Rival Manager",
       "first_seen_at": "2027-01-01T12:12:32.538424+00:00",
-      "last_seen_at": "2027-01-01T19:28:01.168679+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2027-01-01T03:45:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -491488,12 +491504,13 @@
       "event_id": "fb41960a5b4a85ea89b60627",
       "title": "Talks on hold: Worrying transfer update for Chelsea",
       "first_seen_at": "2027-01-01T12:37:20.195386+00:00",
-      "last_seen_at": "2027-01-01T18:37:05.625705+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2027-01-01T07:36:24+00:00",
-      "last_observation_count": 2,
+      "last_observation_count": 3,
       "publisher_domains": [
         "caughtoffside.com",
         "msn.com",
+        "sports.yahoo.com",
         "yardbarker.com"
       ],
       "status": "observed_not_processed",
@@ -491525,6 +491542,21 @@
             "subject_key": "levi_colwill"
           },
           {
+            "title": "Four possible destinations for Levi Colwill after Chelsea contract talks stall",
+            "summary": "Chelsea have put contract talks with Levi Colwill on hold after failing to reach an agreement.Colwill’s contract expires in 2029, with Chelsea having an option to extend it by a further year.",
+            "url": "https://sports.yahoo.com/soccer/articles/four-possible-destinations-levi-colwill-191500142.html",
+            "publisher_domain": "sports.yahoo.com",
+            "publisher_name_hint": "sports.yahoo.com",
+            "source_feed": "Bing News discovery: Chelsea contract news",
+            "published": "2027-01-01T11:16:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "transfer_rumour",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": "levi_colwill"
+          },
+          {
             "title": "Talks on hold: Worrying transfer update for Chelsea",
             "summary": "Chelsea reportedly look to have been dealt some worrying transfer news as defender Levi Colwill’s contract talks have been put on hold. It seems there has been no breakthrough in negotiations, and ...",
             "url": "https://www.yardbarker.com/soccer/articles/talks_on_hold_worrying_transfer_update_for_chelsea/s1_15953_44785436",
@@ -491541,19 +491573,22 @@
           }
         ],
         "source_urls": [
+          "https://sports.yahoo.com/soccer/articles/four-possible-destinations-levi-colwill-191500142.html",
           "https://www.msn.com/en-gb/news/other/talks-on-hold-worrying-transfer-update-for-chelsea/ar-AA2kJfvP",
           "https://www.yardbarker.com/soccer/articles/talks_on_hold_worrying_transfer_update_for_chelsea/s1_15953_44785436"
         ],
         "publisher_domains": [
           "msn.com",
+          "sports.yahoo.com",
           "yardbarker.com"
         ],
         "source_feeds": [
+          "Bing News discovery: Chelsea contract news",
           "Bing News discovery: Chelsea transfer news",
           "Publisher search: yardbarker.com"
         ],
-        "publisher_count": 2,
-        "observation_count": 2,
+        "publisher_count": 3,
+        "observation_count": 3,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
       "last_processed_at": null,
@@ -491568,7 +491603,7 @@
       "event_id": "638791ba895fea6a8d7c0c16",
       "title": "'Unhappy' Arsenal star puts Liverpool & Chelsea on alert for surprise transfer",
       "first_seen_at": "2027-01-01T12:37:20.195386+00:00",
-      "last_seen_at": "2027-01-01T18:37:05.625705+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2027-01-01T02:18:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -491628,7 +491663,7 @@
       "event_id": "2d4952fb311e1ffed71b91af",
       "title": "Chelsea set to block January exit for star despite recent struggles",
       "first_seen_at": "2027-01-01T12:37:20.195386+00:00",
-      "last_seen_at": "2027-01-01T18:37:05.625705+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2027-01-01T03:50:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -491688,7 +491723,7 @@
       "event_id": "782d99be427ed49921ce4da3",
       "title": "Mauricio Pochettino's Manchester United to confront an ominous stat in their tough GW19 trip to in-form Brighton, Chelsea eye reverse of dire starts",
       "first_seen_at": "2027-01-01T12:37:20.195386+00:00",
-      "last_seen_at": "2027-01-01T18:37:05.625705+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2027-01-01T04:16:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -491937,7 +491972,7 @@
       "event_id": "68ec9f8a40daee532d46a7eb",
       "title": "Lamine Camara chooses between Liverpool and Chelsea with deal AGREED",
       "first_seen_at": "2027-01-01T13:26:07.700579+00:00",
-      "last_seen_at": "2027-01-01T19:26:03.480390+00:00",
+      "last_seen_at": "2027-01-01T19:51:00.655347+00:00",
       "last_published_at": "2027-01-01T13:13:09+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -492006,7 +492041,7 @@
       "event_id": "7b0e8309e7b671207d549352",
       "title": "Every word Xabi Alonso said on Wesley Fofana apology, Morgan Rogers ceiling and Chelsea FPL ban",
       "first_seen_at": "2027-01-01T13:26:07.700579+00:00",
-      "last_seen_at": "2027-01-01T19:26:03.480390+00:00",
+      "last_seen_at": "2027-01-01T19:51:00.655347+00:00",
       "last_published_at": "2027-01-01T13:15:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -492486,7 +492521,7 @@
       "event_id": "13c6f73a25b23c8801a84f44",
       "title": "Alonso on Morgan Rogers' growing maturity and mentality | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2027-01-01T13:27:53.469160+00:00",
-      "last_seen_at": "2027-01-01T19:28:01.168679+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2027-01-01T13:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -492547,7 +492582,7 @@
       "event_id": "493fb37b236e89c04c8256f1",
       "title": "Chelsea Women's standout stats and records from 2026 | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2027-01-01T13:27:53.469160+00:00",
-      "last_seen_at": "2027-01-01T19:28:01.168679+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2027-01-01T13:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -492617,7 +492652,7 @@
       "event_id": "8e2a5a7a2434f688fe2e2921",
       "title": "Xabi Alonso lifts lid on Chelsea ban and reveals honest Morgan Rogers chat",
       "first_seen_at": "2027-01-01T13:51:11.227252+00:00",
-      "last_seen_at": "2027-01-01T19:26:03.480390+00:00",
+      "last_seen_at": "2027-01-01T19:51:00.655347+00:00",
       "last_published_at": "2027-01-01T13:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -492686,7 +492721,7 @@
       "event_id": "0044ad3437b61528f018c420",
       "title": "Romano Makes Estevao “Loan Exit” Claim After Alonso Leaves Him Out Of Chelsea Matchday Squad",
       "first_seen_at": "2027-01-01T13:53:00.693104+00:00",
-      "last_seen_at": "2027-01-01T18:37:05.625705+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2027-01-01T04:44:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -492746,7 +492781,7 @@
       "event_id": "d92a9b7ab9259bd26df510a9",
       "title": "Alonso confirms Chelsea FPL ban – and explains why",
       "first_seen_at": "2027-01-01T13:53:00.693104+00:00",
-      "last_seen_at": "2027-01-01T18:37:05.625705+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2027-01-01T05:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -492806,7 +492841,7 @@
       "event_id": "f955de1b61ccf1f1da06b515",
       "title": "Xabi Alonso wants Chelsea to avoid mistakes of Wesley Fofana controversy",
       "first_seen_at": "2027-01-01T13:53:00.693104+00:00",
-      "last_seen_at": "2027-01-01T18:37:05.625705+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2027-01-01T05:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -492866,7 +492901,7 @@
       "event_id": "b4d58d73fc6aa146a44a2d03",
       "title": "Assessing Chelsea’s loan relationship with Strasbourg amid Geovany Quenda rumours",
       "first_seen_at": "2027-01-01T13:53:00.693104+00:00",
-      "last_seen_at": "2027-01-01T19:03:23.895119+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2027-01-01T05:00:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -492926,7 +492961,7 @@
       "event_id": "b4568d445e0ba82c9677a26e",
       "title": "Wesley Fofana apology 'important,' Chelsea exit ruled out - Xabi Alonso",
       "first_seen_at": "2027-01-01T13:53:00.693104+00:00",
-      "last_seen_at": "2027-01-01T19:03:23.895119+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2027-01-01T05:00:57+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -492986,7 +493021,7 @@
       "event_id": "28cd1a1f186ffe3f167cd0b2",
       "title": "Xabi Alonso handed worrying update as Chelsea star confirms he's not fully fit",
       "first_seen_at": "2027-01-01T13:53:00.693104+00:00",
-      "last_seen_at": "2027-01-01T18:37:05.625705+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2027-01-01T05:12:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -493046,7 +493081,7 @@
       "event_id": "e6ac0a84e1d64dcfef437cf2",
       "title": "Xabi Alonso wants Chelsea to avoid mistakes of Wesley Fofana controversy",
       "first_seen_at": "2027-01-01T14:16:05.264216+00:00",
-      "last_seen_at": "2027-01-01T19:26:03.480390+00:00",
+      "last_seen_at": "2027-01-01T19:51:00.655347+00:00",
       "last_published_at": "2027-01-01T14:01:41+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -493227,7 +493262,7 @@
       "event_id": "b0056c0c26dd136ca309f488",
       "title": "Chelsea vs Newcastle: Premier League Preview, Team News, Prediction & How To Watch",
       "first_seen_at": "2027-01-01T14:42:51.806728+00:00",
-      "last_seen_at": "2027-01-01T19:28:01.168679+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2027-01-01T05:42:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -493407,7 +493442,7 @@
       "event_id": "e87f62607cbe91ab1a0f4674",
       "title": "The enigma of Malo Gusto - Chelsea’s agent of chaos and unlikely source of calm",
       "first_seen_at": "2027-01-01T14:42:51.806728+00:00",
-      "last_seen_at": "2027-01-01T19:28:01.168679+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2027-01-01T06:20:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -493467,7 +493502,7 @@
       "event_id": "7b44d246edad4cda71287140",
       "title": "Chelsea Women's best goal of 2026 revealed! | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2027-01-01T14:42:51.806728+00:00",
-      "last_seen_at": "2027-01-01T19:28:01.168679+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2027-01-01T14:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -493596,7 +493631,7 @@
       "event_id": "e002c9e05efb795bdeeaf025",
       "title": "Xabi Alonso confirms FPL ban for Chelsea players after leaked team news",
       "first_seen_at": "2027-01-01T15:06:31.611113+00:00",
-      "last_seen_at": "2027-01-01T19:26:03.480390+00:00",
+      "last_seen_at": "2027-01-01T19:51:00.655347+00:00",
       "last_published_at": "2027-01-01T14:48:52+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -493776,7 +493811,7 @@
       "event_id": "14104a49c74ac15a8aecf8ee",
       "title": "Alonso confirms FPL ban for Chelsea players after leaked team news",
       "first_seen_at": "2027-01-01T15:08:05.023024+00:00",
-      "last_seen_at": "2027-01-01T19:28:01.168679+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2027-01-01T06:48:52+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -493896,7 +493931,7 @@
       "event_id": "8a0c6d1d4dab55aeccd592ae",
       "title": "Chelsea and Manchester United told to go all out for 11-cap England star",
       "first_seen_at": "2027-01-01T15:31:05.774534+00:00",
-      "last_seen_at": "2027-01-01T19:26:03.480390+00:00",
+      "last_seen_at": "2027-01-01T19:51:00.655347+00:00",
       "last_published_at": "2027-01-01T15:18:31+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -494325,7 +494360,7 @@
       "event_id": "d46078f87a16c3d31b40edb1",
       "title": "Xabi Alonso reveals Wesley Fofana sale decision as Chelsea transfer plan confirmed",
       "first_seen_at": "2027-01-01T15:56:12.588102+00:00",
-      "last_seen_at": "2027-01-01T19:26:03.480390+00:00",
+      "last_seen_at": "2027-01-01T19:51:00.655347+00:00",
       "last_published_at": "2027-01-01T15:34:46+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -494445,7 +494480,7 @@
       "event_id": "d3165fcc7459d600e350c116",
       "title": "Berekum Chelsea face Bechem United in early Ghana league test",
       "first_seen_at": "2027-01-01T16:22:12.476644+00:00",
-      "last_seen_at": "2027-01-01T18:37:05.625705+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2027-01-01T07:06:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -494505,7 +494540,7 @@
       "event_id": "8aac48ffebe31cb41ba06899",
       "title": "Who is the best Chelsea darts player?",
       "first_seen_at": "2027-01-01T16:22:12.476644+00:00",
-      "last_seen_at": "2027-01-01T18:37:05.625705+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2027-01-01T07:35:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -494565,7 +494600,7 @@
       "event_id": "3e308779a01c37022202412c",
       "title": "Alonso reveals Fofana sale decision as Chelsea transfer plan confirmed",
       "first_seen_at": "2027-01-01T16:22:12.476644+00:00",
-      "last_seen_at": "2027-01-01T19:28:01.168679+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2027-01-01T07:35:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -494625,7 +494660,7 @@
       "event_id": "d8e730023a0b5ce232ed8822",
       "title": "Alonso decides Fofana's future and comments on Chelsea players' Fantasy Premier League ban",
       "first_seen_at": "2027-01-01T16:22:12.476644+00:00",
-      "last_seen_at": "2027-01-01T19:28:01.168679+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2027-01-01T07:46:00+00:00",
       "last_observation_count": 2,
       "publisher_domains": [
@@ -494650,7 +494685,22 @@
             "url": "https://www.yardbarker.com/soccer/articles/alonso_decides_fofanas_future_and_comments_on_chelsea_players_fantasy_premier_league_ban/s1_17790_44786144",
             "publisher_domain": "yardbarker.com",
             "publisher_name_hint": "yardbarker.com",
-            "source_feed": "Bing News discovery: Chelsea injury team news",
+            "source_feed": "Publisher search: yardbarker.com",
+            "published": "2027-01-01T07:46:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "club_news",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          },
+          {
+            "title": "Alonso decides Fofana's future and comments on Chelsea players' Fantasy Premier League ban",
+            "summary": "Chelsea head coach Xabi Alonso has described defender Wesley Fofana's apology to the fans as \"an important step\" in his career with the club, insisting there is no intention to let the player go in ...",
+            "url": "https://www.yardbarker.com/soccer/articles/alonso_decides_fofanas_future_and_comments_on_chelsea_players_fantasy_premier_league_ban/s1_17790_44786144",
+            "publisher_domain": "yardbarker.com",
+            "publisher_name_hint": "yardbarker.com",
+            "source_feed": "Bing News discovery: Chelsea Premier League",
             "published": "2027-01-01T07:46:00+00:00",
             "publisher_type": "other_direct_domain",
             "team_scope": "mens_first_team_or_club",
@@ -494667,10 +494717,11 @@
           "yardbarker.com"
         ],
         "source_feeds": [
-          "Bing News discovery: Chelsea injury team news"
+          "Bing News discovery: Chelsea Premier League",
+          "Publisher search: yardbarker.com"
         ],
         "publisher_count": 1,
-        "observation_count": 1,
+        "observation_count": 2,
         "corroboration_status": "single_publisher_observation"
       },
       "last_processed_at": null,
@@ -494745,7 +494796,7 @@
       "event_id": "79040ba5e31e397568b21133",
       "title": "Berekum Chelsea v Hearts of Oak: Hosts seek response as Ghana football rivals meet",
       "first_seen_at": "2027-01-01T16:22:12.476644+00:00",
-      "last_seen_at": "2027-01-01T18:37:05.625705+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2027-01-01T08:08:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -494805,7 +494856,7 @@
       "event_id": "0f63cf5fd9f7968e1c7fcea8",
       "title": "Man Utd, Chelsea and Liverpool join Tottenham in race for 21-year-old midfield talent",
       "first_seen_at": "2027-01-01T16:46:35.506137+00:00",
-      "last_seen_at": "2027-01-01T19:26:03.480390+00:00",
+      "last_seen_at": "2027-01-01T19:51:00.655347+00:00",
       "last_published_at": "2027-01-01T16:30:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -495225,7 +495276,7 @@
       "event_id": "7f1752656cbfb59c80ac6cb5",
       "title": "Chelsea vs Newcastle: Key statistics and facts | News | Official Site - Chelsea Football Club",
       "first_seen_at": "2027-01-01T17:12:39.042644+00:00",
-      "last_seen_at": "2027-01-01T19:28:01.168679+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2027-01-01T17:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -495295,7 +495346,7 @@
       "event_id": "7e26dabcdc826287bceef454",
       "title": "Report indicates Chelsea are more likely to sign cheap alternative to Alex Scott",
       "first_seen_at": "2027-01-01T17:37:39.949563+00:00",
-      "last_seen_at": "2027-01-01T18:37:05.625705+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2027-01-01T03:51:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -495415,7 +495466,7 @@
       "event_id": "34115ea8f97bc0fbd9c01965",
       "title": "Cole Palmer among three Chelsea players who should be axed vs Newcastle",
       "first_seen_at": "2027-01-01T18:01:00.062871+00:00",
-      "last_seen_at": "2027-01-01T19:28:01.168679+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2027-01-01T09:35:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -495484,7 +495535,7 @@
       "event_id": "a76f43739a1ea6b536feeaab",
       "title": "Chelsea, Man United and Liverpool battle for frustrated 20-year-old England international",
       "first_seen_at": "2027-01-01T18:01:00.062871+00:00",
-      "last_seen_at": "2027-01-01T19:26:03.480390+00:00",
+      "last_seen_at": "2027-01-01T19:51:00.655347+00:00",
       "last_published_at": "2027-01-01T18:00:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -495604,7 +495655,7 @@
       "event_id": "a5194c5bc5b3b3cedcee9abf",
       "title": "Xabi Alonso reveals Wesley Fofana's fate after Chelsea star apologises to fans",
       "first_seen_at": "2027-01-01T18:34:50.139498+00:00",
-      "last_seen_at": "2027-01-01T19:26:03.480390+00:00",
+      "last_seen_at": "2027-01-01T19:51:00.655347+00:00",
       "last_published_at": "2027-01-01T18:27:17+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -495664,7 +495715,7 @@
       "event_id": "3edac6964eb3716dbb5a8d69",
       "title": "'A very important step - Xabi Alonso praises Wesley Fofana apology to Chelsea fans",
       "first_seen_at": "2027-01-01T18:37:05.625705+00:00",
-      "last_seen_at": "2027-01-01T18:37:05.625705+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2026-12-31T22:06:00+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -495844,7 +495895,7 @@
       "event_id": "2e9fca7557458b4dfda14d32",
       "title": "Chelsea set to terminate Jesse Derry’s Sporting CP loan — report",
       "first_seen_at": "2027-01-01T19:03:23.895119+00:00",
-      "last_seen_at": "2027-01-01T19:28:01.168679+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
       "last_published_at": "2027-01-01T18:42:11+00:00",
       "last_observation_count": 1,
       "publisher_domains": [
@@ -495947,6 +495998,66 @@
         ],
         "source_feeds": [
           "Publisher search: the4thofficial.net"
+        ],
+        "publisher_count": 1,
+        "observation_count": 1,
+        "corroboration_status": "single_publisher_observation"
+      },
+      "last_processed_at": null,
+      "last_editorial_outcome": null,
+      "last_processed_headline": null,
+      "last_editorial_source_domains": [],
+      "last_editorial_source_urls": [],
+      "last_quality_failures": [],
+      "force_evidence_refresh": false
+    },
+    "33c11cdc93566aadf61e49be": {
+      "event_id": "33c11cdc93566aadf61e49be",
+      "title": "Roma step up pursuit of Garnacho amid regular contact with Chelsea and his agents",
+      "first_seen_at": "2027-01-01T19:52:30.848802+00:00",
+      "last_seen_at": "2027-01-01T19:52:30.848802+00:00",
+      "last_published_at": "2027-01-01T10:03:00+00:00",
+      "last_observation_count": 1,
+      "publisher_domains": [
+        "yardbarker.com"
+      ],
+      "status": "observed_not_processed",
+      "candidate_snapshot": {
+        "event_id": "33c11cdc93566aadf61e49be",
+        "title": "Roma step up pursuit of Garnacho amid regular contact with Chelsea and his agents",
+        "story_type": "transfer_rumour",
+        "team_scope": "mens_first_team_or_club",
+        "published": "2027-01-01T10:03:00+00:00",
+        "best_summary": "Roma are making progress and growing confident of signing the attacking reinforcement Gasperini wants. Garnacho is now their top target. Roma may finally have an answer to their search for an ...",
+        "representative_title": "Roma step up pursuit of Garnacho amid regular contact with Chelsea and his agents",
+        "representative_url": "https://www.yardbarker.com/soccer/articles/roma_step_up_pursuit_of_garnacho_amid_regular_contact_with_chelsea_and_his_agents/s1_17790_44786658",
+        "representative_publisher": "yardbarker.com",
+        "representative_publisher_type": "other_direct_domain",
+        "source_observations": [
+          {
+            "title": "Roma step up pursuit of Garnacho amid regular contact with Chelsea and his agents",
+            "summary": "Roma are making progress and growing confident of signing the attacking reinforcement Gasperini wants. Garnacho is now their top target. Roma may finally have an answer to their search for an ...",
+            "url": "https://www.yardbarker.com/soccer/articles/roma_step_up_pursuit_of_garnacho_amid_regular_contact_with_chelsea_and_his_agents/s1_17790_44786658",
+            "publisher_domain": "yardbarker.com",
+            "publisher_name_hint": "yardbarker.com",
+            "source_feed": "Publisher search: yardbarker.com",
+            "published": "2027-01-01T10:03:00+00:00",
+            "publisher_type": "other_direct_domain",
+            "team_scope": "mens_first_team_or_club",
+            "story_type": "transfer_rumour",
+            "opponent_key": "",
+            "fixture_key": "",
+            "subject_key": ""
+          }
+        ],
+        "source_urls": [
+          "https://www.yardbarker.com/soccer/articles/roma_step_up_pursuit_of_garnacho_amid_regular_contact_with_chelsea_and_his_agents/s1_17790_44786658"
+        ],
+        "publisher_domains": [
+          "yardbarker.com"
+        ],
+        "source_feeds": [
+          "Publisher search: yardbarker.com"
         ],
         "publisher_count": 1,
         "observation_count": 1,
