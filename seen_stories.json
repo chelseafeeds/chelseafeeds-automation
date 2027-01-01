@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-01T00:27:48.261663+00:00",
+  "updated_at": "2027-01-01T00:28:42.437006+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -479269,7 +479269,7 @@
       "publisher_domains": [
         "espn.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "065e5d52899ecc69bca49cf1",
         "title": "Xabi Alonso promises Chizaram Ezenwata more Chelsea chances after surprise debut",
@@ -479311,11 +479311,15 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2027-01-01T00:28:42.437006+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Xabi Alonso promises Chizaram Ezenwata more Chelsea chances after surprise debut",
+      "last_editorial_source_domains": [
+        "espn.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.espn.com/soccer/story/_/id/50928341/xabi-alonso-chizaram-ezenwata-chelsea"
+      ],
       "last_quality_failures": [],
       "force_evidence_refresh": false
     },
