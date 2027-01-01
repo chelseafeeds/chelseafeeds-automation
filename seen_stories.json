@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-01T10:42:30.571858+00:00",
+  "updated_at": "2027-01-01T10:43:33.419054+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -489475,7 +489475,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "22ea80f408516c9107e48278",
         "title": "Transfer news LIVE: Arsenal get Nusa update, Paz interest; Man Utd deal agreed; Chelsea, Liverpool latest",
@@ -489517,13 +489517,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2027-01-01T10:43:33.419054+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Transfer news LIVE: Arsenal get Nusa update, Paz interest; Man Utd deal agreed; Chelsea, Liverpool latest",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same source article",
+        "matched": "Transfer news LIVE: Arsenal get Nusa update, Paz interest; Man Utd deal agreed; Chelsea, Liverpool latest"
+      }
     },
     "5deb8d4e2befd52288fd6f68": {
       "event_id": "5deb8d4e2befd52288fd6f68",
@@ -489595,7 +489599,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "2e83962faf282a0ae48a2209",
         "title": "Five dates for your diary in 2027 | News | Official Site - Chelsea Football Club",
@@ -489638,11 +489642,15 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2027-01-01T10:43:33.419054+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Five dates for your diary in 2027 | News | Official Site - Chelsea Football Club",
+      "last_editorial_source_domains": [
+        "chelseafc.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.chelseafc.com/en/news/article/five-dates-for-your-diary-in-2027"
+      ],
       "last_quality_failures": [],
       "force_evidence_refresh": false
     },
