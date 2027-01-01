@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-01T02:54:51.410228+00:00",
+  "updated_at": "2027-01-01T02:55:27.631827+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -485119,7 +485119,7 @@
       "publisher_domains": [
         "bbc.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "a7300c891dedfe89bbdce795",
         "title": "Arsenal to rival Chelsea for Scott - Friday's gossip",
@@ -485171,7 +485171,12 @@
         "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o?at_medium=RSS&at_campaign=rss"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6302514904471727851",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/arsenal-and-chelsea-in-hunt-for.html",
+      "scheduled_for_utc": "2027-01-01T02:57:20Z",
+      "last_blogger_status_updated_at": "2027-01-01T02:55:27.631803+00:00"
     },
     "b4e63d208d263c66e89181dd": {
       "event_id": "b4e63d208d263c66e89181dd",
