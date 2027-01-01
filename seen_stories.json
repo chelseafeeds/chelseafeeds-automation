@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-01T01:18:38.832944+00:00",
+  "updated_at": "2027-01-01T01:19:04.513909+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -483390,7 +483390,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "dd80f336a2479f8a3c820f19",
         "title": "Stefan Borson: Tottenham and Chelsea alarm bells are ringing over landmark deals",
@@ -483442,7 +483442,12 @@
         "https://www.footballinsider247.com/tottenham-hotspur/stefan-borson-tottenham-and-chelsea-alarm-bells-are-ringing-over-landmark-deals"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3299962241146552160",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/chelsea-and-tottenham-face-looming.html",
+      "scheduled_for_utc": "2027-01-01T01:20:59Z",
+      "last_blogger_status_updated_at": "2027-01-01T01:19:04.513880+00:00"
     },
     "b043167c824104c9c376fee3": {
       "event_id": "b043167c824104c9c376fee3",
