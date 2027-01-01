@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-01T08:23:28.782145+00:00",
+  "updated_at": "2027-01-01T08:23:54.041128+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -487684,7 +487684,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "146f408d7e62671886d0975e",
         "title": "Poll - What is Chelsea's biggest priority in January transfer window?",
@@ -487736,7 +487736,12 @@
         "https://www.football.london/chelsea-fc/transfer-news/poll-what-chelseas-biggest-priority-35119577"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4527592161444668393",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/chelseas-january-transfer-priorities.html",
+      "scheduled_for_utc": "2027-01-01T08:25:49Z",
+      "last_blogger_status_updated_at": "2027-01-01T08:23:54.041104+00:00"
     },
     "2e13f9ac5f44a2c2d64377b3": {
       "event_id": "2e13f9ac5f44a2c2d64377b3",
