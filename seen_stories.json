@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-01T18:28:56.308032+00:00",
+  "updated_at": "2027-01-01T18:29:24.182014+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -495424,7 +495424,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "34115ea8f97bc0fbd9c01965",
         "title": "Cole Palmer among three Chelsea players who should be axed vs Newcastle",
@@ -495476,7 +495476,12 @@
         "https://www.footballinsider247.com/chelsea/cole-palmer-among-three-chelsea-players-who-should-be-axed-vs-newcastle"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3366388759600445113",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/alonso-faces-tough-selection-choices.html",
+      "scheduled_for_utc": "2027-01-01T18:31:16Z",
+      "last_blogger_status_updated_at": "2027-01-01T18:29:24.181990+00:00"
     },
     "a76f43739a1ea6b536feeaab": {
       "event_id": "a76f43739a1ea6b536feeaab",
