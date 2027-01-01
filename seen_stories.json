@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-01T15:58:50.440501+00:00",
+  "updated_at": "2027-01-01T15:59:22.720389+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -491292,7 +491292,7 @@
       "publisher_domains": [
         "msn.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "ed091c545b61f31a5c21af25",
         "title": "Caicedo gives Alonso double Chelsea dilemma with new injury update",
@@ -491344,7 +491344,12 @@
         "https://www.standard.co.uk/sport/football/chelsea-fc-caicedo-injury-update-alonso-b1310846.html"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5074085281641798216",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/caicedos-lingering-injury-puts-alonso.html",
+      "scheduled_for_utc": "2027-01-01T16:01:15Z",
+      "last_blogger_status_updated_at": "2027-01-01T15:59:22.720362+00:00"
     },
     "c536e31e2e58c210588fe8ba": {
       "event_id": "c536e31e2e58c210588fe8ba",
