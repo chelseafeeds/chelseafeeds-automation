@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-01T03:43:19.409119+00:00",
+  "updated_at": "2027-01-01T03:43:46.619682+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -483813,7 +483813,7 @@
       "publisher_domains": [
         "football365.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "9a009b32862404b1e4664fe0",
         "title": "Man Utd reach decision on re-signing Danny Welbeck in January as Chelsea verdict on selling revealed",
@@ -483865,7 +483865,12 @@
         "https://www.football365.com/news/man-utd-reach-decision-re-signing-danny-welbeck-january-chelsea-verdict-selling"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4216067980944255281",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/welbecks-chelsea-future-flickers-as.html",
+      "scheduled_for_utc": "2027-01-01T03:45:42Z",
+      "last_blogger_status_updated_at": "2027-01-01T03:43:46.619658+00:00"
     },
     "6c5a8f30d07c6df6d1be7d36": {
       "event_id": "6c5a8f30d07c6df6d1be7d36",
