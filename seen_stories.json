@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-01T21:57:52.136718+00:00",
+  "updated_at": "2027-01-01T21:58:15.675720+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -493681,7 +493681,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "e002c9e05efb795bdeeaf025",
         "title": "Xabi Alonso confirms FPL ban for Chelsea players after leaked team news",
@@ -493733,7 +493733,12 @@
         "https://www.standard.co.uk/sport/football/alonso-chelsea-fc-fpl-b1310864.html"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4847010278759405493",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/alonso-confirms-clubwide-fpl-ban-after.html",
+      "scheduled_for_utc": "2027-01-01T22:00:11Z",
+      "last_blogger_status_updated_at": "2027-01-01T21:58:15.675693+00:00"
     },
     "2b45a1ed7db2c8137d8cdf19": {
       "event_id": "2b45a1ed7db2c8137d8cdf19",
