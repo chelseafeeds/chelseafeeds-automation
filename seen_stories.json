@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-01T08:48:37.247469+00:00",
+  "updated_at": "2027-01-01T08:49:01.491137+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -488340,7 +488340,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "d77b3cfe9a9bd223cf643a10",
         "title": "Transfer news LIVE: Arsenal get Nusa update, Paz interest; Man Utd deal agreed; Chelsea, Liverpool latest",
@@ -488392,7 +488392,12 @@
         "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-nusa-paz-vinicius-jr-b1310010.html"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1263786261952298232",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/chelseas-january-puzzle-momissanga.html",
+      "scheduled_for_utc": "2027-01-01T08:50:57Z",
+      "last_blogger_status_updated_at": "2027-01-01T08:49:01.491108+00:00"
     },
     "402b832f7d33a1776676972d": {
       "event_id": "402b832f7d33a1776676972d",
