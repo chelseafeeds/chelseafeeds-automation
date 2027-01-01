@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-01T06:38:27.466773+00:00",
+  "updated_at": "2027-01-01T06:38:58.299890+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -476016,7 +476016,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "23e41b8b856e063206cbaf9e",
         "title": "Chelsea sign superstar midfielder and more 2027 predictions",
@@ -476068,7 +476068,12 @@
         "https://www.standard.co.uk/sport/football/chelsea-fc-predictions-2027-b1310422.html"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6552847503883211570",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/chelseas-2027-outlook-midfield-target.html",
+      "scheduled_for_utc": "2027-01-01T06:40:50Z",
+      "last_blogger_status_updated_at": "2027-01-01T06:38:54.369941+00:00"
     },
     "2b315028cd2ce3ff537c123c": {
       "event_id": "2b315028cd2ce3ff537c123c",
@@ -487101,7 +487106,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "42d572e67a9570bb3ea1535d",
         "title": "The Chelsea Academy senior debuts in 2026 | News | Official Site - Chelsea Football Club",
@@ -487154,7 +487159,12 @@
         "https://www.chelseafc.com/en/news/article/the-chelsea-academy-senior-debuts-in-2026"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5225501525421047668",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/chelsea-academys-2026-graduates-five.html",
+      "scheduled_for_utc": "2027-01-01T06:42:50Z",
+      "last_blogger_status_updated_at": "2027-01-01T06:38:58.299866+00:00"
     },
     "2eacada3a3c0efa01d508aaa": {
       "event_id": "2eacada3a3c0efa01d508aaa",
