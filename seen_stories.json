@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-01T07:33:46.241715+00:00",
+  "updated_at": "2027-01-01T07:34:29.541760+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -487613,7 +487613,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "534e5cfc272642a75693ffe8",
         "title": "Ryan Kavuma-McQueen: The 'awesome' Chelsea loanee aiming to follow in Eden Hazard's footsteps",
@@ -487665,7 +487665,12 @@
         "https://www.goal.com/en-us/originals/ryan-kavuma-mcqueen-the-awesome-chelsea-loanee-aiming-to-follow-in-eden-hazard-s-footsteps/blt9dc2758354efc3da"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6836671410601351181",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/chelsea-loanee-ryan-kavumamcqueen.html",
+      "scheduled_for_utc": "2027-01-01T07:36:25Z",
+      "last_blogger_status_updated_at": "2027-01-01T07:34:29.541736+00:00"
     },
     "146f408d7e62671886d0975e": {
       "event_id": "146f408d7e62671886d0975e",
