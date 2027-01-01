@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-01T21:57:15.899836+00:00",
+  "updated_at": "2027-01-01T21:57:52.136718+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -493681,7 +493681,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "e002c9e05efb795bdeeaf025",
         "title": "Xabi Alonso confirms FPL ban for Chelsea players after leaked team news",
@@ -493723,32 +493723,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2027-01-01T21:57:52.136718+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Xabi Alonso confirms FPL ban for Chelsea players after leaked team news",
+      "last_editorial_source_domains": [
+        "standard.co.uk"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.standard.co.uk/sport/football/alonso-chelsea-fc-fpl-b1310864.html"
+      ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false,
-      "unfinished_draft": {
-        "title": "Alonso confirms club‑wide FPL ban after leaked João Pedro injury news",
-        "search_description": "Manager Xabi Alonso has formally announced that every Chelsea player and member of staff is now prohibited from participating in the Fantasy Premier League (FPL).",
-        "focus_keyword": "Chelsea FPL ban",
-        "labels": [
-          "Chelsea",
-          "Fantasy Premier League",
-          "Xabi Alonso",
-          "João Pedro",
-          "Club policy"
-        ],
-        "article_html": "<h2>Club decision follows fantasy leak</h2>\n<p>Manager Xabi Alonso has formally announced that every Chelsea player and member of staff is now prohibited from participating in the Fantasy Premier League (FPL). The directive stems from a breach in November when João Pedro’s thigh injury was inadvertently revealed through a fantasy transfer made by midfielder Morgan Rogers.</p>\n<p>Alonso told reporters the ban was a club‑issued measure rather than a personal edict. “It’s important because we are in a very competitive league and we can’t give any advantage to anyone,” he said, underscoring the need for professionalism and discretion.</p>\n<p>The decision arrives after BBC Sport reported that Chelsea had already cautioned its personnel to avoid leaking sensitive information. The club now appears to be taking a stricter stance to prevent future leaks that could affect opponent preparation or betting markets.</p>\n<h2>How the leak occurred</h2>\n<p>João Pedro’s injury, which sidelined the Brazilian striker for roughly two months, first surfaced when his name disappeared from the FPL squads of several Chelsea insiders. The removal was later confirmed by the club’s internal monitoring of fantasy accounts. The situation escalated when Morgan Rogers, a young Chelsea midfielder, transferred Pedro back into his own FPL team, effectively signalling the striker’s return ahead of any official club communication.</p>\n<p>This sequence of events demonstrated how even seemingly innocuous fantasy activity can expose tactical or medical information. The incident prompted the club to issue a blanket ban, aiming to close the loophole that allowed private fantasy selections to become public signals.</p>\n<p>Alonso emphasized that the ban is “not a big thing, but better not to have that,” suggesting the club views it as a precautionary measure rather than punitive discipline.</p>\n<h2>Implications for the squad</h2>\n<p>While the ban does not affect players’ on‑field duties, it removes a popular pastime that many professionals use to stay engaged with the league. The restriction may also affect staff who traditionally run fantasy leagues for charitable or morale‑building purposes.</p>\n<p>From a strategic perspective, the club’s message is clear: any form of public disclosure—intentional or accidental—will be treated seriously. This could influence how players and coaches discuss squad health in public forums, social media, or even casual conversations that might be overheard.</p>\n<p>The forthcoming match against Newcastle on Sunday will be the first test of the new policy’s practical impact. With no fantasy distractions, the focus will remain squarely on preparation and performance.</p>\n<h2>Broader league reaction</h2>\n<p>The ban adds a new dimension to ongoing discussions about the relationship between professional clubs and fantasy platforms. Other Premier League sides have previously warned players about sharing team news, but few have implemented an outright prohibition.</p>\n<p>League officials have not commented on whether Chelsea’s approach will set a precedent. However, the move may prompt other clubs to review their own internal guidelines, especially as fantasy data analytics become increasingly sophisticated.</p>\n<p>Supporters and pundits alike will be watching to see if the ban reduces the frequency of leaks or simply pushes them into more covert channels.</p>\n<h2>Fan and media response</h2>\n<p>Reactions on social media have been mixed. Some fans view the ban as an over‑reaction that removes a harmless hobby, while others applaud the club’s commitment to competitive integrity.</p>\n<p>Media outlets, including the Evening Standard, have highlighted the irony of a top‑flight club restricting a game that many fans play to engage with the sport. The coverage underscores the tension between fan culture and club confidentiality.</p>\n<p>Regardless of opinion, the ban is now official policy, and any future fantasy activity by Chelsea personnel will be subject to disciplinary review.</p>\n<h2>Looking ahead</h2>\n<p>Alonso’s statement that the ban was “handed down from the club” suggests a broader internal review of communication protocols. The club may introduce further measures, such as stricter social‑media guidelines or mandatory confidentiality training.</p>\n<p>For now, the immediate impact is clear: no Chelsea player, coach, or staff member will be able to log into the FPL platform until the ban is lifted. The policy will remain in place as long as the club deems it necessary to safeguard its competitive edge.</p>\n<p>As the Blues prepare to host Newcastle, the focus will shift back to the pitch, where the only leaks that matter will be the goals and points earned on the day.</p>",
-        "excerpt": "Chelsea manager Xabi Alonso has banned all club players and staff from Fantasy Premier League after a João Pedro injury was unintentionally disclosed via a fantasy transfer, highlighting the club’s stance on information security.",
-        "image_prompt": "Create an editorial illustration showing a stylised Chelsea blue backdrop with a broken fantasy football interface, a silhouette of a manager holding a clipboard, and subtle references to privacy and competition. Incorporate club colours #034694, #071426, white and gold.",
-        "image_alt_text": "Illustration representing Chelsea's ban on Fantasy Premier League participation, with a manager silhouette and broken fantasy interface.",
-        "editorial_notes": "The source material provides limited detail beyond the ban announcement and the João Pedro leak. To reach the required word count without fabricating information, the article expands on the implications, league context, and reactions while staying within the facts supplied.",
-        "unsupported_or_unverified_points": [],
-        "ai_provider_used": "groq"
-      }
+      "force_evidence_refresh": false
     },
     "2b45a1ed7db2c8137d8cdf19": {
       "event_id": "2b45a1ed7db2c8137d8cdf19",
