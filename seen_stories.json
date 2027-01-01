@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-01T00:00:38.121029+00:00",
+  "updated_at": "2027-01-01T00:01:09.415685+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -482706,7 +482706,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "06dacde04db374b64da8ee80",
         "title": "Xabi Alonso faces serious questions as Estevao treatment at Chelsea worsens",
@@ -482758,7 +482758,12 @@
         "https://www.footballinsider247.com/chelsea/xabi-alonso-faces-serious-questions-as-estevao-treatment-at-chelsea-worsens"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "455489835477021677",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/alonsos-handling-of-estevao-sparks.html",
+      "scheduled_for_utc": "2027-01-01T00:03:02Z",
+      "last_blogger_status_updated_at": "2027-01-01T00:01:09.415655+00:00"
     },
     "1240a2e0ba3299c99057ed1f": {
       "event_id": "1240a2e0ba3299c99057ed1f",
