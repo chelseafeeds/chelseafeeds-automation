@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-02T11:22:58.292784+00:00",
+  "updated_at": "2027-01-02T11:23:38.132103+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -497820,7 +497820,7 @@
       "publisher_domains": [
         "dailymail.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "2964975e50177c249cb8c4d2",
         "title": "I went to watch the 18-year-old wonderkid Chelsea and Arsenal are desperate to sign: KIERAN GILL reveals why top clubs want Mo Missanga, how he is dealing with the interest and what it will take for Oxford to let him go",
@@ -497862,13 +497862,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2027-01-02T11:23:38.132103+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "I went to watch the 18-year-old wonderkid Chelsea and Arsenal are desperate to sign: KIERAN GILL reveals why top clubs want Mo Missanga, how he is dealing with the interest and what it will take for Oxford to let him go",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same transfer story about Missanga",
+        "matched": "Chelsea’s January Puzzle: Mo Missanga Target and the £100m Scott Dilemma"
+      }
     },
     "3b83cfed229460aadfb8fd9b": {
       "event_id": "3b83cfed229460aadfb8fd9b",
@@ -500460,7 +500464,7 @@
       "publisher_domains": [
         "thechelseachronicle.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "7a42f4dc6401ef130109a3ec",
         "title": "Chelsea are reportedly losing ground on Camara and Scott, so who could they sign instead?",
@@ -500502,31 +500506,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2027-01-02T11:23:38.132103+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Chelsea are reportedly losing ground on Camara and Scott, so who could they sign instead?",
+      "last_editorial_source_domains": [
+        "thechelseachronicle.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.thechelseachronicle.com/columnist/which-midfielder-could-chelsea-sign-instead-of-lamine-camara-or-alex-scott"
+      ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false,
-      "unfinished_draft": {
-        "title": "Chelsea’s Mid‑Season Hunt Falters on Camara and Scott – Alternative Targets on the Radar",
-        "search_description": "Chelsea risk missing Lamine Camara and Alex Scott in January, prompting Xabi Alonso to eye other midfield options including Arsenal duo and a French international.",
-        "focus_keyword": "Chelsea midfield transfer targets January 2027",
-        "labels": [
-          "Transfer Rumour",
-          "Chelsea",
-          "Midfield",
-          "January Window"
-        ],
-        "article_html": "<h2>Camara and Scott Slip Away</h2>\n<p>Reports from <em>thechelseachronicle.com</em> suggest Chelsea are losing ground on both Lamine Camara and Alex Scott as the January window closes. Fabrizio Romano is cited as indicating Liverpool are in talks with Camara, while Arsenal are reportedly sharpening their interest in Scott. The article notes that, of the two, Scott still appears the more likely acquisition at this stage, but nothing is certain.</p>\n<p>The loss of these targets would be a blow to Xabi Alonso’s plan to reinforce a midfield that has struggled for consistency since the start of the season. Camara, the Bournemouth midfielder, and Scott, the Arsenal prospect, were both highlighted as prime options to add creativity and defensive solidity. Their potential departures from the chase leave Chelsea with a narrower pool and a need to reassess priorities before the deadline.</p>\n<p>Given the competitive interest from rival clubs, the Blues now face a decision: double‑down on the existing pursuits, pivot to a new target, or risk entering the window without a clear midfield upgrade.</p>\n<h2>Manuel Kone – A Serie A Option</h2>\n<p>One of the alternatives mentioned by the chronicle is Roma’s Manu Kone. The French midfielder, who featured in France’s World Cup squad, has fallen out of Gian Piero Gasperini’s regular XI this season but remains on the market. The source describes Kone as “ranked high for duel‑winning, passing and dribbling in Serie A” despite a dip in form.</p>\n<p>Should Chelsea secure Kone, they would add a player accustomed to a high‑pressing system and capable of contributing both offensively and defensively. His experience in a top European league could provide the balance Alonso seeks, especially if the club aims to bolster its midfield depth without over‑relying on a single marquee signing.</p>\n<p>The article does not disclose any concrete bid figures or negotiations, so Kone’s availability remains speculative. Nevertheless, his profile fits the description of a player who could make an immediate impact if the transfer materialises before the window shuts.</p>\n<h2>Arsenal’s Myles Lewis‑Skelly – A Home‑grown Gamble</h2>\n<p>The chronicle also flags Myles Lewis‑Skelly as a potential Chelsea target. The 20‑year‑old has struggled for game time at the Emirates, starting only six Premier League matches this season. The piece suggests that his limited opportunities could make him “up for grabs” and that the Blues would be a logical destination.</p>\n<p>Lewis‑Skelly brings a blend of technical skill and youthful energy that could rejuvenate Chelsea’s midfield rotation. However, his recent dip in form and the psychological impact of a stalled development at Arsenal raise questions about his readiness to step into a starting role at a club fighting for European positions.</p>\n<p>If Chelsea were to move for Lewis‑Skelly, the transfer would likely be motivated by a desire to secure a domestic talent at a relatively modest price, while also weakening a direct rival. The article does not confirm any negotiations, but the speculation underscores the club’s willingness to explore internal Premier League options.</p>\n<h2>Martin Zubimendi – A Forgotten Arsenal Asset</h2>\n<p>Another Arsenal midfielder highlighted is Martin Zubimendi. The Spaniard has seen his Premier League minutes dwindle to just 113 this season, prompting rumours of an exit. The chronicle points out that Xabi Alonso “admiration of Zubimendi” makes him a plausible candidate for Chelsea should he become available.</p>\n<p>Zubimendi offers a different skill set to Lewis‑Skelly: a more disciplined, possession‑oriented midfield presence with experience in both La Liga and the Premier League. His lack of recent playing time could be a double‑edged sword – a bargain if he regains form, but a risk if his confidence has eroded.</p>\n<p>The article cautions that signing a player who has not started a Premier League match since May could be controversial among supporters. Nonetheless, if Arsenal are prepared to offload him at a reasonable cost, Chelsea could acquire a technically proficient midfielder to complement their existing squad.</p>\n<h2>Adam Wharton – Palace’s Overlooked Talent</h2>\n<p>Crystal Palace’s Adam Wharton is the final name mentioned in the source material. The 22‑year‑old was previously tipped for a big move over the summer but remained at Selhurst Park. The chronicle notes that his profile has dimmed following the rise of Scott, yet he still represents a “young English midfielder” with potential upside.</p>\n<p>Wharton’s experience in the Championship and his recent Premier League exposure could make him a low‑risk addition for Chelsea, especially if the club seeks a player who can adapt quickly to the intensity of top‑flight football. The article does not elaborate on his playing style, leaving his exact fit within Alonso’s system open to interpretation.</p>\n<p>Given that Palace are mid‑table and unlikely to be in a desperate selling position, any move for Wharton would probably require a modest fee, making him a financially prudent alternative if the Blues prioritize squad depth over marquee signings.</p>\n<h2>Strategic Implications for Alonso</h2>\n<p>With Camara and Scott slipping away, Xabi Alonso faces a strategic crossroads. The alternatives outlined – Kone, Lewis‑Skelly, Zubimendi and Wharton – each present distinct profiles: a Serie A duel‑winner, two Premier League prospects struggling for minutes, and a young English midfielder with Championship pedigree.</p>\n<p>Alonso’s preferred style, which blends pressing intensity with technical ball retention, suggests he would value players who can contribute to both phases. Kone’s Serie A experience aligns with a high‑press approach, while the Arsenal options could offer familiarity with the Premier League’s pace, albeit with limited recent playing time. Wharton, meanwhile, offers a blend of physicality and adaptability that could suit a squad needing depth for a congested fixture schedule.</p>\n<p>Ultimately, the decision will hinge on availability, price and the club’s willingness to gamble on players whose recent form is uncertain. The chronicle’s assessment underscores that Chelsea are not without options, but each carries a risk profile that Alonso must weigh against the immediate need to reinforce a midfield that has shown vulnerability in recent matches.</p>",
-        "excerpt": "Chelsea risk missing Lamine Camara and Alex Scott as rivals intervene, prompting Xabi Alonso to explore alternatives ranging from Roma’s Manu Kone to Arsenal’s sidelined midfielders.",
-        "image_prompt": "An editorial illustration showing a Chelsea blue tactical board with player silhouettes representing potential midfield signings, overlaid with the club crest and a muted London skyline background in blue, navy, white and gold.",
-        "image_alt_text": "Illustration of Chelsea's midfield transfer options on a tactical board.",
-        "editorial_notes": "The article relies exclusively on the supplied source text from thechelseachronicle.com. No additional facts or speculation beyond what is reported have been introduced.",
-        "unsupported_or_unverified_points": [],
-        "ai_provider_used": "groq"
-      }
+      "force_evidence_refresh": false
     },
     "388b494ce43aeb7f4420da3b": {
       "event_id": "388b494ce43aeb7f4420da3b",
