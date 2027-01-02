@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-02T04:47:35.295524+00:00",
+  "updated_at": "2027-01-02T04:48:14.852982+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -495935,7 +495935,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "2dd285921c70fda4e5969f74",
         "title": "Roma step up pursuit of Garnacho amid regular contact with Chelsea and his agents",
@@ -495977,32 +495977,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2027-01-02T04:48:14.852982+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Roma step up pursuit of Garnacho amid regular contact with Chelsea and his agents",
+      "last_editorial_source_domains": [
+        "goal.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.goal.com/en/news/roma-step-up-pursuit-of-garnacho-amid-regular-contact-with-chelsea-and-his-agents/bltc57dfe6502249acc"
+      ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false,
-      "unfinished_draft": {
-        "title": "Roma Intensify Chase for Chelsea Winger Alejandro Garnacho Amid Loan Termination Talks",
-        "search_description": "Goal.com reports that Serie A side Roma have elevated Alejandro Garnacho to the top of their transfer agenda.",
-        "focus_keyword": "Roma Garnacho transfer",
-        "labels": [
-          "Transfer Rumour",
-          "Chelsea",
-          "AS Roma",
-          "Alejandro Garnacho",
-          "Aston Villa"
-        ],
-        "article_html": "<h2>Roma’s Target List Zeroes In on Garnacho</h2>\n<p>Goal.com reports that Serie A side Roma have elevated Alejandro Garnacho to the top of their transfer agenda. Sporting director Tony D'Amico, acting on Gian Piero Gasperini’s request, is actively reviving a move for the Chelsea winger, who has struggled for minutes at Aston Villa this season.</p>\n<p>The club’s renewed focus follows a series of contacts with both the player’s representatives and Chelsea, as noted by Fabrizio Romano and confirmed by Alfredo Pedullà. While no agreement has been reached, the Italian side are keen to finalise terms quickly, aiming to secure the Argentine before Roma’s upcoming fixtures.</p>\n<p>Gasperini’s interest in Garnacho dates back to last summer, when he originally identified the winger as a desired attacking reinforcement. The current push suggests the club sees an immediate opportunity to bolster their flank, especially given recent concerns over the form of other forwards such as Paulo Dybala.</p>\n<h2>Garnacho’s Struggles at Villa and Chelsea’s Response</h2>\n<p>Unai Emery has confirmed that Garnacho wishes to leave Chelsea, according to the same Goal.com piece. The loan, originally set with an obligation to buy contingent on a minimum number of appearances, has yielded just seven outings – 95 minutes in total – across all competitions. He has yet to record a goal or assist.</p>\n<p>Emery’s remarks have prompted Chelsea to contemplate terminating the loan early, not to recall Garnacho but to place him back on the market. The Blues appear to be looking for a swift resolution that could free up squad space and recoup a potential future fee.</p>\n<p>The lack of playing time at Villa, highlighted by four Premier League appearances amounting to 34 minutes and limited action in the Champions League and League Cup, underscores a stalled development. This context fuels the narrative that a move to Serie A could offer Garnacho the regular minutes he seeks.</p>\n<h2>Financial Fair Play and the Structure of a Potential Deal</h2>\n<p>Goal.com notes that Roma are reportedly working toward a loan arrangement for Garnacho, a structure that would accommodate the club’s Financial Fair Play constraints. A temporary move would allow the Serie A side to assess the winger’s impact without immediately triggering a full transfer fee.</p>\n<p>Given the conditional nature of the original Chelsea‑Villa agreement, a new loan could also reset any appearance‑based purchase clause, granting Roma flexibility to negotiate a permanent deal later if the player impresses.</p>\n<p>The timing is crucial: Roma aim to have Garnacho available for their match against Frosinone on 2 January, with a further appearance slated for a midweek clash versus Venezia on 5 January. Securing the player before these fixtures would give the Italian club a chance to integrate him swiftly.</p>\n<h2>Squad Implications for Roma</h2>\n<p>Gasperini’s pursuit of Garnacho appears linked to recent doubts over the form of veteran forward Paulo Dybala. While Dybala remains on the roster, the report suggests the Argentine striker’s performances have not met expectations since returning from injury.</p>\n<p>Acquiring a young, pace‑driven winger could diversify Roma’s attacking options and provide a different dynamic alongside existing forwards. The article indicates that Matías Soulé, not Dybala, would be the most likely player to see reduced minutes should Garnacho arrive, hinting at a possible shift in the wing hierarchy.</p>\n<p>Should the deal materialise, Roma would gain a player with Premier League experience, albeit limited, and the potential to develop under Gasperini’s tactical system, which often favours wide, high‑energy attacking play.</p>\n<h2>Potential Outcomes for Chelsea</h2>\n<p>From Chelsea’s perspective, ending the loan early could open a pathway to off‑load a player who has not featured in Emery’s plans. By placing Garnacho back on the market, the club may recoup a portion of the original investment and free a loan slot for other emerging talent.</p>\n<p>The move also aligns with the manager’s stated intent to streamline the squad, focusing on players who fit his tactical blueprint. With Garnacho expressing a desire to depart, a swift resolution could avoid a protracted period of uncertainty for both player and club.\n</p>\n<p>Should Roma secure the winger, Chelsea might look to redirect resources toward other areas of the squad, potentially targeting reinforcements in midfield or defence during the January window.</p>\n<h2>What Remains Uncertain</h2>\n<p>The reports from Goal.com, while detailed, stop short of confirming any final agreement. Direct talks have taken place, and contacts have been made, but the negotiations are ongoing. The exact financial terms, duration of a potential loan, and any future purchase clause remain undisclosed.</p>\n<p>Furthermore, the impact on Garnacho’s development trajectory is speculative. While a move to Serie A could provide more minutes, adapting to a new league and tactical environment carries its own challenges.</p>\n<p>For now, both clubs appear to be navigating a complex situation: Roma eager to secure a promising winger before the new year, and Chelsea looking to resolve a loan that has not delivered the expected return on investment.</p>",
-        "excerpt": "Roma are intensifying their pursuit of Chelsea winger Alejandro Garnacho as Chelsea consider cutting short his loan at Aston Villa to place him back on the market, a development that could reshape both squads.",
-        "image_prompt": "Illustration of a Chelsea blue and Roma navy football pitch split, with a stylised silhouette of a winger in motion, surrounded by club crests and transfer paperwork motifs, in a modern editorial style.",
-        "image_alt_text": "Editorial illustration depicting the transfer saga of Chelsea winger Alejandro Garnacho and Roma.",
-        "editorial_notes": "All facts and quotations are drawn exclusively from the supplied Goal.com source; no additional data or speculation has been introduced.",
-        "unsupported_or_unverified_points": [],
-        "ai_provider_used": "groq"
-      }
+      "force_evidence_refresh": false
     },
     "2e9fca7557458b4dfda14d32": {
       "event_id": "2e9fca7557458b4dfda14d32",
