@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-02T13:53:30.974625+00:00",
+  "updated_at": "2027-01-02T13:54:03.316485+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -502209,7 +502209,7 @@
       "publisher_domains": [
         "caughtoffside.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "ca8a54fb05c063621f352c13",
         "title": "Talks held: Arsenal chief has recently met with Chelsea & Liverpool transfer target",
@@ -502261,7 +502261,12 @@
         "https://www.caughtoffside.com/2027/01/02/arsenal-transfer-stance-on-martin-zubimendi"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "902308518294522161",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/chelseas-potential-midfield-coup-martin.html",
+      "scheduled_for_utc": "2027-01-02T13:55:55Z",
+      "last_blogger_status_updated_at": "2027-01-02T13:54:03.316464+00:00"
     },
     "7412b7831379faad94643f43": {
       "event_id": "7412b7831379faad94643f43",
