@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-02T02:18:59.943232+00:00",
+  "updated_at": "2027-01-02T02:19:27.408267+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -495741,7 +495741,7 @@
       "publisher_domains": [
         "mirror.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "a5194c5bc5b3b3cedcee9abf",
         "title": "Xabi Alonso reveals Wesley Fofana's fate after Chelsea star apologises to fans",
@@ -495793,7 +495793,12 @@
         "https://www.mirror.co.uk/sport/football/news/chelsea-wesley-fofana-xabi-alonso-38030449"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2585811997181030535",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/alonso-rules-out-january-sale-for.html",
+      "scheduled_for_utc": "2027-01-02T02:21:22Z",
+      "last_blogger_status_updated_at": "2027-01-02T02:19:27.408243+00:00"
     },
     "3edac6964eb3716dbb5a8d69": {
       "event_id": "3edac6964eb3716dbb5a8d69",
