@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-02T19:21:20.024740+00:00",
+  "updated_at": "2027-01-02T19:21:54.510750+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -503414,7 +503414,7 @@
       "publisher_domains": [
         "yardbarker.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "277125b52a8ce78290a2739f",
         "title": "Why Chelsea’s recruitment model points straight at Norman Bassette",
@@ -503466,7 +503466,12 @@
         "https://www.yardbarker.com/soccer/articles/why_chelseas_recruitment_model_points_straight_at_norman_bassette/s1_17641_44790197"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4032494833875767493",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/chelseas-recruitment-model-and-case-for.html",
+      "scheduled_for_utc": "2027-01-02T19:23:48Z",
+      "last_blogger_status_updated_at": "2027-01-02T19:21:54.510724+00:00"
     },
     "c7ea81fd33363cfc9d12c51d": {
       "event_id": "c7ea81fd33363cfc9d12c51d",
