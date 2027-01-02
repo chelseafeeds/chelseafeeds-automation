@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-02T18:33:15.575640+00:00",
+  "updated_at": "2027-01-02T18:33:40.559147+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -503261,7 +503261,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "4a59be9fd0997f193d738552",
         "title": "Cole Palmer and Morgan Rogers on how the best is still to come | News | Official Site - Chelsea Football Club",
@@ -503314,7 +503314,12 @@
         "https://www.chelseafc.com/en/news/article/cole-palmer-and-morgan-rogers-on-how-the-best-is-still-to-come"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3982920120272770590",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/palmer-and-rogers-early-sparks-at.html",
+      "scheduled_for_utc": "2027-01-02T18:35:35Z",
+      "last_blogger_status_updated_at": "2027-01-02T18:33:40.559124+00:00"
     },
     "63189cb35e4be21a221ee368": {
       "event_id": "63189cb35e4be21a221ee368",
