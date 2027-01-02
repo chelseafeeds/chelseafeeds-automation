@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-02T08:02:41.655391+00:00",
+  "updated_at": "2027-01-02T08:03:14.765727+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -493317,7 +493317,7 @@
         "msn.com",
         "soccernews.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "bd30dc913ab2d4a86362a873",
         "title": "Transfer rumors: Arsenal rival Chelsea for Scott; Real Madrid’s Vitinha approach",
@@ -493359,13 +493359,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2027-01-02T08:03:14.765727+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Alejandro Garnacho: Aston Villa could now buy Chelsea outcast in shock U-turn with transfer ‘very close’",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same transfer story about Garnacho",
+        "matched": "Roma Intensify Chase for Chelsea Winger Alejandro Garnacho Amid Loan Termination Talks"
+      }
     },
     "b0056c0c26dd136ca309f488": {
       "event_id": "b0056c0c26dd136ca309f488",
