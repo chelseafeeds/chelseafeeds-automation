@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-02T10:32:36.783238+00:00",
+  "updated_at": "2027-01-02T10:33:59.587552+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -483201,7 +483201,7 @@
         "standard.co.uk",
         "talkchelsea.net"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "29d483e549ec9d1f6e63ad3b",
         "title": "Alejandro Garnacho: Aston Villa could now buy Chelsea outcast in shock U-turn with transfer ‘very close’",
@@ -483261,13 +483261,17 @@
         "observation_count": 2,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2027-01-02T10:33:59.587552+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Alejandro Garnacho: Aston Villa could now buy Chelsea outcast in shock U-turn with transfer ‘very close’",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same transfer story about Garnacho",
+        "matched": "Roma Intensify Chase for Chelsea Winger Alejandro Garnacho Amid Loan Termination Talks"
+      }
     },
     "f7c58740eccdea0adc71b42f": {
       "event_id": "f7c58740eccdea0adc71b42f",
@@ -499265,7 +499269,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "1640110cfd97eba87745554b",
         "title": "Transfer news LIVE: Arsenal hijack, Yildiz agreed; Man Utd double deal; Chelsea, Liverpool latest",
@@ -499307,13 +499311,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2027-01-02T10:33:59.587552+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Transfer news LIVE: Arsenal hijack, Yildiz agreed; Man Utd double deal; Chelsea, Liverpool latest",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "near-identical headline",
+        "matched": "Transfer news LIVE: Arsenal get Nusa update, Paz interest; Man Utd deal agreed; Chelsea, Liverpool latest"
+      }
     },
     "71e592fa9422b4605d2ff25f": {
       "event_id": "71e592fa9422b4605d2ff25f",
@@ -499389,7 +499397,7 @@
       "publisher_domains": [
         "thesun.ie"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "5da7b30c07b4417b2e46e4e7",
         "title": "Man Utd ‘eye incredible free transfer for ex-Chelsea and England star Fikayo Tomori’ with ace able to agree deal TODAY",
@@ -499431,13 +499439,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2027-01-02T10:33:59.587552+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Man Utd ‘eye incredible free transfer for ex-Chelsea and England star Fikayo Tomori’ with ace able to agree deal TODAY",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same headline",
+        "matched": "Man Utd ‘eye incredible free transfer for ex-Chelsea and England star Fikayo Tomori’ with ace able to agree deal TODAY"
+      }
     },
     "7a203a05467c133902f91d7d": {
       "event_id": "7a203a05467c133902f91d7d",
@@ -499827,7 +499839,7 @@
       "publisher_domains": [
         "mirror.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "48e63075d74a4630694b8eff",
         "title": "Liverpool 'win £47m Lamine Camara transfer battle' as star snubs Chelsea move",
@@ -499869,13 +499881,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2027-01-02T10:33:59.587552+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Liverpool 'win £47m Lamine Camara transfer battle' as star snubs Chelsea move",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same transfer story about Camara",
+        "matched": "Lamine Camara chooses between Liverpool and Chelsea with deal AGREED"
+      }
     },
     "44420dbbd96b041aa1d95f17": {
       "event_id": "44420dbbd96b041aa1d95f17",
@@ -500015,7 +500031,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "e74956879ae985c091f7a317",
         "title": "Xabi Alonso explains why Chelsea banned players and staff from Fantasy Premier League",
@@ -500057,32 +500073,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2027-01-02T10:33:59.587552+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Xabi Alonso explains why Chelsea banned players and staff from Fantasy Premier League",
+      "last_editorial_source_domains": [
+        "goal.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.goal.com/en/news/chelsea-fpl-ban-xabi-alonso-joao-pedro-leaks/bltb68db114190ff64c"
+      ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false,
-      "unfinished_draft": {
-        "title": "Alonso Defends FPL Ban as Chelsea Seek Focus Ahead of Newcastle Clash",
-        "search_description": "Chelsea coach Xabi Alonso explains the club's Fantasy Premier League ban after Joao Pedro leaks, stressing competitive integrity before the Newcastle United match.",
-        "focus_keyword": "Chelsea Fantasy Premier League ban",
-        "labels": [
-          "Chelsea",
-          "Fantasy Premier League",
-          "Xabi Alonso",
-          "Joao Pedro",
-          "Newcastle United"
-        ],
-        "article_html": "<h2>Why the Ban Was Imposed</h2>\n<p>At Friday’s pre‑match press conference, Chelsea head coach Xabi Alonso confirmed that the club’s decision to prohibit players and staff from participating in Fantasy Premier League (FPL) originated from senior management. The ban, announced on 30 December, was a direct response to two separate leaks concerning striker João Pedro’s fitness that reached public FPL trackers before matches against Tottenham Hotspur and Coventry City.</p>\n<p>Alonso stressed that in a league where “fine margins” separate clubs, any unintended window into squad selection or medical status could give an opponent a tactical edge. By shutting down the internal FPL activity, Chelsea aims to protect confidential information that could otherwise be analysed by rival clubs or betting markets.</p>\n<p>When asked if every player and staff member had received the directive, Alonso’s reply was succinct – “Yes”. The straightforward answer underscored the club’s intent to enforce the policy uniformly and without ambiguity.</p>\n<h2>The Joao Pedro Leaks</h2>\n<p>The first breach occurred in October 2026 when FPL accounts linked to Chelsea personnel, including a senior player identified as Morgan Rogers, were observed trading Joao Pedro ahead of a Tottenham fixture. At the time, Alonso had not disclosed a thigh injury affecting the striker, who subsequently missed a 2‑0 defeat. The leak prompted an internal reminder about discretion.</p>\n<p>A second incident unfolded ahead of the Boxing Day trip to Coventry City. An account connected to Rogers posted Joao Pedro’s return to the squad roughly 24 hours before kick‑off. The update preceded Pedro’s start, during which he netted a hat‑trick and generated 17 FPL points (34 if captained). The rapid dissemination of his fitness status highlighted a vulnerability in the club’s information flow.</p>\n<p>Both episodes reinforced Alonso’s view that the club cannot afford to “give any advantage to anyone”. The decision to ban FPL activity was therefore presented as a preventive measure rather than a punitive one.</p>\n<h2>Strategic Implications for the Newcastle Match</h2>\n<p>With the ban now in place, Chelsea’s focus returns to the forthcoming home clash against Newcastle United. The Blues sit seventh in the table and view a victory as a step toward a top‑four finish, especially after securing back‑to‑back away wins over Coventry and Ipswich Town to close out 2026.</p>\n<p>Alonso’s comments suggest that the ban is intended to eliminate off‑field distractions that could seep into match preparation. By limiting external speculation about player availability, the coaching staff can maintain a tighter control over tactical secrecy, particularly regarding the starting XI and formation against a side known for its high‑pressing approach.</p>\n<p>While the ban does not directly alter the playing squad, it may affect morale. Players accustomed to tracking their own performance through FPL will need to adjust, but the club’s emphasis on professionalism indicates that any short‑term discomfort is outweighed by the broader competitive advantage.</p>\n<h2>Club’s Stance on Information Security</h2>\n<p>Alonso framed the ban within a broader narrative of professionalism. He noted that “we are in a very competitive league and we can’t give any advantage to anyone. We need to be strict and professional.” The statement aligns with Chelsea’s historical emphasis on safeguarding tactical data, a principle that has become increasingly relevant in the data‑driven era of modern football.</p>\n<p>The decision also reflects an awareness of the growing influence of fantasy platforms. With millions of users tracking player minutes, injuries and form, leaks can translate into real‑world betting odds and scouting reports. By removing internal participants from the fantasy ecosystem, Chelsea seeks to close a subtle but exploitable information channel.</p>\n<p>Alonso’s reassurance that the issue was “not a big thing” but better avoided underscores a risk‑averse philosophy. The club appears willing to enforce strict internal policies to preserve competitive integrity, even if the immediate impact on performance is intangible.</p>\n<h2>Potential Repercussions for Staff and Players</h2>\n<p>Enforcing the ban may have operational ramifications. Staff members who previously engaged in FPL for leisure will need to adjust their routine, and the club may need to monitor compliance to avoid inadvertent breaches. The reference to “senior player” involvement suggests that the policy applies uniformly, regardless of hierarchy.</p>\n<p>From a squad perspective, the ban could indirectly affect player motivation. Fantasy points often serve as a morale booster; removing that outlet might shift focus solely onto on‑pitch contributions. However, Alonso’s emphasis on “strict and professional” conduct aims to cultivate a culture where performance is measured by actual match impact rather than virtual rankings.</p>\n<p>Should another leak occur, the club now has a clear precedent for swift action. The ban establishes a baseline expectation that any future breaches will be met with immediate internal sanctions, reinforcing the message that information security is non‑negotiable.</p>\n<h2>Looking Ahead: Maintaining Competitive Edge</h2>\n<p>Beyond the immediate Newcastle fixture, the FPL ban may set a benchmark for other Premier League clubs. As data analytics become more sophisticated, controlling the flow of insider information could become a standard defensive tactic. Chelsea’s proactive stance might prompt league‑wide discussions on best practices for managing fantasy‑related disclosures.</p>\n<p>For now, the ban’s success will be measured by Chelsea’s ability to keep opponents guessing about squad selections and injury updates. If the Blues can secure a win at Stamford Bridge, the policy could be credited with preserving a tactical veil that contributed to the result.</p>\n<p>Alonso’s clear message – that the club will “stay strict and professional” – suggests that any future leaks will be met with equal resolve. In a season where every point counts, safeguarding even the smallest advantage may prove decisive.</p>",
-        "excerpt": "Chelsea’s Xabi Alonso explains the club’s Fantasy Premier League ban after Joao Pedro leaks, stressing competitive integrity ahead of the Newcastle United match.",
-        "image_prompt": "Illustrate a Chelsea blue and navy themed editorial scene showing a stylised football pitch with a fantasy football board in the foreground, a silhouette of Xabi Alonso speaking, and the Chelsea crest subtly integrated. Use the club colours #034694, #071426, white and gold for accents.",
-        "image_alt_text": "Editorial illustration of Chelsea’s FPL ban with a football pitch, fantasy board and Xabi Alonso silhouette in club colours.",
-        "editorial_notes": "The article relies exclusively on the supplied Goal.com source, avoiding any unverified details. All statements are attributed to the publisher or to Xabi Alonso as quoted in the source.",
-        "unsupported_or_unverified_points": [],
-        "ai_provider_used": "groq"
-      }
+      "force_evidence_refresh": false
     },
     "dc62125ba36b5cb6ca6e00dd": {
       "event_id": "dc62125ba36b5cb6ca6e00dd",
@@ -500514,7 +500515,7 @@
       "publisher_domains": [
         "skysports.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "388b494ce43aeb7f4420da3b",
         "title": "Premier League predictions & Jones Knows' best bets: Bournemouth vs Aston Villa, Chelsea vs Newcastle and more!",
@@ -500556,13 +500557,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2027-01-02T10:33:59.587552+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Premier League predictions & Jones Knows' best bets: Bournemouth vs Aston Villa, Chelsea vs Newcastle and more!",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same preview article for Newcastle",
+        "matched": "Chelsea vs Newcastle: What the Weekend’s Predictions Reveal About Both Sides"
+      }
     },
     "a15ccd05e1a06be5eb0dde8a": {
       "event_id": "a15ccd05e1a06be5eb0dde8a",
@@ -500574,7 +500579,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "a15ccd05e1a06be5eb0dde8a",
         "title": "Transfer news LIVE: Arsenal hijack, Yildiz agreed; Man Utd double deal; Chelsea, Liverpool latest",
@@ -500616,13 +500621,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2027-01-02T10:33:59.587552+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Transfer news LIVE: Arsenal hijack, Yildiz agreed; Man Utd double deal; Chelsea, Liverpool latest",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same transfer story about Camara",
+        "matched": "Lamine Camara chooses between Liverpool and Chelsea with deal AGREED"
+      }
     },
     "7c124e8289a82e821b76351d": {
       "event_id": "7c124e8289a82e821b76351d",
@@ -500696,7 +500705,7 @@
         "footballtransfers.com",
         "talkchelsea.net"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "c24e1f3fc1a7f39cd2adfa13",
         "title": "Alejandro Garnacho: Aston Villa could now buy Chelsea outcast in shock U-turn with transfer ‘very close’",
@@ -500756,13 +500765,17 @@
         "observation_count": 2,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2027-01-02T10:33:59.587552+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Alejandro Garnacho: Aston Villa could now buy Chelsea outcast in shock U-turn with transfer ‘very close’",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same transfer story about Garnacho",
+        "matched": "Roma Intensify Chase for Chelsea Winger Alejandro Garnacho Amid Loan Termination Talks"
+      }
     },
     "b990ee264fd8216140747d7b": {
       "event_id": "b990ee264fd8216140747d7b",
@@ -500954,7 +500967,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "094207f595b21059a3403407",
         "title": "Chelsea men's standout stats and records from 2026 | News | Official Site - Chelsea Football Club",
@@ -500997,13 +501010,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2027-01-02T10:33:59.587552+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Chelsea men's standout stats and records from 2026 | News | Official Site - Chelsea Football Club",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "near-identical headline",
+        "matched": "Chelsea Women's standout stats and records from 2026 | News | Official Site - Chelsea Football Club"
+      }
     }
   }
 }
