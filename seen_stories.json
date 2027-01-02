@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-02T13:27:48.543780+00:00",
+  "updated_at": "2027-01-02T13:30:03.959028+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -500406,7 +500406,7 @@
       "publisher_domains": [
         "caughtoffside.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "fef999631a17bf86deaddf98",
         "title": "Three clubs on alert as Chelsea already open to letting summer signing leave",
@@ -500448,13 +500448,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2027-01-02T13:30:03.959028+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Three clubs on alert as Chelsea already open to letting summer signing leave",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same headline",
+        "matched": "Three clubs on alert as Chelsea already open to letting summer signing leave"
+      }
     },
     "7a42f4dc6401ef130109a3ec": {
       "event_id": "7a42f4dc6401ef130109a3ec",
@@ -501684,7 +501688,7 @@
       "publisher_domains": [
         "teamtalk.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "1b6af7065bb847b411171abe",
         "title": "Arsenal reach decision on hijacking £100m Alex Scott, Chelsea transfer in January",
@@ -501726,13 +501730,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2027-01-02T13:30:03.959028+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Arsenal reach decision on hijacking £100m Alex Scott, Chelsea transfer in January",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same transfer story about Scott",
+        "matched": "Chelsea’s Transfer Puzzle: Alex Scott Looms as Arsenal Steps Up and Lewis‑Skelly’s Uncertainty Grows"
+      }
     },
     "7df636eb3e6633890d069502": {
       "event_id": "7df636eb3e6633890d069502",
@@ -501873,7 +501881,7 @@
       "publisher_domains": [
         "msn.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "afc401f7410fde3bbcd05991",
         "title": "Chelsea transfer news: Scott rethink, Colwill contract breakdown, Fofana decision, and more",
@@ -501915,13 +501923,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2027-01-02T13:30:03.959028+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Chelsea transfer news: Scott rethink, Colwill contract breakdown, Fofana decision, and more",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same headline",
+        "matched": "Chelsea transfer news: Scott rethink, Colwill contract breakdown, Fofana decision, and more"
+      }
     },
     "4875e7b1383bf9f46359a25b": {
       "event_id": "4875e7b1383bf9f46359a25b",
@@ -501993,7 +502005,7 @@
       "publisher_domains": [
         "express.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "6626f7d11209155000035894",
         "title": "Lamine Camara to Liverpool transfer moves step closer as £47m star 'rejects Chelsea'",
@@ -502035,13 +502047,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2027-01-02T13:30:03.959028+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Lamine Camara to Liverpool transfer moves step closer as £47m star 'rejects Chelsea'",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same transfer story about Camara",
+        "matched": "Lamine Camara chooses between Liverpool and Chelsea with deal AGREED"
+      }
     },
     "c3516aeaf80123bcbae2fac6": {
       "event_id": "c3516aeaf80123bcbae2fac6",
@@ -502053,7 +502069,7 @@
       "publisher_domains": [
         "msn.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "c3516aeaf80123bcbae2fac6",
         "title": "Lamine Camara to Liverpool transfer moves step closer as £47m star 'rejects Chelsea'",
@@ -502095,13 +502111,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2027-01-02T13:30:03.959028+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Lamine Camara to Liverpool transfer moves step closer as £47m star 'rejects Chelsea'",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same transfer story about Camara",
+        "matched": "Lamine Camara chooses between Liverpool and Chelsea with deal AGREED"
+      }
     },
     "ff89fe1eb09d5222260373a4": {
       "event_id": "ff89fe1eb09d5222260373a4",
@@ -502221,7 +502241,25 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "unfinished_draft": {
+        "title": "Chelsea’s Potential Midfield Coup: Martin Zubimendi in the Cross‑hairs",
+        "search_description": "Chelsea are reportedly eyeing Spanish midfielder Martin Zubimendi as a replacement for Enzo Fernandez, a move that could reshape their midfield options.",
+        "focus_keyword": "Chelsea Martin Zubimendi transfer",
+        "labels": [
+          "Transfer Rumour",
+          "Chelsea",
+          "Midfield",
+          "Premier League"
+        ],
+        "article_html": "<h2>Arsenal’s Defensive Stance on Zubimendi</h2>\n<p>According to CaughtOffside, Arsenal sporting director Andrea Berta recently met with Martin Zubimendi as part of ongoing transfer speculation. The Spanish midfielder, 27, has been pushed down the pecking order after Arsenal signed Bruno Guimarães this summer. Berta’s meeting appears designed to reassure the player that he remains in Arteta’s plans, despite the growing interest from a host of clubs.</p>\n<p>The report, which references a TEAMtalk source, lists Liverpool, Chelsea, Real Madrid, Barcelona and Atletico Madrid as potential suitors. While Arsenal have not issued an official statement, the narrative suggests the Gunners are keen to retain Zubimendi, at least for the short term, to avoid losing a player who enjoyed a solid first season in England.</p>\n<p>For Chelsea, the relevance is immediate. The club’s midfield has been left thin after the departure of Enzo Fernández, and Zubimendi’s profile matches a clear need for a deep‑lying playmaker who can also contribute defensively.</p>\n<h2>Why Zubimendi Fits Chelsea’s Current Profile</h2>\n<p>In the same CaughtOffside piece, the author notes that Chelsea’s midfield is “a little light” after letting Fernández leave. Zubimendi, described as a “fine player” who can contribute to Arsenal’s side, offers a skill set that aligns with what Thomas Tuchel’s side is missing – composure on the ball, tactical discipline and the ability to dictate tempo from a deeper position.</p>\n<p>The Spaniard’s experience at Real Sociedad and his adaptation to Premier League demands last season make him a low‑risk acquisition, provided the Blues can meet any financial expectations. The report hints that Chelsea might view him as an upgrade on current options such as Romeo Lavia, though it also flags the target as “unrealistic” at present.</p>\n<p>Should a move materialise, Zubimendi could slot into a double‑pivot alongside a more advanced midfielder, offering Tuchel flexibility in both 4‑3‑3 and 3‑4‑3 formations. This could alleviate the midfield‑control issues that have plagued Chelsea in early fixtures.</p>\n<h2>Liverpool’s Parallel Interest</h2>\n<p>The source also mentions Liverpool as a club that has historically targeted Zubimendi. Andoni Iraola’s side have struggled for midfield stability this season, and the Spaniard could provide the “better control” the article argues Liverpool need.</p>\n<p>While Liverpool’s pursuit is noteworthy, Chelsea’s interest appears more urgent given the timing of Fernández’s exit and the club’s ongoing transfer window activity. The report does not detail any concrete bids, but the inclusion of both English clubs underscores Zubimendi’s rising market value.\n</p>\n<p>From a tactical perspective, Liverpool would likely use Zubimendi in a more box‑to‑box role, whereas Chelsea’s system would demand a deeper, more positional approach. The difference in deployment could influence which club ultimately secures his signature.</p>\n<h2>Arsenal’s Position and Potential Outcomes</h2>\n<p>Arsenal’s effort to retain Zubimendi hinges on Arteta’s willingness to give him minutes. The article suggests that if Berta continues to bench the midfielder, “offers to move to another big side” will materialise. The club’s recent signing of Guimarães has relegated Zubimendi to a backup role, but his previous season’s performances indicate he can still offer value.\n</p>\n<p>Should Arsenal fail to integrate Zubimendi meaningfully, the risk of losing him for free next summer grows. The article predicts that Arsenal will likely assure him of his place for now, but the situation could shift dramatically by the summer transfer window.</p>\n<p>For Chelsea, monitoring Arsenal’s internal dynamics will be crucial. A drop in Zubimendi’s playing time could accelerate his availability, making a bid more straightforward.\n</p>\n<h2>Financial and Logistical Considerations</h2>\n<p>CaughtOffside does not disclose any fee expectations, but the narrative places Zubimendi among “big side” targets, implying a significant outlay. Chelsea’s budget after the summer’s activity, including the Enzo Fernández departure, suggests they have room to pursue a quality midfielder if they deem the price reasonable.\n</p>\n<p>The report also alludes to interest from Spanish giants Real Madrid and Barcelona, which could drive up competition and price. Chelsea would need to weigh the cost against the strategic benefit of securing a player who can immediately address a squad weakness.\n</p>\n<p>Negotiations, if they progress, would likely involve a multi‑year deal to amortise any potential transfer fee, aligning with Chelsea’s recent approach to long‑term midfield acquisitions.</p>\n<h2>Potential Impact on Chelsea’s Season</h2>\n<p>If Zubimendi joins the Blues, his arrival could provide immediate depth, allowing Tuchel to rotate without sacrificing control in the middle of the park. The Spaniard’s ability to operate both as a deep‑lying playmaker and a defensive shield aligns with the tactical flexibility Tuchel often employs.\n</p>\n<p>Beyond the tactical upgrade, the signing would send a signal to the squad that Chelsea remain proactive in the market, countering any narrative that they have been passive after Fernández’s exit. It could also influence the morale of existing midfielders, knowing the club is willing to bring in proven Premier League talent.\n</p>\n<p>However, the article cautions that the target may remain “unrealistic” for now. Should the deal not materialise, Chelsea will need to explore alternative options or rely on internal development to cover the midfield gap.\n</p>",
+        "excerpt": "Chelsea are reportedly eyeing Spanish midfielder Martin Zubimendi as a replacement for Enzo Fernández, a move that could reshape their midfield options.",
+        "image_prompt": "Create an editorial illustration showing a stylised Chelsea FC crest in blue and gold, with a shadowy silhouette of a Spanish midfielder in a Chelsea kit, set against a tactical board background highlighting midfield positions.",
+        "image_alt_text": "Illustration of a potential Chelsea signing, a Spanish midfielder, overlaid on a tactical midfield diagram.",
+        "editorial_notes": "The article adheres to the supplied source material, treating all claims as unverified reports. No facts beyond the provided text have been introduced.",
+        "unsupported_or_unverified_points": [],
+        "ai_provider_used": "groq"
+      }
     },
     "7412b7831379faad94643f43": {
       "event_id": "7412b7831379faad94643f43",
@@ -502233,7 +502271,7 @@
       "publisher_domains": [
         "theprideoflondon.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "7412b7831379faad94643f43",
         "title": "Chelsea transfer news: Scott rethink, Colwill contract breakdown, Fofana decision, and more",
@@ -502275,11 +502313,15 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2027-01-02T13:30:03.959028+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Chelsea transfer news: Scott rethink, Colwill contract breakdown, Fofana decision, and more",
+      "last_editorial_source_domains": [
+        "theprideoflondon.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://theprideoflondon.com/chelsea-transfer-news-scott-rethink-colwill-contract-breakdown-fofana-decision-and-more"
+      ],
       "last_quality_failures": [],
       "force_evidence_refresh": false
     },
