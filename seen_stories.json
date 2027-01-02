@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-02T12:13:28.186169+00:00",
+  "updated_at": "2027-01-02T12:13:55.175118+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -501493,7 +501493,7 @@
       "publisher_domains": [
         "yardbarker.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "2a465355fb671a23e65c7be0",
         "title": "Three clubs on alert as Chelsea already open to letting summer signing leave",
@@ -501545,7 +501545,12 @@
         "https://www.yardbarker.com/soccer/articles/three_clubs_on_alert_as_chelsea_already_open_to_letting_summer_signing_leave/s1_15953_44788774"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "1578077758217935537",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/chelseas-summer-signing-valentin-barco.html",
+      "scheduled_for_utc": "2027-01-02T12:15:50Z",
+      "last_blogger_status_updated_at": "2027-01-02T12:13:55.175097+00:00"
     },
     "c96e4b1f4f6016a73413c4d7": {
       "event_id": "c96e4b1f4f6016a73413c4d7",
