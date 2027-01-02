@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-02T13:30:03.959028+00:00",
+  "updated_at": "2027-01-02T13:30:33.709285+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -502271,7 +502271,7 @@
       "publisher_domains": [
         "theprideoflondon.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "7412b7831379faad94643f43",
         "title": "Chelsea transfer news: Scott rethink, Colwill contract breakdown, Fofana decision, and more",
@@ -502323,7 +502323,12 @@
         "https://theprideoflondon.com/chelsea-transfer-news-scott-rethink-colwill-contract-breakdown-fofana-decision-and-more"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5940772429155836726",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/chelsea-transfer-roundup-scott-doubts.html",
+      "scheduled_for_utc": "2027-01-02T13:32:28Z",
+      "last_blogger_status_updated_at": "2027-01-02T13:30:33.709241+00:00"
     },
     "43fa764bd5fd0d30f0283335": {
       "event_id": "43fa764bd5fd0d30f0283335",
