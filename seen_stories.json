@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-02T14:43:05.107848+00:00",
+  "updated_at": "2027-01-02T14:43:37.581456+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -495020,7 +495020,7 @@
       "publisher_domains": [
         "caughtoffside.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "0f63cf5fd9f7968e1c7fcea8",
         "title": "Man Utd, Chelsea and Liverpool join Tottenham in race for 21-year-old midfield talent",
@@ -495072,7 +495072,12 @@
         "https://www.caughtoffside.com/2027/01/01/man-utd-chelsea-and-liverpool-join-tottenham-in-race-for-21-year-old-midfield-talent"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6703226756124684390",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/man-utd-chelsea-and-liverpool-join.html",
+      "scheduled_for_utc": "2027-01-02T14:45:30Z",
+      "last_blogger_status_updated_at": "2027-01-02T14:43:37.581429+00:00"
     },
     "843bf71519c07037d27d112f": {
       "event_id": "843bf71519c07037d27d112f",
