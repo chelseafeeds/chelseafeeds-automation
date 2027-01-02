@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-02T09:18:36.184356+00:00",
+  "updated_at": "2027-01-02T09:19:00.990316+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -498883,7 +498883,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "fc0e0a3cd999708c9cf02904",
         "title": "Man Utd ‘eye incredible free transfer for ex-Chelsea and England star Fikayo Tomori’ with ace able to agree deal TODAY",
@@ -498935,7 +498935,12 @@
         "https://www.thesun.co.uk/sport/41592740/man-utd-free-transfer-fikayo-tomori-ac-milan-deal"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7033601428656291568",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/manchester-united-target-fikayo-tomori.html",
+      "scheduled_for_utc": "2027-01-02T09:20:56Z",
+      "last_blogger_status_updated_at": "2027-01-02T09:19:00.990296+00:00"
     },
     "14bd7d6c569a27c7f0495bbd": {
       "event_id": "14bd7d6c569a27c7f0495bbd",
