@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-02T05:12:31.194721+00:00",
+  "updated_at": "2027-01-02T05:13:12.110003+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -490926,7 +490926,7 @@
       "publisher_domains": [
         "standard.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "b1ff90836edb0d1f183aeeea",
         "title": "Transfer news LIVE: Arsenal double deal, Scott decision; Man Utd hijack; Chelsea, Liverpool latest",
@@ -490968,13 +490968,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2027-01-02T05:13:12.110003+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Transfer news LIVE: Arsenal double deal, Scott decision; Man Utd hijack; Chelsea, Liverpool latest",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "near-identical headline",
+        "matched": "Transfer news LIVE: Man Utd plan revealed, Arsenal rival Chelsea for Scott, Liverpool update"
+      }
     },
     "e484a142e338a654de4d49eb": {
       "event_id": "e484a142e338a654de4d49eb",
@@ -491507,7 +491511,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "6e865cd8abebb1df1e1a2833",
         "title": "I don’t hit team-mates (anymore).. I smash walls, lockers & TVs to feed uncontrollable rage says Chelsea transfer target",
@@ -491549,11 +491553,15 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2027-01-02T05:13:12.110003+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "I don’t hit team-mates (anymore).. I smash walls, lockers & TVs to feed uncontrollable rage says Chelsea transfer target",
+      "last_editorial_source_domains": [
+        "thesun.co.uk"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.thesun.co.uk/sport/41578318/mike-maignan-chelsea-transfer-target-anger-team-mates"
+      ],
       "last_quality_failures": [],
       "force_evidence_refresh": false
     },
@@ -496857,7 +496865,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "1ac40807d7db870112aef15c",
         "title": "Liverpool WIN Lamine Camara battle after Chelsea transfer collapse as midfielder tells Monaco he wants £47m Anfield move",
@@ -496899,13 +496907,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2027-01-02T05:13:12.110003+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Liverpool WIN Lamine Camara battle after Chelsea transfer collapse as midfielder tells Monaco he wants £47m Anfield move",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same transfer story about Camara",
+        "matched": "Lamine Camara chooses between Liverpool and Chelsea with deal AGREED"
+      }
     },
     "286e83b5a5c76c8db7f60855": {
       "event_id": "286e83b5a5c76c8db7f60855",
@@ -497037,7 +497049,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "87aaa9135cb682529319ae6b",
         "title": "Frank Lampard eyes Chelsea reunion with Tammy Abraham as Coventry target Aston Villa striker who has been told he can leave",
@@ -497079,13 +497091,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2027-01-02T05:13:12.110003+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Frank Lampard eyes Chelsea reunion with Tammy Abraham as Coventry target Aston Villa striker who has been told he can leave",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same transfer story about Abraham",
+        "matched": "Lampard Targets Tammy Abraham as Coventry Seek January Reinforcement"
+      }
     },
     "e10156a660ed06f6d2db0920": {
       "event_id": "e10156a660ed06f6d2db0920",
