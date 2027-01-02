@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-02T15:33:21.267707+00:00",
+  "updated_at": "2027-01-02T15:34:00.241743+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -502865,7 +502865,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "a30657a6a37574602db2af09",
         "title": "Watch Chelsea vs Newcastle United live today: Who is broadcasting the match on TV and via live stream?",
@@ -502907,13 +502907,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2027-01-02T15:34:00.241743+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Watch Chelsea vs Newcastle United live today: Who is broadcasting the match on TV and via live stream?",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same how to watch article for Newcastle",
+        "matched": "Chelsea vs Newcastle United: How to Watch, Kick‑off Details and Squad Outlook"
+      }
     }
   }
 }
