@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-02T06:03:44.707321+00:00",
+  "updated_at": "2027-01-02T06:04:15.547477+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -488926,7 +488926,7 @@
         "sports.yahoo.com",
         "sportsmole.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "b94c0380547e70f621e21656",
         "title": "Chelsea transfer news: Why Blues are in no rush over Levi Colwill contract",
@@ -488998,7 +488998,12 @@
         "https://www.sportsmole.co.uk/football/chelsea/news/why-chelsea-are-in-no-rush-over-colwill-contract_612272.html"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "963855426006735547",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/chelsea-stall-on-levi-colwill-deal-as.html",
+      "scheduled_for_utc": "2027-01-02T06:06:10Z",
+      "last_blogger_status_updated_at": "2027-01-02T06:04:15.547423+00:00"
     },
     "9199f8701b419771d8e489be": {
       "event_id": "9199f8701b419771d8e489be",
