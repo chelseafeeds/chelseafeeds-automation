@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-02T17:42:28.210525+00:00",
+  "updated_at": "2027-01-02T17:43:04.400630+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -496108,7 +496108,7 @@
       "publisher_domains": [
         "weaintgotnohistory.sbnation.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "2e9fca7557458b4dfda14d32",
         "title": "Chelsea set to terminate Jesse Derry’s Sporting CP loan — report",
@@ -496150,13 +496150,21 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2027-01-02T17:43:04.400630+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Chelsea set to terminate Jesse Derry’s Sporting CP loan — report",
+      "last_editorial_source_domains": [
+        "weaintgotnohistory.sbnation.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://weaintgotnohistory.sbnation.com/chelsea-fc-transfer-rumours-news/175275/chelsea-set-to-terminate-jesse-derrys-sporting-cp-loan-report"
+      ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "near-identical headline",
+        "matched": "Chelsea move to recall Jesse Derry as Sporting Lisbon loan collapses"
+      }
     },
     "c5a4d79c2f89488cca6b5dbf": {
       "event_id": "c5a4d79c2f89488cca6b5dbf",
