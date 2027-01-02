@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-02T02:43:45.999559+00:00",
+  "updated_at": "2027-01-02T02:44:34.779780+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -488479,7 +488479,7 @@
       "publisher_domains": [
         "fourfourtwo.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "356009f9ae5fb5945d9ac13b",
         "title": "David Luiz reveals the extraordinary mix-up in his Chelsea transfer",
@@ -488531,7 +488531,12 @@
         "https://www.fourfourtwo.com/person/chelsea-sent-my-agent-fernando-torres-contract-by-mistake-david-luiz-on-his-chaotic-deadline-day-move-to-chelsea"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "9013986429286983503",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/david-luiz-recounts-chaotic-deadlineday.html",
+      "scheduled_for_utc": "2027-01-02T02:46:28Z",
+      "last_blogger_status_updated_at": "2027-01-02T02:44:34.779756+00:00"
     },
     "ebbd635a8de38e4a3fad9441": {
       "event_id": "ebbd635a8de38e4a3fad9441",
