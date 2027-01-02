@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-02T01:28:16.266009+00:00",
+  "updated_at": "2027-01-02T01:28:45.659955+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -494010,7 +494010,7 @@
       "publisher_domains": [
         "talksport.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "8a0c6d1d4dab55aeccd592ae",
         "title": "Chelsea and Manchester United told to go all out for 11-cap England star",
@@ -494062,7 +494062,12 @@
         "https://talksport.com/football/4796053/chelsea-manchester-united-transfer-arsenal-myles-lewis-skelly"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6142811343125423747",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/chelsea-and-manchester-united-urged-to.html",
+      "scheduled_for_utc": "2027-01-02T01:30:41Z",
+      "last_blogger_status_updated_at": "2027-01-02T01:28:45.659929+00:00"
     },
     "5603f514033458d5fbab9ba8": {
       "event_id": "5603f514033458d5fbab9ba8",
