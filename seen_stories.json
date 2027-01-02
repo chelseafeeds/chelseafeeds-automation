@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-02T07:13:38.637368+00:00",
+  "updated_at": "2027-01-02T07:14:04.769684+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -498524,7 +498524,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "671c3ca36fd28c53a63567bd",
         "title": "Joao Pedro disagreement and brutal Estevao decision made - Chelsea line-ups for Newcastle",
@@ -498576,7 +498576,12 @@
         "https://www.football.london/chelsea-fc/news/joao-pedro-estevao-newcastle-lineups-35125972"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "2754241032742801227",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/chelsea-lineup-showdown-ahead-of.html",
+      "scheduled_for_utc": "2027-01-02T07:15:59Z",
+      "last_blogger_status_updated_at": "2027-01-02T07:14:04.769654+00:00"
     },
     "39a501c7620591e7fb87edb7": {
       "event_id": "39a501c7620591e7fb87edb7",
