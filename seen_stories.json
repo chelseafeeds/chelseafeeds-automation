@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-02T10:08:14.942282+00:00",
+  "updated_at": "2027-01-02T10:08:42.469386+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -499697,7 +499697,7 @@
       "publisher_domains": [
         "chelseafc.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "0dcdce3e266bee6e1c114967",
         "title": "Chelsea Women's season so far: September | News | Official Site - Chelsea Football Club",
@@ -499750,7 +499750,12 @@
         "https://www.chelseafc.com/en/news/article/chelsea-womens-season-so-far-september"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7546981867775875335",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/chelsea-womens-september-review.html",
+      "scheduled_for_utc": "2027-01-02T10:10:38Z",
+      "last_blogger_status_updated_at": "2027-01-02T10:08:42.469357+00:00"
     },
     "a830a970ef7dac153232cc6e": {
       "event_id": "a830a970ef7dac153232cc6e",
