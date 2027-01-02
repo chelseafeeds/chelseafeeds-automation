@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-02T12:38:06.349967+00:00",
+  "updated_at": "2027-01-02T12:38:47.198753+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -501724,7 +501724,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "7df636eb3e6633890d069502",
         "title": "Rafa's back! Ipswich Town appoint former Liverpool and Chelsea boss Benitez as new manager",
@@ -501766,11 +501766,15 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2027-01-02T12:38:47.198753+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Rafa's back! Ipswich Town appoint former Liverpool and Chelsea boss Benitez as new manager",
+      "last_editorial_source_domains": [
+        "goal.com"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.goal.com/en-us/news/rafael-benitez-appointed-ipswich-town-manager-liverpool-chelsea-premier-league-return/blt70ae8091748ae901"
+      ],
       "last_quality_failures": [],
       "force_evidence_refresh": false
     },
