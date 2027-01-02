@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-02T15:58:39.299079+00:00",
+  "updated_at": "2027-01-02T15:59:05.806997+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -502930,7 +502930,7 @@
       "publisher_domains": [
         "footballinsider247.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "1a8628902cdb7bce2fe87a2d",
         "title": "Chelsea loanee Ryan Kavuma-McQueen ready to explode after latest",
@@ -502982,7 +502982,12 @@
         "https://www.footballinsider247.com/chelsea/chelsea-loanee-ryan-kavuma-mcqueen-ready-to-explode-after-latest"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "6803599613336398547",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/ryan-kavumamcqueens-loan-at-portsmouth.html",
+      "scheduled_for_utc": "2027-01-02T16:01:01Z",
+      "last_blogger_status_updated_at": "2027-01-02T15:59:05.806974+00:00"
     },
     "f989aa076f79f1598c9aeadb": {
       "event_id": "f989aa076f79f1598c9aeadb",
