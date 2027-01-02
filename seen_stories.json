@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-02T15:09:02.078058+00:00",
+  "updated_at": "2027-01-02T15:09:33.674176+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -495721,7 +495721,7 @@
       "publisher_domains": [
         "caughtoffside.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "a76f43739a1ea6b536feeaab",
         "title": "Chelsea, Man United and Liverpool battle for frustrated 20-year-old England international",
@@ -495773,7 +495773,12 @@
         "https://www.caughtoffside.com/2027/01/01/chelsea-man-united-and-liverpool-battle-for-frustrated-20-year-old-england-international"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5951302698162277160",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/chelsea-man-united-and-liverpool-battle.html",
+      "scheduled_for_utc": "2027-01-02T15:11:26Z",
+      "last_blogger_status_updated_at": "2027-01-02T15:09:33.674152+00:00"
     },
     "aec33e49911fefe79ade7718": {
       "event_id": "aec33e49911fefe79ade7718",
