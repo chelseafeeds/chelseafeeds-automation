@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-02T16:25:54.161597+00:00",
+  "updated_at": "2027-01-02T16:26:39.474816+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -498549,7 +498549,7 @@
       "publisher_domains": [
         "caughtoffside.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "22a4896a68e665e61e322961",
         "title": "Xabi Alonso's former player open to Chelsea reunion & Liverpool also eyeing transfer",
@@ -498601,7 +498601,12 @@
         "https://www.caughtoffside.com/2027/01/02/alvaro-carreras-chelsea-liverpool-transfer"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "3358611030824957729",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/chelsea-and-liverpool-eye-real-madrid.html",
+      "scheduled_for_utc": "2027-01-02T16:28:33Z",
+      "last_blogger_status_updated_at": "2027-01-02T16:26:39.474791+00:00"
     },
     "671c3ca36fd28c53a63567bd": {
       "event_id": "671c3ca36fd28c53a63567bd",
