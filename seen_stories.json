@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-02T10:33:59.587552+00:00",
+  "updated_at": "2027-01-02T10:34:31.496282+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -500031,7 +500031,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "e74956879ae985c091f7a317",
         "title": "Xabi Alonso explains why Chelsea banned players and staff from Fantasy Premier League",
@@ -500083,7 +500083,12 @@
         "https://www.goal.com/en/news/chelsea-fpl-ban-xabi-alonso-joao-pedro-leaks/bltb68db114190ff64c"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "994471675578344190",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/alonso-defends-fpl-ban-as-chelsea-seek.html",
+      "scheduled_for_utc": "2027-01-02T10:36:25Z",
+      "last_blogger_status_updated_at": "2027-01-02T10:34:31.496254+00:00"
     },
     "dc62125ba36b5cb6ca6e00dd": {
       "event_id": "dc62125ba36b5cb6ca6e00dd",
