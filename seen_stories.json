@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-02T05:13:12.110003+00:00",
+  "updated_at": "2027-01-02T05:13:41.083972+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -491511,7 +491511,7 @@
       "publisher_domains": [
         "thesun.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "6e865cd8abebb1df1e1a2833",
         "title": "I don’t hit team-mates (anymore).. I smash walls, lockers & TVs to feed uncontrollable rage says Chelsea transfer target",
@@ -491563,7 +491563,12 @@
         "https://www.thesun.co.uk/sport/41578318/mike-maignan-chelsea-transfer-target-anger-team-mates"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "8434616804993938664",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/maignans-anger-management-revelations.html",
+      "scheduled_for_utc": "2027-01-02T05:15:34Z",
+      "last_blogger_status_updated_at": "2027-01-02T05:13:41.083948+00:00"
     },
     "fb41960a5b4a85ea89b60627": {
       "event_id": "fb41960a5b4a85ea89b60627",
