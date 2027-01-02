@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-02T00:03:53.629045+00:00",
+  "updated_at": "2027-01-02T00:04:39.839924+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -493122,7 +493122,7 @@
       "publisher_domains": [
         "independent.co.uk"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "e6ac0a84e1d64dcfef437cf2",
         "title": "Xabi Alonso wants Chelsea to avoid mistakes of Wesley Fofana controversy",
@@ -493174,7 +493174,12 @@
         "https://www.independent.co.uk/sport/football/chelsea-news-wesley-fofana-interview-b3111063.html"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "9177738746325100902",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/alonso-urges-calm-as-chelsea-wrestle.html",
+      "scheduled_for_utc": "2027-01-02T00:06:35Z",
+      "last_blogger_status_updated_at": "2027-01-02T00:04:39.839901+00:00"
     },
     "84650f979b9c20ca1e4ecd1c": {
       "event_id": "84650f979b9c20ca1e4ecd1c",
