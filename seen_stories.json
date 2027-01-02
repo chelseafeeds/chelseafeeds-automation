@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-02T08:27:14.938989+00:00",
+  "updated_at": "2027-01-02T08:28:16.150767+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -486288,7 +486288,7 @@
         "si.com",
         "soccernews.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "206ff6ffbc6dbc238f7949a4",
         "title": "“Direct calls” held as Fabrizio Romano names potential transfer destinations for Chelsea misfit",
@@ -486330,13 +486330,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2027-01-02T08:28:16.150767+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Alejandro Garnacho: Aston Villa could now buy Chelsea outcast in shock U-turn with transfer ‘very close’",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same transfer story about Garnacho",
+        "matched": "Roma Intensify Chase for Chelsea Winger Alejandro Garnacho Amid Loan Termination Talks"
+      }
     },
     "016bf51517a14a40cec83d08": {
       "event_id": "016bf51517a14a40cec83d08",
@@ -498941,7 +498945,7 @@
       "publisher_domains": [
         "football.london"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "14bd7d6c569a27c7f0495bbd",
         "title": "Chelsea guaranteed to be without five players for Newcastle as big Joao Pedro decision made",
@@ -498983,11 +498987,15 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2027-01-02T08:28:16.150767+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "Chelsea guaranteed to be without five players for Newcastle as big Joao Pedro decision made",
+      "last_editorial_source_domains": [
+        "football.london"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.football.london/chelsea-fc/news/chelsea-guaranteed-without-five-players-35126365"
+      ],
       "last_quality_failures": [],
       "force_evidence_refresh": false
     },
