@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-02T00:38:52.198737+00:00",
+  "updated_at": "2027-01-02T00:38:53.968221+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -497352,7 +497352,7 @@
       "publisher_domains": [
         "skysports.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "e9bf9cb73644e7b511fe8732",
         "title": "Premier League predictions & Jones Knows' best bets: Bournemouth vs Aston Villa, Chelsea vs Newcastle and more!",
@@ -497406,7 +497406,12 @@
         "https://www.skysports.com/football/news/13629103/premier-league-predictions-and-jones-knows-best-bets-leeds-vs-everton-live-on-friday-night-football"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5654339992178718093",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/chelsea-vs-newcastle-what-weekends.html",
+      "scheduled_for_utc": "2027-01-02T00:40:44Z",
+      "last_blogger_status_updated_at": "2027-01-02T00:38:53.968197+00:00"
     },
     "fc22f7e79f76f23d2c4a6d7b": {
       "event_id": "fc22f7e79f76f23d2c4a6d7b",
