@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-02T17:19:28.928037+00:00",
+  "updated_at": "2027-01-02T17:19:54.766443+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -500869,7 +500869,7 @@
       "publisher_domains": [
         "thechelseachronicle.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "b990ee264fd8216140747d7b",
         "title": "Fabrizio Romano shares if Arsenal are about to derail Chelsea’s Alex Scott move",
@@ -500921,7 +500921,12 @@
         "https://www.thechelseachronicle.com/transfer-news/fabrizio-romano-says-arsenal-are-not-about-to-hijack-chelseas-move-for-alex-scott-in-january"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "5440856059706313973",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/romano-says-arsenal-wont-hijack.html",
+      "scheduled_for_utc": "2027-01-02T17:21:49Z",
+      "last_blogger_status_updated_at": "2027-01-02T17:19:54.766413+00:00"
     },
     "2d3b8660bbccb66f1438ecf6": {
       "event_id": "2d3b8660bbccb66f1438ecf6",
