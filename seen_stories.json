@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-02T04:48:14.852982+00:00",
+  "updated_at": "2027-01-02T04:48:39.397477+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -495935,7 +495935,7 @@
       "publisher_domains": [
         "goal.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "2dd285921c70fda4e5969f74",
         "title": "Roma step up pursuit of Garnacho amid regular contact with Chelsea and his agents",
@@ -495987,7 +495987,12 @@
         "https://www.goal.com/en/news/roma-step-up-pursuit-of-garnacho-amid-regular-contact-with-chelsea-and-his-agents/bltc57dfe6502249acc"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "762796555207701587",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/roma-intensify-chase-for-chelsea-winger.html",
+      "scheduled_for_utc": "2027-01-02T04:50:35Z",
+      "last_blogger_status_updated_at": "2027-01-02T04:48:39.397457+00:00"
     },
     "2e9fca7557458b4dfda14d32": {
       "event_id": "2e9fca7557458b4dfda14d32",
