@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-02T08:52:08.245821+00:00",
+  "updated_at": "2027-01-02T08:52:44.000113+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -484518,7 +484518,7 @@
         "si.com",
         "sportsmole.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "d00929e71adbc33d7095c7e7",
         "title": "Transfer Rumors: Arsenal Rival Chelsea for Scott; Real Madrid’s Vitinha Approach",
@@ -484578,13 +484578,17 @@
         "observation_count": 2,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2027-01-02T08:52:44.000113+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Alejandro Garnacho: Aston Villa could now buy Chelsea outcast in shock U-turn with transfer ‘very close’",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same transfer story about Garnacho",
+        "matched": "Roma Intensify Chase for Chelsea Winger Alejandro Garnacho Amid Loan Termination Talks"
+      }
     },
     "a80e0b137ba5811f75d4ca94": {
       "event_id": "a80e0b137ba5811f75d4ca94",
@@ -489406,7 +489410,7 @@
       "publisher_domains": [
         "eplindex.com"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "7bd0c1196c6ccab2415b3fc2",
         "title": "Arsenal ready to battle Chelsea in the race to sign Premier League star",
@@ -489448,13 +489452,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2027-01-02T08:52:44.000113+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Transfer news LIVE: Arsenal hijack, Yildiz agreed; Man Utd double deal; Chelsea, Liverpool latest",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same transfer story about Camara",
+        "matched": "Lamine Camara chooses between Liverpool and Chelsea with deal AGREED"
+      }
     },
     "7e3d93a3ca30dc77d94ead3b": {
       "event_id": "7e3d93a3ca30dc77d94ead3b",
@@ -494555,7 +494563,7 @@
         "soccernews.com",
         "talkchelsea.net"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "2a94e3cf12c11801399fde0c",
         "title": "Alejandro Garnacho: Aston Villa could now buy Chelsea outcast in shock U-turn with transfer ‘very close’",
@@ -494615,13 +494623,17 @@
         "observation_count": 2,
         "corroboration_status": "multiple_publishers_observed_independence_not_proven"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2027-01-02T08:52:44.000113+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Alejandro Garnacho: Aston Villa could now buy Chelsea outcast in shock U-turn with transfer ‘very close’",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "same transfer story about Garnacho",
+        "matched": "Roma Intensify Chase for Chelsea Winger Alejandro Garnacho Amid Loan Termination Talks"
+      }
     },
     "d3165fcc7459d600e350c116": {
       "event_id": "d3165fcc7459d600e350c116",
@@ -498917,7 +498929,25 @@
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "unfinished_draft": {
+        "title": "Manchester United Target Fikayo Tomori as Pochettino Eyes Defensive Reinforcement",
+        "search_description": "Reports from the Sun suggest that Manchester United are poised to act on a free‑transfer opportunity for centre‑back Fikayo Tomori.",
+        "focus_keyword": "Manchester United Fikayo Tomori transfer",
+        "labels": [
+          "transfer rumour",
+          "Manchester United",
+          "Fikayo Tomori",
+          "Premier League"
+        ],
+        "article_html": "<h2>United’s Defensive Dilemma</h2>\n<p>Reports from <em>the Sun</em> suggest that Manchester United are poised to act on a free‑transfer opportunity for centre‑back Fikayo Tomori. The 29‑year‑old, who began his senior career at Chelsea and has earned England caps, is entering the final six months of his contract with AC Milan, meaning he can sign a pre‑contract agreement as early as today.</p>\n<p>United’s recent climb out of the relegation zone has been underpinned by a surge in form, yet manager Mauricio Pochettino remains uneasy about the defensive frailties that have plagued the side since his November appointment. Securing Tomori would, in theory, give the Argentine a proven Premier League defender without a transfer fee, directly addressing the leaky back line that threatens United’s top‑flight survival.</p>\n<p>The interest is part of a broader recruitment push that includes talks of a loan for Al‑Nassr defender Mohamed Simakan. Should the Tomori deal materialise, United would add a player with recent Serie A experience and a familiarity with English football, potentially stabilising a defence that has conceded too many goals.</p>\n<h2>Tomori’s Recent Trajectory</h2>\n<p>After a turbulent summer at Milan, where he was initially told to find a new club by head coach Rubén Amorim, Tomori remained at the San Siro following an “embarrassing U‑turn” when the transfer window closed. He has since reclaimed a place in the first‑team picture, making ten appearances across all competitions this season.</p>\n<p>The defender’s resurgence comes after a loan spell at Brighton, where his performances caught the eye of several Premier League sides. Though linked with Liverpool last August, Tomori has not moved, keeping United’s option on the table as the summer of contract expiries approaches.</p>\n<p>His ability to play out from the back and his experience against top European opposition are highlighted in the source material, positioning him as a candidate who could adapt quickly to United’s tactical set‑up under Pochettino.</p>\n<h2>Potential Competition</h2>\n<p>United will not be the only club knocking at Tomori’s door. The source notes that “a number of domestic rivals are interested in handing the ex‑Brighton loanee a route back to the Premier League.” While specific names are not disclosed, the implication is that clubs with defensive needs will also monitor his situation, potentially driving up the urgency for United to secure an agreement.</p>\n<p>Given that Tomori can sign a pre‑contract at no cost, the competition is likely to centre on who can present the most appealing sporting project and guarantee regular playing time. United’s recent upward trajectory and the promise of European football could prove decisive.</p>\n<p>If the deal falls through, Tomori may opt to remain abroad, where clubs across Europe have expressed interest. The flexibility of a free move gives him leverage, meaning United must act swiftly if they wish to lock the player down before other suitors close in.</p>\n<h2>Strategic Fit for Pochettino</h2>\n<p>Pochettino’s preferred system relies on a high‑pressing, possession‑based approach that demands centre‑backs comfortable in possession. Tomori’s Serie A experience, combined with his prior Premier League exposure, aligns with those requirements. Moreover, his age places him in a sweet spot: seasoned enough to command a starting role, yet with several years of top‑level football remaining.</p>\n<p>Adding Tomori could also free up United’s existing defensive options, allowing players such as Lisandro Martínez or Harry Maguire to be deployed in roles that better suit their attributes. The reported interest in Mohamed Simakan on loan further indicates United’s desire to inject competition and depth across the back four.</p>\n<p>Should Tomori sign, United would likely integrate him into a back‑three or back‑four depending on opponent, giving Pochettino tactical flexibility that has been lacking during the early part of the season.</p>\n<h2>Financial Implications</h2>\n<p>The most striking aspect of the rumour is the “incredible deal which would see them bag Tomori without having to pay a penny.” In an environment where United have already expended significant sums on recent signings, a free acquisition presents a low‑risk, high‑reward scenario.</p>\n<p>While wages are not disclosed in the source, a free transfer typically allows clubs to allocate a larger portion of the player’s salary budget towards performance‑related incentives. This could help United manage their wage structure while still offering Tomori a contract that reflects his experience and market value.</p>\n<p>From a broader financial perspective, securing a player of Tomori’s profile on a free deal could free up resources for other areas of need, such as midfield reinforcements or a permanent solution for the goalkeeping department.</p>\n<h2>Outlook and Next Steps</h2>\n<p>Given the timeline – a pre‑contract agreement possible “as early as today” – United’s next actions will be closely watched. The club’s front office will need to finalize personal terms and ensure the paperwork aligns with FIFA’s regulations on pre‑contract agreements.</p>\n<p>If the deal is concluded before the January transfer window closes, United could announce the signing immediately, providing a morale boost ahead of the crucial fixtures that lie ahead. Conversely, any delay could see rival clubs make a late push, potentially complicating United’s plans.</p>\n<p>For now, the story remains unverified, and all developments are attributed to the reporting from <em>the Sun</em>. United supporters and pundits alike will be analysing the potential impact of Tomori’s arrival, weighing his experience against the club’s urgent need for defensive solidity as the season reaches its decisive phase.</p>",
+        "excerpt": "Manchester United are reportedly ready to sign former Chelsea defender Fikayo Tomori on a free pre‑contract, a move that could shore up Mauricio Pochettino’s defence amid a tight survival battle.",
+        "image_prompt": "Illustrate a stylised editorial image of a blue and white Chelsea crest morphing into a Manchester United red lion, with a silhouetted centre‑back figure in the centre, using Chelsea blue #034694, navy #071426, white and gold accents.",
+        "image_alt_text": "Editorial illustration representing a potential transfer of Fikayo Tomori from Chelsea to Manchester United.",
+        "editorial_notes": "All facts are drawn from the supplied Sun article; no independent verification performed.",
+        "unsupported_or_unverified_points": [],
+        "ai_provider_used": "groq"
+      }
     },
     "14bd7d6c569a27c7f0495bbd": {
       "event_id": "14bd7d6c569a27c7f0495bbd",
@@ -499298,7 +499328,7 @@
       "publisher_domains": [
         "independent.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "duplicate_story",
       "candidate_snapshot": {
         "event_id": "71e592fa9422b4605d2ff25f",
         "title": "Transfer news LIVE: Man Utd eye two centre-backs, Arsenal rival Chelsea for Scott, Liverpool update",
@@ -499340,13 +499370,17 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
+      "last_processed_at": "2027-01-02T08:52:44.000113+00:00",
+      "last_editorial_outcome": "duplicate_story",
+      "last_processed_headline": "Transfer news LIVE: Man Utd eye two centre-backs, Arsenal rival Chelsea for Scott, Liverpool update",
       "last_editorial_source_domains": [],
       "last_editorial_source_urls": [],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "duplicate_of": {
+        "reason": "near-identical headline",
+        "matched": "Transfer news LIVE: Man Utd plan revealed, Arsenal rival Chelsea for Scott, Liverpool update"
+      }
     },
     "5da7b30c07b4417b2e46e4e7": {
       "event_id": "5da7b30c07b4417b2e46e4e7",
