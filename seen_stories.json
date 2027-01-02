@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-02T07:37:55.047844+00:00",
+  "updated_at": "2027-01-02T07:38:53.131312+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -498609,7 +498609,7 @@
       "publisher_domains": [
         "independent.co.uk"
       ],
-      "status": "observed_not_processed",
+      "status": "draft_created_unpublished",
       "candidate_snapshot": {
         "event_id": "39a501c7620591e7fb87edb7",
         "title": "After Xabi Alonso’s rollercoaster six months, Chelsea have a route to redemption",
@@ -498651,11 +498651,15 @@
         "observation_count": 1,
         "corroboration_status": "single_publisher_observation"
       },
-      "last_processed_at": null,
-      "last_editorial_outcome": null,
-      "last_processed_headline": null,
-      "last_editorial_source_domains": [],
-      "last_editorial_source_urls": [],
+      "last_processed_at": "2027-01-02T07:38:53.131312+00:00",
+      "last_editorial_outcome": "draft_created_unpublished",
+      "last_processed_headline": "After Xabi Alonso’s rollercoaster six months, Chelsea have a route to redemption",
+      "last_editorial_source_domains": [
+        "independent.co.uk"
+      ],
+      "last_editorial_source_urls": [
+        "https://www.independent.co.uk/sport/football/chelsea-xabi-alonso-season-review-blueco-b3109697.html"
+      ],
       "last_quality_failures": [],
       "force_evidence_refresh": false
     },
