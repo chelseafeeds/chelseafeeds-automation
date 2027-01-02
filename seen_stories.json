@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-02T03:33:42.544098+00:00",
+  "updated_at": "2027-01-02T03:34:14.075332+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -496179,7 +496179,7 @@
       "publisher_domains": [
         "talksport.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "6ef479c82644d37a832b3371",
         "title": "Frank Lampard interested in Coventry reunion with ex-Chelsea star",
@@ -496231,7 +496231,12 @@
         "https://talksport.com/football/4796609/frank-lampard-coventry-tammy-abraham-transfer-news"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "4190681138196769777",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/lampard-targets-tammy-abraham-as.html",
+      "scheduled_for_utc": "2027-01-02T03:36:06Z",
+      "last_blogger_status_updated_at": "2027-01-02T03:34:14.075309+00:00"
     },
     "f65a488dd2ca201552959340": {
       "event_id": "f65a488dd2ca201552959340",
