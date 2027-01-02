@@ -1,6 +1,6 @@
 {
   "history_version": "4.0",
-  "updated_at": "2027-01-02T11:23:38.132103+00:00",
+  "updated_at": "2027-01-02T11:24:04.105849+00:00",
   "events": {
     "bf00aad98795469daf798bd0": {
       "event_id": "bf00aad98795469daf798bd0",
@@ -500464,7 +500464,7 @@
       "publisher_domains": [
         "thechelseachronicle.com"
       ],
-      "status": "draft_created_unpublished",
+      "status": "scheduled",
       "candidate_snapshot": {
         "event_id": "7a42f4dc6401ef130109a3ec",
         "title": "Chelsea are reportedly losing ground on Camara and Scott, so who could they sign instead?",
@@ -500516,7 +500516,12 @@
         "https://www.thechelseachronicle.com/columnist/which-midfielder-could-chelsea-sign-instead-of-lamine-camara-or-alex-scott"
       ],
       "last_quality_failures": [],
-      "force_evidence_refresh": false
+      "force_evidence_refresh": false,
+      "blogger_status": "scheduled",
+      "blogger_post_id": "7815505189982365206",
+      "blogger_post_url": "https://www.chelseafeeds.com/2027/01/chelseas-midseason-hunt-falters-on.html",
+      "scheduled_for_utc": "2027-01-02T11:25:59Z",
+      "last_blogger_status_updated_at": "2027-01-02T11:24:04.105826+00:00"
     },
     "388b494ce43aeb7f4420da3b": {
       "event_id": "388b494ce43aeb7f4420da3b",
